@@ -1,6 +1,6 @@
 {
  "lang": "zh",
- "rev": 2,
+ "rev": 4,
  "stages": [
   {
    "n": 1,
@@ -584,5 +584,5 @@
   }
  ],
  "freeSteps": 2,
- "freeSenseLevels": 1
+ "freeSenseLevels": 5
 }

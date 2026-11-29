@@ -14,6 +14,7 @@ import '../services/lexicon_service.dart';
 import '../services/tts_service.dart';
 import '../widgets/selectable_hanzi.dart' show showChunkSheet;
 import '../widgets/tone_pinyin.dart';
+import '../core/level_label.dart';
 
 /// 절벽 단어 — 영화·드라마 대사 빈도 단어표(DB `words`, 2,500어, R1~R4)를 **20어 = 한 단원**, 네모 타일 격자로(2026-11-07, 일본어앱 §1).
 /// 구간 칩 전체·R1~R4 · 버튼 「절벽구간 단어만」/「회화 단어 포함 (+N)」 — 포함이면 회화 전 편의 레마 중 빈도표 밖이면서 앱 사전에 있는 단어가
@@ -134,7 +135,7 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
                       return ChoiceChip(
                         selected: on,
                         showCheckmark: false,
-                        label: Text('${r.isEmpty ? tr('전체') : r} $n', style: TextStyle(fontSize: 12, fontWeight: FontWeight.w600, color: on ? AppColors.xuanZhi : AppColors.mo)),
+                        label: Text('${r.isEmpty ? tr('전체') : cliffL(r)} $n', style: TextStyle(fontSize: 12, fontWeight: FontWeight.w600, color: on ? AppColors.xuanZhi : AppColors.mo)),
                         selectedColor: AppColors.zhuHong,
                         backgroundColor: AppColors.xuanZhiDeep,
                         side: BorderSide(color: on ? AppColors.zhuHong : AppColors.line),
@@ -172,7 +173,7 @@ class _Units extends StatelessWidget {
         return Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
           Padding(
             padding: const EdgeInsets.fromLTRB(2, 16, 2, 6),
-            child: Text(trf('{0}단원 · {1} · {2}', [u + 1, range, a.region]), style: AppFonts.captionText(size: 12, weight: FontWeight.w600, color: AppColors.muted)),
+            child: Text(trf('{0}단원 · {1} · {2}', [u + 1, range, cliffL(a.region)]), style: AppFonts.captionText(size: 12, weight: FontWeight.w600, color: AppColors.muted)),
           ),
           GridView.builder(
             shrinkWrap: true,

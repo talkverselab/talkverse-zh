@@ -13,6 +13,7 @@ import '../data/entitlement.dart';
 import '../services/ko_reading.dart';
 import '../services/tts_service.dart';
 import '../data/usage_pages.dart';
+import '../core/level_label.dart';
 
 /// 언어감각 익히기 — 정규과정. 일본어앱 같은 화면을 옮김(2026-11-18 사용자 지시 「지금 일본어 앱만큼」). L1~L10, 급마다 외울 대화 1회 + 참고.
 /// 회차 = 문법 짧은 설명(points.tip) → 감 익히는 문장(points.sentences). 데이터 `assets/data/grammar/sense_course.json`(tools/sense/build_sense_course.py).
@@ -129,7 +130,7 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
       final locked = !Entitlement.senseLevelFree(lvNo) && !Entitlement.premium;
       children.add(Padding(
         padding: const EdgeInsets.fromLTRB(2, 18, 2, 8),
-        child: Text('${lv['id']}  ${lv['title']}',
+        child: Text('${senseLabel(lv['id'] as String)}  ${lv['title']}',
             style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w800, color: AppColors.mo)),
       ));
       var n = 1;
@@ -260,7 +261,7 @@ class _SenseLessonScreenState extends State<SenseLessonScreen> {
     return Scaffold(
       backgroundColor: AppColors.xuanZhi,
       appBar: AppBar(
-        title: Text('${lv['id']} · ${isRef ? tr('참고') : trf('{0}회', [n])}  ${ls['title']}', overflow: TextOverflow.ellipsis),
+        title: Text('${senseLabel(lv['id'] as String)} · ${isRef ? tr('참고') : trf('{0}회', [n])}  ${ls['title']}', overflow: TextOverflow.ellipsis),
         actions: const [KoReadingToggleAction()],
       ),
       body: ListView(

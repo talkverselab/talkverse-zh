@@ -8,6 +8,7 @@ import '../widgets/chinese_decor.dart';
 import 'hanzi_learn_screen.dart';
 import 'hanzi_quiz_screen.dart';
 import '../core/l10n.dart';
+import '../core/level_label.dart';
 
 /// 한자 허브 — 회화 시작점 209자 / HSK 1~5급 1,500자 선택.
 /// learn = true 면 단계를 누를 때 「한자 배우기」(글자 정보 먼저 → 문제), 아니면 바로 4지선다.
@@ -28,8 +29,8 @@ class HanziHubScreen extends StatelessWidget {
           children: [
             _HubCard(
               seal: '崖',
-              title: tr('절벽 한자 R1~R5'),
-              sub: tr('영화·드라마 대사 빈도 · R1 96 · R2 129 · R3 226 · R4 411 · R5 2,000'),
+              title: tr('절벽 한자 L0~L4'),
+              sub: tr('영화·드라마 대사 빈도 · L0 96 · L1 129 · L2 226 · L3 411 · L4 2,000'),
               color: AppColors.copper,
               onTap: () => Navigator.push(
                 context,
@@ -220,12 +221,12 @@ class _HanziStagesScreenState extends State<HanziStagesScreen> {
     final headline = phases.isEmpty
         ? trf('20자 × {0}단계', [stages.length])
         : cliff
-            ? trf('R1~R{0} · 20자 단원 {1}', [phases.length, stages.length])
+            ? trf('L0~L{0} · 20자 단원 {1}', [phases.length - 1, stages.length])
             : trf('{0}단계 × 300자', [phases.length]);
     final desc = phases.isEmpty
         ? tr('누적 4지선다 — 회화 토큰 89% 청취 커버')
         : cliff
-            ? trf('영화·드라마 대사 한자 빈도 · R1 {0}자만 익혀도 한자 {1}% 커버', [(phases.first as Map)['to'], (phases.first as Map)['coverage_pct']])
+            ? trf('영화·드라마 대사 한자 빈도 · L0 {0}자만 익혀도 한자 {1}% 커버', [(phases.first as Map)['to'], (phases.first as Map)['coverage_pct']])
             : trf('회화 빈도순 · 1단계 300자만 익혀도 회화 한자 {0}% 커버', [(phases.first as Map)['coverage_pct']]);
     return Container(
       padding: const EdgeInsets.all(16),
@@ -311,7 +312,7 @@ class _HanziStagesScreenState extends State<HanziStagesScreen> {
               child: Row(
                 children: [
                   Text(
-                    p['name'] as String? ?? trf('{0}단계', [n]),
+                    p['name'] is String ? cliffL(p['name'] as String) : trf('{0}단계', [n]),
                     style: TextStyle(
                       fontSize: 15,
                       fontWeight: FontWeight.w900,

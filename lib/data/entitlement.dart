@@ -43,8 +43,8 @@ class Entitlement {
   /// 문법 스텝 n(1부터) — freeSteps(기본 2)까지 무료.
   static bool stepFree(int n) => n <= (_plan?.freeSteps ?? 2);
 
-  /// 언어감각 급 순번(1부터) — freeSenseLevels(기본 1)까지 무료.
-  static bool senseLevelFree(int n) => n <= (_plan?.freeSenseLevels ?? 1);
+  /// 언어감각 급 순번(1부터) — freeSenseLevels(기본 5)까지 무료.
+  static bool senseLevelFree(int n) => n <= (_plan?.freeSenseLevels ?? 5); // S5 까지 무료(전 언어 통일, 사용자 11-29)
 
   /// 잠겨 있으면 결제 화면을 띄우고, 닫힌 뒤 열렸는지(true = 지나가도 됨)를 돌려준다.
   /// [exam] = 시험 칸(HSK 4·5급) — 결제 화면이 「프로+HSK」 줄을 위에 보인다.

@@ -1,5 +1,5 @@
 {
- "build": 58,
+ "build": 60,
  "pages": [
   {
    "page": "conv/r1_culture_a10",
@@ -1168,42 +1168,42 @@
   },
   {
    "page": "sense/L2-talk",
-   "tier": "pro",
+   "tier": "free",
    "title": "是·有·在 익히기"
   },
   {
    "page": "sense/L2-ref",
-   "tier": "pro",
+   "tier": "free",
    "title": "是·有·在 한눈에 (+ 很 + 형용사)"
   },
   {
    "page": "sense/L3-talk",
-   "tier": "pro",
+   "tier": "free",
    "title": "양사 익히기 (个·杯·本·张·件·只)"
   },
   {
    "page": "sense/L3-ref",
-   "tier": "pro",
+   "tier": "free",
    "title": "양사 한눈에"
   },
   {
    "page": "sense/L4-talk",
-   "tier": "pro",
+   "tier": "free",
    "title": "了·过·没 익히기"
   },
   {
    "page": "sense/L4-ref",
-   "tier": "pro",
+   "tier": "free",
    "title": "了·过·没 한눈에"
   },
   {
    "page": "sense/L5-talk",
-   "tier": "pro",
+   "tier": "free",
    "title": "언제 · 어디서 · 한다"
   },
   {
    "page": "sense/L5-ref",
-   "tier": "pro",
+   "tier": "free",
    "title": "때 · 곳 · 함께하는 사람의 자리"
   },
   {

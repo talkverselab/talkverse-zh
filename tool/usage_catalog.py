@@ -7,7 +7,7 @@
   conv/<편 id>              회화 한 편        회화 목록·커리큘럼 어디서 열든 하나. tier = 여는 가장 낮은 권한
                                               (회화 목록 R0·R1 free/그 밖 pro, 커리큘럼 무료 단계 free/HSK4·5 exam/그 밖 pro)
   grammar/step<n>           문법 스텝         freeSteps(기본 2)까지 free, 그 밖 pro
-  sense/<회차 id>            언어감각 회차      freeSenseLevels(기본 1)급까지 free, 그 밖 pro
+  sense/<회차 id>            언어감각 회차      freeSenseLevels(기본 5)급까지 free, 그 밖 pro
   vocab/<묶음 id>            HSK 단어장 묶음    hsk4·hsk5 exam, 그 밖 free
 
 내용은 앱이 실제로 보는 것과 같게 — 서버 원고(auth.talkverse.uk/art/script/zh, ScriptSync)와 서버 커리큘럼 판
@@ -89,7 +89,7 @@ def main():
     if not plan or not plan.get('stages'):
         plan = json.load(open(os.path.join(ROOT, 'assets', 'curriculum_zh.json')))
     free_steps = int(plan.get('freeSteps') or 2)
-    free_sense = int(plan.get('freeSenseLevels') or 1)
+    free_sense = int(plan.get('freeSenseLevels') or 5)
 
     pages = []
 
