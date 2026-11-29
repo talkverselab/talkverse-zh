@@ -10,6 +10,6 @@
 ④ 폰 세로 회화 리더 (9:19.5)
 
 [images]
-https://assets.grok.com/users/64d3e39f-631e-405e-af90-2a2c64a86b9d/generated/fa6517c6-ae9c-48df-9332-61354894e797/image.jpg
-https://assets.grok.com/users/64d3e39f-631e-405e-af90-2a2c64a86b9d/generated/4f6a6f39-5c51-4caa-bf20-2acb2a36b7d3/image.jpg
-https://assets.grok.com/users/64d3e39f-631e-405e-af90-2a2c64a86b9d/generated/6a866adb-c417-4db6-92e2-f238f9f9dcb4/image.jpg
+(그림 주소 생략)
+(그림 주소 생략)
+(그림 주소 생략)

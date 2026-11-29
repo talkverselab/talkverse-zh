@@ -94,3 +94,6 @@ tool/__pycache__/
 # 복사해 온 패키지의 pub 산출물
 packages/**/.dart_tool/
 packages/**/pubspec.lock
+
+# AI 재작성 원문 기록(디스크에만, 공개 저장소에는 안 올림 — 사용자 11-29 「정리」)
+data/review/*_grok_rewrite*.md

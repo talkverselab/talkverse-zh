@@ -23,4 +23,4 @@
 ② 배우기 탭 홈 (아이패드 가로 4:3)
 
 [images]
-https://assets.grok.com/users/64d3e39f-631e-405e-af90-2a2c64a86b9d/generated/7a0408fd-46d2-49b6-9a02-fa56f7daa33e/image.jpg
+(그림 주소 생략)

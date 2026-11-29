@@ -86,7 +86,7 @@ flutter:
         - asset: assets/fonts/NotoSans.ttf
 
   assets:
-    - assets/images/ipa/places_of_articulation.png   # 병음 발음 시트 조음 위치 그림(임시 — 출시 전 Grok 그림으로 교체)
+    - assets/images/ipa/places_of_articulation.png   # 병음 발음 시트 조음 위치 그림(임시 — 출시 전 AI 그림으로 교체)
     - assets/fonts/licenses/   # 글꼴 OFL 전문(프로필 · 정보 → 글꼴 라이선스)
     - assets/data/audio_manifest.json
     - assets/data/grammar/sense_course.json   # 언어감각 과정(tools/sense/build_sense_course.py) — 서버 원고로도 받음

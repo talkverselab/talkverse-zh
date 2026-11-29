@@ -31,7 +31,7 @@ text
 │      │ │서바
 
 [images]
-https://assets.grok.com/users/64d3e39f-631e-405e-af90-2a2c64a86b9d/generated/e5b7d8da-939e-4c2c-b0c0-e2af63bc5239/image.jpg
-https://assets.grok.com/users/64d3e39f-631e-405e-af90-2a2c64a86b9d/generated/75296293-92d9-44f4-8d13-4ea392ec31b3/image.jpg
-https://assets.grok.com/users/64d3e39f-631e-405e-af90-2a2c64a86b9d/generated/c36ba654-4388-49fb-8dab-3d99a20b9473/image.jpg
-https://assets.grok.com/users/64d3e39f-631e-405e-af90-2a2c64a86b9d/generated/bee6c221-f57f-4b12-8438-63df0290c295/image.jpg
+(그림 주소 생략)
+(그림 주소 생략)
+(그림 주소 생략)
+(그림 주소 생략)

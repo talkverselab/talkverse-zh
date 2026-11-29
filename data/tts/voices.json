@@ -1,5 +1,5 @@
 {
- "_meta": "중국어 회화 음성 — 목소리·감정·자리 채움. 일본어앱·한국어앱 data/tts/voices.json 과 같은 짜임. 참고 음성은 VoxCPM2(설명 instruct 는 영어), 문장은 MOSS-TTS(language Chinese). PC 출력은 out/ref_zh/·out/zh/ (다른 언어와 섞이지 않게).",
+ "_meta": "중국어 회화 음성 — 목소리·감정·자리 채움. 일본어앱·한국어앱 data/tts/voices.json 과 같은 짜임. 참고 음성은 참고 음성 모델(설명 instruct 는 영어), 문장은 음성 모델(language Chinese). PC 출력은 out/ref_zh/·out/zh/ (다른 언어와 섞이지 않게).",
  "base_text": "今天下午有个会，我想先把资料准备好。结束以后一起去吃晚饭吗？",
  "voices": {
   "am": {
@@ -173,5 +173,5 @@
   }
  },
  "ref_speed_hanzi_per_sec": 4.57,
- "_ref_speed_note": "참고 음성(VoxCPM2) 말 속도 중앙값(한자/초, librosa trim 뒤 발화 길이 기준), 2026-11-08 134개로 측정 — qa 허용 0.75~1.15배, pack 은 0.9배 미만이면 1.15배까지 당김"
+ "_ref_speed_note": "참고 음성(참고 음성 모델) 말 속도 중앙값(한자/초, librosa trim 뒤 발화 길이 기준), 2026-11-08 134개로 측정 — qa 허용 0.75~1.15배, pack 은 0.9배 미만이면 1.15배까지 당김"
 }
