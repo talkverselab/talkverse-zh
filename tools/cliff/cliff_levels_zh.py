@@ -1,5 +1,6 @@
 """절벽구간 분석(12-01 uk 공지 방식) — data/cliff 의 낱말·한자 빈도표 + 지금 회화로 끝 순위·회화 커버율을 낸다. python3 tools/cliff/cliff_levels_zh.py <출력폴더>"""
-import csv,json,glob,re,sys
+import csv,json,glob,re,sys,jieba
+jieba.setLogLevel(60)
 S=sys.argv[1]
 HAN=re.compile(r'[一-鿿]')
 def load(p,key):
@@ -32,10 +33,9 @@ wl=[];hl=[];nd=0;byl={}
 for fpath in sorted(glob.glob('assets/data/dialogues/R[1-4]/*/*.json')):
     d=json.load(open(fpath)); nd+=1; lv=fpath.split('/')[3]
     for t in d.get('turns',[]):
-        rk=[]
+        # 빈도표와 같은 분절기로 대사를 쪼갠다(턴의 lemmas 는 기능어가 빠져 있어 쓰지 않음). {name}·문장부호·이모지는 빠진다.
+        rk=[wr.get(''.join(HAN.findall(w)),10**9) for w in jieba.lcut(re.sub(r'\{[^}]*\}','',t.get('zh',''))) if HAN.search(w)]
         for l in t.get('lemmas',[]):
-            if not HAN.search(l[0]): continue
-            rk.append(min(wr.get(l[0],10**9),wr.get(l[1] if len(l)>1 else l[0],10**9)))
             if len(l)>2 and l[0] not in g: g[l[0]]=(l[2],'')
         if rk: wl.append(rk); byl.setdefault(lv,[]).append(rk)
         ch=[hr.get(c,10**9) for c in HAN.findall(t.get('zh',''))]
@@ -71,9 +71,12 @@ _sp=importlib.util.find_spec('jieba')
 for l in open(os.path.join(os.path.dirname(_sp.origin),'dict.txt'),encoding='utf-8'):
     q=l.split()
     if len(q)==3: jd[q[0]]=q[2]
+# 사전의 인명 표시가 틀린 일반 말·사전에 없는 흔한 말 — 3,400위 안을 눈으로 보고 되살림(12-01, 모집단 3,000 확정 뒤)
+KEEP=set('拜托 连 安静 太棒了 原谅 多谢 白痴 令人 老公 宝宝 荣幸 王子 巧克力 明星 熊 胡说 阿姨 阳光 太久 祝你好运 王八蛋 法官大人 师傅 小镇 小家伙 德国人 荣誉 威士忌 卫星 祝贺 古老 纳粹 祝福 智慧 顾客 文明 封信 伯爵 孙子 蓝 谢谢你们 封锁 小丑 保姆 道德 牛仔 金 钟 毛 柏林 莫斯科 天呐 今早 爱上 闭上 试着'.split())
+POP=3000  # 사용자 12-01 「3000개」
 keep=[];dropped={'name':[],'nodict':[]}
 for i,w in enumerate(W):
-    if w in g and g[w][1]: keep.append(i)
+    if (w in g and g[w][1]) or w in KEEP: keep.append(i)
     elif w not in jd: dropped['nodict'].append(w)
     elif jd[w] in ('nr','nrt','nrfg'): dropped['name'].append(w)
     else: keep.append(i)
@@ -83,13 +86,19 @@ for Np in (2000,3000,5000):
     lines2=[[pos.get(r,10**9) for r in l] for l in wl]
     pops.append({'n':Np,'ends':E,'orig':[idx[e-1]+1 for e in E],'cum':[round(sum(f[:e])/T*100,1) for e in E],'known':[cov(lines2,e)[0] for e in E],'full':[cov(lines2,e)[1] for e in E],'share_all':round(T/WT*100,1)})
     print('pop',Np,E)
-f5=[wf[i] for i in keep[:5000]]; T5=sum(f5)
-meta['pops']=pops; meta['dropped']={'name':len(dropped['name']),'nodict':len(dropped['nodict']),'name_ex':dropped['name'][:40],'nodict_ex':[w for w in dropped['nodict'] if w in ''.join(x for l in [] for x in l) or True][:40],'within':len(W)}
-meta['slope']={'word':[[k+100,round(sum(f5[k:k+100])/T5*100,3)] for k in range(0,5000,100)],'hanzi':[[k+100,round(sum(hf[k:k+100])/HT*100,3)] for k in range(0,2500,100)]}
+f5=[wf[i] for i in keep[:POP]]; T5=sum(f5)
+meta['pops']=pops; meta['pop']=POP; meta['dropped']={'name':len(dropped['name']),'nodict':len(dropped['nodict']),'name_ex':dropped['name'][:40],'nodict_ex':[w for w in dropped['nodict'] if w in ''.join(x for l in [] for x in l) or True][:40],'within':len(W)}
+meta['slope']={'word':[[k+100,round(sum(f5[k:k+100])/T5*100,3)] for k in range(0,POP,100)],'hanzi':[[k+100,round(sum(hf[k:k+100])/HT*100,3)] for k in range(0,2500,100)]}
+pp=[q for q in pops if q['n']==POP][0]; prev=0; meta['poptable']=[]
+idx=keep[:POP]; f=[wf[i] for i in idx]; T=sum(f); seen3={k+1 for k,o in enumerate(idx) if any((o+1) in l for l in wl)}
+for n,e,kn,fu in zip(['L0A','L0B','L1','L2','L3','L4'],pp['ends'],pp['known'],pp['full']):
+    sh=sum(f[prev:e])/T*100
+    meta['poptable'].append({'level':n,'from':prev+1,'to':e,'n':e-prev,'share':round(sh,2),'cum':round(sum(f[:e])/T*100,2),'per100':round(sh/(e-prev)*100,2),'known':kn,'full':fu,'held':round(sum(1 for r in range(prev+1,e+1) if r in seen3)/(e-prev)*100,1)}); prev=e
 json.dump(meta,open(S+'/meta.json','w'),ensure_ascii=False,separators=(',',':'))
 seenw={r for l in wl for r in l}; seenh={r for l in hl for r in l}
+poplist=[[W[o],g.get(W[o],('',''))[0],g.get(W[o],('',''))[1],1 if k+1 in seen3 else 0] for k,o in enumerate(keep[:POP])]
 data={'words':[[w,g.get(w,('',''))[0],g.get(w,('',''))[1],1 if i+1 in seenw else 0] for i,w in enumerate(W[:we[5]])],
-      'hanzi':[[c,hk.get(c,''),1 if i+1 in seenh else 0] for i,c in enumerate(H[:2500])]}
+      'hanzi':[[c,hk.get(c,''),1 if i+1 in seenh else 0] for i,c in enumerate(H[:2500])],'pop':poplist}
 json.dump(data,open(S+'/cliff_lists.json','w'),ensure_ascii=False,separators=(',',':'))
 print(json.dumps(wt,ensure_ascii=False)); print(json.dumps(ht,ensure_ascii=False)); print(meta['bylevel'], nd, len(wl))
 print('gloss ko', sum(1 for w in W if g.get(w,('',''))[1]), 'pinyin', sum(1 for w in W if g.get(w,('',''))[0]), 'hanzi ko', sum(1 for c in H if c in hk))
