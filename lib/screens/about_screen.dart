@@ -69,7 +69,7 @@ class _AboutScreenState extends State<AboutScreen> {
             Text(
               w1 == null || w4 == null
                   ? tr('말은 자주 쓰는 소수의 단어가 대부분을 차지합니다. 그 경계가 「절벽」입니다.')
-                  : trf('영화·드라마 대사에서 가장 자주 쓰는 {0}개 단어만 알면 들리는 말의 {1}%, {2}개면 {3}%가 됩니다. 그 뒤로는 단어를 아무리 더 외워도 들리는 비율이 더디게 오릅니다 — 이 경계를 「절벽」이라 부르고, 절벽까지를 L0~L3 네 구간으로 나누어 먼저 익히게 합니다.',
+                  : trf('영화·드라마 대사에서 가장 자주 쓰는 {0}개 단어만 알면 들리는 말의 {1}%, {2}개면 {3}%가 됩니다. 그 뒤로는 단어를 아무리 더 외워도 들리는 비율이 더디게 오릅니다 — 이 경계를 「절벽」이라 부르고, 절벽까지를 L0A·L0B·L1·L2 네 구간으로 나누어 먼저 익히게 합니다.',
                       [w1.to, w1.cov.toStringAsFixed(0), w4.to, w4.cov.toStringAsFixed(0)]),
               style: AppFonts.uiText(size: 14.5, color: AppColors.mo, height: 1.6),
             ),
@@ -77,23 +77,23 @@ class _AboutScreenState extends State<AboutScreen> {
             if (_words.isEmpty) const Center(child: Padding(padding: EdgeInsets.all(12), child: CircularProgressIndicator(color: AppColors.zhuHong))) else _TierTable(tiers: _words, unit: tr('어')),
             Padding(
               padding: const EdgeInsets.only(top: 8),
-              child: Text(tr('중국어는 80% 지점이 2,000위 밖에 있어 L3 이 2,500위까지입니다(L4 없음).'), style: AppFonts.captionText(size: 11.5)),
+              child: Text(tr('중국어는 80% 지점이 2,000위 밖에 있어 L2 가 2,500위까지입니다(L3 없음).'), style: AppFonts.captionText(size: 11.5)),
             ),
             _h(tr('2. 한자 기준')),
             _TierTable(tiers: _hanzi, unit: tr('자')),
             Padding(
               padding: const EdgeInsets.only(top: 8),
-              child: Text(trf('같은 대사에서 글자 하나를 토큰 하나로 다시 셌습니다. L0 {0}자로 한자의 55%, L3 {1}자로 80%, 2,000자로 {2}%를 읽습니다.', [HanziCliff.bounds[0], HanziCliff.bounds[3], HanziCliff.coverage[4].toStringAsFixed(1)]),
+              child: Text(trf('같은 대사에서 글자 하나를 토큰 하나로 다시 셌습니다. L0A {0}자로 한자의 55%, L2 {1}자로 80%, 2,000자로 {2}%를 읽습니다.', [HanziCliff.bounds[0], HanziCliff.bounds[3], HanziCliff.coverage[4].toStringAsFixed(1)]),
                   style: AppFonts.captionText(size: 11.5)),
             ),
             _h(tr('3. 산출 방식')),
             _p(tr('• 말뭉치: 중국어 영화·드라마 자막(영화 9,200편·드라마 5,960편, 한자 1억 2천만 자). 번체는 간체로 바꾸고 숫자·로마자·문장부호는 뺐습니다.')),
             _p(tr('• 빈도: 단어는 형태소 분절 토큰(한자가 든 것), 한자는 그 토큰의 글자. 순위별 누적 커버리지(들리는 말 중 아는 비율)를 구합니다.')),
-            _p(tr('• 구간: 누적 55 · 60 · 70 · 80%에 처음 닿는 순위가 L0~L3 의 끝. 네 비율은 19개 언어 공통의 절대 기준이라 언어 간 비교가 됩니다.')),
+            _p(tr('• 구간: 누적 55 · 60 · 70 · 80%에 처음 닿는 순위가 L0A·L0B·L1·L2 의 끝. 네 비율은 19개 언어 공통의 절대 기준이라 언어 간 비교가 됩니다.')),
             _h(tr('4. 앱에서 쓰는 곳')),
             _p(tr('• 절벽 단어 — 구간별 20어 단원, 회화 단어 포함 보기.')),
-            _p(tr('• 한자 배우기 → 절벽 한자 L0~L4 — 20자 단원, 4지선다.')),
-            _p(tr('• 회화 — 편마다 쓰는 단어의 구간이 레벨입니다(구간 L0 낱말이면 회화 L1, L1 이면 L2 …).')),
+            _p(tr('• 한자 배우기 → 절벽 한자 L0A~L3 — 20자 단원, 4지선다.')),
+            _p(tr('• 회화 — L1~L4 네 단계입니다.')),
             _p(tr('• 성과 — 아는 단어 수가 다음 절벽에 얼마나 가까운지.')),
             const SizedBox(height: 20),
             const BrushDivider(),
@@ -130,7 +130,7 @@ class _TierTable extends StatelessWidget {
       padding: const EdgeInsets.fromLTRB(12, 10, 12, 12),
       child: Column(children: [
         Row(children: [
-          SizedBox(width: 36, child: Text(tr('구간'), style: head)),
+          SizedBox(width: 42, child: Text(tr('구간'), style: head)),
           Expanded(child: Text(tr('순위'), style: head)),
           SizedBox(width: 64, child: Text(tr('개수'), style: head, textAlign: TextAlign.right)),
           SizedBox(width: 56, child: Text(tr('누적'), style: head, textAlign: TextAlign.right)),
@@ -140,7 +140,7 @@ class _TierTable extends StatelessWidget {
           Padding(
             padding: const EdgeInsets.symmetric(vertical: 3),
             child: Row(children: [
-              SizedBox(width: 36, child: Text(t.name, style: cell.copyWith(fontWeight: FontWeight.w600, color: AppColors.zhuHong))),
+              SizedBox(width: 42, child: Text(t.name, style: cell.copyWith(fontWeight: FontWeight.w600, color: AppColors.zhuHong))),
               Expanded(child: Text('${t.from}~${t.to}', style: cell)),
               SizedBox(width: 64, child: Text('${t.count}$unit', style: cell, textAlign: TextAlign.right)),
               SizedBox(width: 56, child: Text('${t.cov.toStringAsFixed(1)}%', style: cell, textAlign: TextAlign.right)),

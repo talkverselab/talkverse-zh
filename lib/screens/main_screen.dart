@@ -281,7 +281,7 @@ class LearnTab extends StatelessWidget {
         _NavRow(
           seal: '崖',
           sealColor: AppColors.copper,
-          title: tr('절벽 단어 L0~L3'),
+          title: tr('절벽 단어 L0A~L2'),
           subtitle: tr('영화·드라마 대사 빈도 2,500어 · 20어 단원 · 회화 단어 포함'),
           onTap: () => openPane(context, (_) => const WordFreqScreen()),
         ),
