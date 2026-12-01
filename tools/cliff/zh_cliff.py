@@ -107,7 +107,7 @@ for i in range(len(PCT)):
 import os; os.makedirs(out, exist_ok=True)
 with open(f'{out}/word_freq.tsv', 'w', encoding='utf-8') as f:
     f.write('rank\tword\tfreq\tcum_pct\n')
-    for r in wrows[:30000]: f.write(f'{r[0]}\t{r[1]}\t{r[2]}\t{r[3]:.4f}\n')
+    for r in wrows[:int(os.environ.get('WORD_ROWS', '30000'))]: f.write(f'{r[0]}\t{r[1]}\t{r[2]}\t{r[3]:.4f}\n')
 with open(f'{out}/hanzi_freq.tsv', 'w', encoding='utf-8') as f:
     f.write('rank\tchar\tfreq\tcum_pct\tword_region\n')
     for r in hrows: f.write(f'{r[0]}\t{r[1]}\t{r[2]}\t{r[3]:.4f}\t{first_region.get(r[1], "")}\n')

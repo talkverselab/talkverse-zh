@@ -5,8 +5,9 @@ HAN=re.compile(r'[一-鿿]')
 def load(p,key):
     rows=list(csv.DictReader(open(p,encoding='utf-8'),delimiter='\t'))
     return [r[key] for r in rows],[int(r['freq']) for r in rows]
-W,wf=load('data/cliff/zh_word_top3000.tsv','word'); WT=77339005
-H,hf=load('data/cliff/zh_hanzi_top2500.tsv','char'); HT=121186562
+SUM=json.load(open('data/cliff/zh_cliff_all_summary.json'))  # 12-01 전체 작품으로 다시 센 표(tools/cliff/zh_cliff.py --all)
+W,wf=load('data/cliff/zh_word_all_top40000.tsv','word'); WT=SUM['tokens']
+H,hf=load('data/cliff/zh_hanzi_all.tsv','char'); HT=SUM['hanzi_tokens']
 def ends(f,start,targets,base):
     s=0;out=[];ti=0
     for i in range(start,len(f)):
@@ -54,19 +55,19 @@ def curve(f,start,base,step):
     s=0;pts=[]
     for i in range(start,len(f)):
         s+=f[i]
-        if (i-start)%step==0 or i==len(f)-1: pts.append([i+1,round(s/base*100,2)])
+        if i-start<300 or (i-start)%step==0 or i==len(f)-1: pts.append([i+1,round(s/base*100,2)])
     return pts
 def curves(f,T,E,st):
     b=E[1];l1=E[2]
     return [curve(f,0,T,st), curve(f,b,T-sum(f[:b]),st), curve(f,l1,T-sum(f[:l1]),max(1,st//2)) if l1 else []]
 meta={'dialogues':nd,'lines':len(wl),'tokens':sum(len(l) for l in wl),'hlines':len(hl),'htokens':sum(len(l) for l in hl),
- 'word':{'table':wt,'ends':we,'curves':curves(wf,WT,we,10),'top':len(W),'topcum':round(sum(wf)/WT*100,2),'targets':[round((sum(wf[:we[2]])+(WT-sum(wf[:we[2]]))*t)/WT*100,1) for t in (.6,.7,.8)]},
- 'hanzi':{'table':ht,'ends':he,'curves':curves(hf,HT,he,5),'top':len(H),'topcum':round(sum(hf)/HT*100,2)},
- 'bylevel':{lv:[cov(ls,e)[0] for e in we[:3]]+[cov(ls,3000)[0]] for lv,ls in sorted(byl.items())}}
+ 'word':{'table':wt,'ends':we,'curves':curves(wf,WT,we,60),'log':1,'top':len(W),'topcum':round(sum(wf)/WT*100,2),},
+ 'hanzi':{'table':ht,'ends':he,'curves':curves(hf[:2500],HT,he,5),'log':0,'top':2500,'topcum':round(sum(hf)/HT*100,2)},
+ 'bylevel':{lv:[cov(ls,e)[0] for e in we] for lv,ls in sorted(byl.items())},'works':SUM['works'],'wtokens':WT,'htokens_all':HT}
 json.dump(meta,open(S+'/meta.json','w'),ensure_ascii=False,separators=(',',':'))
 seenw={r for l in wl for r in l}; seenh={r for l in hl for r in l}
-data={'words':[[w,g.get(w,('',''))[0],g.get(w,('',''))[1],1 if i+1 in seenw else 0] for i,w in enumerate(W)],
-      'hanzi':[[c,hk.get(c,''),1 if i+1 in seenh else 0] for i,c in enumerate(H)]}
+data={'words':[[w,g.get(w,('',''))[0],g.get(w,('',''))[1],1 if i+1 in seenw else 0] for i,w in enumerate(W[:we[5]])],
+      'hanzi':[[c,hk.get(c,''),1 if i+1 in seenh else 0] for i,c in enumerate(H[:2500])]}
 json.dump(data,open(S+'/cliff_lists.json','w'),ensure_ascii=False,separators=(',',':'))
-print(json.dumps(wt,ensure_ascii=False)); print(json.dumps(ht,ensure_ascii=False)); print(meta['bylevel'], meta['word']['targets'], nd, len(wl))
+print(json.dumps(wt,ensure_ascii=False)); print(json.dumps(ht,ensure_ascii=False)); print(meta['bylevel'], nd, len(wl))
 print('gloss ko', sum(1 for w in W if g.get(w,('',''))[1]), 'pinyin', sum(1 for w in W if g.get(w,('',''))[0]), 'hanzi ko', sum(1 for c in H if c in hk))
