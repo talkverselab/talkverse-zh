@@ -1,0 +1,72 @@
+"""절벽구간 분석(12-01 uk 공지 방식) — data/cliff 의 낱말·한자 빈도표 + 지금 회화로 끝 순위·회화 커버율을 낸다. python3 tools/cliff/cliff_levels_zh.py <출력폴더>"""
+import csv,json,glob,re,sys
+S=sys.argv[1]
+HAN=re.compile(r'[一-鿿]')
+def load(p,key):
+    rows=list(csv.DictReader(open(p,encoding='utf-8'),delimiter='\t'))
+    return [r[key] for r in rows],[int(r['freq']) for r in rows]
+W,wf=load('data/cliff/zh_word_top3000.tsv','word'); WT=77339005
+H,hf=load('data/cliff/zh_hanzi_top2500.tsv','char'); HT=121186562
+def ends(f,start,targets,base):
+    s=0;out=[];ti=0
+    for i in range(start,len(f)):
+        s+=f[i]
+        while ti<len(targets) and s/base*100>=targets[ti]: out.append(i);ti+=1
+    return out+[None]*(len(targets)-len(out))
+def levels(f,T):
+    a,b=ends(f,0,[55,60],T); (l1,)=ends(f,b,[55],T-sum(f[:b]))
+    l2,l3,l4=ends(f,l1,[60,70,80],T-sum(f[:l1])) if l1 else (None,)*3
+    return [a,b,l1,l2,l3,l4]
+we=levels(wf,WT); he=levels(hf,HT); print('word',we,'hanzi',he)
+# glosses
+g={}
+for t in json.load(open('assets/data/vocab/hsk_words.json'))['themes']:
+    for s in t['sections']:
+        for w in s['words']: g.setdefault(w['zh'],(w.get('rd',''),w.get('ko','')))
+for w in json.load(open('assets/data/freq/conv_words_zh.json'))['words']: g.setdefault(w['word'],(w.get('pinyin',''),w.get('ko','')))
+hk=json.load(open('assets/data/hanzi/hanzi_ko.json'))
+# dialogues
+wr={w:i+1 for i,w in enumerate(W)}; hr={c:i+1 for i,c in enumerate(H)}
+wl=[];hl=[];nd=0;byl={}
+for fpath in sorted(glob.glob('assets/data/dialogues/R[1-4]/*/*.json')):
+    d=json.load(open(fpath)); nd+=1; lv=fpath.split('/')[3]
+    for t in d.get('turns',[]):
+        rk=[]
+        for l in t.get('lemmas',[]):
+            if not HAN.search(l[0]): continue
+            rk.append(min(wr.get(l[0],10**9),wr.get(l[1] if len(l)>1 else l[0],10**9)))
+            if len(l)>2 and l[0] not in g: g[l[0]]=(l[2],'')
+        if rk: wl.append(rk); byl.setdefault(lv,[]).append(rk)
+        ch=[hr.get(c,10**9) for c in HAN.findall(t.get('zh',''))]
+        if ch: hl.append(ch)
+def cov(lines,end):
+    tok=sum(len(l) for l in lines); return round(sum(r<=end for l in lines for r in l)/tok*100,1), round(sum(all(r<=end for r in l) for l in lines)/len(lines)*100,1)
+def table(names,f,T,E,lines):
+    seen={r for l in lines for r in l}; out=[];prev=0
+    for n,e in zip(['L0A','L0B','L1','L2','L3','L4'],E):
+        if e is None: out.append({'level':n,'to':None}); continue
+        share=sum(f[prev:e])/T*100; k,full=cov(lines,e)
+        out.append({'level':n,'from':prev+1,'to':e,'n':e-prev,'share':round(share,2),'cum':round(sum(f[:e])/T*100,2),'per100':round(share/(e-prev)*100,2),'known':k,'full':full,'held':round(sum(1 for r in range(prev+1,e+1) if r in seen)/(e-prev)*100,1)})
+        prev=e
+    return out
+wt=table(W,wf,WT,we,wl); ht=table(H,hf,HT,he,hl)
+def curve(f,start,base,step):
+    s=0;pts=[]
+    for i in range(start,len(f)):
+        s+=f[i]
+        if (i-start)%step==0 or i==len(f)-1: pts.append([i+1,round(s/base*100,2)])
+    return pts
+def curves(f,T,E,st):
+    b=E[1];l1=E[2]
+    return [curve(f,0,T,st), curve(f,b,T-sum(f[:b]),st), curve(f,l1,T-sum(f[:l1]),max(1,st//2)) if l1 else []]
+meta={'dialogues':nd,'lines':len(wl),'tokens':sum(len(l) for l in wl),'hlines':len(hl),'htokens':sum(len(l) for l in hl),
+ 'word':{'table':wt,'ends':we,'curves':curves(wf,WT,we,10),'top':len(W),'topcum':round(sum(wf)/WT*100,2),'targets':[round((sum(wf[:we[2]])+(WT-sum(wf[:we[2]]))*t)/WT*100,1) for t in (.6,.7,.8)]},
+ 'hanzi':{'table':ht,'ends':he,'curves':curves(hf,HT,he,5),'top':len(H),'topcum':round(sum(hf)/HT*100,2)},
+ 'bylevel':{lv:[cov(ls,e)[0] for e in we[:3]]+[cov(ls,3000)[0]] for lv,ls in sorted(byl.items())}}
+json.dump(meta,open(S+'/meta.json','w'),ensure_ascii=False,separators=(',',':'))
+seenw={r for l in wl for r in l}; seenh={r for l in hl for r in l}
+data={'words':[[w,g.get(w,('',''))[0],g.get(w,('',''))[1],1 if i+1 in seenw else 0] for i,w in enumerate(W)],
+      'hanzi':[[c,hk.get(c,''),1 if i+1 in seenh else 0] for i,c in enumerate(H)]}
+json.dump(data,open(S+'/cliff_lists.json','w'),ensure_ascii=False,separators=(',',':'))
+print(json.dumps(wt,ensure_ascii=False)); print(json.dumps(ht,ensure_ascii=False)); print(meta['bylevel'], meta['word']['targets'], nd, len(wl))
+print('gloss ko', sum(1 for w in W if g.get(w,('',''))[1]), 'pinyin', sum(1 for w in W if g.get(w,('',''))[0]), 'hanzi ko', sum(1 for c in H if c in hk))
