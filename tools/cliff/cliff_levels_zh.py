@@ -64,6 +64,28 @@ meta={'dialogues':nd,'lines':len(wl),'tokens':sum(len(l) for l in wl),'hlines':l
  'word':{'table':wt,'ends':we,'curves':curves(wf,WT,we,60),'log':1,'top':len(W),'topcum':round(sum(wf)/WT*100,2),},
  'hanzi':{'table':ht,'ends':he,'curves':curves(hf[:2500],HT,he,5),'log':0,'top':2500,'topcum':round(sum(hf)/HT*100,2)},
  'bylevel':{lv:[cov(ls,e)[0] for e in we] for lv,ls in sorted(byl.items())},'works':SUM['works'],'wtokens':WT,'htokens_all':HT}
+# 모집단별(사용자 12-01 밤: 이름·사전 밖 말을 뺀 뒤 상위 N개를 100%로) — 사전 = 분절기 사전, 이름 = 그 사전의 인명 품사. 앱 단어장에 있는 말은 남긴다.
+import os, importlib.util
+jd={}
+_sp=importlib.util.find_spec('jieba')
+for l in open(os.path.join(os.path.dirname(_sp.origin),'dict.txt'),encoding='utf-8'):
+    q=l.split()
+    if len(q)==3: jd[q[0]]=q[2]
+keep=[];dropped={'name':[],'nodict':[]}
+for i,w in enumerate(W):
+    if w in g and g[w][1]: keep.append(i)
+    elif w not in jd: dropped['nodict'].append(w)
+    elif jd[w] in ('nr','nrt','nrfg'): dropped['name'].append(w)
+    else: keep.append(i)
+pops=[]
+for Np in (2000,3000,5000):
+    idx=keep[:Np]; f=[wf[i] for i in idx]; T=sum(f); E=levels(f,T); pos={orig+1:k+1 for k,orig in enumerate(idx)}
+    lines2=[[pos.get(r,10**9) for r in l] for l in wl]
+    pops.append({'n':Np,'ends':E,'orig':[idx[e-1]+1 for e in E],'cum':[round(sum(f[:e])/T*100,1) for e in E],'known':[cov(lines2,e)[0] for e in E],'full':[cov(lines2,e)[1] for e in E],'share_all':round(T/WT*100,1)})
+    print('pop',Np,E)
+f5=[wf[i] for i in keep[:5000]]; T5=sum(f5)
+meta['pops']=pops; meta['dropped']={'name':len(dropped['name']),'nodict':len(dropped['nodict']),'name_ex':dropped['name'][:40],'nodict_ex':[w for w in dropped['nodict'] if w in ''.join(x for l in [] for x in l) or True][:40],'within':len(W)}
+meta['slope']={'word':[[k+100,round(sum(f5[k:k+100])/T5*100,3)] for k in range(0,5000,100)],'hanzi':[[k+100,round(sum(hf[k:k+100])/HT*100,3)] for k in range(0,2500,100)]}
 json.dump(meta,open(S+'/meta.json','w'),ensure_ascii=False,separators=(',',':'))
 seenw={r for l in wl for r in l}; seenh={r for l in hl for r in l}
 data={'words':[[w,g.get(w,('',''))[0],g.get(w,('',''))[1],1 if i+1 in seenw else 0] for i,w in enumerate(W[:we[5]])],
