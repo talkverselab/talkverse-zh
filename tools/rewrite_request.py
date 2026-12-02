@@ -8,7 +8,7 @@ REG = {'casual': '친구·연인 사이 반말', 'chat': '채팅(반말·줄임�
 LEVEL = {'R1': ('왕초보~초보(쉬운 단어 위주, 한 턴 1~2문장)', 12, '한국인 초보 학습자용'), 'R2': ('중급 입문(R1 보다 한 걸음 — 일상 단어 위주, 한 턴 1~2문장)', 15, '한국인 중급 입문 학습자용')}
 for p in sys.argv[1:]:
     e = json.load(open(p, encoding='utf-8'))
-    roles = ' / '.join(f"{k} = {'학습자(한국인 20대, 이름 {name})' if v == '{name}' else v}" for k, v in e['speakers'].items())
+    roles = ' / '.join(f"{k} = {'학습자(20대, 이름 {name} — Alex(남)·Stella(여). 한국 이름·「한국에서 왔다」 같은 출신 말은 쓰지 않는다)' if v == '{name}' else v}" for k, v in e['speakers'].items())
     lines = '\n'.join(f"{t['num']} {t['speaker']}: {t['zh']} / {t['pinyin']} / {t['ko']}" for t in e['turns'])
     txt = (tpl.replace('{code}', f"ZR-{e['id']}").replace('{roles}', roles).replace('{scene}', e['scene'])
            .replace('{register}', REG.get(e.get('register'), e.get('register', ''))).replace('{twist}', str(e.get('twist')))
