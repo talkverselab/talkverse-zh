@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""진행률 페이지(레벨별 회화·낱말, 회화별 구간 낱말 커버율) → 인자로 준 HTML(아티팩트로 올린다). uk 공지 12-02 「레벨의 뜻과 회화 다시 쓰기」.
+"""진행률 페이지(레벨별 회화·낱말 — 편별 커버율 표는 사용자 12-02 지시로 페이지에서 뺌, 분류 자료 csv 는 그대로 만든다) → 인자로 준 HTML(아티팩트로 올린다). uk 공지 12-02 「레벨의 뜻과 회화 다시 쓰기」.
   ~/.venvs/zh/bin/python tools/review/progress_zh.py <출력.html>
 먼저 tools/cliff/cliff_levels_zh.py 를 돌려 data/review/cliff_words_zh.csv 를 만들어 둘 것. 분류 결과는 data/review/cliff_classify_zh.csv."""
 import csv, json, glob, re, os, sys, html, collections, datetime
@@ -115,11 +115,6 @@ details{{background:var(--panel);border:1px solid var(--line);border-radius:8px}
 <p>목표는 L1~L3 학습 낱말의 {PCT}%를, L0 문장과 그 레벨까지의 회화를 다 공부한 사람이 한 번은 만나는 것입니다. L4 는 주제별로 골라 배우는 단계라 낱말 목표가 없습니다. 지금은 L0 문장이 없고 L1~L3 회화가 거의 없어 값이 낮습니다.</p>
 <div class="scroll"><table><thead><tr><th>레벨</th><th>회화 편 수 (지금)</th><th>회화 편 수 (예정)</th><th>학습 낱말</th><th>목표 ({PCT}%)</th><th>그 레벨까지 배우면서 만나는 낱말</th><th>더 넣을 낱말</th><th>전체 회화 어디에든 나오는 낱말</th></tr></thead><tbody>{rows2}</tbody></table></div>
 <p class="mute">3,000개 모집단 가운데 L4 뒤 {N(beyond)}개는 「학습범위 밖」, 사람 이름·사전에 없는 말 {N(excl)}개는 「제외」로 목록에 남겨 두었습니다.</p></section>
-<section class="sec"><h2>옛 단계가 어디로 갔나</h2>
-<p>옛 단계별로 새 분류와, 대사 낱말 가운데 그 레벨까지 아는 낱말의 평균 비율입니다. 옛 네 단계의 비율이 비슷해서 옛 단계는 낱말 난이도와 맞지 않습니다.</p>
-<div class="scroll"><table><thead><tr><th>옛 단계</th><th>→ L1</th><th>→ L2</th><th>→ L3</th><th>→ L4</th><th>편 수</th><th>L1 까지 아는 낱말 (평균 %)</th><th>L3 까지 (평균 %)</th><th>L4 까지 (평균 %)</th></tr></thead><tbody>{rows3}</tbody></table></div></section>
-<section class="sec"><h2>회화별 구간 낱말 커버율</h2>
-<p>편마다 대사 낱말이 어느 구간에 몇 %씩 있는지입니다. 사람 이름과 모집단 밖 낱말은 「범위 밖」입니다. 오른쪽 두 열은 한자 기준(끝 순위 1,201 · 1,480)으로 아는 글자의 비율입니다.</p>{det}</section>
 <!--CLIFF-->
 </div>'''
 open(sys.argv[1], 'w', encoding='utf-8').write(page)
