@@ -297,6 +297,13 @@ svg{{width:100%;height:auto;display:block}}.g{{stroke:var(--line);stroke-width:1
 </body></html>
 '''
 open(sys.argv[1], 'w', encoding='utf-8').write(page)
+if len(sys.argv) > 3:   # 한자 구간만 따로 한 장(사용자 12-02 「한자 절벽구간 만들어서 보여줘」)
+    head = page[:page.index('<main>')].replace('<title>중국어 절벽구간과 진행률</title>', '<title>중국어 한자 절벽구간</title>')
+    body = page[page.index('<h1 style="margin-top:14px">한자 구간</h1>'):]
+    body = body.replace('<h1 style="margin-top:14px">한자 구간</h1>', f'<header><h1>중국어 한자 절벽구간</h1><p class="mut">{now.year}년 {now.month}월 {now.day}일 기준입니다. 영화·드라마 대사에 나온 한자를 글자 하나씩 세어, 많이 나오는 순서로 여섯 구간(L0A·L0B·L1·L2·L3·L4)으로 끊었습니다. {N(h4)}자를 알면 대사에 나오는 글자의 {sum(hf[:h4]) / HT * 100:.0f}%를 읽습니다.</p></header>', 1)
+    if pops: body = body.replace(pops, '<p class="mut" style="margin-top:10px">끊는 법: L0A · L0B는 전체의 55 · 60%. L1은 L0를 뺀 나머지의 55%. L2 · L3 · L4는 L0 · L1을 뺀 나머지의 60 · 70 · 80%. 끝 순위는 그 문턱을 넘기 직전 순위입니다. 「아는 글자」는 그 구간까지 다 알 때 지금 회화 대사의 글자 가운데 읽을 수 있는 비율입니다.</p>', 1)
+    body = body.replace('<h2>한자 그래프 ', '<h2>그래프 ').replace('중국어는 낱말과 한자 두 단위를 함께 씁니다(12월 1일 정함). 한자는', '한자는')
+    open(sys.argv[3], 'w', encoding='utf-8').write(head + '<main>\n' + body)
 print('편', len(eps), dict(cnt), '· L4 주제', {t: sum(x['cls'] == 'L4' and x['topic'] == t for x in eps) for t in TOPICS})
 print({l: WS[l] for l in LV})
 print('낱말 끝', [END[l] for l in LV6], '한자 끝', [HEND[l] for l in LV6], '·', len(page), 'bytes')
