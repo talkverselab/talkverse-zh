@@ -1,0 +1,189 @@
+{
+ "id": "l0_day2",
+ "title": "L0 자주 쓰는 문장 2일차",
+ "speakers": {
+  "A": "나"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "你在做什么？",
+   "pinyin": "Nǐ zài zuò shénme?",
+   "rd": "",
+   "ko": "뭐 하고 있어요?",
+   "sid": "s021"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "zh": "我在看这个。",
+   "pinyin": "Wǒ zài kàn zhège.",
+   "rd": "",
+   "ko": "이거 보고 있어요.",
+   "sid": "s022"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "你想去吗？",
+   "pinyin": "Nǐ xiǎng qù ma?",
+   "rd": "",
+   "ko": "가고 싶어요?",
+   "sid": "s023"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "zh": "我想去。",
+   "pinyin": "Wǒ xiǎng qù.",
+   "rd": "",
+   "ko": "가고 싶어요.",
+   "sid": "s024"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "我不想去。",
+   "pinyin": "Wǒ bù xiǎng qù.",
+   "rd": "",
+   "ko": "가기 싫어요.",
+   "sid": "s025"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "zh": "我们走吧。",
+   "pinyin": "Wǒmen zǒu ba.",
+   "rd": "",
+   "ko": "우리 가요.",
+   "sid": "s026"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "你要去吗？",
+   "pinyin": "Nǐ yào qù ma?",
+   "rd": "",
+   "ko": "갈 거예요?",
+   "sid": "s027"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "zh": "我现在就去。",
+   "pinyin": "Wǒ xiànzài jiù qù.",
+   "rd": "",
+   "ko": "지금 바로 갈게요.",
+   "sid": "s028"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "zh": "他来了。",
+   "pinyin": "Tā lái le.",
+   "rd": "",
+   "ko": "그 사람 왔어요.",
+   "sid": "s029"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "zh": "她走了。",
+   "pinyin": "Tā zǒu le.",
+   "rd": "",
+   "ko": "그 여자는 갔어요.",
+   "sid": "s030"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "zh": "他们都来了。",
+   "pinyin": "Tāmen dōu lái le.",
+   "rd": "",
+   "ko": "다들 왔어요.",
+   "sid": "s031"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "zh": "你们去吧。",
+   "pinyin": "Nǐmen qù ba.",
+   "rd": "",
+   "ko": "여러분은 가세요.",
+   "sid": "s032"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "zh": "我也想去。",
+   "pinyin": "Wǒ yě xiǎng qù.",
+   "rd": "",
+   "ko": "저도 가고 싶어요.",
+   "sid": "s033"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "zh": "你在这里做什么？",
+   "pinyin": "Nǐ zài zhèlǐ zuò shénme?",
+   "rd": "",
+   "ko": "여기서 뭐 해요?",
+   "sid": "s034"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "zh": "我在这里。",
+   "pinyin": "Wǒ zài zhèlǐ.",
+   "rd": "",
+   "ko": "저 여기 있어요.",
+   "sid": "s035"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "zh": "他不在。",
+   "pinyin": "Tā bú zài.",
+   "rd": "",
+   "ko": "그 사람 없어요.",
+   "sid": "s036"
+  },
+  {
+   "num": 17,
+   "speaker": "A",
+   "zh": "你到了吗？",
+   "pinyin": "Nǐ dào le ma?",
+   "rd": "",
+   "ko": "도착했어요?",
+   "sid": "s037"
+  },
+  {
+   "num": 18,
+   "speaker": "A",
+   "zh": "我已经到了。",
+   "pinyin": "Wǒ yǐjīng dào le.",
+   "rd": "",
+   "ko": "벌써 도착했어요.",
+   "sid": "s038"
+  },
+  {
+   "num": 19,
+   "speaker": "A",
+   "zh": "我还没到。",
+   "pinyin": "Wǒ hái méi dào.",
+   "rd": "",
+   "ko": "아직 도착 안 했어요.",
+   "sid": "s039"
+  },
+  {
+   "num": 20,
+   "speaker": "A",
+   "zh": "再来一个。",
+   "pinyin": "Zài lái yí ge.",
+   "rd": "",
+   "ko": "하나 더 주세요.",
+   "sid": "s040"
+  }
+ ]
+}

@@ -1,0 +1,189 @@
+{
+ "id": "l0_day5",
+ "title": "L0 자주 쓰는 문장 5일차",
+ "speakers": {
+  "A": "나"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "不要这样。",
+   "pinyin": "Bú yào zhèyàng.",
+   "rd": "",
+   "ko": "이러지 마요.",
+   "sid": "s081"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "zh": "别这样说。",
+   "pinyin": "Bié zhèyàng shuō.",
+   "rd": "",
+   "ko": "그렇게 말하지 마요.",
+   "sid": "s082"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "别走。",
+   "pinyin": "Bié zǒu.",
+   "rd": "",
+   "ko": "가지 마요.",
+   "sid": "s083"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "zh": "你别想了。",
+   "pinyin": "Nǐ bié xiǎng le.",
+   "rd": "",
+   "ko": "그만 생각해요.",
+   "sid": "s084"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "不要告诉她。",
+   "pinyin": "Bú yào gàosu tā.",
+   "rd": "",
+   "ko": "그 여자한테 말하지 마요.",
+   "sid": "s085"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "zh": "我不要这个。",
+   "pinyin": "Wǒ bú yào zhège.",
+   "rd": "",
+   "ko": "이건 필요 없어요.",
+   "sid": "s086"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "我要那个。",
+   "pinyin": "Wǒ yào nàge.",
+   "rd": "",
+   "ko": "저는 저걸로 할게요.",
+   "sid": "s087"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "zh": "你要什么？",
+   "pinyin": "Nǐ yào shénme?",
+   "rd": "",
+   "ko": "뭐 드릴까요? / 뭘 원해요?",
+   "sid": "s088"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "zh": "我需要你。",
+   "pinyin": "Wǒ xūyào nǐ.",
+   "rd": "",
+   "ko": "당신이 필요해요.",
+   "sid": "s089"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "zh": "你需要什么？",
+   "pinyin": "Nǐ xūyào shénme?",
+   "rd": "",
+   "ko": "뭐가 필요해요?",
+   "sid": "s090"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "zh": "我不需要。",
+   "pinyin": "Wǒ bù xūyào.",
+   "rd": "",
+   "ko": "필요 없어요.",
+   "sid": "s091"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "zh": "我得走了。",
+   "pinyin": "Wǒ děi zǒu le.",
+   "rd": "",
+   "ko": "저 가 봐야 해요.",
+   "sid": "s092"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "zh": "你得告诉我。",
+   "pinyin": "Nǐ děi gàosu wǒ.",
+   "rd": "",
+   "ko": "저한테 말해 줘야 해요.",
+   "sid": "s093"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "zh": "现在不能说。",
+   "pinyin": "Xiànzài bù néng shuō.",
+   "rd": "",
+   "ko": "지금은 말 못 해요.",
+   "sid": "s094"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "zh": "这里不能去。",
+   "pinyin": "Zhèlǐ bù néng qù.",
+   "rd": "",
+   "ko": "여기는 못 가요.",
+   "sid": "s095"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "zh": "这个不能给你。",
+   "pinyin": "Zhège bù néng gěi nǐ.",
+   "rd": "",
+   "ko": "이건 못 줘요.",
+   "sid": "s096"
+  },
+  {
+   "num": 17,
+   "speaker": "A",
+   "zh": "可以给我一个吗？",
+   "pinyin": "Kěyǐ gěi wǒ yí ge ma?",
+   "rd": "",
+   "ko": "하나 줄 수 있어요?",
+   "sid": "s097"
+  },
+  {
+   "num": 18,
+   "speaker": "A",
+   "zh": "把这个给他。",
+   "pinyin": "Bǎ zhège gěi tā.",
+   "rd": "",
+   "ko": "이거 그 사람한테 줘요.",
+   "sid": "s098"
+  },
+  {
+   "num": 19,
+   "speaker": "A",
+   "zh": "把那个给我。",
+   "pinyin": "Bǎ nàge gěi wǒ.",
+   "rd": "",
+   "ko": "그거 저 줘요.",
+   "sid": "s099"
+  },
+  {
+   "num": 20,
+   "speaker": "A",
+   "zh": "谢谢你告诉我。",
+   "pinyin": "Xièxie nǐ gàosu wǒ.",
+   "rd": "",
+   "ko": "말해 줘서 고마워요.",
+   "sid": "s100"
+  }
+ ]
+}

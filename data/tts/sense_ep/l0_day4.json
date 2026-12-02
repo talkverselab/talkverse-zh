@@ -1,0 +1,189 @@
+{
+ "id": "l0_day4",
+ "title": "L0 자주 쓰는 문장 4일차",
+ "speakers": {
+  "A": "나"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "为什么？",
+   "pinyin": "Wèi shénme?",
+   "rd": "",
+   "ko": "왜요?",
+   "sid": "s061"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "zh": "你为什么不去？",
+   "pinyin": "Nǐ wèi shénme bú qù?",
+   "rd": "",
+   "ko": "왜 안 가요?",
+   "sid": "s062"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "因为我没有时间。",
+   "pinyin": "Yīnwèi wǒ méiyǒu shíjiān.",
+   "rd": "",
+   "ko": "시간이 없어서요.",
+   "sid": "s063"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "zh": "所以我不能去。",
+   "pinyin": "Suǒyǐ wǒ bù néng qù.",
+   "rd": "",
+   "ko": "그래서 못 가요.",
+   "sid": "s064"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "怎么做？",
+   "pinyin": "Zěnme zuò?",
+   "rd": "",
+   "ko": "어떻게 해요?",
+   "sid": "s065"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "zh": "你怎么知道的？",
+   "pinyin": "Nǐ zěnme zhīdào de?",
+   "rd": "",
+   "ko": "어떻게 알았어요?",
+   "sid": "s066"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "是他告诉我的。",
+   "pinyin": "Shì tā gàosu wǒ de.",
+   "rd": "",
+   "ko": "그 사람이 말해 줬어요.",
+   "sid": "s067"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "zh": "你告诉我吧。",
+   "pinyin": "Nǐ gàosu wǒ ba.",
+   "rd": "",
+   "ko": "저한테 말해 줘요.",
+   "sid": "s068"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "zh": "别告诉他。",
+   "pinyin": "Bié gàosu tā.",
+   "rd": "",
+   "ko": "그 사람한테 말하지 마요.",
+   "sid": "s069"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "zh": "我不会告诉别人的。",
+   "pinyin": "Wǒ bú huì gàosu biérén de.",
+   "rd": "",
+   "ko": "다른 사람한테 말 안 할게요.",
+   "sid": "s070"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "zh": "这是谁做的？",
+   "pinyin": "Zhè shì shéi zuò de?",
+   "rd": "",
+   "ko": "이거 누가 했어요?",
+   "sid": "s071"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "zh": "是我自己做的。",
+   "pinyin": "Shì wǒ zìjǐ zuò de.",
+   "rd": "",
+   "ko": "제가 직접 했어요.",
+   "sid": "s072"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "zh": "你自己看吧。",
+   "pinyin": "Nǐ zìjǐ kàn ba.",
+   "rd": "",
+   "ko": "직접 봐요.",
+   "sid": "s073"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "zh": "你能做到的。",
+   "pinyin": "Nǐ néng zuò dào de.",
+   "rd": "",
+   "ko": "당신은 할 수 있어요.",
+   "sid": "s074"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "zh": "我做不到。",
+   "pinyin": "Wǒ zuò bu dào.",
+   "rd": "",
+   "ko": "저는 못 해요.",
+   "sid": "s075"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "zh": "你会吗？",
+   "pinyin": "Nǐ huì ma?",
+   "rd": "",
+   "ko": "할 줄 알아요?",
+   "sid": "s076"
+  },
+  {
+   "num": 17,
+   "speaker": "A",
+   "zh": "我不会。",
+   "pinyin": "Wǒ bú huì.",
+   "rd": "",
+   "ko": "할 줄 몰라요.",
+   "sid": "s077"
+  },
+  {
+   "num": 18,
+   "speaker": "A",
+   "zh": "我可以做。",
+   "pinyin": "Wǒ kěyǐ zuò.",
+   "rd": "",
+   "ko": "제가 할 수 있어요.",
+   "sid": "s078"
+  },
+  {
+   "num": 19,
+   "speaker": "A",
+   "zh": "让我来。",
+   "pinyin": "Ràng wǒ lái.",
+   "rd": "",
+   "ko": "제가 할게요.",
+   "sid": "s079"
+  },
+  {
+   "num": 20,
+   "speaker": "A",
+   "zh": "让我想想。",
+   "pinyin": "Ràng wǒ xiǎngxiang.",
+   "rd": "",
+   "ko": "생각 좀 해 볼게요.",
+   "sid": "s080"
+  }
+ ]
+}

@@ -117,7 +117,7 @@ def main():
             q['ok'] = q['sim'] >= SIM_MIN
             if not q['ok']:
                 bad += 1
-                if q['tries'] < 3:
+                if q['tries'] < int(os.environ.get('TTS_TRIES', '2')):   # 재생성 2차까지(uk 12-03)
                     q['tries'] += 1
                     jobs.append({'out': f"{OUT}/retake/{k[:-4]}.t{q['tries']}.wav", 'text': text, 'language': LANG, 'reference': f'out/{REF}/{voice}_{emo}.wav', 'seed': 42 + 97 * q['tries']})
     json.dump(Q, open(qf, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)

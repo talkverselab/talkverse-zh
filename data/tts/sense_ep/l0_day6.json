@@ -1,0 +1,189 @@
+{
+ "id": "l0_day6",
+ "title": "L0 자주 쓰는 문장 6일차",
+ "speakers": {
+  "A": "나"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "你现在在做什么呢？",
+   "pinyin": "Nǐ xiànzài zài zuò shénme ne?",
+   "rd": "",
+   "ko": "지금 뭐 하고 있어요?",
+   "sid": "s101"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "zh": "我在想你。",
+   "pinyin": "Wǒ zài xiǎng nǐ.",
+   "rd": "",
+   "ko": "당신 생각 하고 있어요.",
+   "sid": "s102"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "你呢？",
+   "pinyin": "Nǐ ne?",
+   "rd": "",
+   "ko": "당신은요?",
+   "sid": "s103"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "zh": "他呢？",
+   "pinyin": "Tā ne?",
+   "rd": "",
+   "ko": "그 사람은요?",
+   "sid": "s104"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "那我们现在去吧。",
+   "pinyin": "Nà wǒmen xiànzài qù ba.",
+   "rd": "",
+   "ko": "그럼 우리 지금 가요.",
+   "sid": "s105"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "zh": "那就这样吧。",
+   "pinyin": "Nà jiù zhèyàng ba.",
+   "rd": "",
+   "ko": "그럼 그렇게 하죠.",
+   "sid": "s106"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "那你想怎么做？",
+   "pinyin": "Nà nǐ xiǎng zěnme zuò?",
+   "rd": "",
+   "ko": "그럼 어떻게 하고 싶어요?",
+   "sid": "s107"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "zh": "我跟你去。",
+   "pinyin": "Wǒ gēn nǐ qù.",
+   "rd": "",
+   "ko": "같이 갈게요.",
+   "sid": "s108"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "zh": "你跟我来。",
+   "pinyin": "Nǐ gēn wǒ lái.",
+   "rd": "",
+   "ko": "저 따라오세요.",
+   "sid": "s109"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "zh": "我想跟你说一个事。",
+   "pinyin": "Wǒ xiǎng gēn nǐ shuō yí ge shì.",
+   "rd": "",
+   "ko": "할 말이 하나 있어요.",
+   "sid": "s110"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "zh": "我和他都去。",
+   "pinyin": "Wǒ hé tā dōu qù.",
+   "rd": "",
+   "ko": "저랑 그 사람 둘 다 가요.",
+   "sid": "s111"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "zh": "你和谁去？",
+   "pinyin": "Nǐ hé shéi qù?",
+   "rd": "",
+   "ko": "누구랑 가요?",
+   "sid": "s112"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "zh": "我们都是这么想的。",
+   "pinyin": "Wǒmen dōu shì zhème xiǎng de.",
+   "rd": "",
+   "ko": "우리 다 그렇게 생각해요.",
+   "sid": "s113"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "zh": "他们都知道了。",
+   "pinyin": "Tāmen dōu zhīdào le.",
+   "rd": "",
+   "ko": "그 사람들 다 알아요.",
+   "sid": "s114"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "zh": "你们都好吗？",
+   "pinyin": "Nǐmen dōu hǎo ma?",
+   "rd": "",
+   "ko": "다들 잘 지내요?",
+   "sid": "s115"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "zh": "我们都很好。",
+   "pinyin": "Wǒmen dōu hěn hǎo.",
+   "rd": "",
+   "ko": "우리 다 잘 지내요.",
+   "sid": "s116"
+  },
+  {
+   "num": 17,
+   "speaker": "A",
+   "zh": "她也不知道。",
+   "pinyin": "Tā yě bù zhīdào.",
+   "rd": "",
+   "ko": "그 여자도 몰라요.",
+   "sid": "s117"
+  },
+  {
+   "num": 18,
+   "speaker": "A",
+   "zh": "他也是这么说的。",
+   "pinyin": "Tā yě shì zhème shuō de.",
+   "rd": "",
+   "ko": "그 사람도 그렇게 말했어요.",
+   "sid": "s118"
+  },
+  {
+   "num": 19,
+   "speaker": "A",
+   "zh": "你还在吗？",
+   "pinyin": "Nǐ hái zài ma?",
+   "rd": "",
+   "ko": "아직 거기 있어요?",
+   "sid": "s119"
+  },
+  {
+   "num": 20,
+   "speaker": "A",
+   "zh": "我还在这里。",
+   "pinyin": "Wǒ hái zài zhèlǐ.",
+   "rd": "",
+   "ko": "아직 여기 있어요.",
+   "sid": "s120"
+  }
+ ]
+}

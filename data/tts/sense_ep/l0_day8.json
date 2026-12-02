@@ -1,0 +1,189 @@
+{
+ "id": "l0_day8",
+ "title": "L0 자주 쓰는 문장 8일차",
+ "speakers": {
+  "A": "나"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "你从这里走。",
+   "pinyin": "Nǐ cóng zhèlǐ zǒu.",
+   "rd": "",
+   "ko": "여기로 가세요.",
+   "sid": "s141"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "zh": "我从他那里听说的。",
+   "pinyin": "Wǒ cóng tā nàlǐ tīngshuō de.",
+   "rd": "",
+   "ko": "그 사람한테서 들었어요.",
+   "sid": "s142"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "你到这里来。",
+   "pinyin": "Nǐ dào zhèlǐ lái.",
+   "rd": "",
+   "ko": "이리 와요.",
+   "sid": "s143"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "zh": "我看到他了。",
+   "pinyin": "Wǒ kàn dào tā le.",
+   "rd": "",
+   "ko": "그 사람 봤어요.",
+   "sid": "s144"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "我没听到。",
+   "pinyin": "Wǒ méi tīng dào.",
+   "rd": "",
+   "ko": "못 들었어요.",
+   "sid": "s145"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "zh": "你想到什么了？",
+   "pinyin": "Nǐ xiǎng dào shénme le?",
+   "rd": "",
+   "ko": "뭐가 생각났어요?",
+   "sid": "s146"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "上来吧。",
+   "pinyin": "Shàng lái ba.",
+   "rd": "",
+   "ko": "올라와요.",
+   "sid": "s147"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "zh": "你上去看看。",
+   "pinyin": "Nǐ shàng qù kànkan.",
+   "rd": "",
+   "ko": "올라가서 좀 봐요.",
+   "sid": "s148"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "zh": "里面有人吗？",
+   "pinyin": "Lǐmiàn yǒu rén ma?",
+   "rd": "",
+   "ko": "안에 누구 있어요?",
+   "sid": "s149"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "zh": "这里有人吗？",
+   "pinyin": "Zhèlǐ yǒu rén ma?",
+   "rd": "",
+   "ko": "여기 자리 있어요? / 누구 있어요?",
+   "sid": "s150"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "zh": "这里没有人。",
+   "pinyin": "Zhèlǐ méiyǒu rén.",
+   "rd": "",
+   "ko": "여기 아무도 없어요.",
+   "sid": "s151"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "zh": "那个人是谁？",
+   "pinyin": "Nàge rén shì shéi?",
+   "rd": "",
+   "ko": "저 사람 누구예요?",
+   "sid": "s152"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "zh": "他是个好人。",
+   "pinyin": "Tā shì ge hǎo rén.",
+   "rd": "",
+   "ko": "그 사람은 좋은 사람이에요.",
+   "sid": "s153"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "zh": "她是一个很好的人。",
+   "pinyin": "Tā shì yí ge hěn hǎo de rén.",
+   "rd": "",
+   "ko": "그 여자는 참 좋은 사람이에요.",
+   "sid": "s154"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "zh": "他就是这样的人。",
+   "pinyin": "Tā jiù shì zhèyàng de rén.",
+   "rd": "",
+   "ko": "그 사람은 원래 그런 사람이에요.",
+   "sid": "s155"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "zh": "你是我喜欢的人。",
+   "pinyin": "Nǐ shì wǒ xǐhuan de rén.",
+   "rd": "",
+   "ko": "당신은 제가 좋아하는 사람이에요.",
+   "sid": "s156"
+  },
+  {
+   "num": 17,
+   "speaker": "A",
+   "zh": "先生，这是你的吗？",
+   "pinyin": "Xiānsheng, zhè shì nǐ de ma?",
+   "rd": "",
+   "ko": "선생님, 이거 선생님 거예요?",
+   "sid": "s157"
+  },
+  {
+   "num": 18,
+   "speaker": "A",
+   "zh": "这位先生是谁？",
+   "pinyin": "Zhè wèi xiānsheng shì shéi?",
+   "rd": "",
+   "ko": "이 분은 누구세요?",
+   "sid": "s158"
+  },
+  {
+   "num": 19,
+   "speaker": "A",
+   "zh": "它在这里。",
+   "pinyin": "Tā zài zhèlǐ.",
+   "rd": "",
+   "ko": "그거 여기 있어요.",
+   "sid": "s159"
+  },
+  {
+   "num": 20,
+   "speaker": "A",
+   "zh": "它是我的。",
+   "pinyin": "Tā shì wǒ de.",
+   "rd": "",
+   "ko": "그건 제 거예요.",
+   "sid": "s160"
+  }
+ ]
+}

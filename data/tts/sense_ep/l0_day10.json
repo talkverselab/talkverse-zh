@@ -1,0 +1,189 @@
+{
+ "id": "l0_day10",
+ "title": "L0 자주 쓰는 문장 10일차",
+ "speakers": {
+  "A": "나"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "你有时间吗？",
+   "pinyin": "Nǐ yǒu shíjiān ma?",
+   "rd": "",
+   "ko": "시간 있어요?",
+   "sid": "s181"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "zh": "我现在没有时间。",
+   "pinyin": "Wǒ xiànzài méiyǒu shíjiān.",
+   "rd": "",
+   "ko": "지금은 시간이 없어요.",
+   "sid": "s182"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "我有一个想去的地方。",
+   "pinyin": "Wǒ yǒu yí ge xiǎng qù de dìfang.",
+   "rd": "",
+   "ko": "가고 싶은 곳이 하나 있어요.",
+   "sid": "s183"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "zh": "你有什么事吗？",
+   "pinyin": "Nǐ yǒu shénme shì ma?",
+   "rd": "",
+   "ko": "무슨 일 있어요?",
+   "sid": "s184"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "我有事要跟你说。",
+   "pinyin": "Wǒ yǒu shì yào gēn nǐ shuō.",
+   "rd": "",
+   "ko": "할 말이 있어요.",
+   "sid": "s185"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "zh": "没什么事。",
+   "pinyin": "Méi shénme shì.",
+   "rd": "",
+   "ko": "별일 없어요.",
+   "sid": "s186"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "这不是我的事。",
+   "pinyin": "Zhè bú shì wǒ de shì.",
+   "rd": "",
+   "ko": "이건 제 일이 아니에요.",
+   "sid": "s187"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "zh": "这是我自己的事。",
+   "pinyin": "Zhè shì wǒ zìjǐ de shì.",
+   "rd": "",
+   "ko": "이건 제 일이에요.",
+   "sid": "s188"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "zh": "不是这样的。",
+   "pinyin": "Bú shì zhèyàng de.",
+   "rd": "",
+   "ko": "그런 게 아니에요.",
+   "sid": "s189"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "zh": "不是我做的。",
+   "pinyin": "Bú shì wǒ zuò de.",
+   "rd": "",
+   "ko": "제가 한 게 아니에요.",
+   "sid": "s190"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "zh": "你不是说要来吗？",
+   "pinyin": "Nǐ bú shì shuō yào lái ma?",
+   "rd": "",
+   "ko": "온다고 하지 않았어요?",
+   "sid": "s191"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "zh": "他不会来的。",
+   "pinyin": "Tā bú huì lái de.",
+   "rd": "",
+   "ko": "그 사람은 안 올 거예요.",
+   "sid": "s192"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "zh": "我不会走的。",
+   "pinyin": "Wǒ bú huì zǒu de.",
+   "rd": "",
+   "ko": "저는 안 떠나요.",
+   "sid": "s193"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "zh": "你不能这样对我。",
+   "pinyin": "Nǐ bù néng zhèyàng duì wǒ.",
+   "rd": "",
+   "ko": "저한테 이러면 안 돼요.",
+   "sid": "s194"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "zh": "他对我很好。",
+   "pinyin": "Tā duì wǒ hěn hǎo.",
+   "rd": "",
+   "ko": "그 사람은 저한테 잘해 줘요.",
+   "sid": "s195"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "zh": "我也这么想过。",
+   "pinyin": "Wǒ yě zhème xiǎng guo.",
+   "rd": "",
+   "ko": "저도 그렇게 생각한 적 있어요.",
+   "sid": "s196"
+  },
+  {
+   "num": 17,
+   "speaker": "A",
+   "zh": "我去过那里。",
+   "pinyin": "Wǒ qù guo nàlǐ.",
+   "rd": "",
+   "ko": "거기 가 본 적 있어요.",
+   "sid": "s197"
+  },
+  {
+   "num": 18,
+   "speaker": "A",
+   "zh": "你来过这里吗？",
+   "pinyin": "Nǐ lái guo zhèlǐ ma?",
+   "rd": "",
+   "ko": "여기 와 본 적 있어요?",
+   "sid": "s198"
+  },
+  {
+   "num": 19,
+   "speaker": "A",
+   "zh": "谢谢你们都来了。",
+   "pinyin": "Xièxie nǐmen dōu lái le.",
+   "rd": "",
+   "ko": "다들 와 줘서 고마워요.",
+   "sid": "s199"
+  },
+  {
+   "num": 20,
+   "speaker": "A",
+   "zh": "我们再来吧。",
+   "pinyin": "Wǒmen zài lái ba.",
+   "rd": "",
+   "ko": "우리 또 와요.",
+   "sid": "s200"
+  }
+ ]
+}

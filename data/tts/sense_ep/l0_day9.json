@@ -1,0 +1,189 @@
+{
+ "id": "l0_day9",
+ "title": "L0 자주 쓰는 문장 9일차",
+ "speakers": {
+  "A": "나"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "你看着我。",
+   "pinyin": "Nǐ kàn zhe wǒ.",
+   "rd": "",
+   "ko": "저를 봐요.",
+   "sid": "s161"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "zh": "他在那里看着你呢。",
+   "pinyin": "Tā zài nàlǐ kàn zhe nǐ ne.",
+   "rd": "",
+   "ko": "그 사람이 저기서 당신을 보고 있어요.",
+   "sid": "s162"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "你听着。",
+   "pinyin": "Nǐ tīng zhe.",
+   "rd": "",
+   "ko": "잘 들어요.",
+   "sid": "s163"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "zh": "我是为你好。",
+   "pinyin": "Wǒ shì wèi nǐ hǎo.",
+   "rd": "",
+   "ko": "다 당신 잘되라고 하는 거예요.",
+   "sid": "s164"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "这是为什么呢？",
+   "pinyin": "Zhè shì wèi shénme ne?",
+   "rd": "",
+   "ko": "이건 왜 그런 거예요?",
+   "sid": "s165"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "zh": "我被他看到了。",
+   "pinyin": "Wǒ bèi tā kàn dào le.",
+   "rd": "",
+   "ko": "그 사람한테 들켰어요.",
+   "sid": "s166"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "这个事被她知道了。",
+   "pinyin": "Zhège shì bèi tā zhīdào le.",
+   "rd": "",
+   "ko": "이 일을 그 여자가 알아 버렸어요.",
+   "sid": "s167"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "zh": "你这么做是不对的。",
+   "pinyin": "Nǐ zhème zuò shì bú duì de.",
+   "rd": "",
+   "ko": "그렇게 하는 건 옳지 않아요.",
+   "sid": "s168"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "zh": "为什么这么说？",
+   "pinyin": "Wèi shénme zhème shuō?",
+   "rd": "",
+   "ko": "왜 그렇게 말해요?",
+   "sid": "s169"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "zh": "怎么这么好？",
+   "pinyin": "Zěnme zhème hǎo?",
+   "rd": "",
+   "ko": "어쩜 이렇게 좋아요?",
+   "sid": "s170"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "zh": "你像他。",
+   "pinyin": "Nǐ xiàng tā.",
+   "rd": "",
+   "ko": "당신은 그 사람을 닮았어요.",
+   "sid": "s171"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "zh": "我不像你。",
+   "pinyin": "Wǒ bú xiàng nǐ.",
+   "rd": "",
+   "ko": "저는 당신 같지 않아요.",
+   "sid": "s172"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "zh": "就像我说的那样。",
+   "pinyin": "Jiù xiàng wǒ shuō de nàyàng.",
+   "rd": "",
+   "ko": "제가 말한 그대로예요.",
+   "sid": "s173"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "zh": "哦，是这样啊。",
+   "pinyin": "Ò, shì zhèyàng a.",
+   "rd": "",
+   "ko": "아, 그렇군요.",
+   "sid": "s174"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "zh": "哦，我知道了。",
+   "pinyin": "Ò, wǒ zhīdào le.",
+   "rd": "",
+   "ko": "아, 알겠어요.",
+   "sid": "s175"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "zh": "好啊。",
+   "pinyin": "Hǎo a.",
+   "rd": "",
+   "ko": "좋아요!",
+   "sid": "s176"
+  },
+  {
+   "num": 17,
+   "speaker": "A",
+   "zh": "是啊。",
+   "pinyin": "Shì a.",
+   "rd": "",
+   "ko": "그러게요. / 맞아요.",
+   "sid": "s177"
+  },
+  {
+   "num": 18,
+   "speaker": "A",
+   "zh": "对啊，就是他。",
+   "pinyin": "Duì a, jiù shì tā.",
+   "rd": "",
+   "ko": "맞아요, 바로 그 사람이에요.",
+   "sid": "s178"
+  },
+  {
+   "num": 19,
+   "speaker": "A",
+   "zh": "你说得对。",
+   "pinyin": "Nǐ shuō de duì.",
+   "rd": "",
+   "ko": "당신 말이 맞아요.",
+   "sid": "s179"
+  },
+  {
+   "num": 20,
+   "speaker": "A",
+   "zh": "你做得很好。",
+   "pinyin": "Nǐ zuò de hěn hǎo.",
+   "rd": "",
+   "ko": "아주 잘했어요.",
+   "sid": "s180"
+  }
+ ]
+}

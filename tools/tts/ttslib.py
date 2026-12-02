@@ -5,6 +5,7 @@ import glob, json, os, re
 R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 V = json.load(open(f'{R}/data/tts/voices.json', encoding='utf-8'))
 EP = {os.path.basename(p)[:-5]: p for p in glob.glob(f'{R}/assets/data/dialogues/R*/*/*.json')}
+EP.update({os.path.basename(p)[:-5]: p for p in glob.glob(f'{R}/data/tts/sense_ep/*.json')})   # L0 문장 편 l0_dayN(tools/tts/l0_ep.py)
 HAN = re.compile(r'[一-鿿]')
 SIL = re.compile(r'[\s…。、，！？!?.,~♪]|\([^)]*\)|（[^）]*）')
 EMOJI = re.compile(r'[\U0001F300-\U0001FAFF\u2600-\u27BF\U0001F000-\U0001F2FF]')  # 어조사 이모지(2026-11-07) — 음성은 읽지 않는다

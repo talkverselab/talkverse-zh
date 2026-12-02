@@ -1,0 +1,189 @@
+{
+ "id": "l0_day1",
+ "title": "L0 자주 쓰는 문장 1일차",
+ "speakers": {
+  "A": "나"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "你好。",
+   "pinyin": "Nǐ hǎo.",
+   "rd": "",
+   "ko": "안녕하세요.",
+   "sid": "s001"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "zh": "谢谢。",
+   "pinyin": "Xièxie.",
+   "rd": "",
+   "ko": "고마워요.",
+   "sid": "s002"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "不是。",
+   "pinyin": "Bú shì.",
+   "rd": "",
+   "ko": "아니에요.",
+   "sid": "s003"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "zh": "好的。",
+   "pinyin": "Hǎo de.",
+   "rd": "",
+   "ko": "좋아요. / 알겠어요.",
+   "sid": "s004"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "我知道。",
+   "pinyin": "Wǒ zhīdào.",
+   "rd": "",
+   "ko": "알아요.",
+   "sid": "s005"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "zh": "我不知道。",
+   "pinyin": "Wǒ bù zhīdào.",
+   "rd": "",
+   "ko": "몰라요.",
+   "sid": "s006"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "这是什么？",
+   "pinyin": "Zhè shì shénme?",
+   "rd": "",
+   "ko": "이게 뭐예요?",
+   "sid": "s007"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "zh": "你是谁？",
+   "pinyin": "Nǐ shì shéi?",
+   "rd": "",
+   "ko": "누구세요?",
+   "sid": "s008"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "zh": "是我。",
+   "pinyin": "Shì wǒ.",
+   "rd": "",
+   "ko": "저예요.",
+   "sid": "s009"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "zh": "对。",
+   "pinyin": "Duì.",
+   "rd": "",
+   "ko": "맞아요.",
+   "sid": "s010"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "zh": "不对。",
+   "pinyin": "Bú duì.",
+   "rd": "",
+   "ko": "틀려요. / 아니에요.",
+   "sid": "s011"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "zh": "可以吗？",
+   "pinyin": "Kěyǐ ma?",
+   "rd": "",
+   "ko": "괜찮아요? / 해도 돼요?",
+   "sid": "s012"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "zh": "可以。",
+   "pinyin": "Kěyǐ.",
+   "rd": "",
+   "ko": "돼요.",
+   "sid": "s013"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "zh": "不可以。",
+   "pinyin": "Bù kěyǐ.",
+   "rd": "",
+   "ko": "안 돼요.",
+   "sid": "s014"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "zh": "没有。",
+   "pinyin": "Méiyǒu.",
+   "rd": "",
+   "ko": "없어요. / 아니요, 안 했어요.",
+   "sid": "s015"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "zh": "我也是。",
+   "pinyin": "Wǒ yě shì.",
+   "rd": "",
+   "ko": "저도요.",
+   "sid": "s016"
+  },
+  {
+   "num": 17,
+   "speaker": "A",
+   "zh": "真的吗？",
+   "pinyin": "Zhēn de ma?",
+   "rd": "",
+   "ko": "정말요?",
+   "sid": "s017"
+  },
+  {
+   "num": 18,
+   "speaker": "A",
+   "zh": "真的。",
+   "pinyin": "Zhēn de.",
+   "rd": "",
+   "ko": "정말이에요.",
+   "sid": "s018"
+  },
+  {
+   "num": 19,
+   "speaker": "A",
+   "zh": "怎么了？",
+   "pinyin": "Zěnme le?",
+   "rd": "",
+   "ko": "왜 그래요? / 무슨 일이에요?",
+   "sid": "s019"
+  },
+  {
+   "num": 20,
+   "speaker": "A",
+   "zh": "没事。",
+   "pinyin": "Méi shì.",
+   "rd": "",
+   "ko": "괜찮아요. / 별일 아니에요.",
+   "sid": "s020"
+  }
+ ]
+}

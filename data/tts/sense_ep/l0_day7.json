@@ -1,0 +1,189 @@
+{
+ "id": "l0_day7",
+ "title": "L0 자주 쓰는 문장 7일차",
+ "speakers": {
+  "A": "나"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "可能是吧。",
+   "pinyin": "Kěnéng shì ba.",
+   "rd": "",
+   "ko": "아마 그럴 거예요.",
+   "sid": "s121"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "zh": "他可能不来了。",
+   "pinyin": "Tā kěnéng bù lái le.",
+   "rd": "",
+   "ko": "그 사람 아마 안 올 거예요.",
+   "sid": "s122"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "这不可能。",
+   "pinyin": "Zhè bù kěnéng.",
+   "rd": "",
+   "ko": "그럴 리 없어요.",
+   "sid": "s123"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "zh": "我只是想看看。",
+   "pinyin": "Wǒ zhǐshì xiǎng kànkan.",
+   "rd": "",
+   "ko": "그냥 좀 보고 싶었을 뿐이에요.",
+   "sid": "s124"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "我只是这么说说。",
+   "pinyin": "Wǒ zhǐshì zhème shuōshuo.",
+   "rd": "",
+   "ko": "그냥 해 본 말이에요.",
+   "sid": "s125"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "zh": "但是我不想去。",
+   "pinyin": "Dànshì wǒ bù xiǎng qù.",
+   "rd": "",
+   "ko": "하지만 저는 가기 싫어요.",
+   "sid": "s126"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "我想去，但是不能去。",
+   "pinyin": "Wǒ xiǎng qù, dànshì bù néng qù.",
+   "rd": "",
+   "ko": "가고 싶은데 못 가요.",
+   "sid": "s127"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "zh": "好是好，但有个事。",
+   "pinyin": "Hǎo shì hǎo, dàn yǒu ge shì.",
+   "rd": "",
+   "ko": "좋긴 좋은데 문제가 하나 있어요.",
+   "sid": "s128"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "zh": "如果你不去，我也不去。",
+   "pinyin": "Rúguǒ nǐ bú qù, wǒ yě bú qù.",
+   "rd": "",
+   "ko": "당신이 안 가면 저도 안 가요.",
+   "sid": "s129"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "zh": "如果是真的就好了。",
+   "pinyin": "Rúguǒ shì zhēn de jiù hǎo le.",
+   "rd": "",
+   "ko": "진짜라면 좋겠어요.",
+   "sid": "s130"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "zh": "如果有事，就告诉我。",
+   "pinyin": "Rúguǒ yǒu shì, jiù gàosu wǒ.",
+   "rd": "",
+   "ko": "무슨 일 있으면 말해 줘요.",
+   "sid": "s131"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "zh": "我已经说过了。",
+   "pinyin": "Wǒ yǐjīng shuō guo le.",
+   "rd": "",
+   "ko": "이미 말했어요.",
+   "sid": "s132"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "zh": "他已经走了。",
+   "pinyin": "Tā yǐjīng zǒu le.",
+   "rd": "",
+   "ko": "그 사람 벌써 갔어요.",
+   "sid": "s133"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "zh": "我已经知道了。",
+   "pinyin": "Wǒ yǐjīng zhīdào le.",
+   "rd": "",
+   "ko": "이미 알고 있어요.",
+   "sid": "s134"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "zh": "那个时候我不知道。",
+   "pinyin": "Nàge shíhou wǒ bù zhīdào.",
+   "rd": "",
+   "ko": "그때는 몰랐어요.",
+   "sid": "s135"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "zh": "你什么时候来？",
+   "pinyin": "Nǐ shénme shíhou lái?",
+   "rd": "",
+   "ko": "언제 와요?",
+   "sid": "s136"
+  },
+  {
+   "num": 17,
+   "speaker": "A",
+   "zh": "到时候再说吧。",
+   "pinyin": "Dào shíhou zài shuō ba.",
+   "rd": "",
+   "ko": "그때 가서 다시 얘기해요.",
+   "sid": "s137"
+  },
+  {
+   "num": 18,
+   "speaker": "A",
+   "zh": "是时候走了。",
+   "pinyin": "Shì shíhou zǒu le.",
+   "rd": "",
+   "ko": "이제 갈 때가 됐어요.",
+   "sid": "s138"
+  },
+  {
+   "num": 19,
+   "speaker": "A",
+   "zh": "这个时候他不在。",
+   "pinyin": "Zhège shíhou tā bú zài.",
+   "rd": "",
+   "ko": "이 시간엔 그 사람 없어요.",
+   "sid": "s139"
+  },
+  {
+   "num": 20,
+   "speaker": "A",
+   "zh": "你从什么时候知道的？",
+   "pinyin": "Nǐ cóng shénme shíhou zhīdào de?",
+   "rd": "",
+   "ko": "언제부터 알았어요?",
+   "sid": "s140"
+  }
+ ]
+}

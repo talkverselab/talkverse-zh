@@ -1,0 +1,189 @@
+{
+ "id": "l0_day3",
+ "title": "L0 자주 쓰는 문장 3일차",
+ "speakers": {
+  "A": "나"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "这个很好。",
+   "pinyin": "Zhège hěn hǎo.",
+   "rd": "",
+   "ko": "이거 좋네요.",
+   "sid": "s041"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "zh": "那个不好。",
+   "pinyin": "Nàge bù hǎo.",
+   "rd": "",
+   "ko": "그건 안 좋아요.",
+   "sid": "s042"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "我喜欢这个。",
+   "pinyin": "Wǒ xǐhuan zhège.",
+   "rd": "",
+   "ko": "저는 이게 좋아요.",
+   "sid": "s043"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "zh": "我不喜欢那个。",
+   "pinyin": "Wǒ bù xǐhuan nàge.",
+   "rd": "",
+   "ko": "저는 그거 싫어요.",
+   "sid": "s044"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "你喜欢什么？",
+   "pinyin": "Nǐ xǐhuan shénme?",
+   "rd": "",
+   "ko": "뭘 좋아해요?",
+   "sid": "s045"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "zh": "我很喜欢你。",
+   "pinyin": "Wǒ hěn xǐhuan nǐ.",
+   "rd": "",
+   "ko": "당신이 참 좋아요.",
+   "sid": "s046"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "这是我的。",
+   "pinyin": "Zhè shì wǒ de.",
+   "rd": "",
+   "ko": "이건 제 거예요.",
+   "sid": "s047"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "zh": "那是谁的？",
+   "pinyin": "Nà shì shéi de?",
+   "rd": "",
+   "ko": "그건 누구 거예요?",
+   "sid": "s048"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "zh": "这个是给你的。",
+   "pinyin": "Zhège shì gěi nǐ de.",
+   "rd": "",
+   "ko": "이건 당신 주려고 한 거예요.",
+   "sid": "s049"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "zh": "给我看看。",
+   "pinyin": "Gěi wǒ kànkan.",
+   "rd": "",
+   "ko": "저 좀 보여 주세요.",
+   "sid": "s050"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "zh": "你看这个。",
+   "pinyin": "Nǐ kàn zhège.",
+   "rd": "",
+   "ko": "이것 좀 봐요.",
+   "sid": "s051"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "zh": "我看过了。",
+   "pinyin": "Wǒ kàn guo le.",
+   "rd": "",
+   "ko": "이미 봤어요.",
+   "sid": "s052"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "zh": "我没看过。",
+   "pinyin": "Wǒ méi kàn guo.",
+   "rd": "",
+   "ko": "본 적 없어요.",
+   "sid": "s053"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "zh": "你听我说。",
+   "pinyin": "Nǐ tīng wǒ shuō.",
+   "rd": "",
+   "ko": "제 말 좀 들어 봐요.",
+   "sid": "s054"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "zh": "我在听。",
+   "pinyin": "Wǒ zài tīng.",
+   "rd": "",
+   "ko": "듣고 있어요.",
+   "sid": "s055"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "zh": "你说什么？",
+   "pinyin": "Nǐ shuō shénme?",
+   "rd": "",
+   "ko": "뭐라고요?",
+   "sid": "s056"
+  },
+  {
+   "num": 17,
+   "speaker": "A",
+   "zh": "你再说一次。",
+   "pinyin": "Nǐ zài shuō yí cì.",
+   "rd": "",
+   "ko": "한 번 더 말해 줘요.",
+   "sid": "s057"
+  },
+  {
+   "num": 18,
+   "speaker": "A",
+   "zh": "我就是这么想的。",
+   "pinyin": "Wǒ jiù shì zhème xiǎng de.",
+   "rd": "",
+   "ko": "저는 바로 그렇게 생각해요.",
+   "sid": "s058"
+  },
+  {
+   "num": 19,
+   "speaker": "A",
+   "zh": "就是这个。",
+   "pinyin": "Jiù shì zhège.",
+   "rd": "",
+   "ko": "바로 이거예요.",
+   "sid": "s059"
+  },
+  {
+   "num": 20,
+   "speaker": "A",
+   "zh": "就这样吧。",
+   "pinyin": "Jiù zhèyàng ba.",
+   "rd": "",
+   "ko": "그럼 그렇게 해요.",
+   "sid": "s060"
+  }
+ ]
+}
