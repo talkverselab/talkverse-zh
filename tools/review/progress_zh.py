@@ -195,6 +195,23 @@ for l in LV6:
     en = HEND[l]
     hlists += f'<details class="lv"><summary>{dot(l)}<b>{l}</b><span class="sm">{N(prev + 1)}~{N(en)}위 · {N(en - prev)}자</span></summary><ul class="tiles">' + ''.join(f'<li><span class="rk">{i + 1}</span><span class="vi" lang="zh">{HZ[i]["char"]}</span><span class="ko">{e(hko.get(HZ[i]["char"], ""))}</span></li>' for i in range(prev, en)) + '</ul></details>'
     prev = en
+# 한자를 그 레벨까지 알면 읽을 수 있는 낱말(낱말의 글자를 모두 알 때만 읽는 것으로 셈)
+need = {r['word']: max(hrank.get(c, 10**9) for c in r['word']) for r in pop}
+lw = [r for r in pop if r['level']]
+r_a = r_b = ''
+for i, l in enumerate(LV6):
+    he = HEND[l]; upto = [r for r in lw if LV6.index(r['level']) <= i]
+    r_a += (f'<tr><th>{dot(l)}{l}</th><td>{N(he)}</td><td>{sum(need[r["word"]] <= he for r in lw) / len(lw) * 100:.1f}%</td>'
+            f'<td>{sum(FQ[r["word"]] for r in pop if need[r["word"]] <= he) / T * 100:.1f}%</td><td class="grp">{sum(need[r["word"]] <= he for r in upto) / len(upto) * 100:.1f}%<span class="sub">{N(sum(need[r["word"]] <= he for r in upto))}/{N(len(upto))}</span></td></tr>')
+    r_b += f'<tr><th>{dot(l)}{l}</th>' + ''.join(f'<td>{sum(need[r["word"]] <= he for r in lw if r["level"] == wl) / sum(r["level"] == wl for r in lw) * 100:.0f}%</td>' for wl in LV6) + '</tr>'
+wchars = {c for r in lw for c in r['word']}; wout = sum(hrank.get(c, 10**9) > h4 for c in wchars); wmiss = sum(need[r['word']] > h4 for r in lw)
+hread = f'''<section><h2>한자로 읽을 수 있는 낱말</h2>
+<p class="mut">한자를 그 레벨까지 다 알 때 읽을 수 있는 낱말의 비율입니다. 낱말을 이루는 글자를 모두 알 때만 읽는 것으로 셌고, 낱말은 모집단 3,000개 기준입니다.</p>
+<div class="tw" style="margin-top:14px"><table><thead><tr><th>한자를 여기까지 알면</th><th>아는 글자 수</th><th>학습 낱말 {N(len(lw))}개 중</th><th>대사에 나오는 횟수로 치면</th><th class="grp">같은 레벨까지의 낱말 중</th></tr></thead><tbody>{r_a}</tbody></table></div>
+<h2 style="margin-top:22px">낱말 구간별로 나눠 보면</h2>
+<div class="tw"><table><thead><tr><th>한자 \\ 낱말</th>{"".join(f"<th>{wl} ({N(sum(r['level'] == wl for r in lw))})</th>" for wl in LV6)}</tr></thead><tbody>{r_b}</tbody></table></div>
+<p class="mut" style="margin-top:10px">자주 나오는 낱말일수록 쉬운 글자로 되어 있어서, 횟수로 치면 비율이 훨씬 높습니다. 학습 낱말에 든 한자는 모두 {N(len(wchars))}자이고 그중 {wout}자가 한자 L4({N(h4)}위) 밖이라, L4까지 다 알아도 낱말 {wmiss}개는 읽지 못합니다.</p></section>
+'''
 pops = ''
 if len(sys.argv) > 2 and os.path.exists(sys.argv[2]):
     M = json.load(open(sys.argv[2]))
@@ -288,7 +305,7 @@ svg{{width:100%;height:auto;display:block}}.g{{stroke:var(--line);stroke-width:1
 <p class="mut">중국어는 낱말과 한자 두 단위를 함께 씁니다(12월 1일 정함). 한자는 뺀 것 없이 글자 전체를 100%로 놓고 같은 법으로 끊었습니다.</p>
 {bars(hrows, ("글자 수", 100 - sum(hf[:h4]) / HT * 100))}
 <div class="tw" style="margin-top:14px"><table><thead><tr><th>구간</th><th>빈도 순위</th><th>글자 수</th><th>덮는 몫</th><th>전체 누적</th><th>글자 100개당 %p</th><th class="grp">지금 회화 {len(eps)}편에서 아는 글자(누적)</th></tr></thead><tbody>{hrow}</tbody></table></div>{pops}</section>
-<section><h2>한자 그래프 1 — L0 포함</h2>{hg1}</section>
+{hread}<section><h2>한자 그래프 1 — L0 포함</h2>{hg1}</section>
 <section><h2>한자 그래프 2 — L0 제외, {N(hb + 1)}위부터</h2>{hg2}</section>
 <section><h2>한자 그래프 3 — L0 · L1 제외, {N(h1 + 1)}위부터</h2>{hg3}
 <p class="mut" style="margin-top:8px">가로축은 2,500자까지입니다.</p></section>
