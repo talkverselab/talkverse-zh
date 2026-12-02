@@ -74,11 +74,11 @@ for l in open(os.path.join(os.path.dirname(_sp.origin),'dict.txt'),encoding='utf
 # 사전의 인명 표시가 틀린 일반 말·사전에 없는 흔한 말 — 3,400위 안을 눈으로 보고 되살림(12-01, 모집단 3,000 확정 뒤)
 KEEP=set('拜托 连 安静 太棒了 原谅 多谢 白痴 令人 老公 宝宝 荣幸 王子 巧克力 明星 熊 胡说 阿姨 阳光 太久 祝你好运 王八蛋 法官大人 师傅 小镇 小家伙 德国人 荣誉 威士忌 卫星 祝贺 古老 纳粹 祝福 智慧 顾客 文明 封信 伯爵 孙子 蓝 谢谢你们 封锁 小丑 保姆 道德 牛仔 金 钟 毛 柏林 莫斯科 天呐 今早 爱上 闭上 试着'.split())
 POP=3000  # 사용자 12-01 「3000개」
-keep=[];dropped={'name':[],'nodict':[]}
+keep=[];dropped={'name':[],'nodict':[]};why={}
 for i,w in enumerate(W):
     if (w in g and g[w][1]) or w in KEEP: keep.append(i)
-    elif w not in jd: dropped['nodict'].append(w)
-    elif jd[w] in ('nr','nrt','nrfg'): dropped['name'].append(w)
+    elif w not in jd: dropped['nodict'].append(w); why[i]='제외 — 사전에 없는 말'
+    elif jd[w] in ('nr','nrt','nrfg'): dropped['name'].append(w); why[i]='제외 — 사람 이름'
     else: keep.append(i)
 pops=[]
 for Np in (2000,3000,5000):
@@ -94,6 +94,14 @@ idx=keep[:POP]; f=[wf[i] for i in idx]; T=sum(f); seen3={k+1 for k,o in enumerat
 for n,e,kn,fu in zip(['L0A','L0B','L1','L2','L3','L4'],pp['ends'],pp['known'],pp['full']):
     sh=sum(f[prev:e])/T*100
     meta['poptable'].append({'level':n,'from':prev+1,'to':e,'n':e-prev,'share':round(sh,2),'cum':round(sum(f[:e])/T*100,2),'per100':round(sh/(e-prev)*100,2),'known':kn,'full':fu,'held':round(sum(1 for r in range(prev+1,e+1) if r in seen3)/(e-prev)*100,1)}); prev=e
+# 낱말 목록(지우지 않는다): 학습 구간 · 학습범위 밖 · 제외(이유) → data/review/cliff_words_zh.csv
+os.makedirs('data/review',exist_ok=True)
+with open('data/review/cliff_words_zh.csv','w',encoding='utf-8-sig',newline='') as fo:
+    cw=csv.writer(fo); cw.writerow(['rank','word','level','status','pinyin','ko','freq_rank']); posk={o:k+1 for k,o in enumerate(keep)}
+    for i,w in enumerate(W[:keep[POP-1]+1]):
+        if i in why: cw.writerow(['',w,'',why[i],'','',i+1]); continue
+        k=posk[i]; lv=next((n for n,e in zip(['L0A','L0B','L1','L2','L3','L4'],pp['ends']) if k<=e),'')
+        cw.writerow([k,w,lv,'학습' if lv else '학습범위 밖',g.get(w,('',''))[0],g.get(w,('',''))[1],i+1])
 json.dump(meta,open(S+'/meta.json','w'),ensure_ascii=False,separators=(',',':'))
 seenw={r for l in wl for r in l}; seenh={r for l in hl for r in l}
 poplist=[[W[o],g.get(W[o],('',''))[0],g.get(W[o],('',''))[1],1 if k+1 in seen3 else 0] for k,o in enumerate(keep[:POP])]
