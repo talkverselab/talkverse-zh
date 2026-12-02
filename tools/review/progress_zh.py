@@ -203,8 +203,18 @@ if len(sys.argv) > 2 and os.path.exists(sys.argv[2]):
         '<tr><th>전체(뺀 것 없음)</th>' + ''.join(f'<td>{N(x)}</td>' for x in M['word']['ends']) + '<td>100.0%</td></tr></tbody></table></div>' + \
         '<p class="mut" style="margin-top:10px">사람 이름과 사전에 없는 말을 뺀 뒤 상위 N개를 100%로 놓고 같은 법으로 끊은 값입니다. 12월 1일에 3,000개로 정했습니다.</p>'
 
+# 새 회화 리뷰 진행(uk 공지 12-02 저녁) — 새 회화를 쓰면 data/review/new_dialogues_zh.json 에 편마다 {id, level, reviewed, in_app} 를 적는다.
+NEWF = 'data/review/new_dialogues_zh.json'
+NEW = json.load(open(NEWF)) if os.path.exists(NEWF) else {'review_url': '', 'items': []}
+rv = ''
+for l in ('L1', 'L2', 'L3'):
+    xs = [x for x in NEW['items'] if x.get('level') == l]
+    rv += f'<tr><th>{dot(l)}{l}</th><td class="m">{meter(len(xs), GOAL[l][2], COL[l])}</td><td>{sum(bool(x.get("reviewed")) for x in xs)}편</td><td>{sum(bool(x.get("in_app")) for x in xs)}편</td></tr>'
+rvlink = (f'<a href="{e(NEW["review_url"])}">{e(NEW["review_url"])}</a>' if NEW.get('review_url') else f'없음 — 초안 {len(NEW["items"])}편')
 now = datetime.datetime.now()
-page = f'''<title>중국어 절벽구간과 진행률</title>
+page = f'''<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>중국어 절벽구간과 진행률</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=Noto+Sans+SC:wght@500;700&display=swap">
 <style>
@@ -244,7 +254,7 @@ summary:focus-visible{{outline:2px solid var(--c3);outline-offset:3px}}
 svg{{width:100%;height:auto;display:block}}.g{{stroke:var(--line);stroke-width:1}}.cut{{stroke:var(--fg);stroke-width:1;stroke-dasharray:3 3}}.ax{{fill:var(--mut);font-size:11px;font-family:var(--kr)}}.leg{{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;margin:8px 0 0}}.fig{{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px}}.tiles li.x{{opacity:.55;border-style:dashed}}.tiles li.x .vi{{text-decoration:line-through;text-decoration-thickness:1px}}
 .mt{{display:inline-block;width:70px;height:8px;border-radius:4px;background:var(--line);overflow:hidden;vertical-align:middle;margin-right:6px}}.mt span{{display:block;height:100%}}.mv{{font-size:12px;color:var(--mut)}}td.m{{white-space:nowrap;text-align:left}}
 .sub{{display:block;font-size:11px;color:var(--mut);font-weight:400}}td.tx{{text-align:left;white-space:normal;min-width:120px}}
-</style>
+</style></head><body>
 <main>
 <header><h1>중국어 절벽구간과 진행률</h1>
 <p class="mut">{now.year}년 {now.month}월 {now.day}일 {now:%H:%M} 기준입니다. 확정한 절벽구간 다섯 단계(L0 1~{N(END["L0B"])}위 · L1 ~{N(END["L1"])} · L2 ~{N(END["L2"])} · L3 ~{N(END["L3"])} · L4 ~{N(END["L4"])}위, 낱말 단위 · 모집단 3,000개)로 회화와 낱말이 어디까지 됐는지 정리했고, 아래쪽에 구간을 끊은 방법과 그래프, 낱말 목록을 붙였습니다. 회화는 {len(eps)}편입니다. 맨 아래에 중국어에만 있는 한자 구간을 따로 붙였습니다.</p></header>
@@ -254,6 +264,10 @@ svg{{width:100%;height:auto;display:block}}.g{{stroke:var(--line);stroke-width:1
 <section><h2>레벨별 낱말 목표</h2>
 <div class="tw"><table><thead><tr><th>레벨</th><th>회화 편 수(지금)</th><th>회화 편 수(예정)</th><th>학습 낱말</th><th>제외</th><th>목표({PCT}%)</th><th style="text-align:left">그 레벨까지 배우면서 만나는 낱말 / 목표</th><th>더 넣을 낱말</th><th style="text-align:left">전체 회화 어디에든 나오는 낱말</th></tr></thead><tbody>{r2}</tbody></table></div>
 <p class="mut" style="margin-top:10px">「그 레벨까지 배우면서 만나는 낱말」은 이런 뜻입니다. 예를 들어 L1 줄은, L0 문장과 L1 회화를 모두 공부한 사람이 L1 낱말 {N(WS["L1"]["learn"])}개 가운데 실제로 한 번이라도 본 낱말 수입니다. 목표는 학습 낱말의 {PCT}%입니다. 「더 넣을 낱말」이 목표까지 남은 수이고, 새 회화로 채웁니다. L4는 주제별로 골라 배우는 단계라 낱말 목표를 두지 않습니다. 오른쪽 칸은 레벨과 상관없이 앱의 어느 회화·문장에든 나오는 낱말 수입니다. 「제외」는 그 구간 자리에 있던 사람 이름과 사전에 없는 말입니다. 뜻풀이와 병음은 앱 단어장에 있는 낱말에만 붙어 있습니다.</p></section>
+<section><h2>새 회화 리뷰 진행</h2>
+<div class="tw"><table><thead><tr><th>레벨</th><th style="text-align:left">쓴 편 / 목표</th><th>사용자 리뷰를 마친 편</th><th>앱에 넣은 편</th></tr></thead><tbody>{rv}</tbody></table></div>
+<p class="mut" style="margin-top:10px">리뷰 페이지: {rvlink}. 새 회화는 Grok 으로 쓰는데, 언어 세션 Grok 이 멈춰 있어 아직 한 편도 쓰지 않았습니다. 10편이 되면 리뷰 페이지(편마다 판정·메모 칸)를 올립니다.</p>
+<p class="mut" style="margin-top:6px">L0 「자주 쓰는 문장」 {len(L0S)}개는 검수·리뷰 없이 바로 앱에 넣었습니다(사용자 12-02 「L0는 리뷰없이 바로 게시」). 리뷰 페이지는 없습니다.</p></section>
 <h1 style="margin-top:14px">절벽구간</h1>
 <section><h2>구간 — L0 · L1 · L2 · L3 · L4</h2>
 {bars(rows, ("낱말 수", 100 - cumT(LAST)))}
@@ -280,6 +294,7 @@ svg{{width:100%;height:auto;display:block}}.g{{stroke:var(--line);stroke-width:1
 <p class="mut" style="margin-top:8px">가로축은 2,500자까지입니다.</p></section>
 <section><h2>한자 목록 — {N(h4)}위가 기준</h2><div style="margin-top:6px">{hlists}</div></section>
 </main>
+</body></html>
 '''
 open(sys.argv[1], 'w', encoding='utf-8').write(page)
 print('편', len(eps), dict(cnt), '· L4 주제', {t: sum(x['cls'] == 'L4' and x['topic'] == t for x in eps) for t in TOPICS})
