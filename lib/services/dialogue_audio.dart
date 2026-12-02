@@ -52,8 +52,35 @@ class DialogueAudio {
   bool covers(Dialogue d) => d.turns.every((t) => !t.zh.contains('{name}') || line(d.id, t.num) != null);
 
   /// 음성을 끝까지 재생. 음성이 없거나 실패하면 false(부르는 쪽이 TTS 로 넘긴다).
-  Future<bool> play(String episodeId, int turn, {double rate = 1.0}) async {
-    final l = line(episodeId, turn);
+  Future<bool> play(String episodeId, int turn, {double rate = 1.0}) => playLine(line(episodeId, turn), rate: rate, tag: '$episodeId/$turn');
+
+  // L0 「자주 쓰는 문장」 녹음 — 같은 목록에 episode 가 `l0_` 로 시작하는 줄로 올라온다(uk 12-02). 문장 글자(한자)로 찾는다.
+  Map<String, Map<String, AudioLine>>? _l0;
+  Object? _l0Of;
+
+  /// 그 문장의 녹음(내 성별 판 먼저, 없으면 아무 판). 없으면 null → 기기 TTS.
+  AudioLine? l0Line(String zh) {
+    final idx = ContentSync.instance.audioIndex;
+    if (!identical(_l0Of, idx)) {
+      _l0Of = idx;
+      final m = <String, Map<String, AudioLine>>{};
+      idx.forEach((ep, turns) {
+        if (!ep.startsWith('l0_')) return;
+        for (final byVoice in turns.values) {
+          byVoice.forEach((voice, l) {
+            if (l.text.isNotEmpty) m.putIfAbsent(_han(l.text), () => {})[voice] = l;
+          });
+        }
+      });
+      _l0 = m;
+    }
+    final v = _l0?[_han(zh)];
+    if (v == null || v.isEmpty) return null;
+    return v[LearnerPrefs.isFemale ? 'f' : 'm'] ?? v.values.first;
+  }
+
+  /// 음성 한 줄을 끝까지 재생. 없거나 실패하면 false.
+  Future<bool> playLine(AudioLine? l, {double rate = 1.0, String tag = ''}) async {
     if (l == null) return false;
     final my = ++_gen;
     try {
@@ -78,7 +105,7 @@ class DialogueAudio {
       }
       return true;
     } catch (e) {
-      debugPrint('DialogueAudio: 재생 실패 $episodeId/$turn $e');
+      debugPrint('DialogueAudio: 재생 실패 $tag $e');
       return false;
     }
   }
@@ -99,4 +126,10 @@ Future<void> speakTurn(Dialogue d, DialogueTurn t, {double rate = 1.0}) async {
   if (await DialogueAudio.instance.play(d.id, t.num, rate: rate)) return;
   final s = LearnerPrefs.fill(t.zh).replaceAll(RegExp(r'[（(][^)）]*[)）]'), '').trim();
   if (s.isNotEmpty) await TtsService.instance.speakAs(s, gender: LearnerPrefs.voiceGender(t.speaker), rate: 0.45 * rate);
+}
+
+/// L0 문장 읽기: 녹음이 있으면 녹음, 없으면 기기 음성.
+Future<void> speakL0(String zh) async {
+  if (await DialogueAudio.instance.playLine(DialogueAudio.instance.l0Line(zh), tag: 'l0')) return;
+  await TtsService.instance.speak(zh);
 }

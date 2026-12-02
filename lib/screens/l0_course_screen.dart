@@ -9,13 +9,13 @@ import '../core/pane.dart';
 import '../core/prefs.dart';
 import '../core/theme.dart';
 import '../data/usage_pages.dart';
-import '../services/tts_service.dart';
+import '../services/dialogue_audio.dart';
 import '../widgets/tone_pinyin.dart';
 
 /// 토크버스 커리큘럼 L0 — 자주 쓰는 문장. 하루 20문장, 2일째부터는 맨 위에서 전날까지의 문장을 누적 복습한다.
 /// (uk 공지 2026-12-02, 베트남어앱 「L0 자주 쓰는 문장」이 본보기.) 자료 `assets/data/sentences/zh_l0_sentences.json`(tools/l0/build_l0.py).
 /// 누적 복습 = 플래시카드: 한국어 뜻을 보고 말해 본 뒤 뒤집어, 아는 문장만 체크한다. 달성률은 낮아도 그대로 보여 주고 칭찬만 한다.
-/// 음성은 녹음이 올라오기 전까지 기기 TTS.
+/// 음성: 서버 음성 목록에 그 문장 녹음(episode `l0_…`)이 있으면 녹음, 없으면 기기 TTS.
 class L0Item {
   final String id, zh, pinyin, ko;
   const L0Item(this.id, this.zh, this.pinyin, this.ko);
@@ -221,7 +221,7 @@ class _L0DayScreenState extends State<L0DayScreen> {
     });
   }
 
-  void _say(String zh) => TtsService.instance.speak(zh);
+  void _say(String zh) => speakL0(zh); // 녹음이 올라와 있으면 녹음, 없으면 기기 음성
 
   void _answer(bool known) {
     setState(() {

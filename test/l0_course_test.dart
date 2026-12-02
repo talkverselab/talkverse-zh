@@ -4,6 +4,8 @@ import 'dart:io';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:chinese_universe/screens/l0_course_screen.dart';
 import 'package:chinese_universe/data/usage_pages.dart';
+import 'package:chinese_universe/services/content_sync.dart';
+import 'package:chinese_universe/services/dialogue_audio.dart';
 
 void main() {
   final all = L0Data.parse(File('assets/data/sentences/zh_l0_sentences.json').readAsStringSync());
@@ -36,5 +38,17 @@ void main() {
     final l0 = pages.where((p) => '${p['page']}'.startsWith('l0/')).toList();
     expect(l0.length, 10);
     expect(l0.every((p) => p['tier'] == 'free'), isTrue);
+  });
+
+  test('L0 녹음 찾기: episode l0_ 줄을 문장 글자로 찾고, 없으면 null', () {
+    ContentSync.instance.audioIndex = {
+      'l0_day1': {1: {'f': const AudioLine('audio/zh/l0_day1/1_f.mp4?v=1', 900, '你好。', '', '')}},
+      'r1_love_a1': {1: {'m': const AudioLine('audio/zh/r1_love_a1/1_m.mp4?v=1', 900, '谢谢。', '', '')}},
+    };
+    expect(DialogueAudio.instance.l0Line('你好。')?.key, 'audio/zh/l0_day1/1_f.mp4?v=1');
+    expect(DialogueAudio.instance.l0Line('你好'), isNotNull); // 문장부호는 견주지 않는다
+    expect(DialogueAudio.instance.l0Line('谢谢。'), isNull); // 회화 녹음은 L0 가 아니다
+    ContentSync.instance.audioIndex = {};
+    expect(DialogueAudio.instance.l0Line('你好。'), isNull);
   });
 }
