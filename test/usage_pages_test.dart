@@ -24,7 +24,7 @@ void main() {
       final id = '${p['page']}';
       expect(re.hasMatch(id), isTrue, reason: id);
       expect(['free', 'pro', 'exam'], contains(p['tier']), reason: id);
-      expect(RegExp(r'^(conv/[^/]+|grammar/step\d+|sense/[^/]+|vocab/[^/]+)$').hasMatch(id), isTrue, reason: id);
+      expect(RegExp(r'^(conv/[^/]+|grammar/step\d+|sense/[^/]+|vocab/[^/]+|l0/day\d+)$').hasMatch(id), isTrue, reason: id);
       if (id.startsWith('vocab/')) expect(p['tier'], const {'vocab/hsk4', 'vocab/hsk5'}.contains(id) ? 'exam' : 'free');
       if (id.startsWith('conv/r1_')) expect(p['tier'], 'free');
     }

@@ -1,5 +1,5 @@
 {
- "build": 60,
+ "build": 62,
  "pages": [
   {
    "page": "conv/r1_culture_a10",
@@ -1280,6 +1280,56 @@
    "page": "vocab/hsk5",
    "tier": "exam",
    "title": "HSK 5급 (1059)"
+  },
+  {
+   "page": "l0/day1",
+   "tier": "free",
+   "title": "자주 쓰는 문장 1일째"
+  },
+  {
+   "page": "l0/day2",
+   "tier": "free",
+   "title": "자주 쓰는 문장 2일째"
+  },
+  {
+   "page": "l0/day3",
+   "tier": "free",
+   "title": "자주 쓰는 문장 3일째"
+  },
+  {
+   "page": "l0/day4",
+   "tier": "free",
+   "title": "자주 쓰는 문장 4일째"
+  },
+  {
+   "page": "l0/day5",
+   "tier": "free",
+   "title": "자주 쓰는 문장 5일째"
+  },
+  {
+   "page": "l0/day6",
+   "tier": "free",
+   "title": "자주 쓰는 문장 6일째"
+  },
+  {
+   "page": "l0/day7",
+   "tier": "free",
+   "title": "자주 쓰는 문장 7일째"
+  },
+  {
+   "page": "l0/day8",
+   "tier": "free",
+   "title": "자주 쓰는 문장 8일째"
+  },
+  {
+   "page": "l0/day9",
+   "tier": "free",
+   "title": "자주 쓰는 문장 9일째"
+  },
+  {
+   "page": "l0/day10",
+   "tier": "free",
+   "title": "자주 쓰는 문장 10일째"
   }
  ]
 }

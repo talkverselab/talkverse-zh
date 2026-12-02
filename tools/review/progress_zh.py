@@ -46,7 +46,9 @@ for fn in sorted(glob.glob('assets/data/dialogues/R[1-4]/*/*.json')):
 with open('data/review/cliff_classify_zh.csv', 'w', encoding='utf-8-sig', newline='') as f:
     cw = csv.writer(f); cw.writerow(['id', 'old_level', 'class', 'turns', 'tokens'] + [f'cov_{l}' for l in LV] + ['out_types_L4', 'kind', 'topic'])
     for x in eps: cw.writerow([x['id'], x['old'], x['cls'], x['turns'], x['n']] + [f"{x['cov'][l]:.1f}" for l in LV] + [x['out']['L4'], x['kind'], x['topic']])
-allseen = set().union(*seen.values()); cum = set(); WS = {}
+L0S = [x for st in json.load(open('assets/data/sentences/zh_l0_sentences.json'))['sets'] for x in st['sentences']]   # L0 자주 쓰는 문장(tools/l0/build_l0.py)
+l0seen = {w for x in L0S for w in toks(x['zh'])}
+allseen = set().union(*seen.values()) | l0seen; cum = set(l0seen); WS = {}
 for l in LV:
     cum |= seen[l]; ws = learn[l]
     WS[l] = dict(learn=len(ws), upto=sum(w in cum for w in ws), any=sum(w in allseen for w in ws))
@@ -57,12 +59,12 @@ N = lambda n: f'{n:,}'
 rows1 = ''
 for l in LV:
     g = GOAL[l]
-    if l == 'L0': rows1 += f'<tr><th>L0</th><td class="tx">{g[0]}</td><td class="tx">{g[1]}</td><td>문장 0개</td><td class="m">—</td><td class="tx">중국어앱에는 아직 「자주 쓰는 문장」 과정이 없습니다. 새로 만들어야 합니다.</td></tr>'; continue
+    if l == 'L0': rows1 += f'<tr><th>L0</th><td class="tx">{g[0]}</td><td class="tx">{g[1]}</td><td>문장 {len(L0S)}개</td><td class="m">—</td><td class="tx">앱에 넣음(12-02, 하루 20문장 · {len(L0S) // 20}일). 음성은 녹음 전까지 기기 음성</td></tr>'; continue
     if l == 'L4': rows1 += f'<tr><th>L4</th><td class="tx">{g[0]}</td><td class="tx">{g[1]}</td><td>{cnt[l]}편<span class="sub">옛 {cnt[l]} · 새 0</span></td><td class="m">—</td><td class="tx">{" · ".join(f"{t} {sum(x['cls'] == 'L4' and x['topic'] == t for x in eps)}" for t in TOPICS)}</td></tr>'; continue
     rows1 += f'<tr><th>{l}</th><td class="tx">{g[0]}</td><td class="tx">{g[1]}</td><td>{cnt[l]}편<span class="sub">옛 {cnt[l]} · 새 0</span></td><td class="m">{meter(0, g[2])}</td><td class="tx">새 회화는 아직 쓰지 않음</td></tr>'
 rows2 = ''
 for l in LV:
-    w = WS[l]; goal = round(w['learn'] * PCT / 100); nn = '문장 0개' if l == 'L0' else f'{cnt[l]}편'
+    w = WS[l]; goal = round(w['learn'] * PCT / 100); nn = f'문장 {len(L0S)}개' if l == 'L0' else f'{cnt[l]}편'
     if l == 'L4': rows2 += f'<tr><th>{l}</th><td>{nn}</td><td>{cnt[l]}편</td><td>{N(w["learn"])}</td><td>—</td><td class="m"><span class="mv">{N(w["upto"])}개 · 목표 없음</span></td><td>—</td><td class="m">{meter(w["any"], w["learn"])}</td></tr>'; continue
     rows2 += f'<tr><th>{l}</th><td>{nn}</td><td>{"문장" if l == "L0" else f"{cnt[l] + GOAL[l][2]}편"}</td><td>{N(w["learn"])}</td><td>{N(goal)}</td><td class="m">{meter(w["upto"], goal)}</td><td>{N(max(goal - w["upto"], 0))}</td><td class="m">{meter(w["any"], w["learn"])}</td></tr>'
 rows3 = ''.join(f'<tr><th>옛 {o}</th>' + ''.join(f'<td>{move[(o, c)] or "—"}</td>' for c in ('L1', 'L2', 'L3', 'L4')) + f'<td>{sum(move[(o, c)] for c in LV)}</td><td>{avg([x["cov"]["L1"] for x in eps if x["old"] == o]):.0f}</td><td>{avg([x["cov"]["L3"] for x in eps if x["old"] == o]):.0f}</td><td>{avg([x["cov"]["L4"] for x in eps if x["old"] == o]):.0f}</td></tr>' for o in ('L1', 'L2', 'L3', 'L4'))

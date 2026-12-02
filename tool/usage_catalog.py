@@ -9,6 +9,7 @@
   grammar/step<n>           문법 스텝         freeSteps(기본 2)까지 free, 그 밖 pro
   sense/<회차 id>            언어감각 회차      freeSenseLevels(기본 5)급까지 free, 그 밖 pro
   vocab/<묶음 id>            HSK 단어장 묶음    hsk4·hsk5 exam, 그 밖 free
+  l0/day<n>                 L0 자주 쓰는 문장 하루치  free
 
 내용은 앱이 실제로 보는 것과 같게 — 서버 원고(auth.talkverse.uk/art/script/zh, ScriptSync)와 서버 커리큘럼 판
 (talkverse.uk/api/curriculum/zh)이 있으면 그것, 없으면 앱 묶음 assets/. 올리기는 uk(`tools/usage_catalog.sh zh <json>`).
@@ -151,6 +152,11 @@ def main():
     # HSK 단어장 묶음(주제별 단어·표현은 hasTravelData=false 라 메뉴에 없음)
     for t in json.load(open(os.path.join(DATA, 'vocab', 'hsk_words.json'))).get('themes', []):
         add(f"vocab/{t['id']}", 'exam' if t['id'] in EXAM_KEYS else 'free', t.get('title') or t['id'])
+
+    # L0 자주 쓰는 문장 — 하루치(20문장)가 한 화면, 무료
+    l0 = [x for s_ in json.load(open(os.path.join(DATA, 'sentences', 'zh_l0_sentences.json'))).get('sets', []) for x in s_.get('sentences', [])]
+    for d in range(1, (len(l0) + 19) // 20 + 1):
+        add(f'l0/day{d}', 'free', f'자주 쓰는 문장 {d}일째')
 
     if len({p['page'] for p in pages}) != len(pages):
         sys.exit('화면 ID 가 겹친다')

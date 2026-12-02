@@ -14,6 +14,7 @@ import 'account.dart';
 /// | 문법 스텝 | `grammar/step<n>` | freeSteps(기본 2) 까지 free, 그 밖 pro |
 /// | 언어감각 회차 | `sense/<회차 id>` | freeSenseLevels(기본 5) 급까지 free, 그 밖 pro |
 /// | 단어장 묶음 | `vocab/<묶음 id>` | hsk4·hsk5 exam, 그 밖 free |
+/// | L0 자주 쓰는 문장 하루치 | `l0/day<n>` | free |
 class UsagePages {
   UsagePages._();
 
@@ -21,6 +22,7 @@ class UsagePages {
   static String grammar(int step) => 'grammar/step$step';
   static String sense(String lessonId) => 'sense/$lessonId';
   static String vocab(String themeId) => 'vocab/$themeId';
+  static String l0(int day) => 'l0/day$day';
 
   /// 기록(실패해도 앱에 영향 없음).
   static void view(String page) => UsageLog.view(page);

@@ -32,6 +32,7 @@ import 'speaking_practice_screen.dart';
 import 'tone_drill_screen.dart';
 import 'topic_vocab_screen.dart';
 import 'word_freq_screen.dart';
+import 'l0_course_screen.dart';
 
 /// 메인 — 일본어앱 구조(2026-11-02): 탭 4개 배우기 · 복습 · 탐색 · 나.
 /// 넓은 화면(isWide, 가로 720 이상): 앱바 아래 레일 + 왼쪽 칸(탭 목록) | 오른쪽 칸(연 화면, 자기 Navigator). 폰: 하단 탭.
@@ -252,7 +253,14 @@ class LearnTab extends StatelessWidget {
         _section(tr('토크버스 커리큘럼')),
         const CurriculumHomeCard(),
         // 언어감각 과정 — 외울 대화는 Grok 이 다시 써야 내보낸다(2026-11-18 사용자 지시 「클로드 초안 - 그록 다이얼로그 작성으로 붙여넣기」). 그때까지 숨김.
-        if (kShowSenseCourse) _section(tr('정규과정')),
+        _section(tr('정규과정')),
+        _NavRow(
+          seal: 'L0',
+          sealColor: AppColors.feiCui,
+          title: tr('자주 쓰는 문장'),
+          subtitle: tr('하루 20문장 · 전날까지 누적 복습'),
+          onTap: () => openPane(context, (_) => const L0CourseScreen()),
+        ),
         if (kShowSenseCourse) _NavRow(
           seal: '语感',
           sealColor: AppColors.zhuHong,
