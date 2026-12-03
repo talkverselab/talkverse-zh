@@ -56,6 +56,7 @@ for fn in sorted(glob.glob('assets/data/dialogues/R[1-4]/*/*.json')):
     out = {l: sum(x > RK[l] for x in types.values()) for l in LV}
     band = {l: sum(x == RK[l] for x in types.values()) for l in LV}
     cls = next((l for l in ('L1', 'L2', 'L3') if cov[l] >= KEEP_COV and out[l] <= KEEP_OUT and band[l] >= BAND[l]), 'L4')
+    if re.search(r'_n\d\d$', d['id']): cls = old   # 새 회화는 그 구간 낱말로 쓴 것이라 쓴 구간 그대로
     seen[cls] |= {w for w in types if w in lvof}
     eps.append(dict(id=d['id'], old=old, cls=cls, turns=len(d['turns']), n=len(tk), cov=cov, out=out, kind=d.get('kind') or '', topic=TOPIC.get(fn.split('/')[4], '생활')))
 with open('data/review/cliff_classify_zh.csv', 'w', encoding='utf-8-sig', newline='') as fo:
@@ -72,6 +73,8 @@ dot = lambda l: f'<span class="dot {COL[l]}"></span>'
 meter = lambda a, b, c: f'<div class="mt"><span class="{c}" style="width:{min(100, a / b * 100 if b else 0):.0f}%"></span></div><span class="mv">{N(a)}/{N(b)} · {(a / b * 100 if b else 0):.0f}%</span>'
 
 # ① 레벨의 뜻과 회화 목표
+import glob as _g
+NEWN = {l: len(_g.glob(f'assets/data/dialogues/R{l[1]}/*/r{l[1]}_*_n[0-9][0-9].json')) for l in LV}
 r1 = ''
 for l in LV:
     g = GOAL[l]
@@ -80,13 +83,13 @@ for l in LV:
     elif l == 'L4':
         r1 += f'<tr><th>{dot(l)}L4</th><td class="tx">{g[0]}</td><td class="tx">{g[1]}</td><td>{cnt[l]}편<span class="sub">옛 {cnt[l]} · 새 0</span></td><td class="m">—</td><td class="tx">{" · ".join(f"{t} {sum(x['cls'] == 'L4' and x['topic'] == t for x in eps)}" for t in TOPICS)}</td></tr>'
     else:
-        r1 += f'<tr><th>{dot(l)}{l}</th><td class="tx">{g[0]}</td><td class="tx">{g[1]}</td><td>{cnt[l]}편<span class="sub">옛 {cnt[l]} · 새 0</span></td><td class="m">{meter(0, g[2], COL[l])}</td><td class="tx">새 회화는 아직 쓰지 않음</td></tr>'
+        r1 += f'<tr><th>{dot(l)}{l}</th><td class="tx">{g[0]}</td><td class="tx">{g[1]}</td><td>{cnt[l]}편<span class="sub">옛 {cnt[l] - NEWN[l]} · 새 {NEWN[l]}</span></td><td class="m">{meter(NEWN[l], g[2], COL[l])}</td><td class="tx">{"새 회화 " + str(NEWN[l]) + "편을 앱에 넣음 — 음성은 기기 음성, 리뷰 전" if NEWN[l] else "새 회화는 아직 쓰지 않음"}</td></tr>'
 # ② 레벨별 낱말 목표
 r2 = ''
 for l in LV:
     w = WS[l]; goal = round(w['learn'] * PCT / 100)
     now = f'문장 {len(L0S)}개' if l == 'L0' else f'{cnt[l]}편'
-    plan = now if l in ('L0', 'L4') else f'{cnt[l] + GOAL[l][2]}편<span class="sub">옛 {cnt[l]} + 새 {GOAL[l][2]}</span>'
+    plan = now if l in ('L0', 'L4') else f'{cnt[l] - NEWN[l] + GOAL[l][2]}편<span class="sub">옛 {cnt[l] - NEWN[l]} + 새 {GOAL[l][2]}</span>'
     if l == 'L4':
         r2 += f'<tr><th>{dot(l)}{l}</th><td>{now}</td><td>{plan}</td><td>{N(w["learn"])}</td><td>{w["ex"]}</td><td>—</td><td class="m"><span class="mv">{N(w["upto"])}개 · 목표 없음</span></td><td>—</td><td class="m">{meter(w["any"], w["learn"], COL[l])}</td></tr>'
     else:
@@ -323,7 +326,7 @@ svg{{width:100%;height:auto;display:block}}.g{{stroke:var(--line);stroke-width:1
 <p class="mut" style="margin-top:10px">「그 레벨까지 배우면서 만나는 낱말」은 이런 뜻입니다. 예를 들어 L1 줄은, L0 문장과 L1 회화를 모두 공부한 사람이 L1 낱말 {N(WS["L1"]["learn"])}개 가운데 실제로 한 번이라도 본 낱말 수입니다. 목표는 학습 낱말의 {PCT}%입니다. 「더 넣을 낱말」이 목표까지 남은 수이고, 새 회화로 채웁니다. L4는 주제별로 골라 배우는 단계라 낱말 목표를 두지 않습니다. 오른쪽 칸은 레벨과 상관없이 앱의 어느 회화·문장에든 나오는 낱말 수입니다. 「제외」는 그 구간 자리에 있던 사람 이름과 사전에 없는 말입니다. 뜻풀이와 병음은 앱 단어장에 있는 낱말에만 붙어 있습니다.</p></section>
 <section><h2>새 회화 리뷰 진행</h2>
 <div class="tw"><table><thead><tr><th>레벨</th><th style="text-align:left">쓴 편 / 목표</th><th>사용자 리뷰를 마친 편</th><th>앱에 넣은 편</th></tr></thead><tbody>{rv}</tbody></table></div>
-<p class="mut" style="margin-top:10px">리뷰 페이지: {rvlink}. 새 회화 밑글 확정 {NDRAFT}/{NDRAFT}편 — 밑글을 그대로 본문으로 씁니다(12월 3일 정함). 전편을 한 번 더 읽어 어색한 줄만 고쳤고, 사용자 리뷰를 거쳐 앱에 넣습니다.</p>
+<p class="mut" style="margin-top:10px">리뷰 페이지: {rvlink}. 새 회화 밑글 확정 {NDRAFT}/{NDRAFT}편 — 밑글을 그대로 본문으로 씁니다(12월 3일 정함). 전편을 한 번 더 읽어 어색한 줄만 고쳐 앱에 넣었습니다(빌드 78). 사용자 리뷰·음성은 아직입니다.</p>
 <p class="mut" style="margin-top:6px">L0 「자주 쓰는 문장」 {len(L0S)}개는 검수·리뷰 없이 바로 앱에 넣었습니다(사용자 12-02 「L0는 리뷰없이 바로 게시」). 리뷰 페이지는 없습니다.</p></section>
 {status}
 <h1 style="margin-top:14px">절벽구간</h1>
