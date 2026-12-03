@@ -18,5 +18,5 @@ with open('assets/data/sentences/zh_l0_sentences.json', 'w', encoding='utf-8') a
     json.dump(out, f, ensure_ascii=False, indent=1); f.write('\n')
 lv = {x['word']: x['level'] for x in csv.DictReader(open('data/review/cliff_words_zh.csv', encoding='utf-8-sig')) if x['status'] == '학습'}
 seen = {w for r in rows for w in jieba.lcut(r[0]) if HAN.search(w)}
-l0 = [w for w, l in lv.items() if l in ('L0A', 'L0B')]
+l0 = [w for w, l in lv.items() if l == 'L0']
 print(f'문장 {len(rows)}개 · {len(rows) // 20}일 · L0 낱말 {sum(w in seen for w in l0)}/{len(l0)} ({sum(w in seen for w in l0) / len(l0) * 100:.0f}%) · 빠진 {[w for w in l0 if w not in seen]}')

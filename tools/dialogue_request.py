@@ -8,7 +8,7 @@ import csv, json, re, sys
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]; P = ROOT / 'tools/prompts'
 REG = {'casual': '친구·연인 사이 반말', 'chat': '채팅(반말·줄임말)', 'polite': '처음 보는 사이·가게(존댓말)', 'mixed': '처음엔 존댓말, 가까워지며 반말'}
-UPTO = {'L1': ['L0A', 'L0B', 'L1'], 'L2': ['L0A', 'L0B', 'L1', 'L2'], 'L3': ['L0A', 'L0B', 'L1', 'L2', 'L3']}
+UPTO = {'L1': ['L0', 'L1'], 'L2': ['L0', 'L1', 'L2'], 'L3': ['L0', 'L1', 'L2', 'L3']}
 block = lambda name: re.search(r'```\n(.*?)```', (P / name).read_text(encoding='utf-8'), re.S).group(1)
 TPL = block('dialogue_common.md')
 WORDS = list(csv.DictReader(open(ROOT / 'data/review/cliff_words_zh.csv', encoding='utf-8-sig')))

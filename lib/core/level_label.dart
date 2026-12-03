@@ -1,8 +1,8 @@
 // 화면 표기(사용자 11-29·12-01, `~/talkverse/VI_STANDARD.md` §1): 단계·구간 이름은 Level 약자 L.
 // **보이는 글자만** 바꾼다 — 내부 키(`R1`, `r1_` 편 id, `dialogues/R1/`, 열람 기록 page id)는 서버·잠금 때문에 그대로.
 
-/// 절벽 구간(단어·한자): R1~R5 → L0A·L0B·L1·L2·L3(사용자 12-01 — 「L0 자주 쓰는 문장」이 앞 두 구간을 덮는다). 내부 키는 R1~R5 그대로.
-const kCliffNames = ['L0A', 'L0B', 'L1', 'L2', 'L3'];
+/// 절벽 구간(단어·한자): R1·R2 → L0, R3~R5 → L1·L2·L3(사용자 12-03 — 앞 두 구간을 L0 하나로 합침). 내부 키는 R1~R5 그대로(학습 기록·서버 자료 보존).
+const kCliffNames = ['L0', 'L0', 'L1', 'L2', 'L3'];
 String cliffL(String r) {
   final m = RegExp(r'^R([1-5])$').firstMatch(r);
   return m == null ? r : kCliffNames[int.parse(m.group(1)!) - 1];

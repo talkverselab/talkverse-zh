@@ -29,8 +29,8 @@ class HanziHubScreen extends StatelessWidget {
           children: [
             _HubCard(
               seal: '崖',
-              title: tr('절벽 한자 L0A~L3'),
-              sub: tr('영화·드라마 대사 빈도 · L0A 96 · L0B 129 · L1 226 · L2 411 · L3 2,000'),
+              title: tr('절벽 한자 L0~L3'),
+              sub: tr('영화·드라마 대사 빈도 · L0 129 · L1 226 · L2 411 · L3 2,000'),
               color: AppColors.copper,
               onTap: () => Navigator.push(
                 context,
@@ -221,12 +221,12 @@ class _HanziStagesScreenState extends State<HanziStagesScreen> {
     final headline = phases.isEmpty
         ? trf('20자 × {0}단계', [stages.length])
         : cliff
-            ? trf('L0A~L{0} · 20자 단원 {1}', [phases.length - 2, stages.length])
+            ? trf('L0~L{0} · 20자 단원 {1}', [phases.length - 2, stages.length])
             : trf('{0}단계 × 300자', [phases.length]);
     final desc = phases.isEmpty
         ? tr('누적 4지선다 — 회화 토큰 89% 청취 커버')
         : cliff
-            ? trf('영화·드라마 대사 한자 빈도 · L0A {0}자만 익혀도 한자 {1}% 커버', [(phases.first as Map)['to'], (phases.first as Map)['coverage_pct']])
+            ? trf('영화·드라마 대사 한자 빈도 · L0 {0}자만 익혀도 한자 {1}% 커버', [_l0(phases)['to'], _l0(phases)['coverage_pct']])
             : trf('회화 빈도순 · 1단계 300자만 익혀도 회화 한자 {0}% 커버', [(phases.first as Map)['coverage_pct']]);
     return Container(
       padding: const EdgeInsets.all(16),
@@ -280,6 +280,25 @@ class _HanziStagesScreenState extends State<HanziStagesScreen> {
     );
   }
 
+  /// 화면 이름이 같은 구간(R1·R2 = L0)을 한 줄로 묶는다 — 자료의 phase 번호는 그대로 두고 보이는 줄만 합친다(2026-12-03).
+  static List<Map<String, dynamic>> _merged(List phases) {
+    final out = <Map<String, dynamic>>[];
+    for (final p in phases.cast<Map>()) {
+      final name = p['name'];
+      if (out.isNotEmpty && name is String && out.last['name'] is String && cliffL(out.last['name'] as String) == cliffL(name)) {
+        out.last
+          ..['to'] = p['to']
+          ..['coverage_pct'] = p['coverage_pct']
+          ..['phases'] = [...(out.last['phases'] as List), p['phase']];
+      } else {
+        out.add({...p.cast<String, dynamic>(), 'phases': [p['phase']]});
+      }
+    }
+    return out;
+  }
+
+  static Map<String, dynamic> _l0(List phases) => _merged(phases).first;
+
   Widget _buildBody() {
     final stages = (_data!['stages'] as List?) ?? [];
     final phases = (_data!['phases'] as List?) ?? const [];
@@ -291,11 +310,12 @@ class _HanziStagesScreenState extends State<HanziStagesScreen> {
         return _StageRow(stageData: s, allStages: stages, learn: widget.learn);
       }));
     } else {
-      for (final p in phases.cast<Map>()) {
+      for (final p in _merged(phases)) {
         final n = p['phase'] as int;
+        final ns = (p['phases'] as List).cast<int>();
         final mine = stages
             .cast<Map<String, dynamic>>()
-            .where((s) => s['phase'] == n)
+            .where((s) => ns.contains(s['phase']))
             .toList();
         final open = _openPhase == n;
         children.add(

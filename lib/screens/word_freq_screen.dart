@@ -78,7 +78,7 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
   }
 
   List<_Word> get _shown {
-    final base = _region.isEmpty ? _cliff : (_region == tr('회화') ? const <_Word>[] : _cliff.where((w) => w.region == _region).toList());
+    final base = _region.isEmpty ? _cliff : (_region == tr('회화') ? const <_Word>[] : _cliff.where((w) => cliffL(w.region) == cliffL(_region)).toList());
     if (!_withConv) return base;
     if (_region.isEmpty || _region == tr('회화')) return [...base, ..._conv];
     return base;
@@ -88,7 +88,10 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
   Widget build(BuildContext context) {
     final words = _shown;
     final cols = (MediaQuery.sizeOf(context).width ~/ 112).clamp(3, 8);
-    final chips = ['', ...regions, if (_withConv) tr('회화')];
+    // 화면 이름이 같은 구간(R1·R2 = L0)은 칩 하나 — 칩 값은 그 묶음의 첫 구간 키
+    final chips = ['', ...{for (final r in regions) cliffL(r): r}.values, if (_withConv) tr('회화')];
+    final seenL = <String>{};
+    chips.retainWhere((r) => r.isEmpty || seenL.add(cliffL(r)));
     return Scaffold(
       backgroundColor: AppColors.xuanZhi,
       appBar: AppBar(
@@ -130,7 +133,7 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
                     itemBuilder: (_, i) {
                       final r = chips[i];
                       final on = r == _region;
-                      final n = r.isEmpty ? _cliff.length : (r == tr('회화') ? _conv.length : _cliff.where((w) => w.region == r).length);
+                      final n = r.isEmpty ? _cliff.length : (r == tr('회화') ? _conv.length : _cliff.where((w) => cliffL(w.region) == cliffL(r)).length);
                       return ChoiceChip(
                         selected: on,
                         showCheckmark: false,

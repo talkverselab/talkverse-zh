@@ -6,20 +6,12 @@
  },
  "sections": [
   {
-   "section": "L0A",
-   "words": 66,
-   "seen": 66,
+   "section": "L0",
+   "words": 95,
+   "seen": 95,
    "pct": 100.0,
-   "seen_strict": 65,
-   "pct_strict": 98.5
-  },
-  {
-   "section": "L0B",
-   "words": 29,
-   "seen": 29,
-   "pct": 100.0,
-   "seen_strict": 28,
-   "pct_strict": 96.6
+   "seen_strict": 93,
+   "pct_strict": 97.9
   },
   {
    "section": "L1",

@@ -3,6 +3,8 @@ import csv,json,glob,re,sys,jieba
 jieba.setLogLevel(60)
 S=sys.argv[1]
 HAN=re.compile(r'[一-鿿]')
+# 12-03: L0A·L0B 를 L0 하나로 합침 — 끊는 문턱(55·60%)은 그대로 세되 이름은 둘 다 L0(L0 의 끝 = 60% 문턱)
+LVN=['L0','L0','L1','L2','L3','L4']
 def load(p,key):
     rows=list(csv.DictReader(open(p,encoding='utf-8'),delimiter='\t'))
     return [r[key] for r in rows],[int(r['freq']) for r in rows]
@@ -44,7 +46,7 @@ def cov(lines,end):
     tok=sum(len(l) for l in lines); return round(sum(r<=end for l in lines for r in l)/tok*100,1), round(sum(all(r<=end for r in l) for l in lines)/len(lines)*100,1)
 def table(names,f,T,E,lines):
     seen={r for l in lines for r in l}; out=[];prev=0
-    for n,e in zip(['L0A','L0B','L1','L2','L3','L4'],E):
+    for n,e in zip(LVN,E):
         if e is None: out.append({'level':n,'to':None}); continue
         share=sum(f[prev:e])/T*100; k,full=cov(lines,e)
         out.append({'level':n,'from':prev+1,'to':e,'n':e-prev,'share':round(share,2),'cum':round(sum(f[:e])/T*100,2),'per100':round(share/(e-prev)*100,2),'known':k,'full':full,'held':round(sum(1 for r in range(prev+1,e+1) if r in seen)/(e-prev)*100,1)})
@@ -91,7 +93,7 @@ meta['pops']=pops; meta['pop']=POP; meta['dropped']={'name':len(dropped['name'])
 meta['slope']={'word':[[k+100,round(sum(f5[k:k+100])/T5*100,3)] for k in range(0,POP,100)],'hanzi':[[k+100,round(sum(hf[k:k+100])/HT*100,3)] for k in range(0,2500,100)]}
 pp=[q for q in pops if q['n']==POP][0]; prev=0; meta['poptable']=[]
 idx=keep[:POP]; f=[wf[i] for i in idx]; T=sum(f); seen3={k+1 for k,o in enumerate(idx) if any((o+1) in l for l in wl)}
-for n,e,kn,fu in zip(['L0A','L0B','L1','L2','L3','L4'],pp['ends'],pp['known'],pp['full']):
+for n,e,kn,fu in zip(LVN,pp['ends'],pp['known'],pp['full']):
     sh=sum(f[prev:e])/T*100
     meta['poptable'].append({'level':n,'from':prev+1,'to':e,'n':e-prev,'share':round(sh,2),'cum':round(sum(f[:e])/T*100,2),'per100':round(sh/(e-prev)*100,2),'known':kn,'full':fu,'held':round(sum(1 for r in range(prev+1,e+1) if r in seen3)/(e-prev)*100,1)}); prev=e
 # 낱말 목록(지우지 않는다): 학습 구간 · 학습범위 밖 · 제외(이유) → data/review/cliff_words_zh.csv
@@ -100,7 +102,7 @@ with open('data/review/cliff_words_zh.csv','w',encoding='utf-8-sig',newline='') 
     cw=csv.writer(fo); cw.writerow(['rank','word','level','status','pinyin','ko','freq_rank']); posk={o:k+1 for k,o in enumerate(keep)}
     for i,w in enumerate(W[:keep[POP-1]+1]):
         if i in why: cw.writerow(['',w,'',why[i],'','',i+1]); continue
-        k=posk[i]; lv=next((n for n,e in zip(['L0A','L0B','L1','L2','L3','L4'],pp['ends']) if k<=e),'')
+        k=posk[i]; lv=next((n for n,e in zip(LVN,pp['ends']) if k<=e),'')
         cw.writerow([k,w,lv,'학습' if lv else '학습범위 밖',g.get(w,('',''))[0],g.get(w,('',''))[1],i+1])
 json.dump(meta,open(S+'/meta.json','w'),ensure_ascii=False,separators=(',',':'))
 seenw={r for l in wl for r in l}; seenh={r for l in hl for r in l}

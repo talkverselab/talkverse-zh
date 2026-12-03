@@ -8,7 +8,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]; D = ROOT / 'data/review/new_dialogues'
 HAN = re.compile(r'[一-鿿]'); EMO = set('neutral polite stiff cheerful amused teasing excited surprised shout tsukkomi annoyed sad worried flustered shy gentle'.split())
 RULE = {'L1': ((8, 8), (2, 12), (3, 3), 2), 'L2': ((8, 12), (2, 16), (4, 5), 3), 'L3': ((12, 16), (2, 22), (5, 7), 4)}
-UPTO = {'L1': ['L0A', 'L0B', 'L1'], 'L2': ['L0A', 'L0B', 'L1', 'L2'], 'L3': ['L0A', 'L0B', 'L1', 'L2', 'L3']}
+UPTO = {'L1': ['L0', 'L1'], 'L2': ['L0', 'L1', 'L2'], 'L3': ['L0', 'L1', 'L2', 'L3']}
 W = list(csv.DictReader(open(ROOT / 'data/review/cliff_words_zh.csv', encoding='utf-8-sig')))
 BAD = re.compile(r'[A-Za-z0-9（）()\[\]]|한국|韩国|민준|지민')
 try:

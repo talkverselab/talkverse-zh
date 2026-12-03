@@ -12,8 +12,8 @@ e = html.escape
 N = lambda n: f'{n:,}'
 HAN = re.compile(r'[一-鿿]')
 LV = ['L0', 'L1', 'L2', 'L3', 'L4']; RK = {l: i for i, l in enumerate(LV)}
-LV6 = ['L0A', 'L0B', 'L1', 'L2', 'L3', 'L4']
-COL = {'L0A': 'c0', 'L0B': 'c1', 'L0': 'c0', 'L1': 'c2', 'L2': 'c3', 'L3': 'c5', 'L4': 'c6', '밖': 'c4'}
+LV6 = LV   # 12-03: L0A·L0B 를 L0 하나로 합침 — 구간은 어디서나 다섯
+COL = {'L0': 'c0', 'L1': 'c2', 'L2': 'c3', 'L3': 'c5', 'L4': 'c6', '밖': 'c4'}
 GOAL = {'L0': ('화자들이 가장 많이 쓰는 문장', '자주 쓰는 문장', None), 'L1': ('챗으로 갈 수 있는 교두보', '짧은 채팅(8줄)', 40), 'L2': ('친구를 만들 수 있는 교두보', '연애 위주의 긴 채팅·대화(8~12줄)', 30),
         'L3': ('일상 회화 가능', '장면 회화', 40), 'L4': ('원하는 분야의 이야기 가능', '다섯 주제로 나눔', None)}  # 사용자 12-02 확정 문구·목표 편 수(기준일 뿐)
 KEEP_COV, KEEP_OUT, BAND = 90, 4, {'L1': 0, 'L2': 3, 'L3': 4}   # 베트남어의 「남길 기준」
@@ -26,7 +26,7 @@ W = list(csv.DictReader(open('data/review/cliff_words_zh.csv', encoding='utf-8-s
 FQ = {r['word']: int(r['freq']) for r in csv.DictReader(open('data/cliff/zh_word_all_top40000.tsv', encoding='utf-8'), delimiter='\t')}
 pop = sorted([r for r in W if r['rank']], key=lambda r: int(r['rank']))           # 뺀 뒤 다시 매긴 순위 1~3,000
 f = [FQ[r['word']] for r in pop]; T = sum(f)
-lv5 = lambda r: 'L0' if r['level'] in ('L0A', 'L0B') else r['level']
+lv5 = lambda r: r['level']
 lvof = {r['word']: lv5(r) for r in pop if r['status'] == '학습'}
 learn = {l: [w for w, x in lvof.items() if x == l] for l in LV}
 END = {l: max(int(r['rank']) for r in pop if r['level'] == l) for l in LV6}        # 구간 끝 순위
@@ -143,15 +143,14 @@ multi = {l: sum(len(r['word']) > 1 for r in pop if r['level'] == l) / sum(r['lev
 fr = {l: (max(FQ[r['word']] for r in pop if r['level'] == l), min(FQ[r['word']] for r in pop if r['level'] == l)) for l in LV6}
 TOTTOK = json.load(open('data/cliff/zh_cliff_all_summary.json'))
 perm = lambda l: f'{fr[l][0] / TOTTOK["tokens"] * 1e6:,.0f}~{fr[l][1] / TOTTOK["tokens"] * 1e6:,.0f}번'
-FEAT = [('L0A', '말의 뼈대', f'나·너 같은 대명사, 的·了·吗 같은 조사, 이다·아니다·있다와 묻는 말. 대부분 한 글자입니다(두 글자 이상 {multi["L0A"]:.0f}%). 대사 100만 낱말에 {perm("L0A")} 나옵니다.', '的 · 我 · 你 · 了 · 是 · 不 · 吗 · 什么'),
-        ('L0B', '뼈대 마무리', f'이유·가정·금지·때를 말하는 틀과 인사. 여기까지가 「자주 쓰는 문장」으로 배우는 범위입니다. {perm("L0B")}.', '如果 · 因为 · 所以 · 但是 · 不要 · 别 · 时候 · 谢谢'),
+FEAT = [('L0', '말의 뼈대', f'나·너 같은 대명사, 的·了·吗 같은 조사, 이다·아니다·있다와 묻는 말, 이유·가정·금지·때를 말하는 틀과 인사. 대부분 한 글자입니다(두 글자 이상 {multi["L0"]:.0f}%). 「자주 쓰는 문장」으로 배우는 범위이고, 대사 100만 낱말에 {perm("L0")} 나옵니다.', '的 · 我 · 你 · 了 · 是 · 不 · 吗 · 什么 · 因为 · 所以 · 别 · 谢谢'),
         ('L1', '기본 동사·형용사', f'날마다 하는 동작, 가족·시간·일, 생각과 느낌을 말하는 낱말. 두 글자 낱말이 절반쯤입니다({multi["L1"]:.0f}%). {perm("L1")}.', '觉得 · 东西 · 应该 · 一起 · 孩子 · 问题 · 工作 · 时间'),
         ('L2', '생활 낱말', f'사람 사이·학교·병원·가게에서 쓰는 낱말과 감정을 말하는 낱말. 두 글자 이상이 {multi["L2"]:.0f}%. {perm("L2")}.', '帮忙 · 参加 · 照片 · 老师 · 医院 · 讨厌 · 照顾 · 不好意思'),
         ('L3', '장면 낱말', f'장면마다 달라지는 일·물건·상태 이름. 두 글자 이상이 {multi["L3"]:.0f}%. {perm("L3")}이라 한 편에 한두 번만 나옵니다.', '周末 · 离婚 · 惊喜 · 困难 · 兴奋 · 厕所 · 运动 · 速度'),
         ('L4', '분야 낱말', f'예술·일·사회 같은 분야에 들어가야 쓰는 낱말. 두 글자 이상이 {multi["L4"]:.0f}%. {perm("L4")}뿐이라 순위가 우연에 가깝습니다.', '投票 · 艺术 · 唱歌 · 关键 · 挑战 · 红色 · 实现 · 工厂')]
 feat = ''.join(f'<tr><th>{dot(l)}{l}</th><td class="tx"><b>{a}</b></td><td class="tx">{b}</td><td class="tx zh" lang="zh">{c}</td></tr>' for l, a, b, c in FEAT)
-g1, c1 = graph(f, 0, [('L0A', END['L0A']), ('L0B', END['L0B'])], len(f), 'L0 포함', '그 뒤')
-g2, c2 = graph(f, END['L0B'], [('L1', END['L1'])], len(f), 'L0 제외', '그 뒤')
+g1, c1 = graph(f, 0, [('L0', END['L0'])], len(f), 'L0 포함', '그 뒤')
+g2, c2 = graph(f, END['L0'], [('L1', END['L1'])], len(f), 'L0 제외', '그 뒤')
 g3, c3 = graph(f, END['L1'], [('L2', END['L2']), ('L3', END['L3']), ('L4', END['L4'])], len(f), 'L0·L1 제외', '학습범위 밖')
 cumT = lambda en: sum(f[:en]) / T * 100
 
@@ -180,13 +179,13 @@ def ends_of(freq, start, targets, base):
         s += freq[i]
         while ti < len(targets) and s / base * 100 >= targets[ti]: out.append(i); ti += 1
     return out
-ha, hb = ends_of(hf, 0, [55, 60], HT); (h1,) = ends_of(hf, hb, [55], HT - sum(hf[:hb])); h2, h3, h4 = ends_of(hf, h1, [60, 70, 80], HT - sum(hf[:h1]))
-HEND = dict(zip(LV6, [ha, hb, h1, h2, h3, h4]))
+(hb,) = ends_of(hf, 0, [60], HT); (h1,) = ends_of(hf, hb, [55], HT - sum(hf[:hb])); h2, h3, h4 = ends_of(hf, h1, [60, 70, 80], HT - sum(hf[:h1]))
+HEND = dict(zip(LV6, [hb, h1, h2, h3, h4]))
 hrank = {r['char']: i + 1 for i, r in enumerate(HZ)}
 hk = [hrank.get(c, 10**9) for c in allhz]
 hrow, hrows = cliff_rows(hf, HT, HEND, lambda en: sum(r <= en for r in hk) / len(hk) * 100, '글자')
 HX = 2500; hfx = hf[:HX] + [HT - sum(hf[:HX])]   # 그래프는 2,500자까지, 그 뒤 몫은 분모에만
-hg1, _ = graph(hfx, 0, [('L0A', ha), ('L0B', hb)], HX, '한자 L0 포함', '그 뒤')
+hg1, _ = graph(hfx, 0, [('L0', hb)], HX, '한자 L0 포함', '그 뒤')
 hg2, _ = graph(hfx, hb, [('L1', h1)], HX, '한자 L0 제외', '그 뒤')
 hg3, _ = graph(hfx, h1, [('L2', h2), ('L3', h3), ('L4', h4)], HX, '한자 L0·L1 제외', '학습범위 밖')
 hko = json.load(open('assets/data/hanzi/hanzi_ko.json'))
@@ -216,8 +215,8 @@ pops = ''
 if len(sys.argv) > 2 and os.path.exists(sys.argv[2]):
     M = json.load(open(sys.argv[2]))
     pops = '<h2 style="margin-top:22px">모집단 크기별 낱말 끝 순위</h2><div class="tw"><table><thead><tr><th>모집단</th>' + ''.join(f'<th>{l} 끝</th>' for l in LV6) + '<th>전체 대사에서 차지</th></tr></thead><tbody>' + \
-        ''.join(f'<tr><th>상위 {N(p["n"])}개{" (정함)" if p["n"] == M.get("pop") else ""}</th>' + ''.join(f'<td>{N(x)}</td>' for x in p['ends']) + f'<td>{p["share_all"]:.1f}%</td></tr>' for p in M['pops']) + \
-        '<tr><th>전체(뺀 것 없음)</th>' + ''.join(f'<td>{N(x)}</td>' for x in M['word']['ends']) + '<td>100.0%</td></tr></tbody></table></div>' + \
+        ''.join(f'<tr><th>상위 {N(p["n"])}개{" (정함)" if p["n"] == M.get("pop") else ""}</th>' + ''.join(f'<td>{N(x)}</td>' for x in p['ends'][-5:]) + f'<td>{p["share_all"]:.1f}%</td></tr>' for p in M['pops']) + \
+        '<tr><th>전체(뺀 것 없음)</th>' + ''.join(f'<td>{N(x)}</td>' for x in M['word']['ends'][-5:]) + '<td>100.0%</td></tr></tbody></table></div>' + \
         '<p class="mut" style="margin-top:10px">사람 이름과 사전에 없는 말을 뺀 뒤 상위 N개를 100%로 놓고 같은 법으로 끊은 값입니다. 12월 1일에 3,000개로 정했습니다.</p>'
 
 # 새 회화 리뷰 진행(uk 공지 12-02 저녁) — 새 회화를 쓰면 data/review/new_dialogues_zh.json 에 편마다 {id, level, reviewed, in_app} 를 적는다.
@@ -274,7 +273,7 @@ svg{{width:100%;height:auto;display:block}}.g{{stroke:var(--line);stroke-width:1
 </style></head><body>
 <main>
 <header><h1>중국어 절벽구간과 진행률</h1>
-<p class="mut">{now.year}년 {now.month}월 {now.day}일 {now:%H:%M} 기준입니다. 확정한 절벽구간 다섯 단계(L0 1~{N(END["L0B"])}위 · L1 ~{N(END["L1"])} · L2 ~{N(END["L2"])} · L3 ~{N(END["L3"])} · L4 ~{N(END["L4"])}위, 낱말 단위 · 모집단 3,000개)로 회화와 낱말이 어디까지 됐는지 정리했고, 아래쪽에 구간을 끊은 방법과 그래프, 낱말 목록을 붙였습니다. 회화는 {len(eps)}편입니다. 맨 아래에 중국어에만 있는 한자 구간을 따로 붙였습니다.</p></header>
+<p class="mut">{now.year}년 {now.month}월 {now.day}일 {now:%H:%M} 기준입니다. 확정한 절벽구간 다섯 단계(L0 1~{N(END["L0"])}위 · L1 ~{N(END["L1"])} · L2 ~{N(END["L2"])} · L3 ~{N(END["L3"])} · L4 ~{N(END["L4"])}위, 낱말 단위 · 모집단 3,000개)로 회화와 낱말이 어디까지 됐는지 정리했고, 아래쪽에 구간을 끊은 방법과 그래프, 낱말 목록을 붙였습니다. 회화는 {len(eps)}편입니다. 맨 아래에 중국어에만 있는 한자 구간을 따로 붙였습니다.</p></header>
 <section><h2>레벨의 뜻과 회화 목표</h2>
 <div class="tw"><table><thead><tr><th>레벨</th><th style="text-align:left">뜻</th><th style="text-align:left">형식</th><th>지금 있는 것</th><th style="text-align:left">새로 쓰는 회화 / 목표</th><th style="text-align:left">상태</th></tr></thead><tbody>{r1}</tbody></table></div>
 <p class="mut" style="margin-top:10px">옛 회화 {len(eps)}편은 장면(여행·생활·연애 등)을 먼저 정하고 쓴 것이라 대부분 L4에 두고 주제별로 나눴습니다. 그중 쓸 만한 편만 L1~L3에 남겼습니다. 낱말의 {KEEP_COV}% 이상을 알고 그 레벨 밖 낱말이 {KEEP_OUT}종류 이하이면서, 그 레벨 구간의 낱말을 L2는 3종류 이상, L3는 4종류 이상 쓰는 편입니다. L1~L3의 나머지는 절벽구간 낱말에 맞춰 새로 씁니다. 「새로 쓰는 회화 / 목표」는 절벽구간 낱말에 맞춰 새로 쓴 편 수와 목표 편 수입니다. 목표 편 수(L1 40 · L2 30 · L3 40)는 기준일 뿐이라 조금 적거나 많아도 됩니다. L0 문장 {len(L0S)}개는 검수 없이 바로 앱에 넣은 판입니다.</p></section>
@@ -289,12 +288,12 @@ svg{{width:100%;height:auto;display:block}}.g{{stroke:var(--line);stroke-width:1
 <section><h2>구간 — L0 · L1 · L2 · L3 · L4</h2>
 {bars(rows, ("낱말 수", 100 - cumT(LAST)))}
 <div class="tw" style="margin-top:14px"><table><thead><tr><th>구간</th><th>빈도 순위</th><th>낱말 수</th><th>덮는 몫</th><th>전체 누적</th><th>낱말 100개당 %p</th><th class="grp">지금 회화 {len(eps)}편에서 아는 낱말(누적)</th></tr></thead><tbody>{crow}</tbody></table></div><h2 style="margin-top:22px">구간별 특징</h2><div class="tw"><table><thead><tr><th>구간</th><th style="text-align:left">성격</th><th style="text-align:left">어떤 낱말인가</th><th style="text-align:left">보기</th></tr></thead><tbody>{feat}</tbody></table></div>
-<p class="mut" style="margin-top:10px">L0는 L0A와 L0B 둘로 나뉩니다. 학습 범위는 1~{N(LAST)}위이고, 그 뒤는 학습범위 밖입니다. 순위는 사람 이름과 사전에 없는 말을 뺀 뒤 다시 매긴 것이고, 그 상위 3,000개를 100%로 놓았습니다.</p>
-<p class="mut" style="margin-top:6px">끊는 법: L0A · L0B는 전체의 55 · 60%. L1은 L0를 뺀 나머지의 55%. L2 · L3 · L4는 L0 · L1을 뺀 나머지의 60 · 70 · 80%. 끝 순위는 그 문턱을 넘기 직전 순위입니다.</p></section>
+<p class="mut" style="margin-top:10px">학습 범위는 1~{N(LAST)}위이고, 그 뒤는 학습범위 밖입니다. 순위는 사람 이름과 사전에 없는 말을 뺀 뒤 다시 매긴 것이고, 그 상위 3,000개를 100%로 놓았습니다.</p>
+<p class="mut" style="margin-top:6px">끊는 법: L0는 전체의 60%. L1은 L0를 뺀 나머지의 55%. L2 · L3 · L4는 L0 · L1을 뺀 나머지의 60 · 70 · 80%. 끝 순위는 그 문턱을 넘기 직전 순위입니다.</p></section>
 <section><h2>그래프 1 — L0 포함, 전체 낱말로</h2>{g1}
-<p class="mut" style="margin-top:8px">세로는 모집단 3,000개에서 차지하는 누적 몫입니다. 낱말 {N(END["L0B"])}개가 {cumT(END["L0B"]):.0f}%를 덮습니다.</p></section>
-<section><h2>그래프 2 — L0 제외, {N(END["L0B"] + 1)}위부터 남은 낱말로</h2>{g2}
-<p class="mut" style="margin-top:8px">L0가 덮는 {cumT(END["L0B"]):.0f}%를 빼고 남은 {100 - cumT(END["L0B"]):.0f}%를 100%로 놓았습니다. 그 55%에 닿는 {N(END["L1"])}위가 L1의 끝입니다.</p></section>
+<p class="mut" style="margin-top:8px">세로는 모집단 3,000개에서 차지하는 누적 몫입니다. 낱말 {N(END["L0"])}개가 {cumT(END["L0"]):.0f}%를 덮습니다.</p></section>
+<section><h2>그래프 2 — L0 제외, {N(END["L0"] + 1)}위부터 남은 낱말로</h2>{g2}
+<p class="mut" style="margin-top:8px">L0가 덮는 {cumT(END["L0"]):.0f}%를 빼고 남은 {100 - cumT(END["L0"]):.0f}%를 100%로 놓았습니다. 그 55%에 닿는 {N(END["L1"])}위가 L1의 끝입니다.</p></section>
 <section><h2>그래프 3 — L0 · L1 제외, {N(END["L1"] + 1)}위부터 남은 낱말로</h2>{g3}
 <p class="mut" style="margin-top:8px">L0 · L1이 덮는 {cumT(END["L1"]):.0f}%를 빼고 남은 {100 - cumT(END["L1"]):.0f}%를 100%로 놓았습니다. 60 · 70 · 80%에서 끊어 L2 · L3 · L4가 됩니다.</p></section>
 <section><h2>낱말 목록 — {N(LAST)}위가 기준</h2>
@@ -317,8 +316,8 @@ open(sys.argv[1], 'w', encoding='utf-8').write(page)
 if len(sys.argv) > 3:   # 한자 구간만 따로 한 장(사용자 12-02 「한자 절벽구간 만들어서 보여줘」)
     head = page[:page.index('<main>')].replace('<title>중국어 절벽구간과 진행률</title>', '<title>중국어 한자 절벽구간</title>')
     body = page[page.index('<h1 style="margin-top:14px">한자 구간</h1>'):]
-    body = body.replace('<h1 style="margin-top:14px">한자 구간</h1>', f'<header><h1>중국어 한자 절벽구간</h1><p class="mut">{now.year}년 {now.month}월 {now.day}일 기준입니다. 영화·드라마 대사에 나온 한자를 글자 하나씩 세어, 많이 나오는 순서로 여섯 구간(L0A·L0B·L1·L2·L3·L4)으로 끊었습니다. {N(h4)}자를 알면 대사에 나오는 글자의 {sum(hf[:h4]) / HT * 100:.0f}%를 읽습니다.</p></header>', 1)
-    if pops: body = body.replace(pops, '<p class="mut" style="margin-top:10px">끊는 법: L0A · L0B는 전체의 55 · 60%. L1은 L0를 뺀 나머지의 55%. L2 · L3 · L4는 L0 · L1을 뺀 나머지의 60 · 70 · 80%. 끝 순위는 그 문턱을 넘기 직전 순위입니다. 「아는 글자」는 그 구간까지 다 알 때 지금 회화 대사의 글자 가운데 읽을 수 있는 비율입니다.</p>', 1)
+    body = body.replace('<h1 style="margin-top:14px">한자 구간</h1>', f'<header><h1>중국어 한자 절벽구간</h1><p class="mut">{now.year}년 {now.month}월 {now.day}일 기준입니다. 영화·드라마 대사에 나온 한자를 글자 하나씩 세어, 많이 나오는 순서로 다섯 구간(L0·L1·L2·L3·L4)으로 끊었습니다. {N(h4)}자를 알면 대사에 나오는 글자의 {sum(hf[:h4]) / HT * 100:.0f}%를 읽습니다.</p></header>', 1)
+    if pops: body = body.replace(pops, '<p class="mut" style="margin-top:10px">끊는 법: L0는 전체의 60%. L1은 L0를 뺀 나머지의 55%. L2 · L3 · L4는 L0 · L1을 뺀 나머지의 60 · 70 · 80%. 끝 순위는 그 문턱을 넘기 직전 순위입니다. 「아는 글자」는 그 구간까지 다 알 때 지금 회화 대사의 글자 가운데 읽을 수 있는 비율입니다.</p>', 1)
     body = body.replace('<h2>한자 그래프 ', '<h2>그래프 ').replace('중국어는 낱말과 한자 두 단위를 함께 씁니다(12월 1일 정함). 한자는', '한자는')
     open(sys.argv[3], 'w', encoding='utf-8').write(head + '<main>\n' + body)
 print('편', len(eps), dict(cnt), '· L4 주제', {t: sum(x['cls'] == 'L4' and x['topic'] == t for x in eps) for t in TOPICS})

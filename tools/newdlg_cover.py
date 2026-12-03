@@ -7,7 +7,7 @@ from pathlib import Path
 import jieba; jieba.setLogLevel(60)
 ROOT = Path(__file__).resolve().parents[1]; D = ROOT / 'data/review/new_dialogues'
 W = [w for w in csv.DictReader(open(ROOT / 'data/review/cliff_words_zh.csv', encoding='utf-8-sig')) if w['status'] == '학습']
-SEC = ['L0A', 'L0B', 'L1', 'L2', 'L3', 'L4']
+SEC = ['L0', 'L1', 'L2', 'L3', 'L4']
 eps = [json.load(open(f, encoding='utf-8')) for f in sorted(glob.glob(str(D / 'l*_new_*.json')))]
 text = {lv: ''.join(t['zh'] for e in eps if e['level'] == lv for t in e['turns']) for lv in ('L1', 'L2', 'L3')}
 allt = ''.join(text.values()); toks = set(jieba.lcut(allt))
