@@ -191,11 +191,17 @@ void planTests() {
     final svc = CurriculumService.instance;
     DialogueService.instance.debugSetDialogues([
       for (final id in ['a1', 'a2', 'b1'])
-        Dialogue.fromJson({'id': id, 'region': 'R1', 'title': id, 'turns': [{'num': 1, 'speaker': 'A', 'zh': '你好', 'ko': '안녕'}]}),
+        Dialogue.fromJson({'id': id, 'region': 'R1', 'free': id != 'a2', 'title': id, 'turns': [{'num': 1, 'speaker': 'A', 'zh': '你好', 'ko': '안녕'}]}),
     ]);
     svc.plan = p;
     expect(svc.stageKeys, ['1', '3']);
-    expect(svc.levelList('1').map((d) => d.id), ['a1', 'a2']);
+    // 이용권이 없으면 잠긴 편(a2)은 단계 편 목록에서 빠지고, 열 수 있는 편만 연습하면 시험이 열린다
+    expect(svc.levelList('1').map((d) => d.id), ['a1']);
+    final c = Course('c', ['a1', 'a2']);
+    expect(svc.openOf(c).map((d) => d.id), ['a1']);
+    expect(svc.examReady(c), isFalse);
+    c.practiced.add('a1');
+    expect(svc.examReady(c), isTrue);
     expect(svc.prepKeys, ['HSK1']);
     expect(svc.prepTitle, 'HSK 준비');
     expect(svc.unitTitle('3'), '3단계');

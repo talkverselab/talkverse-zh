@@ -8,6 +8,7 @@ import 'package:flutter/services.dart' show rootBundle;
 
 import '../core/embed_env.dart';
 import '../core/prefs.dart';
+import '../data/entitlement.dart';
 import 'dialogue_service.dart';
 import 'learner_prefs.dart';
 
@@ -508,18 +509,35 @@ class CurriculumService {
   List<Dialogue> levelList([String? level]) {
     final key = level ?? state.level;
     final u = key == null ? null : unit(key);
-    if (u == null) return DialogueService.instance.list(region: key);
+    // 잠긴 편은 뺀다 — 이용권이 없으면 열 수 있는 편만으로 코스 고르기·추천·연습·시험을 하고 단계를 마친다(uk 12-03). 이용권을 사면 전편.
+    if (u == null) return [for (final d in DialogueService.instance.list(region: key)) if (!Entitlement.episodeLocked(d)) d];
     final svc = DialogueService.instance;
-    return [for (final id in u.ids) ?svc.byId(id)];
+    return [for (final id in u.ids) if (svc.byId(id) case final d? when !Entitlement.episodeLocked(d)) d];
+  }
+
+  /// 단계에 편이 있는가 — 잠긴 편도 센다(잠긴 단계를 목록에서 숨기지 않게).
+  bool _hasEpisodes(String key) {
+    final u = unit(key);
+    if (u == null) return DialogueService.instance.list(region: key).isNotEmpty;
+    return u.ids.any((id) => DialogueService.instance.byId(id) != null);
+  }
+
+  /// 코스에 든 편 가운데 지금 열 수 있는 편(잠긴 편이 섞인 옛 코스도 막히지 않게).
+  List<Dialogue> openOf(Course c) => [for (final id in c.dialogueIds) if (DialogueService.instance.byId(id) case final d? when !Entitlement.episodeLocked(d)) d];
+
+  /// 시험이 열렸는가 — 코스의 열 수 있는 편을 모두 연습했으면.
+  bool examReady(Course c) {
+    final open = openOf(c);
+    return open.isNotEmpty && open.every((d) => c.practiced.contains(d.id));
   }
 
   /// 편이 있는 단계 키(판이 없으면 회화 레벨).
   List<String> get stageKeys => plan == null
       ? [for (final lv in DialogueService.levels) if (DialogueService.instance.count(lv) > 0) lv]
-      : [for (final u in plan!.stages) if (levelList(u.key).isNotEmpty) u.key];
+      : [for (final u in plan!.stages) if (_hasEpisodes(u.key)) u.key];
 
   /// 편이 있는 준비 급수 키(HSK 준비 — 없으면 빈 목록).
-  List<String> get prepKeys => plan == null ? const [] : [for (final u in plan!.prepLevels) if (levelList(u.key).isNotEmpty) u.key];
+  List<String> get prepKeys => plan == null ? const [] : [for (final u in plan!.prepLevels) if (_hasEpisodes(u.key)) u.key];
 
   String get prepTitle => plan?.prepTitle ?? '';
 
