@@ -1,0 +1,274 @@
+{
+ "id": "r1_travel_n32",
+ "written_by": "c",
+ "region": "R1",
+ "island": "travel",
+ "kind": "chat",
+ "title": "기차 출발 오 분 전",
+ "emoji": "✈️",
+ "scene": "기차가 곧 떠나는데 학습자는 아직 역에서 뛰고 있고, 먼저 탄 丽丽가 재촉한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "丽丽"
+ },
+ "learner_gender": "M",
+ "register": "chat",
+ "twist": 0,
+ "expressions": [
+  "快点",
+  "累死我了",
+  "再说"
+ ],
+ "key_notes": [
+  {
+   "zh": "快点",
+   "pinyin": "kuài diǎn",
+   "ko": "빨리",
+   "when": "상대를 재촉할 때"
+  },
+  {
+   "zh": "累死我了",
+   "pinyin": "lèi sǐ wǒ le",
+   "ko": "힘들어 죽겠어",
+   "when": "몹시 지쳤을 때"
+  },
+  {
+   "zh": "再说",
+   "pinyin": "zài shuō",
+   "ko": "~하고 나서 얘기하자",
+   "when": "급한 것부터 하고 나머지는 미룰 때"
+  }
+ ],
+ "dictation": [
+  3,
+  6
+ ],
+ "variant": "north",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "zh": "你上车了吗？快开了。",
+   "pinyin": "Nǐ shàng chē le ma? Kuài kāi le.",
+   "ko": "너 탔어? 곧 출발해.",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "上车",
+     "上车",
+     "shàng chē"
+    ],
+    [
+     "快",
+     "快",
+     "kuài"
+    ],
+    [
+     "开",
+     "开",
+     "kāi"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "zh": "还没，我还在跑！",
+   "pinyin": "Hái méi, wǒ hái zài pǎo!",
+   "ko": "아직, 나 아직 뛰는 중이야!",
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "还",
+     "还",
+     "hái"
+    ],
+    [
+     "没",
+     "没",
+     "méi"
+    ],
+    [
+     "还",
+     "还",
+     "hái"
+    ],
+    [
+     "跑",
+     "跑",
+     "pǎo"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "zh": "只有五分钟了，快点！",
+   "pinyin": "Zhǐ yǒu wǔ fēnzhōng le, kuài diǎn!",
+   "ko": "오 분밖에 안 남았어, 빨리!",
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "五分钟",
+     "分钟",
+     "fēn zhōng"
+    ],
+    [
+     "快",
+     "快",
+     "kuài"
+    ],
+    [
+     "点",
+     "点",
+     "diǎn"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "zh": "我看到车了，等等我！",
+   "pinyin": "Wǒ kàndào chē le, děngdeng wǒ!",
+   "ko": "기차 보인다, 나 좀 기다려 줘!",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "看到",
+     "看到",
+     "kàn dào"
+    ],
+    [
+     "车",
+     "车",
+     "chē"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "zh": "我说了不算，车不等人啊。",
+   "pinyin": "Wǒ shuō le bú suàn, chē bù děng rén a.",
+   "ko": "내 맘대로 되나, 기차는 사람 안 기다려.",
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "说",
+     "说",
+     "shuō"
+    ],
+    [
+     "不",
+     "不",
+     "bù"
+    ],
+    [
+     "算",
+     "算",
+     "suàn"
+    ],
+    [
+     "车",
+     "车",
+     "chē"
+    ],
+    [
+     "不",
+     "不",
+     "bù"
+    ],
+    [
+     "人",
+     "人",
+     "rén"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "zh": "上来了，累死我了。",
+   "pinyin": "Shànglai le, lèi sǐ wǒ le.",
+   "ko": "탔다, 힘들어 죽겠네.",
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "上来",
+     "上来",
+     "shàng lái"
+    ],
+    [
+     "累",
+     "累",
+     "lèi"
+    ],
+    [
+     "死",
+     "死",
+     "sǐ"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "zh": "太好了，你在几号车厢？",
+   "pinyin": "Tài hǎo le, nǐ zài jǐ hào chēxiāng?",
+   "ko": "다행이다, 너 몇 호차야?",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "太",
+     "太",
+     "tài"
+    ],
+    [
+     "好",
+     "好",
+     "hǎo"
+    ],
+    [
+     "几号",
+     "号",
+     "hào"
+    ],
+    [
+     "车厢",
+     "车厢",
+     "chē xiāng"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "zh": "不知道，我先坐下再说。",
+   "pinyin": "Bù zhīdào, wǒ xiān zuò xià zài shuō.",
+   "ko": "몰라, 일단 앉고 나서 얘기해.",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "不",
+     "不",
+     "bù"
+    ],
+    [
+     "知道",
+     "知道",
+     "zhī dào"
+    ],
+    [
+     "先",
+     "先",
+     "xiān"
+    ],
+    [
+     "坐下",
+     "坐下",
+     "zuò xià"
+    ]
+   ]
+  }
+ ]
+}

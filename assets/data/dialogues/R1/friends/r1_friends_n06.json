@@ -1,0 +1,270 @@
+{
+ "id": "r1_friends_n06",
+ "written_by": "c",
+ "free": true,
+ "region": "R1",
+ "island": "friends",
+ "kind": "chat",
+ "title": "컴퓨터를 차지한 고양이",
+ "emoji": "👋",
+ "scene": "학습자가 一鸣에게 ‘아들’이라며 고양이 사진을 보내는데, 고양이는 컴퓨터 위에 앉아 비켜 주지 않는다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "一鸣"
+ },
+ "learner_gender": "F",
+ "register": "chat",
+ "twist": 0,
+ "expressions": [
+  "给你看看",
+  "好可爱",
+  "笑死"
+ ],
+ "key_notes": [
+  {
+   "zh": "给你看看",
+   "pinyin": "gěi nǐ kànkan",
+   "ko": "너한테 보여 줄게",
+   "when": "사진이나 물건을 자랑하며 보여 줄 때"
+  },
+  {
+   "zh": "好可爱",
+   "pinyin": "hǎo kě'ài",
+   "ko": "진짜 귀엽다",
+   "when": "귀여운 걸 보고 감탄할 때"
+  },
+  {
+   "zh": "笑死",
+   "pinyin": "xiào sǐ",
+   "ko": "웃겨 죽겠네",
+   "when": "채팅에서 웃기다고 짧게 반응할 때"
+  }
+ ],
+ "dictation": [
+  1,
+  2
+ ],
+ "variant": "north",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "给你看看我儿子。",
+   "pinyin": "Gěi nǐ kànkan wǒ érzi.",
+   "ko": "우리 아들 보여 줄게.",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "看看",
+     "看看",
+     "kàn kàn"
+    ],
+    [
+     "儿子",
+     "儿子",
+     "ér zi"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "zh": "你儿子？原来是猫，好可爱！",
+   "pinyin": "Nǐ érzi? Yuánlái shì māo, hǎo kě'ài!",
+   "ko": "네 아들? 아, 고양이구나, 진짜 귀엽다!",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "儿子",
+     "儿子",
+     "ér zi"
+    ],
+    [
+     "原来",
+     "原来",
+     "yuán lái"
+    ],
+    [
+     "是",
+     "是",
+     "shì"
+    ],
+    [
+     "猫",
+     "猫",
+     "māo"
+    ],
+    [
+     "好",
+     "好",
+     "hǎo"
+    ],
+    [
+     "可爱",
+     "可爱",
+     "kě ài"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "它叫包子，今年两岁了。",
+   "pinyin": "Tā jiào Bāozi, jīnnián liǎng suì le.",
+   "ko": "이름은 만두고, 올해 두 살이야.",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "叫",
+     "叫",
+     "jiào"
+    ],
+    [
+     "包子",
+     "包子",
+     "bāo zi"
+    ],
+    [
+     "今年",
+     "今年",
+     "jīn nián"
+    ],
+    [
+     "两岁",
+     "岁",
+     "suì"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "zh": "哈哈，它现在在干嘛？",
+   "pinyin": "Hāhā, tā xiànzài zài gàn má?",
+   "ko": "하하, 지금 뭐 하고 있어?",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "现在",
+     "现在",
+     "xiàn zài"
+    ],
+    [
+     "干嘛",
+     "干",
+     "gàn"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "坐在我的电脑上。",
+   "pinyin": "Zuò zài wǒ de diànnǎo shang.",
+   "ko": "내 컴퓨터 위에 앉아 있어.",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "坐在",
+     "坐在",
+     "zuò zài"
+    ],
+    [
+     "电脑",
+     "电脑",
+     "diàn nǎo"
+    ],
+    [
+     "上",
+     "上",
+     "shàng"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "zh": "那你怎么跟我聊天？",
+   "pinyin": "Nà nǐ zěnme gēn wǒ liáotiān?",
+   "ko": "그럼 넌 나랑 어떻게 채팅해?",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "那",
+     "那",
+     "nà"
+    ],
+    [
+     "怎么",
+     "怎么",
+     "zěn me"
+    ],
+    [
+     "聊",
+     "聊",
+     "liáo"
+    ],
+    [
+     "天",
+     "天",
+     "tiān"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "用手机啊，电脑是它的。",
+   "pinyin": "Yòng shǒujī a, diànnǎo shì tā de.",
+   "ko": "휴대폰으로 하지, 컴퓨터는 쟤 거야.",
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "手机",
+     "手机",
+     "shǒu jī"
+    ],
+    [
+     "电脑",
+     "电脑",
+     "diàn nǎo"
+    ],
+    [
+     "是",
+     "是",
+     "shì"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "zh": "笑死，替我摸摸它！",
+   "pinyin": "Xiào sǐ, tì wǒ mōmo tā!",
+   "ko": "웃겨, 나 대신 좀 쓰다듬어 줘!",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "笑",
+     "笑",
+     "xiào"
+    ],
+    [
+     "死",
+     "死",
+     "sǐ"
+    ],
+    [
+     "摸",
+     "摸",
+     "mō"
+    ],
+    [
+     "摸",
+     "摸",
+     "mō"
+    ]
+   ]
+  }
+ ]
+}

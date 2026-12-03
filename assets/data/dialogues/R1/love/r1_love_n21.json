@@ -1,0 +1,314 @@
+{
+ "id": "r1_love_n21",
+ "written_by": "c",
+ "region": "R1",
+ "island": "love",
+ "kind": "chat",
+ "title": "목소리가 듣고 싶어",
+ "emoji": "💗",
+ "scene": "학습자가 天宇에게 그냥 목소리가 듣고 싶다며 전화해도 되냐고 묻자, 天宇가 당황한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "天宇"
+ },
+ "learner_gender": "F",
+ "register": "chat",
+ "twist": 0,
+ "expressions": [
+  "方便说话吗",
+  "脸都红了",
+  "等一下"
+ ],
+ "key_notes": [
+  {
+   "zh": "方便说话吗",
+   "pinyin": "fāngbiàn shuōhuà ma",
+   "ko": "지금 통화 괜찮아?",
+   "when": "전화하기 전에 상대 사정을 물을 때"
+  },
+  {
+   "zh": "脸都红了",
+   "pinyin": "liǎn dōu hóng le",
+   "ko": "얼굴이 다 빨개졌어",
+   "when": "설레거나 부끄러운 말을 들었을 때"
+  },
+  {
+   "zh": "等一下",
+   "pinyin": "děng yíxià",
+   "ko": "잠깐만",
+   "when": "상대를 잠깐 멈춰 세울 때"
+  }
+ ],
+ "dictation": [
+  1,
+  6
+ ],
+ "variant": "north",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "你现在方便说话吗？",
+   "pinyin": "Nǐ xiànzài fāngbiàn shuōhuà ma?",
+   "ko": "지금 통화 괜찮아?",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "现在",
+     "现在",
+     "xiàn zài"
+    ],
+    [
+     "方便",
+     "方便",
+     "fāng biàn"
+    ],
+    [
+     "说话",
+     "说话",
+     "shuō huà"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "zh": "方便，出什么事了？",
+   "pinyin": "Fāngbiàn, chū shénme shì le?",
+   "ko": "괜찮아, 무슨 일 있어?",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "方便",
+     "方便",
+     "fāng biàn"
+    ],
+    [
+     "出",
+     "出",
+     "chū"
+    ],
+    [
+     "什么",
+     "什么",
+     "shén me"
+    ],
+    [
+     "事",
+     "事",
+     "shì"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "没事，就想听听你的声音。",
+   "pinyin": "Méi shì, jiù xiǎng tīngting nǐ de shēngyīn.",
+   "ko": "아니, 그냥 네 목소리가 듣고 싶어서.",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "没",
+     "没",
+     "méi"
+    ],
+    [
+     "事",
+     "事",
+     "shì"
+    ],
+    [
+     "就",
+     "就",
+     "jiù"
+    ],
+    [
+     "想",
+     "想",
+     "xiǎng"
+    ],
+    [
+     "听",
+     "听",
+     "tīng"
+    ],
+    [
+     "听",
+     "听",
+     "tīng"
+    ],
+    [
+     "声音",
+     "声音",
+     "shēng yīn"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "zh": "你突然这么说，我脸都红了。",
+   "pinyin": "Nǐ tūrán zhème shuō, wǒ liǎn dōu hóng le.",
+   "ko": "갑자기 그렇게 말하니까 얼굴 빨개졌잖아.",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "突然",
+     "突然",
+     "tū rán"
+    ],
+    [
+     "这么",
+     "这么",
+     "zhè me"
+    ],
+    [
+     "说",
+     "说",
+     "shuō"
+    ],
+    [
+     "脸",
+     "脸",
+     "liǎn"
+    ],
+    [
+     "都",
+     "都",
+     "dōu"
+    ],
+    [
+     "红",
+     "红",
+     "hóng"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "那我打过去了？",
+   "pinyin": "Nà wǒ dǎ guòqu le?",
+   "ko": "그럼 나 전화 건다?",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "那",
+     "那",
+     "nà"
+    ],
+    [
+     "打",
+     "打",
+     "dǎ"
+    ],
+    [
+     "过去",
+     "过去",
+     "guò qù"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "zh": "呃，等一下，我先喝口水。",
+   "pinyin": "È, děng yíxià, wǒ xiān hē kǒu shuǐ.",
+   "ko": "어, 잠깐만, 물 한 모금만 마시고.",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "一下",
+     "一下",
+     "yī xià"
+    ],
+    [
+     "先",
+     "先",
+     "xiān"
+    ],
+    [
+     "喝",
+     "喝",
+     "hē"
+    ],
+    [
+     "口",
+     "口",
+     "kǒu"
+    ],
+    [
+     "水",
+     "水",
+     "shuǐ"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "喝水干什么，你紧张了？",
+   "pinyin": "Hē shuǐ gàn shénme, nǐ jǐnzhāng le?",
+   "ko": "물은 왜 마셔, 너 긴장했어?",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "喝",
+     "喝",
+     "hē"
+    ],
+    [
+     "水",
+     "水",
+     "shuǐ"
+    ],
+    [
+     "干什么",
+     "干什么",
+     "gàn shén me"
+    ],
+    [
+     "紧张",
+     "紧张",
+     "jǐn zhāng"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "zh": "谁紧张了，我在练习说喂。",
+   "pinyin": "Shéi jǐnzhāng le, wǒ zài liànxí shuō wéi.",
+   "ko": "누가 긴장했대, ‘여보세요’ 연습하는 중이야.",
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "谁",
+     "谁",
+     "shuí"
+    ],
+    [
+     "紧张",
+     "紧张",
+     "jǐn zhāng"
+    ],
+    [
+     "练习",
+     "练习",
+     "liàn xí"
+    ],
+    [
+     "说",
+     "说",
+     "shuō"
+    ],
+    [
+     "喂",
+     "喂",
+     "wèi"
+    ]
+   ]
+  }
+ ]
+}

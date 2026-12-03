@@ -1,0 +1,315 @@
+{
+ "id": "r1_friends_n14",
+ "written_by": "c",
+ "free": true,
+ "region": "R1",
+ "island": "friends",
+ "kind": "chat",
+ "title": "내 중국어 이름 지어 줘",
+ "emoji": "👋",
+ "scene": "학습자가 明明에게 중국어 이름을 지어 달라고 하자, 明明이 처음엔 장난스러운 이름을 내놓는다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "明明"
+ },
+ "learner_gender": "F",
+ "register": "chat",
+ "twist": 0,
+ "expressions": [
+  "当然可以",
+  "换一个",
+  "怎么样"
+ ],
+ "key_notes": [
+  {
+   "zh": "当然可以",
+   "pinyin": "dāngrán kěyǐ",
+   "ko": "당연히 되지",
+   "when": "부탁을 기분 좋게 들어줄 때"
+  },
+  {
+   "zh": "换一个",
+   "pinyin": "huàn yí ge",
+   "ko": "다른 걸로 바꿔",
+   "when": "마음에 안 들어서 다른 걸 달라고 할 때"
+  },
+  {
+   "zh": "怎么样",
+   "pinyin": "zěnmeyàng",
+   "ko": "어때?",
+   "when": "내 제안에 대한 상대 생각을 물을 때"
+  }
+ ],
+ "dictation": [
+  2,
+  6
+ ],
+ "variant": "north",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "你能帮我起个中文名字吗？",
+   "pinyin": "Nǐ néng bāng wǒ qǐ ge Zhōngwén míngzi ma?",
+   "ko": "나 중국어 이름 하나 지어 줄 수 있어?",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "能",
+     "能",
+     "néng"
+    ],
+    [
+     "帮",
+     "帮",
+     "bāng"
+    ],
+    [
+     "起",
+     "起",
+     "qǐ"
+    ],
+    [
+     "个",
+     "个",
+     "gè"
+    ],
+    [
+     "中文",
+     "中文",
+     "zhōng wén"
+    ],
+    [
+     "名字",
+     "名字",
+     "míng zì"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "zh": "当然可以，先了解一下你。",
+   "pinyin": "Dāngrán kěyǐ, xiān liǎojiě yíxià nǐ.",
+   "ko": "당연하지, 먼저 너에 대해 좀 알아야겠다.",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "当然",
+     "当然",
+     "dāng rán"
+    ],
+    [
+     "先",
+     "先",
+     "xiān"
+    ],
+    [
+     "了解",
+     "了解",
+     "liǎo jiě"
+    ],
+    [
+     "一下",
+     "一下",
+     "yī xià"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "我喜欢吃，也喜欢睡。",
+   "pinyin": "Wǒ xǐhuan chī, yě xǐhuan shuì.",
+   "ko": "먹는 거 좋아하고, 자는 것도 좋아해.",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "喜欢",
+     "喜欢",
+     "xǐ huān"
+    ],
+    [
+     "吃",
+     "吃",
+     "chī"
+    ],
+    [
+     "也",
+     "也",
+     "yě"
+    ],
+    [
+     "喜欢",
+     "喜欢",
+     "xǐ huān"
+    ],
+    [
+     "睡",
+     "睡",
+     "shuì"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "zh": "那就叫你小猪吧。",
+   "pinyin": "Nà jiù jiào nǐ Xiǎozhū ba.",
+   "ko": "그럼 널 ‘꼬마 돼지’라고 부르자.",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "那",
+     "那",
+     "nà"
+    ],
+    [
+     "就",
+     "就",
+     "jiù"
+    ],
+    [
+     "叫",
+     "叫",
+     "jiào"
+    ],
+    [
+     "小",
+     "小",
+     "xiǎo"
+    ],
+    [
+     "猪",
+     "猪",
+     "zhū"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "不行，换一个好听的！",
+   "pinyin": "Bù xíng, huàn yí ge hǎotīng de!",
+   "ko": "안 돼, 듣기 좋은 걸로 바꿔 줘!",
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "不行",
+     "不行",
+     "bù xíng"
+    ],
+    [
+     "换",
+     "换",
+     "huàn"
+    ],
+    [
+     "一个",
+     "一个",
+     "yí gè"
+    ],
+    [
+     "好听",
+     "好听",
+     "hǎo tīng"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "zh": "其他的啊，甜甜怎么样？",
+   "pinyin": "Qítā de a, Tiántian zěnmeyàng?",
+   "ko": "다른 거라, ‘톈톈’은 어때?",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "其他",
+     "其他",
+     "qí tā"
+    ],
+    [
+     "甜",
+     "甜",
+     "tián"
+    ],
+    [
+     "甜",
+     "甜",
+     "tián"
+    ],
+    [
+     "怎么样",
+     "怎么样",
+     "zěn me yàng"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "喔，这个好，我很喜欢！",
+   "pinyin": "Ō, zhège hǎo, wǒ hěn xǐhuan!",
+   "ko": "오, 이거 좋다, 마음에 들어!",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "这个",
+     "这个",
+     "zhè ge"
+    ],
+    [
+     "好",
+     "好",
+     "hǎo"
+    ],
+    [
+     "很",
+     "很",
+     "hěn"
+    ],
+    [
+     "喜欢",
+     "喜欢",
+     "xǐ huān"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "zh": "好的甜甜，明天再见！",
+   "pinyin": "Hǎo de Tiántian, míngtiān zàijiàn!",
+   "ko": "그래 톈톈, 내일 또 봐!",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "好",
+     "好",
+     "hǎo"
+    ],
+    [
+     "甜",
+     "甜",
+     "tián"
+    ],
+    [
+     "甜",
+     "甜",
+     "tián"
+    ],
+    [
+     "明天",
+     "明天",
+     "míng tiān"
+    ],
+    [
+     "再见",
+     "再见",
+     "zài jiàn"
+    ]
+   ]
+  }
+ ]
+}

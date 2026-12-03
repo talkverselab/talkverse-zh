@@ -1,0 +1,300 @@
+{
+ "id": "r1_love_n16",
+ "written_by": "c",
+ "free": true,
+ "region": "R1",
+ "island": "love",
+ "kind": "chat",
+ "title": "한 장 더 산 영화표",
+ "emoji": "💗",
+ "scene": "학습자가 영화표를 한 장 더 샀다며 子豪에게 주말 약속을 넌지시 청한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "子豪"
+ },
+ "learner_gender": "F",
+ "register": "chat",
+ "twist": 0,
+ "expressions": [
+  "有空吗",
+  "怎么了",
+  "我就知道"
+ ],
+ "key_notes": [
+  {
+   "zh": "有空吗",
+   "pinyin": "yǒu kòng ma",
+   "ko": "시간 있어?",
+   "when": "약속을 잡으려고 상대 일정을 물을 때"
+  },
+  {
+   "zh": "怎么了",
+   "pinyin": "zěnme le",
+   "ko": "왜? 무슨 일이야?",
+   "when": "상대가 뜸을 들일 때 이유를 물으면서"
+  },
+  {
+   "zh": "我就知道",
+   "pinyin": "wǒ jiù zhīdào",
+   "ko": "그럴 줄 알았어",
+   "when": "내 짐작이 맞아떨어졌을 때"
+  }
+ ],
+ "dictation": [
+  1,
+  6
+ ],
+ "variant": "north",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "这个周末你有空吗？",
+   "pinyin": "Zhège zhōumò nǐ yǒu kòng ma?",
+   "ko": "이번 주말에 시간 있어?",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "这个",
+     "这个",
+     "zhè ge"
+    ],
+    [
+     "周末",
+     "周末",
+     "zhōu mò"
+    ],
+    [
+     "有",
+     "有",
+     "yǒu"
+    ],
+    [
+     "空",
+     "空",
+     "kōng"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "zh": "有啊，怎么了？",
+   "pinyin": "Yǒu a, zěnme le?",
+   "ko": "있지, 왜?",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "有",
+     "有",
+     "yǒu"
+    ],
+    [
+     "怎么",
+     "怎么",
+     "zěn me"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "我多买了一张电影票。",
+   "pinyin": "Wǒ duō mǎi le yì zhāng diànyǐng piào.",
+   "ko": "영화표를 한 장 더 샀거든.",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "多",
+     "多",
+     "duō"
+    ],
+    [
+     "买",
+     "买",
+     "mǎi"
+    ],
+    [
+     "一张",
+     "一张",
+     "yī zhāng"
+    ],
+    [
+     "电影",
+     "电影",
+     "diàn yǐng"
+    ],
+    [
+     "票",
+     "票",
+     "piào"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "zh": "多买的？这么巧啊。",
+   "pinyin": "Duō mǎi de? Zhème qiǎo a.",
+   "ko": "한 장 더? 그런 우연도 있네.",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "多",
+     "多",
+     "duō"
+    ],
+    [
+     "买",
+     "买",
+     "mǎi"
+    ],
+    [
+     "这么",
+     "这么",
+     "zhè me"
+    ],
+    [
+     "巧",
+     "巧",
+     "qiǎo"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "好吧，其实是给你买的。",
+   "pinyin": "Hǎo ba, qíshí shì gěi nǐ mǎi de.",
+   "ko": "알았어, 사실 너 주려고 산 거야.",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "好",
+     "好",
+     "hǎo"
+    ],
+    [
+     "其实",
+     "其实",
+     "qí shí"
+    ],
+    [
+     "是",
+     "是",
+     "shì"
+    ],
+    [
+     "买",
+     "买",
+     "mǎi"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "zh": "我就知道，你成功约到我了。",
+   "pinyin": "Wǒ jiù zhīdào, nǐ chénggōng yuē dào wǒ le.",
+   "ko": "그럴 줄 알았어, 너 나랑 약속 잡기 성공했어.",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "就",
+     "就",
+     "jiù"
+    ],
+    [
+     "知道",
+     "知道",
+     "zhī dào"
+    ],
+    [
+     "成功",
+     "成功",
+     "chéng gōng"
+    ],
+    [
+     "约",
+     "约",
+     "yuē"
+    ],
+    [
+     "到",
+     "到",
+     "dào"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "那说好了，不许迟到。",
+   "pinyin": "Nà shuō hǎo le, bùxǔ chídào.",
+   "ko": "그럼 약속한 거야, 늦으면 안 돼.",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "那",
+     "那",
+     "nà"
+    ],
+    [
+     "说",
+     "说",
+     "shuō"
+    ],
+    [
+     "好",
+     "好",
+     "hǎo"
+    ],
+    [
+     "不许",
+     "不许",
+     "bù xǔ"
+    ],
+    [
+     "迟到",
+     "迟到",
+     "chí dào"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "zh": "放心，我提前一个小时到。",
+   "pinyin": "Fàngxīn, wǒ tíqián yí ge xiǎoshí dào.",
+   "ko": "걱정 마, 한 시간 일찍 갈게.",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "放心",
+     "放心",
+     "fàng xīn"
+    ],
+    [
+     "提前",
+     "提前",
+     "tí qián"
+    ],
+    [
+     "一个",
+     "一个",
+     "yí gè"
+    ],
+    [
+     "小时",
+     "小时",
+     "xiǎo shí"
+    ],
+    [
+     "到",
+     "到",
+     "dào"
+    ]
+   ]
+  }
+ ]
+}

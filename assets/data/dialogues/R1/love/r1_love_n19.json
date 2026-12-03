@@ -1,0 +1,289 @@
+{
+ "id": "r1_love_n19",
+ "written_by": "c",
+ "region": "R1",
+ "island": "love",
+ "kind": "chat",
+ "title": "우산 하나로 같이",
+ "emoji": "💗",
+ "scene": "비가 오자 학습자가 우산 없는 一凡을 데리러 가겠다며 보고 싶었다는 말을 슬쩍 건넨다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "一凡"
+ },
+ "learner_gender": "F",
+ "register": "chat",
+ "twist": 0,
+ "expressions": [
+  "太麻烦你了",
+  "正好",
+  "别介意"
+ ],
+ "key_notes": [
+  {
+   "zh": "太麻烦你了",
+   "pinyin": "tài máfan nǐ le",
+   "ko": "너무 폐를 끼치네",
+   "when": "상대의 호의가 고맙고 미안할 때"
+  },
+  {
+   "zh": "正好",
+   "pinyin": "zhènghǎo",
+   "ko": "마침",
+   "when": "타이밍이 딱 맞을 때"
+  },
+  {
+   "zh": "别介意",
+   "pinyin": "bié jièyì",
+   "ko": "개의치 마, 이해해 줘",
+   "when": "부족한 점을 미리 양해 구할 때"
+  }
+ ],
+ "dictation": [
+  4,
+  5
+ ],
+ "variant": "north",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "外面下雨了，你带伞了吗？",
+   "pinyin": "Wàimiàn xià yǔ le, nǐ dài sǎn le ma?",
+   "ko": "밖에 비 와, 우산 가져왔어?",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "外面",
+     "外面",
+     "wài miàn"
+    ],
+    [
+     "下雨",
+     "下雨",
+     "xià yǔ"
+    ],
+    [
+     "带",
+     "带",
+     "dài"
+    ],
+    [
+     "伞",
+     "伞",
+     "sǎn"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "zh": "没带，我正发愁呢。",
+   "pinyin": "Méi dài, wǒ zhèng fāchóu ne.",
+   "ko": "안 가져왔어, 안 그래도 걱정이야.",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "没",
+     "没",
+     "méi"
+    ],
+    [
+     "带",
+     "带",
+     "dài"
+    ],
+    [
+     "正",
+     "正",
+     "zhèng"
+    ],
+    [
+     "发",
+     "发",
+     "fā"
+    ],
+    [
+     "愁",
+     "愁",
+     "chóu"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "我有一把，你在哪儿？",
+   "pinyin": "Wǒ yǒu yì bǎ, nǐ zài nǎr?",
+   "ko": "나 하나 있어, 너 어디야?",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "有",
+     "有",
+     "yǒu"
+    ],
+    [
+     "一把",
+     "把",
+     "bǎ"
+    ],
+    [
+     "哪儿",
+     "哪儿",
+     "nǎ ér"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "zh": "在学校门口，太麻烦你了吧？",
+   "pinyin": "Zài xuéxiào ménkǒu, tài máfan nǐ le ba?",
+   "ko": "학교 정문인데, 너무 폐 끼치는 거 아니야?",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "学校",
+     "学校",
+     "xué xiào"
+    ],
+    [
+     "门口",
+     "门口",
+     "mén kǒu"
+    ],
+    [
+     "太",
+     "太",
+     "tài"
+    ],
+    [
+     "麻烦",
+     "麻烦",
+     "má fán"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "不麻烦，我正好想见你。",
+   "pinyin": "Bù máfan, wǒ zhènghǎo xiǎng jiàn nǐ.",
+   "ko": "아니야, 마침 너 보고 싶었어.",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "不",
+     "不",
+     "bù"
+    ],
+    [
+     "麻烦",
+     "麻烦",
+     "má fán"
+    ],
+    [
+     "正好",
+     "正好",
+     "zhèng hǎo"
+    ],
+    [
+     "想",
+     "想",
+     "xiǎng"
+    ],
+    [
+     "见",
+     "见",
+     "jiàn"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "zh": "那我就在这儿等你。",
+   "pinyin": "Nà wǒ jiù zài zhèr děng nǐ.",
+   "ko": "그럼 나 여기서 기다릴게.",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "那",
+     "那",
+     "nà"
+    ],
+    [
+     "就",
+     "就",
+     "jiù"
+    ],
+    [
+     "这儿",
+     "这儿",
+     "zhè ér"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "伞有点小，你别介意。",
+   "pinyin": "Sǎn yǒudiǎn xiǎo, nǐ bié jièyì.",
+   "ko": "우산이 좀 작아, 이해해 줘.",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "伞",
+     "伞",
+     "sǎn"
+    ],
+    [
+     "有点",
+     "有点",
+     "yǒu diǎn"
+    ],
+    [
+     "小",
+     "小",
+     "xiǎo"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "zh": "小一点更好，快来吧！",
+   "pinyin": "Xiǎo yìdiǎn gèng hǎo, kuài lái ba!",
+   "ko": "작을수록 좋지, 얼른 와!",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "小",
+     "小",
+     "xiǎo"
+    ],
+    [
+     "一点",
+     "一点",
+     "yì diǎn"
+    ],
+    [
+     "更好",
+     "更好",
+     "gèng hǎo"
+    ],
+    [
+     "快",
+     "快",
+     "kuài"
+    ],
+    [
+     "来",
+     "来",
+     "lái"
+    ]
+   ]
+  }
+ ]
+}

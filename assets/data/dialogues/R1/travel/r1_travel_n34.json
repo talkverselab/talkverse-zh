@@ -1,0 +1,289 @@
+{
+ "id": "r1_travel_n34",
+ "written_by": "c",
+ "region": "R1",
+ "island": "travel",
+ "kind": "chat",
+ "title": "산이냐 바다냐 가위바위보",
+ "emoji": "✈️",
+ "scene": "다음 달 여행지를 두고 학습자는 산, 小玉는 바다를 고집하다가 채팅으로 가위바위보를 한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "小玉"
+ },
+ "learner_gender": "M",
+ "register": "chat",
+ "twist": 0,
+ "expressions": [
+  "去哪里",
+  "怎么办",
+  "听谁的"
+ ],
+ "key_notes": [
+  {
+   "zh": "去哪里",
+   "pinyin": "qù nǎli",
+   "ko": "어디 가?",
+   "when": "갈 곳을 물을 때"
+  },
+  {
+   "zh": "怎么办",
+   "pinyin": "zěnme bàn",
+   "ko": "어떡해",
+   "when": "어찌할지 모르겠을 때"
+  },
+  {
+   "zh": "听谁的",
+   "pinyin": "tīng shéi de",
+   "ko": "누구 말대로 해?",
+   "when": "의견이 갈려서 누가 정할지 물을 때"
+  }
+ ],
+ "dictation": [
+  2,
+  5
+ ],
+ "variant": "north",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "下个月放假，一起出去玩吧。",
+   "pinyin": "Xià ge yuè fàngjià, yìqǐ chūqu wán ba.",
+   "ko": "다음 달 쉬는 날에 같이 놀러 가자.",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "下个月",
+     "下个月",
+     "xià gè yuè"
+    ],
+    [
+     "放假",
+     "放假",
+     "fàng jià"
+    ],
+    [
+     "一起",
+     "一起",
+     "yì qǐ"
+    ],
+    [
+     "出去",
+     "出去",
+     "chū qù"
+    ],
+    [
+     "玩吧",
+     "玩",
+     "wán"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "zh": "好啊，你想去哪里？",
+   "pinyin": "Hǎo a, nǐ xiǎng qù nǎli?",
+   "ko": "좋아, 어디 가고 싶어?",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "好",
+     "好",
+     "hǎo"
+    ],
+    [
+     "想",
+     "想",
+     "xiǎng"
+    ],
+    [
+     "去",
+     "去",
+     "qù"
+    ],
+    [
+     "哪里",
+     "哪里",
+     "nǎ lǐ"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "我想去看山，你呢？",
+   "pinyin": "Wǒ xiǎng qù kàn shān, nǐ ne?",
+   "ko": "난 산 보러 가고 싶어, 너는?",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "想",
+     "想",
+     "xiǎng"
+    ],
+    [
+     "去",
+     "去",
+     "qù"
+    ],
+    [
+     "看",
+     "看",
+     "kàn"
+    ],
+    [
+     "山",
+     "山",
+     "shān"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "zh": "我认为海边更好，不想走路。",
+   "pinyin": "Wǒ rènwéi hǎibiān gèng hǎo, bù xiǎng zǒu lù.",
+   "ko": "난 바닷가가 더 낫다고 봐, 걷기 싫어.",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "认为",
+     "认为",
+     "rèn wéi"
+    ],
+    [
+     "海边",
+     "海边",
+     "hǎi biān"
+    ],
+    [
+     "更好",
+     "更好",
+     "gèng hǎo"
+    ],
+    [
+     "不想",
+     "不想",
+     "bù xiǎng"
+    ],
+    [
+     "走路",
+     "走路",
+     "zǒu lù"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "那怎么办，听谁的？",
+   "pinyin": "Nà zěnme bàn, tīng shéi de?",
+   "ko": "그럼 어떡해, 누구 말대로 해?",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "那",
+     "那",
+     "nà"
+    ],
+    [
+     "怎么办",
+     "怎么办",
+     "zěn me bàn"
+    ],
+    [
+     "听",
+     "听",
+     "tīng"
+    ],
+    [
+     "谁",
+     "谁",
+     "shuí"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "zh": "石头剪刀布，我出布。",
+   "pinyin": "Shítou jiǎndāo bù, wǒ chū bù.",
+   "ko": "가위바위보 하자, 난 보 낼게.",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "石头",
+     "石头",
+     "shí tou"
+    ],
+    [
+     "剪刀",
+     "剪刀",
+     "jiǎn dāo"
+    ],
+    [
+     "出",
+     "出",
+     "chū"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "那我出剪刀，你输了！",
+   "pinyin": "Nà wǒ chū jiǎndāo, nǐ shū le!",
+   "ko": "그럼 난 가위, 네가 졌어!",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "那",
+     "那",
+     "nà"
+    ],
+    [
+     "出",
+     "出",
+     "chū"
+    ],
+    [
+     "剪刀",
+     "剪刀",
+     "jiǎn dāo"
+    ],
+    [
+     "输",
+     "输",
+     "shū"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "zh": "好吧，无论如何你得背我。",
+   "pinyin": "Hǎo ba, wúlùn rúhé nǐ děi bēi wǒ.",
+   "ko": "알았어, 대신 무슨 일이 있어도 네가 날 업어야 해.",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "好",
+     "好",
+     "hǎo"
+    ],
+    [
+     "如何",
+     "如何",
+     "rú hé"
+    ],
+    [
+     "背",
+     "背",
+     "bèi"
+    ]
+   ]
+  }
+ ]
+}

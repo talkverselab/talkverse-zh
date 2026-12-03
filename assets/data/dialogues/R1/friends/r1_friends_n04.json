@@ -1,0 +1,290 @@
+{
+ "id": "r1_friends_n04",
+ "written_by": "c",
+ "free": true,
+ "region": "R1",
+ "island": "friends",
+ "kind": "chat",
+ "title": "웃긴 사진으로 주고받는 복수",
+ "emoji": "👋",
+ "scene": "子轩이 웃긴 사진을 보내며 학습자를 놀리자, 학습자가 子轩의 사진으로 되갚는다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "子轩"
+ },
+ "learner_gender": "F",
+ "register": "chat",
+ "twist": 0,
+ "expressions": [
+  "笑死我了",
+  "什么意思",
+  "开玩笑的"
+ ],
+ "key_notes": [
+  {
+   "zh": "笑死我了",
+   "pinyin": "xiào sǐ wǒ le",
+   "ko": "웃겨 죽겠어",
+   "when": "너무 웃긴 걸 봤을 때"
+  },
+  {
+   "zh": "什么意思",
+   "pinyin": "shénme yìsi",
+   "ko": "무슨 뜻이야?",
+   "when": "상대 말의 속뜻을 따져 물을 때"
+  },
+  {
+   "zh": "开玩笑的",
+   "pinyin": "kāi wánxiào de",
+   "ko": "농담이야",
+   "when": "놀린 뒤 상대가 정색할 때 수습하면서"
+  }
+ ],
+ "dictation": [
+  2,
+  5
+ ],
+ "variant": "north",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "zh": "你看我发的这个图！",
+   "pinyin": "Nǐ kàn wǒ fā de zhège tú!",
+   "ko": "내가 보낸 이 사진 좀 봐!",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "看",
+     "看",
+     "kàn"
+    ],
+    [
+     "发",
+     "发",
+     "fā"
+    ],
+    [
+     "这个",
+     "这个",
+     "zhè ge"
+    ],
+    [
+     "图",
+     "图",
+     "tú"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "zh": "哈哈哈，笑死我了！",
+   "pinyin": "Hāhāhā, xiào sǐ wǒ le!",
+   "ko": "하하하, 웃겨 죽겠다!",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "笑",
+     "笑",
+     "xiào"
+    ],
+    [
+     "死",
+     "死",
+     "sǐ"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "zh": "像不像你早上的样子？",
+   "pinyin": "Xiàng bu xiàng nǐ zǎoshang de yàngzi?",
+   "ko": "너 아침 모습이랑 닮지 않았어?",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "像",
+     "像",
+     "xiàng"
+    ],
+    [
+     "不",
+     "不",
+     "bù"
+    ],
+    [
+     "像",
+     "像",
+     "xiàng"
+    ],
+    [
+     "早上",
+     "早上",
+     "zǎo shàng"
+    ],
+    [
+     "样子",
+     "样子",
+     "yàng zi"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "zh": "你这家伙什么意思啊？",
+   "pinyin": "Nǐ zhè jiāhuo shénme yìsi a?",
+   "ko": "너 이 녀석, 그게 무슨 뜻이야?",
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "这",
+     "这",
+     "zhè"
+    ],
+    [
+     "家",
+     "家",
+     "jiā"
+    ],
+    [
+     "伙",
+     "伙",
+     "huǒ"
+    ],
+    [
+     "什么",
+     "什么",
+     "shén me"
+    ],
+    [
+     "意思",
+     "意思",
+     "yì si"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "zh": "开玩笑的，别生气。",
+   "pinyin": "Kāi wánxiào de, bié shēngqì.",
+   "ko": "농담이야, 화내지 마.",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "开玩笑",
+     "开玩笑",
+     "kāi wán xiào"
+    ],
+    [
+     "别",
+     "别",
+     "bié"
+    ],
+    [
+     "生气",
+     "生气",
+     "shēng qì"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "zh": "我也有几张，发给你。",
+   "pinyin": "Wǒ yě yǒu jǐ zhāng, fā gěi nǐ.",
+   "ko": "나도 몇 장 있어, 보내 줄게.",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "也",
+     "也",
+     "yě"
+    ],
+    [
+     "有",
+     "有",
+     "yǒu"
+    ],
+    [
+     "几张",
+     "张",
+     "zhāng"
+    ],
+    [
+     "发",
+     "发",
+     "fā"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "zh": "这不都是我的照片吗？",
+   "pinyin": "Zhè bù dōu shì wǒ de zhàopiàn ma?",
+   "ko": "이거 전부 내 사진 아니야?",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "这",
+     "这",
+     "zhè"
+    ],
+    [
+     "不",
+     "不",
+     "bù"
+    ],
+    [
+     "都",
+     "都",
+     "dōu"
+    ],
+    [
+     "是",
+     "是",
+     "shì"
+    ],
+    [
+     "照片",
+     "照片",
+     "zhào piān"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "zh": "对啊，这下扯平了，晚安！",
+   "pinyin": "Duì a, zhè xià chěpíng le, wǎn'ān!",
+   "ko": "맞아, 이제 비긴 거야, 잘 자!",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "这",
+     "这",
+     "zhè"
+    ],
+    [
+     "下",
+     "下",
+     "xià"
+    ],
+    [
+     "扯平",
+     "扯平",
+     "chě píng"
+    ],
+    [
+     "晚安",
+     "晚安",
+     "wǎn ān"
+    ]
+   ]
+  }
+ ]
+}

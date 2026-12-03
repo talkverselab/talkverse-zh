@@ -1,0 +1,309 @@
+{
+ "id": "r1_love_n18",
+ "written_by": "c",
+ "region": "R1",
+ "island": "love",
+ "kind": "chat",
+ "title": "사진 속 그 여자 누구야",
+ "emoji": "💗",
+ "scene": "학습자의 사진에 함께 찍힌 여자를 본 娜娜가 누구냐고 캐묻다가 질투를 들킨다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "娜娜"
+ },
+ "learner_gender": "M",
+ "register": "chat",
+ "twist": 0,
+ "expressions": [
+  "是不是",
+  "吃醋了",
+  "这还差不多"
+ ],
+ "key_notes": [
+  {
+   "zh": "是不是",
+   "pinyin": "shì bu shì",
+   "ko": "~인 거 아니야?",
+   "when": "내 짐작이 맞는지 떠볼 때"
+  },
+  {
+   "zh": "吃醋了",
+   "pinyin": "chīcù le",
+   "ko": "질투했어",
+   "when": "연인이나 썸 상대가 질투하는 걸 놀릴 때"
+  },
+  {
+   "zh": "这还差不多",
+   "pinyin": "zhè hái chàbuduō",
+   "ko": "그럼 봐줄게, 이제 좀 낫네",
+   "when": "상대의 대답이 마음에 들어 풀릴 때"
+  }
+ ],
+ "dictation": [
+  4,
+  7
+ ],
+ "variant": "north",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "zh": "你照片里那个女人是谁？",
+   "pinyin": "Nǐ zhàopiàn li nàge nǚrén shì shéi?",
+   "ko": "네 사진에 있는 그 여자 누구야?",
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "照片",
+     "照片",
+     "zhào piān"
+    ],
+    [
+     "里",
+     "里",
+     "lǐ"
+    ],
+    [
+     "那个",
+     "那个",
+     "nà ge"
+    ],
+    [
+     "女人",
+     "女人",
+     "nǚ rén"
+    ],
+    [
+     "是",
+     "是",
+     "shì"
+    ],
+    [
+     "谁",
+     "谁",
+     "shuí"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "zh": "哪个？那是我姐姐，结婚了。",
+   "pinyin": "Nǎge? Nà shì wǒ jiějie, jiéhūn le.",
+   "ko": "누구? 그거 우리 누나야, 결혼했어.",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "哪个",
+     "哪个",
+     "nǎ ge"
+    ],
+    [
+     "那",
+     "那",
+     "nà"
+    ],
+    [
+     "是",
+     "是",
+     "shì"
+    ],
+    [
+     "姐姐",
+     "姐姐",
+     "jiě jiě"
+    ],
+    [
+     "结婚",
+     "结婚",
+     "jié hūn"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "zh": "哦，你姐姐真漂亮。",
+   "pinyin": "Ò, nǐ jiějie zhēn piàoliang.",
+   "ko": "아, 너희 누나 진짜 예쁘다.",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "姐姐",
+     "姐姐",
+     "jiě jiě"
+    ],
+    [
+     "真",
+     "真",
+     "zhēn"
+    ],
+    [
+     "漂亮",
+     "漂亮",
+     "piào liàng"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "zh": "你是不是吃醋了？",
+   "pinyin": "Nǐ shì bu shì chīcù le?",
+   "ko": "너 혹시 질투한 거야?",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "是不是",
+     "是不是",
+     "shì bú shì"
+    ],
+    [
+     "吃醋",
+     "吃醋",
+     "chī cù"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "zh": "我并没有吃醋，就问问。",
+   "pinyin": "Wǒ bìng méiyǒu chīcù, jiù wènwen.",
+   "ko": "나 질투한 거 전혀 아니야, 그냥 물어본 거지.",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "没有",
+     "没有",
+     "méi yǒu"
+    ],
+    [
+     "吃醋",
+     "吃醋",
+     "chī cù"
+    ],
+    [
+     "就",
+     "就",
+     "jiù"
+    ],
+    [
+     "问",
+     "问",
+     "wèn"
+    ],
+    [
+     "问",
+     "问",
+     "wèn"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "zh": "放心，我唯一想聊的是你。",
+   "pinyin": "Fàngxīn, wǒ wéiyī xiǎng liáo de shì nǐ.",
+   "ko": "걱정 마, 내가 얘기하고 싶은 사람은 너 하나야.",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "放心",
+     "放心",
+     "fàng xīn"
+    ],
+    [
+     "唯一",
+     "唯一",
+     "wéi yī"
+    ],
+    [
+     "想",
+     "想",
+     "xiǎng"
+    ],
+    [
+     "聊",
+     "聊",
+     "liáo"
+    ],
+    [
+     "是",
+     "是",
+     "shì"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "zh": "这还差不多，那明天见？",
+   "pinyin": "Zhè hái chàbuduō, nà míngtiān jiàn?",
+   "ko": "그럼 봐줄게, 그럼 내일 볼까?",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "这",
+     "这",
+     "zhè"
+    ],
+    [
+     "还",
+     "还",
+     "hái"
+    ],
+    [
+     "差不多",
+     "差不多",
+     "chà bu duō"
+    ],
+    [
+     "那",
+     "那",
+     "nà"
+    ],
+    [
+     "明天",
+     "明天",
+     "míng tiān"
+    ],
+    [
+     "见",
+     "见",
+     "jiàn"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "zh": "好，明天我去找你！",
+   "pinyin": "Hǎo, míngtiān wǒ qù zhǎo nǐ!",
+   "ko": "좋아, 내일 내가 갈게!",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "好",
+     "好",
+     "hǎo"
+    ],
+    [
+     "明天",
+     "明天",
+     "míng tiān"
+    ],
+    [
+     "去",
+     "去",
+     "qù"
+    ],
+    [
+     "找",
+     "找",
+     "zhǎo"
+    ]
+   ]
+  }
+ ]
+}

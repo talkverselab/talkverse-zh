@@ -251,6 +251,9 @@ aw = {x['word'] for x in (art or {}).get('items', []) if x.get('key_512') or x.g
 artrow = ''.join(f'<tr><th>{dot(l)}{l}</th><td>{N(sum(1 for r in W if r["level"] == l))}</td><td>{N(sum(1 for r in W if r["level"] == l and r["word"] in aw))}</td><td>{N(sum(1 for r in W if r["level"] == l and r["word"] not in aw))}</td></tr>' for l in LV) if art else '<tr><td colspan="4">서버 목록을 읽지 못했습니다</td></tr>'
 scn = f'{N(len(sc["items"]))}장({len({x["episode"] for x in sc["items"]})}편)' if sc else '확인 못 함'
 bld = f'안드로이드 빌드 {lj["build"]}({lj["date"][:10]}) — 앱 안 「앱 업데이트」로 받음' if lj else '확인 못 함'
+TOPF = 'data/review/status_top.json'   # {"conv": "다 씀 99편", "build": "76 끝(https://…)"} — 바뀔 때마다 고쳐 다시 올린다
+TOP = json.load(open(TOPF)) if os.path.exists(TOPF) else {'conv': '', 'build': '아직'}
+top2 = f'<section style="border:1px solid var(--line);border-radius:8px;padding:12px 14px;background:var(--card)"><p><b>회화:</b> {e(TOP["conv"])}</p><p><b>빌드:</b> {e(TOP["build"])}</p></section>'
 status = f'''<section><h2>지금 상태 — 무료 범위 · 화면 언어 · 음성 · 그림 · 빌드</h2>
 <div class="tw"><table><thead><tr><th style="text-align:left">갈래</th><th style="text-align:left">지금</th><th style="text-align:left">남은 것</th></tr></thead><tbody>
 <tr><th>무료 범위</th><td class="tx">L0 전부 · L1 절반 · L2~L4 다섯 편씩 — 회화 무료 {sum(x["tier"] == "free" for x in conv)}편 · 이용권 {sum(x["tier"] != "free" for x in conv)}편. 화면 목록 {N(len(CAT))}쪽(무료 {sum(x["tier"] == "free" for x in CAT)}쪽)</td><td class="tx">어느 편을 무료로 둘지는 주제·번호 차례로 골랐습니다. 바꾸려면 말씀해 주세요.</td></tr>
@@ -311,6 +314,7 @@ svg{{width:100%;height:auto;display:block}}.g{{stroke:var(--line);stroke-width:1
 <main>
 <header><h1>중국어 절벽구간과 진행률</h1>
 <p class="mut">{now.year}년 {now.month}월 {now.day}일 {now:%H:%M} 기준입니다. 확정한 절벽구간 다섯 단계(L0 1~{N(END["L0"])}위 · L1 ~{N(END["L1"])} · L2 ~{N(END["L2"])} · L3 ~{N(END["L3"])} · L4 ~{N(END["L4"])}위, 낱말 단위 · 모집단 3,000개)로 회화와 낱말이 어디까지 됐는지 정리했고, 아래쪽에 구간을 끊은 방법과 그래프, 낱말 목록을 붙였습니다. 회화는 {len(eps)}편입니다. 맨 아래에 중국어에만 있는 한자 구간을 따로 붙였습니다.</p></header>
+{top2}
 <section><h2>레벨의 뜻과 회화 목표</h2>
 <div class="tw"><table><thead><tr><th>레벨</th><th style="text-align:left">뜻</th><th style="text-align:left">형식</th><th>지금 있는 것</th><th style="text-align:left">새로 쓰는 회화 / 목표</th><th style="text-align:left">상태</th></tr></thead><tbody>{r1}</tbody></table></div>
 <p class="mut" style="margin-top:10px">옛 회화 {len(eps)}편은 장면(여행·생활·연애 등)을 먼저 정하고 쓴 것이라 대부분 L4에 두고 주제별로 나눴습니다. 그중 쓸 만한 편만 L1~L3에 남겼습니다. 낱말의 {KEEP_COV}% 이상을 알고 그 레벨 밖 낱말이 {KEEP_OUT}종류 이하이면서, 그 레벨 구간의 낱말을 L2는 3종류 이상, L3는 4종류 이상 쓰는 편입니다. L1~L3의 나머지는 절벽구간 낱말에 맞춰 새로 씁니다. 「새로 쓰는 회화 / 목표」는 절벽구간 낱말에 맞춰 새로 쓴 편 수와 목표 편 수입니다. 목표 편 수(L1 40 · L2 30 · L3 40)는 기준일 뿐이라 조금 적거나 많아도 됩니다. L0 문장 {len(L0S)}개는 검수 없이 바로 앱에 넣은 판입니다.</p></section>

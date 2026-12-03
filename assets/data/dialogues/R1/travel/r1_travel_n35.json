@@ -1,0 +1,304 @@
+{
+ "id": "r1_travel_n35",
+ "written_by": "c",
+ "region": "R1",
+ "island": "travel",
+ "kind": "chat",
+ "title": "공항 출구에서 서로 찾기",
+ "emoji": "✈️",
+ "scene": "공항에 내린 학습자가 마중 나온 浩浩를 찾는데, 꽃을 든 사람이 너무 많다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "浩浩"
+ },
+ "learner_gender": "F",
+ "register": "chat",
+ "twist": 0,
+ "expressions": [
+  "你在哪里",
+  "看到了",
+  "辛苦了"
+ ],
+ "key_notes": [
+  {
+   "zh": "你在哪里",
+   "pinyin": "nǐ zài nǎli",
+   "ko": "너 어디야?",
+   "when": "만나기로 한 상대의 위치를 물을 때"
+  },
+  {
+   "zh": "看到了",
+   "pinyin": "kàndào le",
+   "ko": "봤어, 보인다",
+   "when": "찾던 것을 발견했을 때"
+  },
+  {
+   "zh": "辛苦了",
+   "pinyin": "xīnkǔ le",
+   "ko": "고생했어",
+   "when": "먼 길을 오거나 수고한 사람을 맞을 때"
+  }
+ ],
+ "dictation": [
+  1,
+  8
+ ],
+ "variant": "north",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "我下飞机了，你在哪里？",
+   "pinyin": "Wǒ xià fēijī le, nǐ zài nǎli?",
+   "ko": "나 비행기에서 내렸어, 어디야?",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "下",
+     "下",
+     "xià"
+    ],
+    [
+     "飞机",
+     "飞机",
+     "fēi jī"
+    ],
+    [
+     "哪里",
+     "哪里",
+     "nǎ lǐ"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "zh": "我在出口，手里拿着花。",
+   "pinyin": "Wǒ zài chūkǒu, shǒu li názhe huā.",
+   "ko": "나 출구에 있어, 손에 꽃 들고.",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "出口",
+     "出口",
+     "chū kǒu"
+    ],
+    [
+     "手里",
+     "手里",
+     "shǒu lǐ"
+    ],
+    [
+     "拿",
+     "拿",
+     "ná"
+    ],
+    [
+     "花",
+     "花",
+     "huā"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "这里好多人都拿着花。",
+   "pinyin": "Zhèli hǎo duō rén dōu názhe huā.",
+   "ko": "여기 꽃 든 사람 엄청 많은데.",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "这里",
+     "这里",
+     "zhè lǐ"
+    ],
+    [
+     "好多",
+     "好多",
+     "hǎo duō"
+    ],
+    [
+     "人",
+     "人",
+     "rén"
+    ],
+    [
+     "都",
+     "都",
+     "dōu"
+    ],
+    [
+     "拿",
+     "拿",
+     "ná"
+    ],
+    [
+     "花",
+     "花",
+     "huā"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "zh": "我穿红衣服，在跟你挥手。",
+   "pinyin": "Wǒ chuān hóng yīfu, zài gēn nǐ huī shǒu.",
+   "ko": "빨간 옷 입었어, 너한테 손 흔들고 있어.",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "穿",
+     "穿",
+     "chuān"
+    ],
+    [
+     "红",
+     "红",
+     "hóng"
+    ],
+    [
+     "衣服",
+     "衣服",
+     "yī fú"
+    ],
+    [
+     "挥",
+     "挥",
+     "huī"
+    ],
+    [
+     "手",
+     "手",
+     "shǒu"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "看到了，你怎么那么高！",
+   "pinyin": "Kàndào le, nǐ zěnme nàme gāo!",
+   "ko": "보인다, 너 왜 이렇게 키가 커!",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "看到",
+     "看到",
+     "kàn dào"
+    ],
+    [
+     "怎么",
+     "怎么",
+     "zěn me"
+    ],
+    [
+     "那么",
+     "那么",
+     "nà me"
+    ],
+    [
+     "高",
+     "高",
+     "gāo"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "zh": "那不是我，是我旁边的先生。",
+   "pinyin": "Nà bú shì wǒ, shì wǒ pángbiān de xiānsheng.",
+   "ko": "그거 나 아니야, 내 옆에 계신 분이야.",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "那",
+     "那",
+     "nà"
+    ],
+    [
+     "是",
+     "是",
+     "shì"
+    ],
+    [
+     "旁边",
+     "旁边",
+     "páng biān"
+    ],
+    [
+     "先生",
+     "先生",
+     "xiān shēng"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "哈哈，找到你了，站那儿别动！",
+   "pinyin": "Hāhā, zhǎodào nǐ le, zhàn nàr bié dòng!",
+   "ko": "하하, 찾았다, 거기 가만히 서 있어!",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "找到",
+     "找到",
+     "zhǎo dào"
+    ],
+    [
+     "站",
+     "站",
+     "zhàn"
+    ],
+    [
+     "那儿",
+     "那儿",
+     "nà ér"
+    ],
+    [
+     "别",
+     "别",
+     "bié"
+    ],
+    [
+     "动",
+     "动",
+     "dòng"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "zh": "欢迎你来，路上辛苦了！",
+   "pinyin": "Huānyíng nǐ lái, lùshang xīnkǔ le!",
+   "ko": "어서 와, 오느라 고생했어!",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "欢迎",
+     "欢迎",
+     "huān yíng"
+    ],
+    [
+     "来",
+     "来",
+     "lái"
+    ],
+    [
+     "路上",
+     "路上",
+     "lù shàng"
+    ],
+    [
+     "辛苦",
+     "辛苦",
+     "xīn kǔ"
+    ]
+   ]
+  }
+ ]
+}

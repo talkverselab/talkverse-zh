@@ -1,0 +1,310 @@
+{
+ "id": "r1_friends_n02",
+ "written_by": "c",
+ "free": true,
+ "region": "R1",
+ "island": "friends",
+ "kind": "chat",
+ "title": "답장이 늦은 이유",
+ "emoji": "👋",
+ "scene": "어젯밤 답장을 못 받은 浩然이 따지자 학습자가 불도 못 끄고 잠들었다고 털어놓는다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "浩然"
+ },
+ "learner_gender": "F",
+ "register": "chat",
+ "twist": 0,
+ "expressions": [
+  "真的假的",
+  "没问题",
+  "明天见"
+ ],
+ "key_notes": [
+  {
+   "zh": "真的假的",
+   "pinyin": "zhēn de jiǎ de",
+   "ko": "진짜야? 정말?",
+   "when": "믿기 어려운 말을 듣고 되물을 때"
+  },
+  {
+   "zh": "没问题",
+   "pinyin": "méi wèntí",
+   "ko": "문제없어",
+   "when": "부탁이나 조건을 흔쾌히 받아들일 때"
+  },
+  {
+   "zh": "明天见",
+   "pinyin": "míngtiān jiàn",
+   "ko": "내일 봐",
+   "when": "내일 만날 사람과 헤어질 때"
+  }
+ ],
+ "dictation": [
+  6,
+  8
+ ],
+ "variant": "north",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "zh": "你昨晚怎么不回我？",
+   "pinyin": "Nǐ zuówǎn zěnme bù huí wǒ?",
+   "ko": "너 어젯밤에 왜 답장 안 했어?",
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "昨",
+     "昨",
+     "zuó"
+    ],
+    [
+     "晚",
+     "晚",
+     "wǎn"
+    ],
+    [
+     "怎么",
+     "怎么",
+     "zěn me"
+    ],
+    [
+     "不",
+     "不",
+     "bù"
+    ],
+    [
+     "回",
+     "回",
+     "huí"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "zh": "抱歉，我当时睡着了。",
+   "pinyin": "Bàoqiàn, wǒ dāngshí shuìzháo le.",
+   "ko": "미안, 그때 잠들어 버렸어.",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "抱歉",
+     "抱歉",
+     "bào qiàn"
+    ],
+    [
+     "当时",
+     "当时",
+     "dāng shí"
+    ],
+    [
+     "睡着",
+     "睡着",
+     "shuì zháo"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "zh": "才九点你就睡了？",
+   "pinyin": "Cái jiǔ diǎn nǐ jiù shuì le?",
+   "ko": "겨우 아홉 시에 잤다고?",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "才",
+     "才",
+     "cái"
+    ],
+    [
+     "九点",
+     "点",
+     "diǎn"
+    ],
+    [
+     "就",
+     "就",
+     "jiù"
+    ],
+    [
+     "睡",
+     "睡",
+     "shuì"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "zh": "我太累了，甚至没关灯。",
+   "pinyin": "Wǒ tài lèi le, shènzhì méi guān dēng.",
+   "ko": "너무 피곤해서 불도 못 끄고 잤어.",
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "太",
+     "太",
+     "tài"
+    ],
+    [
+     "累",
+     "累",
+     "lèi"
+    ],
+    [
+     "甚至",
+     "甚至",
+     "shèn zhì"
+    ],
+    [
+     "没",
+     "没",
+     "méi"
+    ],
+    [
+     "关",
+     "关",
+     "guān"
+    ],
+    [
+     "灯",
+     "灯",
+     "dēng"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "zh": "我还担心发生了什么事。",
+   "pinyin": "Wǒ hái dānxīn fāshēng le shénme shì.",
+   "ko": "난 또 무슨 일 생긴 줄 알고 걱정했잖아.",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "还",
+     "还",
+     "hái"
+    ],
+    [
+     "担心",
+     "担心",
+     "dān xīn"
+    ],
+    [
+     "发生",
+     "发生",
+     "fā shēng"
+    ],
+    [
+     "什么",
+     "什么",
+     "shén me"
+    ],
+    [
+     "事",
+     "事",
+     "shì"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "zh": "真的假的？我请你喝奶茶。",
+   "pinyin": "Zhēn de jiǎ de? Wǒ qǐng nǐ hē nǎichá.",
+   "ko": "진짜야? 내가 밀크티 살게.",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "真的",
+     "真的",
+     "zhēn de"
+    ],
+    [
+     "假",
+     "假",
+     "jiǎ"
+    ],
+    [
+     "请",
+     "请",
+     "qǐng"
+    ],
+    [
+     "喝",
+     "喝",
+     "hē"
+    ],
+    [
+     "奶茶",
+     "奶茶",
+     "nǎi chá"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "zh": "好吧，那我要大杯的。",
+   "pinyin": "Hǎo ba, nà wǒ yào dà bēi de.",
+   "ko": "좋아, 그럼 난 큰 걸로.",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "好",
+     "好",
+     "hǎo"
+    ],
+    [
+     "那",
+     "那",
+     "nà"
+    ],
+    [
+     "要",
+     "要",
+     "yào"
+    ],
+    [
+     "大杯",
+     "大杯",
+     "dà bēi"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "zh": "没问题，明天见！",
+   "pinyin": "Méi wèntí, míngtiān jiàn!",
+   "ko": "문제없지, 내일 봐!",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "没",
+     "没",
+     "méi"
+    ],
+    [
+     "问题",
+     "问题",
+     "wèn tí"
+    ],
+    [
+     "明天",
+     "明天",
+     "míng tiān"
+    ],
+    [
+     "见",
+     "见",
+     "jiàn"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,279 @@
+{
+ "id": "r1_love_n22",
+ "written_by": "c",
+ "region": "R1",
+ "island": "love",
+ "kind": "chat",
+ "title": "좋아하는 사람 있어?",
+ "emoji": "💗",
+ "scene": "梦梦이 좋아하는 사람이 있냐고 묻자 학습자가 돌려 말하다가 그게 梦梦이라고 고백한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "梦梦"
+ },
+ "learner_gender": "M",
+ "register": "chat",
+ "twist": 0,
+ "expressions": [
+  "问你一个问题",
+  "我认识吗",
+  "等好久了"
+ ],
+ "key_notes": [
+  {
+   "zh": "问你一个问题",
+   "pinyin": "wèn nǐ yí ge wèntí",
+   "ko": "뭐 하나 물어볼게",
+   "when": "중요한 질문을 꺼내기 전에"
+  },
+  {
+   "zh": "我认识吗",
+   "pinyin": "wǒ rènshi ma",
+   "ko": "내가 아는 사람이야?",
+   "when": "상대가 말한 사람이 누구인지 궁금할 때"
+  },
+  {
+   "zh": "等好久了",
+   "pinyin": "děng hǎojiǔ le",
+   "ko": "오래 기다렸어",
+   "when": "기다리던 일이 드디어 이루어졌을 때"
+  }
+ ],
+ "dictation": [
+  1,
+  7
+ ],
+ "variant": "north",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "zh": "问你一个问题，行吗？",
+   "pinyin": "Wèn nǐ yí ge wèntí, xíng ma?",
+   "ko": "뭐 하나 물어봐도 돼?",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "问",
+     "问",
+     "wèn"
+    ],
+    [
+     "一个",
+     "一个",
+     "yí gè"
+    ],
+    [
+     "问题",
+     "问题",
+     "wèn tí"
+    ],
+    [
+     "行",
+     "行",
+     "xíng"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "zh": "行啊，任何问题，你问吧。",
+   "pinyin": "Xíng a, rènhé wèntí, nǐ wèn ba.",
+   "ko": "그럼, 무슨 질문이든 물어봐.",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "行",
+     "行",
+     "xíng"
+    ],
+    [
+     "任何",
+     "任何",
+     "rèn hé"
+    ],
+    [
+     "问题",
+     "问题",
+     "wèn tí"
+    ],
+    [
+     "问",
+     "问",
+     "wèn"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "zh": "你有喜欢的人吗？",
+   "pinyin": "Nǐ yǒu xǐhuan de rén ma?",
+   "ko": "너 좋아하는 사람 있어?",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "有",
+     "有",
+     "yǒu"
+    ],
+    [
+     "喜欢",
+     "喜欢",
+     "xǐ huān"
+    ],
+    [
+     "人",
+     "人",
+     "rén"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "zh": "有一个，可是她不知道。",
+   "pinyin": "Yǒu yí ge, kěshì tā bù zhīdào.",
+   "ko": "한 명 있는데, 그 사람은 몰라.",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "有",
+     "有",
+     "yǒu"
+    ],
+    [
+     "一个",
+     "一个",
+     "yí gè"
+    ],
+    [
+     "不",
+     "不",
+     "bù"
+    ],
+    [
+     "知道",
+     "知道",
+     "zhī dào"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "zh": "是谁啊？我认识吗？",
+   "pinyin": "Shì shéi a? Wǒ rènshi ma?",
+   "ko": "누군데? 내가 아는 사람이야?",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "是",
+     "是",
+     "shì"
+    ],
+    [
+     "谁",
+     "谁",
+     "shuí"
+    ],
+    [
+     "认识",
+     "认识",
+     "rèn shí"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "zh": "认识，她正在问我问题。",
+   "pinyin": "Rènshi, tā zhèngzài wèn wǒ wèntí.",
+   "ko": "알지, 지금 나한테 질문하고 있는 사람.",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "认识",
+     "认识",
+     "rèn shí"
+    ],
+    [
+     "正在",
+     "正在",
+     "zhèng zài"
+    ],
+    [
+     "问",
+     "问",
+     "wèn"
+    ],
+    [
+     "问题",
+     "问题",
+     "wèn tí"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "zh": "讨厌，我等这话等好久了。",
+   "pinyin": "Tǎoyàn, wǒ děng zhè huà děng hǎojiǔ le.",
+   "ko": "미워, 나 이 말 얼마나 기다렸는데.",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "讨厌",
+     "讨厌",
+     "tǎo yàn"
+    ],
+    [
+     "这",
+     "这",
+     "zhè"
+    ],
+    [
+     "话",
+     "话",
+     "huà"
+    ],
+    [
+     "好久",
+     "好久",
+     "hǎo jiǔ"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "zh": "那周末一起吃饭吧！",
+   "pinyin": "Nà zhōumò yìqǐ chī fàn ba!",
+   "ko": "그럼 주말에 같이 밥 먹자!",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "那",
+     "那",
+     "nà"
+    ],
+    [
+     "周末",
+     "周末",
+     "zhōu mò"
+    ],
+    [
+     "一起",
+     "一起",
+     "yì qǐ"
+    ],
+    [
+     "吃饭",
+     "吃饭",
+     "chī fàn"
+    ]
+   ]
+  }
+ ]
+}

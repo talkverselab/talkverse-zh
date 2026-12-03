@@ -1,0 +1,310 @@
+{
+ "id": "r1_friends_n11",
+ "written_by": "c",
+ "free": true,
+ "region": "R1",
+ "island": "friends",
+ "kind": "chat",
+ "title": "하루 늦은 생일 축하",
+ "emoji": "👋",
+ "scene": "학습자가 小雪의 생일을 하루 늦게 축하하고, 미안해서 밥을 사겠다고 하자 小雪은 바로 집을 나선다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "小雪"
+ },
+ "learner_gender": "M",
+ "register": "chat",
+ "twist": 0,
+ "expressions": [
+  "生日快乐",
+  "不会吧",
+  "不好意思"
+ ],
+ "key_notes": [
+  {
+   "zh": "生日快乐",
+   "pinyin": "shēngrì kuàilè",
+   "ko": "생일 축하해",
+   "when": "생일을 축하할 때"
+  },
+  {
+   "zh": "不会吧",
+   "pinyin": "bú huì ba",
+   "ko": "설마",
+   "when": "믿기 싫은 사실을 들었을 때"
+  },
+  {
+   "zh": "不好意思",
+   "pinyin": "bù hǎoyìsi",
+   "ko": "미안해, 민망하네",
+   "when": "가벼운 실수로 미안하고 멋쩍을 때"
+  }
+ ],
+ "dictation": [
+  1,
+  3
+ ],
+ "variant": "north",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "小雪，生日快乐！",
+   "pinyin": "Xiǎoxuě, shēngrì kuàilè!",
+   "ko": "샤오쉐, 생일 축하해!",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "生日",
+     "生日",
+     "shēng rì"
+    ],
+    [
+     "快乐",
+     "快乐",
+     "kuài lè"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "zh": "谢谢，可我生日是昨天。",
+   "pinyin": "Xièxie, kě wǒ shēngrì shì zuótiān.",
+   "ko": "고마워, 근데 내 생일 어제였어.",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "可",
+     "可",
+     "kě"
+    ],
+    [
+     "生日",
+     "生日",
+     "shēng rì"
+    ],
+    [
+     "是",
+     "是",
+     "shì"
+    ],
+    [
+     "昨天",
+     "昨天",
+     "zuó tiān"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "不会吧，难道我记错了？",
+   "pinyin": "Bú huì ba, nándào wǒ jì cuò le?",
+   "ko": "설마, 내가 잘못 기억한 거야?",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "不会",
+     "不会",
+     "bú huì"
+    ],
+    [
+     "难道",
+     "难道",
+     "nán dào"
+    ],
+    [
+     "记",
+     "记",
+     "jì"
+    ],
+    [
+     "错",
+     "错",
+     "cuò"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "zh": "没事，你还记得就好。",
+   "pinyin": "Méi shì, nǐ hái jìde jiù hǎo.",
+   "ko": "괜찮아, 기억해 준 것만도 어디야.",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "没",
+     "没",
+     "méi"
+    ],
+    [
+     "事",
+     "事",
+     "shì"
+    ],
+    [
+     "还",
+     "还",
+     "hái"
+    ],
+    [
+     "记得",
+     "记得",
+     "jì de"
+    ],
+    [
+     "就",
+     "就",
+     "jiù"
+    ],
+    [
+     "好",
+     "好",
+     "hǎo"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "太不好意思了，我请你吃饭。",
+   "pinyin": "Tài bù hǎoyìsi le, wǒ qǐng nǐ chī fàn.",
+   "ko": "너무 미안하다, 내가 밥 살게.",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "太",
+     "太",
+     "tài"
+    ],
+    [
+     "不好意思",
+     "不好意思",
+     "bù hǎo yì sī"
+    ],
+    [
+     "请",
+     "请",
+     "qǐng"
+    ],
+    [
+     "吃饭",
+     "吃饭",
+     "chī fàn"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "zh": "真的？那我要吃火锅。",
+   "pinyin": "Zhēn de? Nà wǒ yào chī huǒguō.",
+   "ko": "진짜? 그럼 나 훠궈 먹을래.",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "真的",
+     "真的",
+     "zhēn de"
+    ],
+    [
+     "那",
+     "那",
+     "nà"
+    ],
+    [
+     "要",
+     "要",
+     "yào"
+    ],
+    [
+     "吃",
+     "吃",
+     "chī"
+    ],
+    [
+     "火",
+     "火",
+     "huǒ"
+    ],
+    [
+     "锅",
+     "锅",
+     "guō"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "行，这次我绝对不会忘。",
+   "pinyin": "Xíng, zhè cì wǒ juéduì bú huì wàng.",
+   "ko": "좋아, 이번엔 절대 안 잊을게.",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "行",
+     "行",
+     "xíng"
+    ],
+    [
+     "这次",
+     "这次",
+     "zhè cì"
+    ],
+    [
+     "绝对",
+     "绝对",
+     "jué duì"
+    ],
+    [
+     "不会",
+     "不会",
+     "bú huì"
+    ],
+    [
+     "忘",
+     "忘",
+     "wàng"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "zh": "那就今晚，我已经出门了。",
+   "pinyin": "Nà jiù jīnwǎn, wǒ yǐjīng chū mén le.",
+   "ko": "그럼 오늘 밤, 나 벌써 집 나섰어.",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "那",
+     "那",
+     "nà"
+    ],
+    [
+     "就",
+     "就",
+     "jiù"
+    ],
+    [
+     "今晚",
+     "今晚",
+     "jīn wǎn"
+    ],
+    [
+     "已经",
+     "已经",
+     "yǐ jīng"
+    ],
+    [
+     "出门",
+     "出门",
+     "chū mén"
+    ]
+   ]
+  }
+ ]
+}

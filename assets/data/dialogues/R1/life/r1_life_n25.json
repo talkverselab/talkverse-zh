@@ -1,0 +1,309 @@
+{
+ "id": "r1_life_n25",
+ "written_by": "c",
+ "region": "R1",
+ "island": "life",
+ "kind": "chat",
+ "title": "감기 걸린 날의 따뜻한 물",
+ "emoji": "🏠",
+ "scene": "감기로 수업에 못 온 학습자에게 乐乐가 따뜻한 물을 마시라고만 하다가 죽을 사다 주기로 한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "乐乐"
+ },
+ "learner_gender": "F",
+ "register": "chat",
+ "twist": 0,
+ "expressions": [
+  "多喝热水",
+  "马上到",
+  "路上小心"
+ ],
+ "key_notes": [
+  {
+   "zh": "多喝热水",
+   "pinyin": "duō hē rè shuǐ",
+   "ko": "따뜻한 물 많이 마셔",
+   "when": "아픈 사람에게 늘 하는 걱정의 말"
+  },
+  {
+   "zh": "马上到",
+   "pinyin": "mǎshàng dào",
+   "ko": "금방 도착해",
+   "when": "곧 간다고 알릴 때"
+  },
+  {
+   "zh": "路上小心",
+   "pinyin": "lùshang xiǎoxīn",
+   "ko": "조심해서 와, 조심해서 가",
+   "when": "이동하는 사람에게 건네는 인사"
+  }
+ ],
+ "dictation": [
+  3,
+  8
+ ],
+ "variant": "north",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "zh": "你今天怎么没来上课？",
+   "pinyin": "Nǐ jīntiān zěnme méi lái shàng kè?",
+   "ko": "너 오늘 왜 수업 안 왔어?",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "今天",
+     "今天",
+     "jīn tiān"
+    ],
+    [
+     "怎么",
+     "怎么",
+     "zěn me"
+    ],
+    [
+     "没",
+     "没",
+     "méi"
+    ],
+    [
+     "来",
+     "来",
+     "lái"
+    ],
+    [
+     "上课",
+     "上课",
+     "shàng kè"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "zh": "我感冒了，头好疼。",
+   "pinyin": "Wǒ gǎnmào le, tóu hǎo téng.",
+   "ko": "나 감기 걸렸어, 머리가 너무 아파.",
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "感冒",
+     "感冒",
+     "gǎn mào"
+    ],
+    [
+     "头",
+     "头",
+     "tóu"
+    ],
+    [
+     "好",
+     "好",
+     "hǎo"
+    ],
+    [
+     "疼",
+     "疼",
+     "téng"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "zh": "看医生了吗？多喝热水。",
+   "pinyin": "Kàn yīshēng le ma? Duō hē rè shuǐ.",
+   "ko": "병원은 갔어? 따뜻한 물 많이 마셔.",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "看",
+     "看",
+     "kàn"
+    ],
+    [
+     "医生",
+     "医生",
+     "yī shēng"
+    ],
+    [
+     "多",
+     "多",
+     "duō"
+    ],
+    [
+     "喝",
+     "喝",
+     "hē"
+    ],
+    [
+     "热",
+     "热",
+     "rè"
+    ],
+    [
+     "水",
+     "水",
+     "shuǐ"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "zh": "医生也让我多喝热水。",
+   "pinyin": "Yīshēng yě ràng wǒ duō hē rè shuǐ.",
+   "ko": "의사도 따뜻한 물 많이 마시래.",
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "医生",
+     "医生",
+     "yī shēng"
+    ],
+    [
+     "也",
+     "也",
+     "yě"
+    ],
+    [
+     "让",
+     "让",
+     "ràng"
+    ],
+    [
+     "多",
+     "多",
+     "duō"
+    ],
+    [
+     "喝",
+     "喝",
+     "hē"
+    ],
+    [
+     "热",
+     "热",
+     "rè"
+    ],
+    [
+     "水",
+     "水",
+     "shuǐ"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "zh": "那我给你送点吃的？",
+   "pinyin": "Nà wǒ gěi nǐ sòng diǎn chī de?",
+   "ko": "그럼 먹을 것 좀 갖다줄까?",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "那",
+     "那",
+     "nà"
+    ],
+    [
+     "送",
+     "送",
+     "sòng"
+    ],
+    [
+     "点",
+     "点",
+     "diǎn"
+    ],
+    [
+     "吃",
+     "吃",
+     "chī"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "zh": "真的吗？我想喝粥。",
+   "pinyin": "Zhēn de ma? Wǒ xiǎng hē zhōu.",
+   "ko": "진짜? 나 죽 먹고 싶어.",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "真的",
+     "真的",
+     "zhēn de"
+    ],
+    [
+     "想",
+     "想",
+     "xiǎng"
+    ],
+    [
+     "喝粥",
+     "喝粥",
+     "hē zhōu"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "zh": "行，你等着，我马上到。",
+   "pinyin": "Xíng, nǐ děng zhe, wǒ mǎshàng dào.",
+   "ko": "알았어, 기다려, 금방 갈게.",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "行",
+     "行",
+     "xíng"
+    ],
+    [
+     "马上",
+     "马上",
+     "mǎ shàng"
+    ],
+    [
+     "到",
+     "到",
+     "dào"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "zh": "你太好了，路上小心！",
+   "pinyin": "Nǐ tài hǎo le, lùshang xiǎoxīn!",
+   "ko": "넌 진짜 최고야, 조심해서 와!",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "太",
+     "太",
+     "tài"
+    ],
+    [
+     "好",
+     "好",
+     "hǎo"
+    ],
+    [
+     "路上",
+     "路上",
+     "lù shàng"
+    ],
+    [
+     "小心",
+     "小心",
+     "xiǎo xīn"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,280 @@
+{
+ "id": "r1_friends_n01",
+ "written_by": "c",
+ "free": true,
+ "region": "R1",
+ "island": "friends",
+ "kind": "chat",
+ "title": "앱에서 처음 건넨 인사",
+ "emoji": "👋",
+ "scene": "언어교류 앱에서 학습자가 처음으로 小丽에게 말을 걸고, 긴장한 나머지 엉뚱한 부탁을 한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "小丽"
+ },
+ "learner_gender": "M",
+ "register": "chat",
+ "twist": 0,
+ "expressions": [
+  "哪里哪里",
+  "都可以",
+  "明天再聊"
+ ],
+ "key_notes": [
+  {
+   "zh": "哪里哪里",
+   "pinyin": "nǎli nǎli",
+   "ko": "아니에요, 별말씀을",
+   "when": "칭찬을 들었을 때 겸손하게 받아넘길 때"
+  },
+  {
+   "zh": "都可以",
+   "pinyin": "dōu kěyǐ",
+   "ko": "다 괜찮아",
+   "when": "뭘 할지 상대에게 맡길 때"
+  },
+  {
+   "zh": "明天再聊",
+   "pinyin": "míngtiān zài liáo",
+   "ko": "내일 또 얘기하자",
+   "when": "채팅을 마무리하면서 다음을 기약할 때"
+  }
+ ],
+ "dictation": [
+  3,
+  8
+ ],
+ "variant": "north",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "你好，我叫{name}。",
+   "pinyin": "Nǐ hǎo, wǒ jiào {name}.",
+   "ko": "안녕, 난 {name}!",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "你好",
+     "你好",
+     "nǐ hǎo"
+    ],
+    [
+     "叫",
+     "叫",
+     "jiào"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "zh": "嘿，你中文非常不错啊！",
+   "pinyin": "Hēi, nǐ Zhōngwén fēicháng búcuò a!",
+   "ko": "어, 너 중국어 진짜 잘하네!",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "中文",
+     "中文",
+     "zhōng wén"
+    ],
+    [
+     "非常",
+     "非常",
+     "fēi cháng"
+    ],
+    [
+     "不错",
+     "不错",
+     "bù cuò"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "哪里哪里，我才开始学。",
+   "pinyin": "Nǎli nǎli, wǒ cái kāishǐ xué.",
+   "ko": "아니야 아니야, 이제 막 배우기 시작했어.",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "哪里",
+     "哪里",
+     "nǎ lǐ"
+    ],
+    [
+     "哪里",
+     "哪里",
+     "nǎ lǐ"
+    ],
+    [
+     "才",
+     "才",
+     "cái"
+    ],
+    [
+     "开始",
+     "开始",
+     "kāi shǐ"
+    ],
+    [
+     "学",
+     "学",
+     "xué"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "zh": "那你想聊点什么？",
+   "pinyin": "Nà nǐ xiǎng liáo diǎn shénme?",
+   "ko": "그럼 무슨 얘기 하고 싶어?",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "那",
+     "那",
+     "nà"
+    ],
+    [
+     "想",
+     "想",
+     "xiǎng"
+    ],
+    [
+     "聊",
+     "聊",
+     "liáo"
+    ],
+    [
+     "点",
+     "点",
+     "diǎn"
+    ],
+    [
+     "什么",
+     "什么",
+     "shén me"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "都可以，但是你说慢一点。",
+   "pinyin": "Dōu kěyǐ, dànshì nǐ shuō màn yìdiǎn.",
+   "ko": "다 좋아, 근데 좀 천천히 말해 줘.",
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "都",
+     "都",
+     "dōu"
+    ],
+    [
+     "说",
+     "说",
+     "shuō"
+    ],
+    [
+     "慢",
+     "慢",
+     "màn"
+    ],
+    [
+     "一点",
+     "一点",
+     "yì diǎn"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "zh": "我在打字，怎么慢啊？",
+   "pinyin": "Wǒ zài dǎ zì, zěnme màn a?",
+   "ko": "나 지금 타자 치는데, 어떻게 천천히 해?",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "打",
+     "打",
+     "dǎ"
+    ],
+    [
+     "字",
+     "字",
+     "zì"
+    ],
+    [
+     "怎么",
+     "怎么",
+     "zěn me"
+    ],
+    [
+     "慢",
+     "慢",
+     "màn"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "噢，对哦，我太紧张了。",
+   "pinyin": "Ō, duì o, wǒ tài jǐnzhāng le.",
+   "ko": "아, 맞다, 내가 너무 긴장했나 봐.",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "太",
+     "太",
+     "tài"
+    ],
+    [
+     "紧张",
+     "紧张",
+     "jǐn zhāng"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "zh": "哈哈没事啦，明天再聊！",
+   "pinyin": "Hāhā méi shì la, míngtiān zài liáo!",
+   "ko": "하하 괜찮아, 내일 또 얘기하자!",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "没",
+     "没",
+     "méi"
+    ],
+    [
+     "事",
+     "事",
+     "shì"
+    ],
+    [
+     "明天",
+     "明天",
+     "míng tiān"
+    ],
+    [
+     "再",
+     "再",
+     "zài"
+    ],
+    [
+     "聊",
+     "聊",
+     "liáo"
+    ]
+   ]
+  }
+ ]
+}

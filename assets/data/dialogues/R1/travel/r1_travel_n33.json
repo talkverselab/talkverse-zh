@@ -1,0 +1,299 @@
+{
+ "id": "r1_travel_n33",
+ "written_by": "c",
+ "region": "R1",
+ "island": "travel",
+ "kind": "chat",
+ "title": "바다는 어디 가고 음식 사진만",
+ "emoji": "✈️",
+ "scene": "바닷가에 간 학습자가 사진을 보내는데, 일하고 있는 志强이 보니 전부 음식 사진이다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "志强"
+ },
+ "learner_gender": "F",
+ "register": "chat",
+ "twist": 0,
+ "expressions": [
+  "太美了",
+  "真羡慕你",
+  "一点点"
+ ],
+ "key_notes": [
+  {
+   "zh": "太美了",
+   "pinyin": "tài měi le",
+   "ko": "너무 예쁘다",
+   "when": "경치나 사진을 보고 감탄할 때"
+  },
+  {
+   "zh": "真羡慕你",
+   "pinyin": "zhēn xiànmù nǐ",
+   "ko": "진짜 부럽다",
+   "when": "상대의 상황이 부러울 때"
+  },
+  {
+   "zh": "一点点",
+   "pinyin": "yì diǎndiǎn",
+   "ko": "아주 조금",
+   "when": "양이 아주 적다고 할 때"
+  }
+ ],
+ "dictation": [
+  2,
+  3
+ ],
+ "variant": "north",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "zh": "你到海边了吗？那里怎样？",
+   "pinyin": "Nǐ dào hǎibiān le ma? Nàli zěnyàng?",
+   "ko": "바닷가에 도착했어? 거기 어때?",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "到",
+     "到",
+     "dào"
+    ],
+    [
+     "海边",
+     "海边",
+     "hǎi biān"
+    ],
+    [
+     "那里",
+     "那里",
+     "nà lǐ"
+    ],
+    [
+     "怎样",
+     "怎样",
+     "zěn yàng"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "zh": "到了，这里的一切都太美了！",
+   "pinyin": "Dào le, zhèli de yíqiè dōu tài měi le!",
+   "ko": "도착했어, 여기는 전부 다 너무 예뻐!",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "到",
+     "到",
+     "dào"
+    ],
+    [
+     "这里",
+     "这里",
+     "zhè lǐ"
+    ],
+    [
+     "一切",
+     "一切",
+     "yī qiè"
+    ],
+    [
+     "都",
+     "都",
+     "dōu"
+    ],
+    [
+     "太",
+     "太",
+     "tài"
+    ],
+    [
+     "美",
+     "美",
+     "měi"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "zh": "真羡慕你，我还在上班。",
+   "pinyin": "Zhēn xiànmù nǐ, wǒ hái zài shàng bān.",
+   "ko": "진짜 부럽다, 난 아직 일하는 중인데.",
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "真",
+     "真",
+     "zhēn"
+    ],
+    [
+     "羡慕",
+     "羡慕",
+     "xiàn mù"
+    ],
+    [
+     "还",
+     "还",
+     "hái"
+    ],
+    [
+     "上班",
+     "上班",
+     "shàng bān"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "zh": "我发几张照片给你看。",
+   "pinyin": "Wǒ fā jǐ zhāng zhàopiàn gěi nǐ kàn.",
+   "ko": "사진 몇 장 보내 줄게.",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "发",
+     "发",
+     "fā"
+    ],
+    [
+     "张",
+     "张",
+     "zhāng"
+    ],
+    [
+     "照片",
+     "照片",
+     "zhào piān"
+    ],
+    [
+     "看",
+     "看",
+     "kàn"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "zh": "怎么都是吃的，海呢？",
+   "pinyin": "Zěnme dōu shì chī de, hǎi ne?",
+   "ko": "왜 전부 먹는 거야, 바다는?",
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "怎么",
+     "怎么",
+     "zěn me"
+    ],
+    [
+     "都",
+     "都",
+     "dōu"
+    ],
+    [
+     "是",
+     "是",
+     "shì"
+    ],
+    [
+     "吃",
+     "吃",
+     "chī"
+    ],
+    [
+     "海",
+     "海",
+     "hǎi"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "zh": "海在后面，你看不到吗？",
+   "pinyin": "Hǎi zài hòumiàn, nǐ kàn bu dào ma?",
+   "ko": "바다는 뒤에 있잖아, 안 보여?",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "海",
+     "海",
+     "hǎi"
+    ],
+    [
+     "后面",
+     "后面",
+     "hòu miàn"
+    ],
+    [
+     "看",
+     "看",
+     "kàn"
+    ],
+    [
+     "不到",
+     "不到",
+     "bú dào"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "zh": "看到了，就一点点。",
+   "pinyin": "Kàndào le, jiù yì diǎndiǎn.",
+   "ko": "보이네, 아주 쬐끔.",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "看到",
+     "看到",
+     "kàn dào"
+    ],
+    [
+     "就",
+     "就",
+     "jiù"
+    ],
+    [
+     "一点点",
+     "一点点",
+     "yì diǎn diǎn"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "zh": "好吧，我再去拍，等着！",
+   "pinyin": "Hǎo ba, wǒ zài qù pāi, děng zhe!",
+   "ko": "알았어, 다시 찍어 올게, 기다려!",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "好",
+     "好",
+     "hǎo"
+    ],
+    [
+     "再",
+     "再",
+     "zài"
+    ],
+    [
+     "去",
+     "去",
+     "qù"
+    ],
+    [
+     "拍",
+     "拍",
+     "pāi"
+    ]
+   ]
+  }
+ ]
+}

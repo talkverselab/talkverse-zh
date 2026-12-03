@@ -1,0 +1,300 @@
+{
+ "id": "r1_friends_n08",
+ "written_by": "c",
+ "free": true,
+ "region": "R1",
+ "island": "friends",
+ "kind": "chat",
+ "title": "주말에 공원 갈 사람",
+ "emoji": "👋",
+ "scene": "학습자가 주말에 공원에 가자고 하자, 늦잠꾸러기 小北가 시간을 오후로 미룬다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "小北"
+ },
+ "learner_gender": "F",
+ "register": "chat",
+ "twist": 0,
+ "expressions": [
+  "还没想好",
+  "要不要一起",
+  "说定了"
+ ],
+ "key_notes": [
+  {
+   "zh": "还没想好",
+   "pinyin": "hái méi xiǎng hǎo",
+   "ko": "아직 못 정했어",
+   "when": "계획을 물었는데 아직 정한 게 없을 때"
+  },
+  {
+   "zh": "要不要一起",
+   "pinyin": "yào bu yào yìqǐ",
+   "ko": "같이 할래?",
+   "when": "상대를 가볍게 끼워 줄 때"
+  },
+  {
+   "zh": "说定了",
+   "pinyin": "shuō dìng le",
+   "ko": "약속한 거야",
+   "when": "약속을 확정 지을 때"
+  }
+ ],
+ "dictation": [
+  2,
+  5
+ ],
+ "variant": "north",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "周末你有什么打算？",
+   "pinyin": "Zhōumò nǐ yǒu shénme dǎsuàn?",
+   "ko": "주말에 뭐 할 계획이야?",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "周末",
+     "周末",
+     "zhōu mò"
+    ],
+    [
+     "有",
+     "有",
+     "yǒu"
+    ],
+    [
+     "什么",
+     "什么",
+     "shén me"
+    ],
+    [
+     "打算",
+     "打算",
+     "dǎ suàn"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "zh": "还没想好，你决定吧。",
+   "pinyin": "Hái méi xiǎng hǎo, nǐ juédìng ba.",
+   "ko": "아직 생각 안 했어, 네가 정해.",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "还",
+     "还",
+     "hái"
+    ],
+    [
+     "没",
+     "没",
+     "méi"
+    ],
+    [
+     "想",
+     "想",
+     "xiǎng"
+    ],
+    [
+     "好",
+     "好",
+     "hǎo"
+    ],
+    [
+     "决定",
+     "决定",
+     "jué dìng"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "我想去公园，或者看电影。",
+   "pinyin": "Wǒ xiǎng qù gōngyuán, huòzhě kàn diànyǐng.",
+   "ko": "난 공원에 가거나 영화 보고 싶어.",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "想",
+     "想",
+     "xiǎng"
+    ],
+    [
+     "去",
+     "去",
+     "qù"
+    ],
+    [
+     "公园",
+     "公园",
+     "gōng yuán"
+    ],
+    [
+     "看",
+     "看",
+     "kàn"
+    ],
+    [
+     "电影",
+     "电影",
+     "diàn yǐng"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "zh": "公园吧，就你一个人去吗？",
+   "pinyin": "Gōngyuán ba, jiù nǐ yí ge rén qù ma?",
+   "ko": "공원이 낫겠다, 너 혼자 가려고?",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "公园",
+     "公园",
+     "gōng yuán"
+    ],
+    [
+     "就",
+     "就",
+     "jiù"
+    ],
+    [
+     "一个",
+     "一个",
+     "yí gè"
+    ],
+    [
+     "人",
+     "人",
+     "rén"
+    ],
+    [
+     "去",
+     "去",
+     "qù"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "对啊，要不要一起？",
+   "pinyin": "Duì a, yào bu yào yìqǐ?",
+   "ko": "응, 같이 갈래?",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "要",
+     "要",
+     "yào"
+    ],
+    [
+     "不要",
+     "不要",
+     "bú yào"
+    ],
+    [
+     "一起",
+     "一起",
+     "yì qǐ"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "zh": "好啊，不过我起不来。",
+   "pinyin": "Hǎo a, búguò wǒ qǐ bu lái.",
+   "ko": "좋아, 근데 나 못 일어나.",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "好",
+     "好",
+     "hǎo"
+    ],
+    [
+     "起",
+     "起",
+     "qǐ"
+    ],
+    [
+     "不",
+     "不",
+     "bù"
+    ],
+    [
+     "来",
+     "来",
+     "lái"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "那下午两点之后，可以吧？",
+   "pinyin": "Nà xiàwǔ liǎng diǎn zhīhòu, kěyǐ ba?",
+   "ko": "그럼 오후 두 시 이후로, 그건 되지?",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "那",
+     "那",
+     "nà"
+    ],
+    [
+     "下午",
+     "下午",
+     "xià wǔ"
+    ],
+    [
+     "两点",
+     "点",
+     "diǎn"
+    ],
+    [
+     "之后",
+     "之后",
+     "zhī hòu"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "zh": "可以，就这么说定了！",
+   "pinyin": "Kěyǐ, jiù zhème shuō dìng le!",
+   "ko": "돼, 그럼 그렇게 정한 거다!",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "就",
+     "就",
+     "jiù"
+    ],
+    [
+     "这么",
+     "这么",
+     "zhè me"
+    ],
+    [
+     "说",
+     "说",
+     "shuō"
+    ],
+    [
+     "定",
+     "定",
+     "dìng"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,314 @@
+{
+ "id": "r1_life_n28",
+ "written_by": "c",
+ "region": "R1",
+ "island": "life",
+ "kind": "chat",
+ "title": "금방 온다던 친구",
+ "emoji": "🏠",
+ "scene": "약속 장소에서 기다리는 학습자에게 小东이 계속 다 왔다고 하지만, 사실은 방금 일어났다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "小东"
+ },
+ "learner_gender": "M",
+ "register": "chat",
+ "twist": 0,
+ "expressions": [
+  "等半天了",
+  "在路上了",
+  "太过分了"
+ ],
+ "key_notes": [
+  {
+   "zh": "等半天了",
+   "pinyin": "děng bàntiān le",
+   "ko": "한참 기다렸어",
+   "when": "오래 기다려서 짜증 날 때"
+  },
+  {
+   "zh": "在路上了",
+   "pinyin": "zài lùshang le",
+   "ko": "가는 중이야",
+   "when": "늦을 때 곧 도착한다고 둘러댈 때"
+  },
+  {
+   "zh": "太过分了",
+   "pinyin": "tài guòfèn le",
+   "ko": "너무하네",
+   "when": "상대가 선을 넘었을 때"
+  }
+ ],
+ "dictation": [
+  1,
+  7
+ ],
+ "variant": "north",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "你什么时候到？我等半天了。",
+   "pinyin": "Nǐ shénme shíhou dào? Wǒ děng bàntiān le.",
+   "ko": "너 언제 도착해? 나 한참 기다렸어.",
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "什么",
+     "什么",
+     "shén me"
+    ],
+    [
+     "时候",
+     "时候",
+     "shí hòu"
+    ],
+    [
+     "到",
+     "到",
+     "dào"
+    ],
+    [
+     "半天",
+     "半天",
+     "bàn tiān"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "zh": "马上到，已经在路上了。",
+   "pinyin": "Mǎshàng dào, yǐjīng zài lùshang le.",
+   "ko": "금방 가, 벌써 가는 중이야.",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "马上",
+     "马上",
+     "mǎ shàng"
+    ],
+    [
+     "到",
+     "到",
+     "dào"
+    ],
+    [
+     "已经",
+     "已经",
+     "yǐ jīng"
+    ],
+    [
+     "路上",
+     "路上",
+     "lù shàng"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "你十分钟前也这么说。",
+   "pinyin": "Nǐ shí fēnzhōng qián yě zhème shuō.",
+   "ko": "너 십 분 전에도 그렇게 말했어.",
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "十分钟",
+     "分钟",
+     "fēn zhōng"
+    ],
+    [
+     "前",
+     "前",
+     "qián"
+    ],
+    [
+     "也",
+     "也",
+     "yě"
+    ],
+    [
+     "这么",
+     "这么",
+     "zhè me"
+    ],
+    [
+     "说",
+     "说",
+     "shuō"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "zh": "这次是真的，我看见你了。",
+   "pinyin": "Zhè cì shì zhēn de, wǒ kànjiàn nǐ le.",
+   "ko": "이번엔 진짜야, 너 보여.",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "这次",
+     "这次",
+     "zhè cì"
+    ],
+    [
+     "是",
+     "是",
+     "shì"
+    ],
+    [
+     "真的",
+     "真的",
+     "zhēn de"
+    ],
+    [
+     "看见",
+     "看见",
+     "kàn jiàn"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "是吗？那我穿什么衣服？",
+   "pinyin": "Shì ma? Nà wǒ chuān shénme yīfu?",
+   "ko": "그래? 그럼 나 무슨 옷 입었는데?",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "是",
+     "是",
+     "shì"
+    ],
+    [
+     "那",
+     "那",
+     "nà"
+    ],
+    [
+     "穿",
+     "穿",
+     "chuān"
+    ],
+    [
+     "什么",
+     "什么",
+     "shén me"
+    ],
+    [
+     "衣服",
+     "衣服",
+     "yī fú"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "zh": "好吧，其实我刚起床。",
+   "pinyin": "Hǎo ba, qíshí wǒ gāng qǐchuáng.",
+   "ko": "알았어, 사실 나 방금 일어났어.",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "好",
+     "好",
+     "hǎo"
+    ],
+    [
+     "其实",
+     "其实",
+     "qí shí"
+    ],
+    [
+     "刚",
+     "刚",
+     "gāng"
+    ],
+    [
+     "起床",
+     "起床",
+     "qǐ chuáng"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "我就知道！你这混蛋太过分了！",
+   "pinyin": "Wǒ jiù zhīdào! Nǐ zhè húndàn tài guòfèn le!",
+   "ko": "그럴 줄 알았어! 이 나쁜 놈, 진짜 너무해!",
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "就",
+     "就",
+     "jiù"
+    ],
+    [
+     "知道",
+     "知道",
+     "zhī dào"
+    ],
+    [
+     "这",
+     "这",
+     "zhè"
+    ],
+    [
+     "混蛋",
+     "混蛋",
+     "hùn dàn"
+    ],
+    [
+     "太",
+     "太",
+     "tài"
+    ],
+    [
+     "过分",
+     "过分",
+     "guò fèn"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "zh": "别生气，今天的饭我请！",
+   "pinyin": "Bié shēngqì, jīntiān de fàn wǒ qǐng!",
+   "ko": "화내지 마, 오늘 밥은 내가 살게!",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "别",
+     "别",
+     "bié"
+    ],
+    [
+     "生气",
+     "生气",
+     "shēng qì"
+    ],
+    [
+     "今天",
+     "今天",
+     "jīn tiān"
+    ],
+    [
+     "饭",
+     "饭",
+     "fàn"
+    ],
+    [
+     "请",
+     "请",
+     "qǐng"
+    ]
+   ]
+  }
+ ]
+}

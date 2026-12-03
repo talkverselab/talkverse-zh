@@ -1,0 +1,290 @@
+{
+ "id": "r1_friends_n10",
+ "written_by": "c",
+ "free": true,
+ "region": "R1",
+ "island": "friends",
+ "kind": "chat",
+ "title": "프로필 사진이 바뀌었네",
+ "emoji": "👋",
+ "scene": "학습자가 프로필 사진을 바꾸자 晨晨이 실물이랑 다르다고 놀린다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "晨晨"
+ },
+ "learner_gender": "F",
+ "register": "chat",
+ "twist": 0,
+ "expressions": [
+  "好看吗",
+  "你说得都对",
+  "不跟你说了"
+ ],
+ "key_notes": [
+  {
+   "zh": "好看吗",
+   "pinyin": "hǎokàn ma",
+   "ko": "예뻐? 괜찮아?",
+   "when": "사진이나 옷이 어떤지 의견을 물을 때"
+  },
+  {
+   "zh": "你说得都对",
+   "pinyin": "nǐ shuō de dōu duì",
+   "ko": "네 말이 다 맞아",
+   "when": "말싸움을 접고 대충 져 줄 때"
+  },
+  {
+   "zh": "不跟你说了",
+   "pinyin": "bù gēn nǐ shuō le",
+   "ko": "너랑 말 안 해",
+   "when": "삐친 척하며 대화를 끊을 때"
+  }
+ ],
+ "dictation": [
+  2,
+  7
+ ],
+ "variant": "north",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "zh": "你换头像了？",
+   "pinyin": "Nǐ huàn tóuxiàng le?",
+   "ko": "너 프로필 사진 바꿨어?",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "换",
+     "换",
+     "huàn"
+    ],
+    [
+     "头",
+     "头",
+     "tóu"
+    ],
+    [
+     "像",
+     "像",
+     "xiàng"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "zh": "对啊，你觉得好看吗？",
+   "pinyin": "Duì a, nǐ juéde hǎokàn ma?",
+   "ko": "응, 네가 보기에 예뻐?",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "觉得",
+     "觉得",
+     "jué de"
+    ],
+    [
+     "好看",
+     "好看",
+     "hǎo kàn"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "zh": "好看，就是不太像你。",
+   "pinyin": "Hǎokàn, jiùshì bú tài xiàng nǐ.",
+   "ko": "예뻐, 근데 너 같지가 않아.",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "好看",
+     "好看",
+     "hǎo kàn"
+    ],
+    [
+     "就是",
+     "就是",
+     "jiù shì"
+    ],
+    [
+     "不",
+     "不",
+     "bù"
+    ],
+    [
+     "太",
+     "太",
+     "tài"
+    ],
+    [
+     "像",
+     "像",
+     "xiàng"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "zh": "哪里不像了？这就是真正的我！",
+   "pinyin": "Nǎli bú xiàng le? Zhè jiùshì zhēnzhèng de wǒ!",
+   "ko": "어디가 안 닮았다는 거야? 이게 진짜 나야!",
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "哪里",
+     "哪里",
+     "nǎ lǐ"
+    ],
+    [
+     "不",
+     "不",
+     "bù"
+    ],
+    [
+     "像",
+     "像",
+     "xiàng"
+    ],
+    [
+     "这",
+     "这",
+     "zhè"
+    ],
+    [
+     "就是",
+     "就是",
+     "jiù shì"
+    ],
+    [
+     "真正",
+     "真正",
+     "zhēn zhèng"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "zh": "照片里的小姐姐眼睛很大。",
+   "pinyin": "Zhàopiàn li de xiǎojiějie yǎnjing hěn dà.",
+   "ko": "사진 속 언니는 눈이 엄청 큰데.",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "照片",
+     "照片",
+     "zhào piān"
+    ],
+    [
+     "里",
+     "里",
+     "lǐ"
+    ],
+    [
+     "眼睛",
+     "眼睛",
+     "yǎn jīng"
+    ],
+    [
+     "很大",
+     "很大",
+     "hěn dà"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "zh": "我的眼睛本来就大！",
+   "pinyin": "Wǒ de yǎnjing běnlái jiù dà!",
+   "ko": "내 눈은 원래 커!",
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "眼睛",
+     "眼睛",
+     "yǎn jīng"
+    ],
+    [
+     "本来",
+     "本来",
+     "běn lái"
+    ],
+    [
+     "就",
+     "就",
+     "jiù"
+    ],
+    [
+     "大",
+     "大",
+     "dà"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "zh": "好好好，你说得都对。",
+   "pinyin": "Hǎo hǎo hǎo, nǐ shuō de dōu duì.",
+   "ko": "그래그래, 네 말이 다 맞아.",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "好好",
+     "好好",
+     "hǎo hǎo"
+    ],
+    [
+     "好",
+     "好",
+     "hǎo"
+    ],
+    [
+     "说",
+     "说",
+     "shuō"
+    ],
+    [
+     "都",
+     "都",
+     "dōu"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "zh": "不跟你说了，我去吃饭。",
+   "pinyin": "Bù gēn nǐ shuō le, wǒ qù chī fàn.",
+   "ko": "너랑 말 안 해, 나 밥 먹으러 간다.",
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "不",
+     "不",
+     "bù"
+    ],
+    [
+     "说",
+     "说",
+     "shuō"
+    ],
+    [
+     "去",
+     "去",
+     "qù"
+    ],
+    [
+     "吃饭",
+     "吃饭",
+     "chī fàn"
+    ]
+   ]
+  }
+ ]
+}

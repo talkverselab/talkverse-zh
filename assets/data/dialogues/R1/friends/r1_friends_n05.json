@@ -1,0 +1,295 @@
+{
+ "id": "r1_friends_n05",
+ "written_by": "c",
+ "free": true,
+ "region": "R1",
+ "island": "friends",
+ "kind": "chat",
+ "title": "처음 해 보는 음성 통화",
+ "emoji": "👋",
+ "scene": "타자가 귀찮아진 雨桐이 전화하자고 하자 학습자가 긴장해서 시간을 끈다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "雨桐"
+ },
+ "learner_gender": "M",
+ "register": "chat",
+ "twist": 0,
+ "expressions": [
+  "怕什么",
+  "没关系",
+  "等我一下"
+ ],
+ "key_notes": [
+  {
+   "zh": "怕什么",
+   "pinyin": "pà shénme",
+   "ko": "뭐가 무서워",
+   "when": "겁내는 상대에게 괜찮다고 등 떠밀 때"
+  },
+  {
+   "zh": "没关系",
+   "pinyin": "méi guānxi",
+   "ko": "괜찮아",
+   "when": "상대가 미안해하거나 걱정할 때 안심시키면서"
+  },
+  {
+   "zh": "等我一下",
+   "pinyin": "děng wǒ yíxià",
+   "ko": "잠깐만 기다려",
+   "when": "잠깐 자리를 비우거나 준비가 필요할 때"
+  }
+ ],
+ "dictation": [
+  3,
+  6
+ ],
+ "variant": "north",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "zh": "打字好累，能打电话吗？",
+   "pinyin": "Dǎ zì hǎo lèi, néng dǎ diànhuà ma?",
+   "ko": "타자 치기 힘들다, 전화해도 돼?",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "打",
+     "打",
+     "dǎ"
+    ],
+    [
+     "字",
+     "字",
+     "zì"
+    ],
+    [
+     "好",
+     "好",
+     "hǎo"
+    ],
+    [
+     "累",
+     "累",
+     "lèi"
+    ],
+    [
+     "能",
+     "能",
+     "néng"
+    ],
+    [
+     "打电话",
+     "打电话",
+     "dǎ diàn huà"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "zh": "你确定吗？我有些紧张。",
+   "pinyin": "Nǐ quèdìng ma? Wǒ yǒuxiē jǐnzhāng.",
+   "ko": "정말이야? 나 좀 긴장되는데.",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "确定",
+     "确定",
+     "què dìng"
+    ],
+    [
+     "有些",
+     "有些",
+     "yǒu xiē"
+    ],
+    [
+     "紧张",
+     "紧张",
+     "jǐn zhāng"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "zh": "怕什么，我又不吃人。",
+   "pinyin": "Pà shénme, wǒ yòu bù chī rén.",
+   "ko": "뭐가 무서워, 내가 잡아먹는 것도 아닌데.",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "怕",
+     "怕",
+     "pà"
+    ],
+    [
+     "什么",
+     "什么",
+     "shén me"
+    ],
+    [
+     "又",
+     "又",
+     "yòu"
+    ],
+    [
+     "不",
+     "不",
+     "bù"
+    ],
+    [
+     "吃",
+     "吃",
+     "chī"
+    ],
+    [
+     "人",
+     "人",
+     "rén"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "zh": "对我来说，打电话太难了。",
+   "pinyin": "Duì wǒ lái shuō, dǎ diànhuà tài nán le.",
+   "ko": "나한테는 전화가 너무 어려워.",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "打电话",
+     "打电话",
+     "dǎ diàn huà"
+    ],
+    [
+     "太",
+     "太",
+     "tài"
+    ],
+    [
+     "难",
+     "难",
+     "nán"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "zh": "没关系，相信我，我慢慢听。",
+   "pinyin": "Méi guānxi, xiāngxìn wǒ, wǒ mànmàn tīng.",
+   "ko": "괜찮아, 나 믿어, 천천히 들을게.",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "没关系",
+     "没关系",
+     "méi guān xì"
+    ],
+    [
+     "相信",
+     "相信",
+     "xiāng xìn"
+    ],
+    [
+     "慢慢",
+     "慢慢",
+     "màn màn"
+    ],
+    [
+     "听",
+     "听",
+     "tīng"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "zh": "那等我一下，我找耳机。",
+   "pinyin": "Nà děng wǒ yíxià, wǒ zhǎo ěrjī.",
+   "ko": "그럼 잠깐만, 이어폰 좀 찾고.",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "那",
+     "那",
+     "nà"
+    ],
+    [
+     "一下",
+     "一下",
+     "yī xià"
+    ],
+    [
+     "找",
+     "找",
+     "zhǎo"
+    ],
+    [
+     "耳机",
+     "耳机",
+     "ěr jī"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "zh": "快点，我给你三分钟。",
+   "pinyin": "Kuài diǎn, wǒ gěi nǐ sān fēnzhōng.",
+   "ko": "빨리 해, 삼 분 준다.",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "快",
+     "快",
+     "kuài"
+    ],
+    [
+     "点",
+     "点",
+     "diǎn"
+    ],
+    [
+     "分钟",
+     "分钟",
+     "fēn zhōng"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "zh": "好了好了，你打过来吧！",
+   "pinyin": "Hǎo le hǎo le, nǐ dǎ guòlai ba!",
+   "ko": "됐어 됐어, 전화 걸어!",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "好",
+     "好",
+     "hǎo"
+    ],
+    [
+     "好",
+     "好",
+     "hǎo"
+    ],
+    [
+     "打",
+     "打",
+     "dǎ"
+    ],
+    [
+     "过来",
+     "过来",
+     "guò lái"
+    ]
+   ]
+  }
+ ]
+}

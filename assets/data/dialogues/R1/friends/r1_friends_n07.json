@@ -1,0 +1,310 @@
+{
+ "id": "r1_friends_n07",
+ "written_by": "c",
+ "free": true,
+ "region": "R1",
+ "island": "friends",
+ "kind": "chat",
+ "title": "요즘 듣는 노래",
+ "emoji": "👋",
+ "scene": "思思가 요즘 뭘 듣냐고 묻자 학습자는 중국 노래로 공부 중이라는데, 알아들은 건 한마디뿐이다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "思思"
+ },
+ "learner_gender": "M",
+ "register": "chat",
+ "twist": 0,
+ "expressions": [
+  "真的吗",
+  "有没有",
+  "太好了"
+ ],
+ "key_notes": [
+  {
+   "zh": "真的吗",
+   "pinyin": "zhēn de ma",
+   "ko": "진짜?",
+   "when": "상대 말이 놀랍거나 반가워서 되물을 때"
+  },
+  {
+   "zh": "有没有",
+   "pinyin": "yǒu méiyǒu",
+   "ko": "~ 있어 없어?",
+   "when": "뭔가 있는지 편하게 물을 때"
+  },
+  {
+   "zh": "太好了",
+   "pinyin": "tài hǎo le",
+   "ko": "잘됐다",
+   "when": "반가운 소식이나 제안에 기뻐할 때"
+  }
+ ],
+ "dictation": [
+  3,
+  8
+ ],
+ "variant": "north",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "zh": "你最近在听什么歌？",
+   "pinyin": "Nǐ zuìjìn zài tīng shénme gē?",
+   "ko": "너 요즘 무슨 노래 들어?",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "最近",
+     "最近",
+     "zuì jìn"
+    ],
+    [
+     "听",
+     "听",
+     "tīng"
+    ],
+    [
+     "什么",
+     "什么",
+     "shén me"
+    ],
+    [
+     "歌",
+     "歌",
+     "gē"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "zh": "我在听中文歌，学中文。",
+   "pinyin": "Wǒ zài tīng Zhōngwén gē, xué Zhōngwén.",
+   "ko": "중국 노래 들어, 중국어 공부하려고.",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "听",
+     "听",
+     "tīng"
+    ],
+    [
+     "中文",
+     "中文",
+     "zhōng wén"
+    ],
+    [
+     "歌",
+     "歌",
+     "gē"
+    ],
+    [
+     "学",
+     "学",
+     "xué"
+    ],
+    [
+     "中文",
+     "中文",
+     "zhōng wén"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "zh": "真的吗？能听懂多少？",
+   "pinyin": "Zhēn de ma? Néng tīng dǒng duōshao?",
+   "ko": "진짜? 얼마나 알아들어?",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "真的",
+     "真的",
+     "zhēn de"
+    ],
+    [
+     "能",
+     "能",
+     "néng"
+    ],
+    [
+     "听",
+     "听",
+     "tīng"
+    ],
+    [
+     "懂",
+     "懂",
+     "dǒng"
+    ],
+    [
+     "多少",
+     "多少",
+     "duō shǎo"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "zh": "只听懂了我爱你。",
+   "pinyin": "Zhǐ tīng dǒng le wǒ ài nǐ.",
+   "ko": "‘사랑해’만 알아들었어.",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "只",
+     "只",
+     "zhǐ"
+    ],
+    [
+     "听",
+     "听",
+     "tīng"
+    ],
+    [
+     "懂",
+     "懂",
+     "dǒng"
+    ],
+    [
+     "爱",
+     "爱",
+     "ài"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "zh": "哈哈，所有的歌都有这句。",
+   "pinyin": "Hāhā, suǒyǒu de gē dōu yǒu zhè jù.",
+   "ko": "하하, 그 말은 모든 노래에 다 나오잖아.",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "所有",
+     "所有",
+     "suǒ yǒu"
+    ],
+    [
+     "歌",
+     "歌",
+     "gē"
+    ],
+    [
+     "都",
+     "都",
+     "dōu"
+    ],
+    [
+     "有",
+     "有",
+     "yǒu"
+    ],
+    [
+     "这",
+     "这",
+     "zhè"
+    ],
+    [
+     "句",
+     "句",
+     "jù"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "zh": "你有没有好听的歌？",
+   "pinyin": "Nǐ yǒu méiyǒu hǎotīng de gē?",
+   "ko": "너 좋은 노래 아는 거 없어?",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "有没有",
+     "有没有",
+     "yǒu méi yǒu"
+    ],
+    [
+     "好",
+     "好",
+     "hǎo"
+    ],
+    [
+     "听",
+     "听",
+     "tīng"
+    ],
+    [
+     "歌",
+     "歌",
+     "gē"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "zh": "有啊，我发你几首。",
+   "pinyin": "Yǒu a, wǒ fā nǐ jǐ shǒu.",
+   "ko": "있지, 몇 곡 보내 줄게.",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "有",
+     "有",
+     "yǒu"
+    ],
+    [
+     "发",
+     "发",
+     "fā"
+    ],
+    [
+     "几首",
+     "首",
+     "shǒu"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "zh": "太好了，我今晚就听！",
+   "pinyin": "Tài hǎo le, wǒ jīnwǎn jiù tīng!",
+   "ko": "잘됐다, 오늘 밤에 바로 들을게!",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "太",
+     "太",
+     "tài"
+    ],
+    [
+     "好",
+     "好",
+     "hǎo"
+    ],
+    [
+     "今晚",
+     "今晚",
+     "jīn wǎn"
+    ],
+    [
+     "就",
+     "就",
+     "jiù"
+    ],
+    [
+     "听",
+     "听",
+     "tīng"
+    ]
+   ]
+  }
+ ]
+}

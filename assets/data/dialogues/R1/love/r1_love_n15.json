@@ -1,0 +1,280 @@
+{
+ "id": "r1_love_n15",
+ "written_by": "c",
+ "free": true,
+ "region": "R1",
+ "island": "love",
+ "kind": "chat",
+ "title": "오늘 좀 보고 싶어서",
+ "emoji": "💗",
+ "scene": "하루 종일 연락이 없던 학습자에게 小雨가 먼저 말을 걸고, 보고 싶었다고 털어놓는다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "小雨"
+ },
+ "learner_gender": "M",
+ "register": "chat",
+ "twist": 0,
+ "expressions": [
+  "我以为",
+  "有点想你了",
+  "怎么不早说"
+ ],
+ "key_notes": [
+  {
+   "zh": "我以为",
+   "pinyin": "wǒ yǐwéi",
+   "ko": "난 ~인 줄 알았어",
+   "when": "내 짐작이 틀렸음을 알았을 때"
+  },
+  {
+   "zh": "有点想你了",
+   "pinyin": "yǒudiǎn xiǎng nǐ le",
+   "ko": "네가 좀 보고 싶어",
+   "when": "보고 싶은 마음을 살짝 내비칠 때"
+  },
+  {
+   "zh": "怎么不早说",
+   "pinyin": "zěnme bù zǎo shuō",
+   "ko": "왜 진작 말 안 했어",
+   "when": "뒤늦게 알게 돼서 아쉬워하며 따질 때"
+  }
+ ],
+ "dictation": [
+  5,
+  7
+ ],
+ "variant": "north",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "zh": "你今天怎么不找我？",
+   "pinyin": "Nǐ jīntiān zěnme bù zhǎo wǒ?",
+   "ko": "너 오늘 왜 나한테 연락 안 해?",
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "今天",
+     "今天",
+     "jīn tiān"
+    ],
+    [
+     "怎么",
+     "怎么",
+     "zěn me"
+    ],
+    [
+     "不",
+     "不",
+     "bù"
+    ],
+    [
+     "找",
+     "找",
+     "zhǎo"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "zh": "我以为你在忙呢。",
+   "pinyin": "Wǒ yǐwéi nǐ zài máng ne.",
+   "ko": "난 네가 바쁜 줄 알았지.",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "忙",
+     "忙",
+     "máng"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "zh": "如果是你，再忙我也回。",
+   "pinyin": "Rúguǒ shì nǐ, zài máng wǒ yě huí.",
+   "ko": "너라면 아무리 바빠도 답하지.",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "是",
+     "是",
+     "shì"
+    ],
+    [
+     "再",
+     "再",
+     "zài"
+    ],
+    [
+     "忙",
+     "忙",
+     "máng"
+    ],
+    [
+     "也",
+     "也",
+     "yě"
+    ],
+    [
+     "回",
+     "回",
+     "huí"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "zh": "真的吗？那我天天找你。",
+   "pinyin": "Zhēn de ma? Nà wǒ tiāntiān zhǎo nǐ.",
+   "ko": "진짜? 그럼 나 매일 연락할게.",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "真的",
+     "真的",
+     "zhēn de"
+    ],
+    [
+     "那",
+     "那",
+     "nà"
+    ],
+    [
+     "天天",
+     "天天",
+     "tiān tiān"
+    ],
+    [
+     "找",
+     "找",
+     "zhǎo"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "zh": "其实我有点想你了。",
+   "pinyin": "Qíshí wǒ yǒudiǎn xiǎng nǐ le.",
+   "ko": "사실 나 네가 좀 보고 싶었어.",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "其实",
+     "其实",
+     "qí shí"
+    ],
+    [
+     "有点",
+     "有点",
+     "yǒu diǎn"
+    ],
+    [
+     "想",
+     "想",
+     "xiǎng"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "zh": "我也是，想了一天了。",
+   "pinyin": "Wǒ yě shì, xiǎng le yì tiān le.",
+   "ko": "나도, 하루 종일 생각했어.",
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "也",
+     "也",
+     "yě"
+    ],
+    [
+     "是",
+     "是",
+     "shì"
+    ],
+    [
+     "想",
+     "想",
+     "xiǎng"
+    ],
+    [
+     "一天",
+     "一天",
+     "yī tiān"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "zh": "那你怎么不早说！",
+   "pinyin": "Nà nǐ zěnme bù zǎo shuō!",
+   "ko": "그럼 왜 진작 말 안 했어!",
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "那",
+     "那",
+     "nà"
+    ],
+    [
+     "怎么",
+     "怎么",
+     "zěn me"
+    ],
+    [
+     "不",
+     "不",
+     "bù"
+    ],
+    [
+     "早",
+     "早",
+     "zǎo"
+    ],
+    [
+     "说",
+     "说",
+     "shuō"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "zh": "现在说了，明天见面吧。",
+   "pinyin": "Xiànzài shuō le, míngtiān jiànmiàn ba.",
+   "ko": "지금 말했잖아, 내일 만나자.",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "现在",
+     "现在",
+     "xiàn zài"
+    ],
+    [
+     "说",
+     "说",
+     "shuō"
+    ],
+    [
+     "明天",
+     "明天",
+     "míng tiān"
+    ],
+    [
+     "见面",
+     "见面",
+     "jiàn miàn"
+    ]
+   ]
+  }
+ ]
+}

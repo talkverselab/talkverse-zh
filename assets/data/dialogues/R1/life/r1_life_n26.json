@@ -1,0 +1,304 @@
+{
+ "id": "r1_life_n26",
+ "written_by": "c",
+ "region": "R1",
+ "island": "life",
+ "kind": "chat",
+ "title": "월급날 저녁 메뉴",
+ "emoji": "🏠",
+ "scene": "월급날 阿杰와 학습자가 고기를 먹기로 하지만, 낼 돈을 내고 나니 둘 다 남은 게 없다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "阿杰"
+ },
+ "learner_gender": "M",
+ "register": "chat",
+ "twist": 0,
+ "expressions": [
+  "好开心",
+  "完了",
+  "算了"
+ ],
+ "key_notes": [
+  {
+   "zh": "好开心",
+   "pinyin": "hǎo kāixīn",
+   "ko": "너무 좋아, 신난다",
+   "when": "기쁜 일이 생겼을 때"
+  },
+  {
+   "zh": "完了",
+   "pinyin": "wán le",
+   "ko": "망했다",
+   "when": "일이 틀어진 걸 깨달았을 때"
+  },
+  {
+   "zh": "算了",
+   "pinyin": "suàn le",
+   "ko": "됐어, 그만두자",
+   "when": "하려던 걸 포기할 때"
+  }
+ ],
+ "dictation": [
+  1,
+  8
+ ],
+ "variant": "north",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "zh": "今天发工资了，好开心！",
+   "pinyin": "Jīntiān fā gōngzī le, hǎo kāixīn!",
+   "ko": "오늘 월급 들어왔다, 너무 좋아!",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "今天",
+     "今天",
+     "jīn tiān"
+    ],
+    [
+     "发",
+     "发",
+     "fā"
+    ],
+    [
+     "工资",
+     "工资",
+     "gōng zī"
+    ],
+    [
+     "好",
+     "好",
+     "hǎo"
+    ],
+    [
+     "开心",
+     "开心",
+     "kāi xīn"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "zh": "我也发了，晚上吃好的？",
+   "pinyin": "Wǒ yě fā le, wǎnshang chī hǎo de?",
+   "ko": "나도 들어왔어, 저녁에 맛있는 거 먹을까?",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "也",
+     "也",
+     "yě"
+    ],
+    [
+     "发",
+     "发",
+     "fā"
+    ],
+    [
+     "晚上",
+     "晚上",
+     "wǎn shàng"
+    ],
+    [
+     "吃",
+     "吃",
+     "chī"
+    ],
+    [
+     "好",
+     "好",
+     "hǎo"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "zh": "走，我请你吃烤肉。",
+   "pinyin": "Zǒu, wǒ qǐng nǐ chī kǎoròu.",
+   "ko": "가자, 내가 고기 살게.",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "走",
+     "走",
+     "zǒu"
+    ],
+    [
+     "请",
+     "请",
+     "qǐng"
+    ],
+    [
+     "吃",
+     "吃",
+     "chī"
+    ],
+    [
+     "烤肉",
+     "烤肉",
+     "kǎo ròu"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "zh": "等等，我先交个房租。",
+   "pinyin": "Děngdeng, wǒ xiān jiāo ge fángzū.",
+   "ko": "잠깐, 월세부터 좀 내고.",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "先",
+     "先",
+     "xiān"
+    ],
+    [
+     "交",
+     "交",
+     "jiāo"
+    ],
+    [
+     "个",
+     "个",
+     "gè"
+    ],
+    [
+     "房租",
+     "房租",
+     "fáng zū"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "zh": "我也交了，钱一下就没了。",
+   "pinyin": "Wǒ yě jiāo le, qián yíxià jiù méi le.",
+   "ko": "나도 냈는데, 돈이 순식간에 없어졌어.",
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "也",
+     "也",
+     "yě"
+    ],
+    [
+     "交",
+     "交",
+     "jiāo"
+    ],
+    [
+     "钱",
+     "钱",
+     "qián"
+    ],
+    [
+     "一下",
+     "一下",
+     "yī xià"
+    ],
+    [
+     "就",
+     "就",
+     "jiù"
+    ],
+    [
+     "没了",
+     "没",
+     "méi"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "zh": "完了，我只有两百了。",
+   "pinyin": "Wán le, wǒ zhǐ yǒu liǎng bǎi le.",
+   "ko": "망했다, 나 이백밖에 안 남았어.",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "完",
+     "完",
+     "wán"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "zh": "这就是生活，还吃烤肉吗？",
+   "pinyin": "Zhè jiù shì shēnghuó, hái chī kǎoròu ma?",
+   "ko": "이게 인생이지, 그래도 고기 먹어?",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "这",
+     "这",
+     "zhè"
+    ],
+    [
+     "就是",
+     "就是",
+     "jiù shì"
+    ],
+    [
+     "生活",
+     "生活",
+     "shēng huó"
+    ],
+    [
+     "还",
+     "还",
+     "hái"
+    ],
+    [
+     "吃",
+     "吃",
+     "chī"
+    ],
+    [
+     "烤肉",
+     "烤肉",
+     "kǎo ròu"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "zh": "算了，回家吃泡面吧。",
+   "pinyin": "Suàn le, huí jiā chī pàomiàn ba.",
+   "ko": "됐다, 집에 가서 라면이나 먹자.",
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "算了",
+     "算",
+     "suàn"
+    ],
+    [
+     "回家",
+     "回家",
+     "huí jiā"
+    ],
+    [
+     "吃",
+     "吃",
+     "chī"
+    ],
+    [
+     "泡面",
+     "泡面",
+     "pào miàn"
+    ]
+   ]
+  }
+ ]
+}

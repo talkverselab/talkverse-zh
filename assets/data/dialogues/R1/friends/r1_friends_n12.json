@@ -1,0 +1,320 @@
+{
+ "id": "r1_friends_n12",
+ "written_by": "c",
+ "free": true,
+ "region": "R1",
+ "island": "friends",
+ "kind": "chat",
+ "title": "밤새 드라마 본 날",
+ "emoji": "👋",
+ "scene": "아침 일찍 접속한 학습자에게 大伟가 이유를 묻자, 드라마를 보느라 밤을 새웠다고 한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "大伟"
+ },
+ "learner_gender": "F",
+ "register": "chat",
+ "twist": 0,
+ "expressions": [
+  "出什么事了",
+  "你疯了吧",
+  "停不下来"
+ ],
+ "key_notes": [
+  {
+   "zh": "出什么事了",
+   "pinyin": "chū shénme shì le",
+   "ko": "무슨 일 있어?",
+   "when": "상대가 평소와 달라 걱정될 때"
+  },
+  {
+   "zh": "你疯了吧",
+   "pinyin": "nǐ fēng le ba",
+   "ko": "너 미쳤구나",
+   "when": "상대가 어이없는 짓을 했을 때 친구끼리"
+  },
+  {
+   "zh": "停不下来",
+   "pinyin": "tíng bu xiàlai",
+   "ko": "멈출 수가 없어",
+   "when": "뭔가에 빠져서 그만둘 수 없을 때"
+  }
+ ],
+ "dictation": [
+  3,
+  6
+ ],
+ "variant": "north",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "zh": "你怎么这么早就上线了？",
+   "pinyin": "Nǐ zěnme zhème zǎo jiù shàngxiàn le?",
+   "ko": "너 왜 이렇게 일찍 접속했어?",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "怎么",
+     "怎么",
+     "zěn me"
+    ],
+    [
+     "这么",
+     "这么",
+     "zhè me"
+    ],
+    [
+     "早就",
+     "早就",
+     "zǎo jiù"
+    ],
+    [
+     "上",
+     "上",
+     "shàng"
+    ],
+    [
+     "线",
+     "线",
+     "xiàn"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "zh": "我整个晚上都没睡。",
+   "pinyin": "Wǒ zhěnggè wǎnshang dōu méi shuì.",
+   "ko": "나 밤새 한숨도 안 잤어.",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "整个",
+     "整个",
+     "zhěng gè"
+    ],
+    [
+     "晚上",
+     "晚上",
+     "wǎn shàng"
+    ],
+    [
+     "都",
+     "都",
+     "dōu"
+    ],
+    [
+     "没",
+     "没",
+     "méi"
+    ],
+    [
+     "睡",
+     "睡",
+     "shuì"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "zh": "出什么事了吗？",
+   "pinyin": "Chū shénme shì le ma?",
+   "ko": "무슨 일 있었어?",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "出",
+     "出",
+     "chū"
+    ],
+    [
+     "什么",
+     "什么",
+     "shén me"
+    ],
+    [
+     "事",
+     "事",
+     "shì"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "zh": "没事，我在看电视剧。",
+   "pinyin": "Méi shì, wǒ zài kàn diànshìjù.",
+   "ko": "아니, 드라마 보고 있었어.",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "没",
+     "没",
+     "méi"
+    ],
+    [
+     "事",
+     "事",
+     "shì"
+    ],
+    [
+     "看",
+     "看",
+     "kàn"
+    ],
+    [
+     "电视剧",
+     "电视剧",
+     "diàn shì jù"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "zh": "看了一个晚上？你疯了吧。",
+   "pinyin": "Kàn le yí ge wǎnshang? Nǐ fēng le ba.",
+   "ko": "밤새 봤다고? 너 미쳤구나.",
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "看",
+     "看",
+     "kàn"
+    ],
+    [
+     "一个",
+     "一个",
+     "yí gè"
+    ],
+    [
+     "晚上",
+     "晚上",
+     "wǎn shàng"
+    ],
+    [
+     "疯",
+     "疯",
+     "fēng"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "zh": "故事太好看了，停不下来。",
+   "pinyin": "Gùshi tài hǎokàn le, tíng bu xiàlai.",
+   "ko": "이야기가 너무 재밌어서 멈출 수가 없었어.",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "故事",
+     "故事",
+     "gù shì"
+    ],
+    [
+     "太",
+     "太",
+     "tài"
+    ],
+    [
+     "好看",
+     "好看",
+     "hǎo kàn"
+    ],
+    [
+     "停",
+     "停",
+     "tíng"
+    ],
+    [
+     "不",
+     "不",
+     "bù"
+    ],
+    [
+     "下来",
+     "下来",
+     "xià lái"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "zh": "那你今天还上课吗？",
+   "pinyin": "Nà nǐ jīntiān hái shàng kè ma?",
+   "ko": "그럼 오늘 수업은 들어와?",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "那",
+     "那",
+     "nà"
+    ],
+    [
+     "今天",
+     "今天",
+     "jīn tiān"
+    ],
+    [
+     "还",
+     "还",
+     "hái"
+    ],
+    [
+     "上课",
+     "上课",
+     "shàng kè"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "zh": "上啊，我去课上睡，拜拜！",
+   "pinyin": "Shàng a, wǒ qù kè shang shuì, báibái!",
+   "ko": "가지, 수업 가서 잘 거야, 안녕!",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "上",
+     "上",
+     "shàng"
+    ],
+    [
+     "去",
+     "去",
+     "qù"
+    ],
+    [
+     "课",
+     "课",
+     "kè"
+    ],
+    [
+     "上",
+     "上",
+     "shàng"
+    ],
+    [
+     "睡",
+     "睡",
+     "shuì"
+    ],
+    [
+     "拜",
+     "拜",
+     "bài"
+    ],
+    [
+     "拜",
+     "拜",
+     "bài"
+    ]
+   ]
+  }
+ ]
+}

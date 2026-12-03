@@ -1,0 +1,300 @@
+{
+ "id": "r1_friends_n13",
+ "written_by": "c",
+ "free": true,
+ "region": "R1",
+ "island": "friends",
+ "kind": "chat",
+ "title": "끝나지 않는 굿나잇 인사",
+ "emoji": "👋",
+ "scene": "학습자와 婷婷이 서로 먼저 나가라고 미루다가 결국 날이 밝아 버린다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "婷婷"
+ },
+ "learner_gender": "M",
+ "register": "chat",
+ "twist": 0,
+ "expressions": [
+  "做个好梦",
+  "你也是",
+  "快睡吧"
+ ],
+ "key_notes": [
+  {
+   "zh": "做个好梦",
+   "pinyin": "zuò ge hǎo mèng",
+   "ko": "좋은 꿈 꿔",
+   "when": "자기 전 인사에 덧붙일 때"
+  },
+  {
+   "zh": "你也是",
+   "pinyin": "nǐ yě shì",
+   "ko": "너도",
+   "when": "상대의 인사나 덕담을 그대로 돌려줄 때"
+  },
+  {
+   "zh": "快睡吧",
+   "pinyin": "kuài shuì ba",
+   "ko": "얼른 자",
+   "when": "늦게까지 안 자는 상대를 재울 때"
+  }
+ ],
+ "dictation": [
+  2,
+  6
+ ],
+ "variant": "north",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "zh": "我就要睡了，晚安。",
+   "pinyin": "Wǒ jiù yào shuì le, wǎn'ān.",
+   "ko": "나 이제 잘 거야, 잘 자.",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "就要",
+     "就要",
+     "jiù yào"
+    ],
+    [
+     "睡",
+     "睡",
+     "shuì"
+    ],
+    [
+     "晚安",
+     "晚安",
+     "wǎn ān"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "zh": "晚安，做个好梦。",
+   "pinyin": "Wǎn'ān, zuò ge hǎo mèng.",
+   "ko": "잘 자, 좋은 꿈 꿔.",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "晚安",
+     "晚安",
+     "wǎn ān"
+    ],
+    [
+     "做",
+     "做",
+     "zuò"
+    ],
+    [
+     "个",
+     "个",
+     "gè"
+    ],
+    [
+     "好",
+     "好",
+     "hǎo"
+    ],
+    [
+     "梦",
+     "梦",
+     "mèng"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "zh": "你也是，你先下吧。",
+   "pinyin": "Nǐ yě shì, nǐ xiān xià ba.",
+   "ko": "너도, 네가 먼저 나가.",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "也",
+     "也",
+     "yě"
+    ],
+    [
+     "是",
+     "是",
+     "shì"
+    ],
+    [
+     "先",
+     "先",
+     "xiān"
+    ],
+    [
+     "下",
+     "下",
+     "xià"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "zh": "不，你先下，我才能下。",
+   "pinyin": "Bù, nǐ xiān xià, wǒ cái néng xià.",
+   "ko": "아니, 네가 먼저 나가야 나도 나가지.",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "不",
+     "不",
+     "bù"
+    ],
+    [
+     "先",
+     "先",
+     "xiān"
+    ],
+    [
+     "下",
+     "下",
+     "xià"
+    ],
+    [
+     "才能",
+     "才能",
+     "cái néng"
+    ],
+    [
+     "下",
+     "下",
+     "xià"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "zh": "你刚刚不是下了吗？",
+   "pinyin": "Nǐ gānggāng bú shì xià le ma?",
+   "ko": "너 방금 나간 거 아니었어?",
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "刚刚",
+     "刚刚",
+     "gāng gāng"
+    ],
+    [
+     "下",
+     "下",
+     "xià"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "zh": "你不也在吗？快睡吧。",
+   "pinyin": "Nǐ bù yě zài ma? Kuài shuì ba.",
+   "ko": "너도 있잖아? 얼른 자.",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "不",
+     "不",
+     "bù"
+    ],
+    [
+     "也",
+     "也",
+     "yě"
+    ],
+    [
+     "快",
+     "快",
+     "kuài"
+    ],
+    [
+     "睡",
+     "睡",
+     "shuì"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "zh": "天都亮了，我们别睡了。",
+   "pinyin": "Tiān dōu liàng le, wǒmen bié shuì le.",
+   "ko": "날이 다 밝았어, 우리 자지 말자.",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "天",
+     "天",
+     "tiān"
+    ],
+    [
+     "都",
+     "都",
+     "dōu"
+    ],
+    [
+     "亮",
+     "亮",
+     "liàng"
+    ],
+    [
+     "我们",
+     "我们",
+     "wǒ men"
+    ],
+    [
+     "别",
+     "别",
+     "bié"
+    ],
+    [
+     "睡",
+     "睡",
+     "shuì"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "zh": "那一起去吃早饭吧！",
+   "pinyin": "Nà yìqǐ qù chī zǎofàn ba!",
+   "ko": "그럼 같이 아침이나 먹으러 가자!",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "那",
+     "那",
+     "nà"
+    ],
+    [
+     "一起",
+     "一起",
+     "yì qǐ"
+    ],
+    [
+     "去",
+     "去",
+     "qù"
+    ],
+    [
+     "吃",
+     "吃",
+     "chī"
+    ],
+    [
+     "早饭",
+     "早饭",
+     "zǎo fàn"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "build": 62,
+ "build": 76,
  "pages": [
   {
    "page": "conv/r1_culture_a10",
@@ -182,6 +182,76 @@
    "title": "맞춤법 지옥"
   },
   {
+   "page": "conv/r1_friends_n01",
+   "tier": "free",
+   "title": "앱에서 처음 건넨 인사"
+  },
+  {
+   "page": "conv/r1_friends_n02",
+   "tier": "free",
+   "title": "답장이 늦은 이유"
+  },
+  {
+   "page": "conv/r1_friends_n03",
+   "tier": "free",
+   "title": "둘 다 침대에서 안 나온 날"
+  },
+  {
+   "page": "conv/r1_friends_n04",
+   "tier": "free",
+   "title": "웃긴 사진으로 주고받는 복수"
+  },
+  {
+   "page": "conv/r1_friends_n05",
+   "tier": "free",
+   "title": "처음 해 보는 음성 통화"
+  },
+  {
+   "page": "conv/r1_friends_n06",
+   "tier": "free",
+   "title": "컴퓨터를 차지한 고양이"
+  },
+  {
+   "page": "conv/r1_friends_n07",
+   "tier": "free",
+   "title": "요즘 듣는 노래"
+  },
+  {
+   "page": "conv/r1_friends_n08",
+   "tier": "free",
+   "title": "주말에 공원 갈 사람"
+  },
+  {
+   "page": "conv/r1_friends_n09",
+   "tier": "free",
+   "title": "엄마한테 보낼 문자를 잘못 보냄"
+  },
+  {
+   "page": "conv/r1_friends_n10",
+   "tier": "free",
+   "title": "프로필 사진이 바뀌었네"
+  },
+  {
+   "page": "conv/r1_friends_n11",
+   "tier": "free",
+   "title": "하루 늦은 생일 축하"
+  },
+  {
+   "page": "conv/r1_friends_n12",
+   "tier": "free",
+   "title": "밤새 드라마 본 날"
+  },
+  {
+   "page": "conv/r1_friends_n13",
+   "tier": "free",
+   "title": "끝나지 않는 굿나잇 인사"
+  },
+  {
+   "page": "conv/r1_friends_n14",
+   "tier": "free",
+   "title": "내 중국어 이름 지어 줘"
+  },
+  {
    "page": "conv/r1_life_a1",
    "tier": "free",
    "title": "“随便”의 대가"
@@ -272,6 +342,46 @@
    "title": "와이파이 비번"
   },
   {
+   "page": "conv/r1_life_n24",
+   "tier": "pro",
+   "title": "오늘 내가 만든 점심"
+  },
+  {
+   "page": "conv/r1_life_n25",
+   "tier": "pro",
+   "title": "감기 걸린 날의 따뜻한 물"
+  },
+  {
+   "page": "conv/r1_life_n26",
+   "tier": "pro",
+   "title": "월급날 저녁 메뉴"
+  },
+  {
+   "page": "conv/r1_life_n27",
+   "tier": "pro",
+   "title": "비 오는 날 오지 않는 배달"
+  },
+  {
+   "page": "conv/r1_life_n28",
+   "tier": "pro",
+   "title": "금방 온다던 친구"
+  },
+  {
+   "page": "conv/r1_life_n29",
+   "tier": "pro",
+   "title": "배터리가 얼마 안 남았어"
+  },
+  {
+   "page": "conv/r1_life_n30",
+   "tier": "pro",
+   "title": "한밤중에 배고픈 두 사람"
+  },
+  {
+   "page": "conv/r1_life_n31",
+   "tier": "pro",
+   "title": "열쇠를 두고 나온 날"
+  },
+  {
    "page": "conv/r1_love_a1",
    "tier": "free",
    "title": "내가 먼저 왔어"
@@ -355,6 +465,51 @@
    "page": "conv/r1_love_c4",
    "tier": "free",
    "title": "사진 한 장만"
+  },
+  {
+   "page": "conv/r1_love_n15",
+   "tier": "free",
+   "title": "오늘 좀 보고 싶어서"
+  },
+  {
+   "page": "conv/r1_love_n16",
+   "tier": "free",
+   "title": "한 장 더 산 영화표"
+  },
+  {
+   "page": "conv/r1_love_n17",
+   "tier": "free",
+   "title": "잠 못 드는 밤의 채팅"
+  },
+  {
+   "page": "conv/r1_love_n18",
+   "tier": "pro",
+   "title": "사진 속 그 여자 누구야"
+  },
+  {
+   "page": "conv/r1_love_n19",
+   "tier": "pro",
+   "title": "우산 하나로 같이"
+  },
+  {
+   "page": "conv/r1_love_n20",
+   "tier": "pro",
+   "title": "내일 어디서 볼까"
+  },
+  {
+   "page": "conv/r1_love_n21",
+   "tier": "pro",
+   "title": "목소리가 듣고 싶어"
+  },
+  {
+   "page": "conv/r1_love_n22",
+   "tier": "pro",
+   "title": "좋아하는 사람 있어?"
+  },
+  {
+   "page": "conv/r1_love_n23",
+   "tier": "pro",
+   "title": "아직 집 앞에 있어"
   },
   {
    "page": "conv/r1_survival_s1",
@@ -457,6 +612,46 @@
    "title": "19시? 7시?"
   },
   {
+   "page": "conv/r1_travel_n32",
+   "tier": "pro",
+   "title": "기차 출발 오 분 전"
+  },
+  {
+   "page": "conv/r1_travel_n33",
+   "tier": "pro",
+   "title": "바다는 어디 가고 음식 사진만"
+  },
+  {
+   "page": "conv/r1_travel_n34",
+   "tier": "pro",
+   "title": "산이냐 바다냐 가위바위보"
+  },
+  {
+   "page": "conv/r1_travel_n35",
+   "tier": "pro",
+   "title": "공항 출구에서 서로 찾기"
+  },
+  {
+   "page": "conv/r1_travel_n36",
+   "tier": "pro",
+   "title": "물 사러 갔다가 도시 밖으로"
+  },
+  {
+   "page": "conv/r1_work_n37",
+   "tier": "pro",
+   "title": "내일이 시험인데"
+  },
+  {
+   "page": "conv/r1_work_n38",
+   "tier": "pro",
+   "title": "오늘도 야근하는 친구"
+  },
+  {
+   "page": "conv/r1_work_n39",
+   "tier": "pro",
+   "title": "숙제에서 틀린 딱 한 글자"
+  },
+  {
    "page": "conv/r2_culture_a1",
    "tier": "free",
    "title": "계산 전쟁"
@@ -475,6 +670,31 @@
    "page": "conv/r2_friends_c1",
    "tier": "pro",
    "title": "저녁 투표"
+  },
+  {
+   "page": "conv/r2_friends_n05",
+   "tier": "pro",
+   "title": "썸남이 세 시간째 답이 없다고 친구에게 하소연하기"
+  },
+  {
+   "page": "conv/r2_friends_n09",
+   "tier": "pro",
+   "title": "룸메이트에게 카페 직원을 좋아한다고 들켜서 털어놓기"
+  },
+  {
+   "page": "conv/r2_friends_n12",
+   "tier": "pro",
+   "title": "약속을 까먹어 싸운 친구에게 먼저 사과 톡 보내기"
+  },
+  {
+   "page": "conv/r2_friends_n15",
+   "tier": "pro",
+   "title": "퇴근 후 데이트가 있는 걸 옆자리 동료에게 들킴"
+  },
+  {
+   "page": "conv/r2_friends_n18",
+   "tier": "pro",
+   "title": "'넌 좋은 사람이야'라는 답을 받고 친구에게 뜻을 물어봄"
   },
   {
    "page": "conv/r2_life_a1",
@@ -502,6 +722,81 @@
    "title": "공식화 ①"
   },
   {
+   "page": "conv/r2_love_n01",
+   "tier": "pro",
+   "title": "동아리 친구가 영화표가 한 장 남았다며 내일 보자고 톡함"
+  },
+  {
+   "page": "conv/r2_love_n02",
+   "tier": "pro",
+   "title": "도서관에서 같은 수업 듣는 남자 옆자리에 앉으며 말 걸기"
+  },
+  {
+   "page": "conv/r2_love_n03",
+   "tier": "pro",
+   "title": "내일 데이트를 회사 일 때문에 미루자는 톡이 옴"
+  },
+  {
+   "page": "conv/r2_love_n04",
+   "tier": "pro",
+   "title": "비 오는 퇴근길에 우산 없는 동기를 지하철역까지 씌워 주기"
+  },
+  {
+   "page": "conv/r2_love_n06",
+   "tier": "pro",
+   "title": "형 여자친구와 찍은 사진을 보고 그녀가 누구냐고 떠봄"
+  },
+  {
+   "page": "conv/r2_love_n07",
+   "tier": "pro",
+   "title": "스터디 끝나고 집 방향이 같다고 우기며 같이 걷기"
+  },
+  {
+   "page": "conv/r2_love_n08",
+   "tier": "pro",
+   "title": "카페 알바 동료가 잘못 보냈다는 톡에 내 이름이 있음"
+  },
+  {
+   "page": "conv/r2_love_n10",
+   "tier": "pro",
+   "title": "러닝 모임 남자에게 훠궈집 이름을 묻는 척 밥 약속 잡기"
+  },
+  {
+   "page": "conv/r2_love_n11",
+   "tier": "pro",
+   "title": "생일도 아닌데 그녀가 장갑을 첫 선물로 건넴"
+  },
+  {
+   "page": "conv/r2_love_n13",
+   "tier": "pro",
+   "title": "약속이 내일인데 오늘인 줄 알고 혼자 식당에 가 있음"
+  },
+  {
+   "page": "conv/r2_love_n14",
+   "tier": "pro",
+   "title": "고백하려는데 말이 꼬여서 날씨와 밥 얘기만 함"
+  },
+  {
+   "page": "conv/r2_love_n16",
+   "tier": "pro",
+   "title": "밤늦게 '자?' 하고 온 톡이 전화 통화로 넘어감"
+  },
+  {
+   "page": "conv/r2_love_n17",
+   "tier": "pro",
+   "title": "모임에서 다른 여자와 웃던 그에게 괜히 툴툴댐"
+  },
+  {
+   "page": "conv/r2_love_n19",
+   "tier": "pro",
+   "title": "배달 음식을 너무 많이 시켰다며 같은 건물 남자를 부름"
+  },
+  {
+   "page": "conv/r2_love_n20",
+   "tier": "pro",
+   "title": "영화 시간에 늦어 토라진 그녀와 영화관 앞에서 화해하기"
+  },
+  {
    "page": "conv/r2_travel_a1",
    "tier": "free",
    "title": "얼떨결에 가이드"
@@ -510,6 +805,71 @@
    "page": "conv/r2_travel_a2",
    "tier": "pro",
    "title": "자전거 한 대"
+  },
+  {
+   "page": "conv/r3_friends_n01",
+   "tier": "pro",
+   "title": "옆집으로 잘못 간 내 택배"
+  },
+  {
+   "page": "conv/r3_friends_n02",
+   "tier": "pro",
+   "title": "아프다고 약속 깬 날 마트에서 마주친 친구"
+  },
+  {
+   "page": "conv/r3_friends_n03",
+   "tier": "pro",
+   "title": "이름이 생각 안 나는 중학교 동창"
+  },
+  {
+   "page": "conv/r3_friends_n04",
+   "tier": "pro",
+   "title": "산꼭대기에서 사진 찍어 달라던 사람"
+  },
+  {
+   "page": "conv/r3_friends_n05",
+   "tier": "pro",
+   "title": "길 묻는 할아버지와 같이 헤맨 날"
+  },
+  {
+   "page": "conv/r3_friends_n06",
+   "tier": "pro",
+   "title": "생일 파티에 왔는데 주인공만 안 왔다"
+  },
+  {
+   "page": "conv/r3_friends_n07",
+   "tier": "pro",
+   "title": "친구가 전화 받으러 나간 사이, 친구의 친구와 단둘이"
+  },
+  {
+   "page": "conv/r3_friends_n15",
+   "tier": "pro",
+   "title": "심심해서 불렀더니 둘이서 휴대폰만"
+  },
+  {
+   "page": "conv/r3_friends_n16",
+   "tier": "pro",
+   "title": "한 달째 연락 없던 친구를 길에서 붙잡은 날"
+  },
+  {
+   "page": "conv/r3_friends_n17",
+   "tier": "pro",
+   "title": "눈 안 높다더니 조건이 끝도 없는 친구"
+  },
+  {
+   "page": "conv/r3_friends_n18",
+   "tier": "pro",
+   "title": "남자 친구 생기더니 얼굴 보기 힘든 친구"
+  },
+  {
+   "page": "conv/r3_friends_n19",
+   "tier": "pro",
+   "title": "월급날 전에 또 돈 빌려 달라는 친구"
+  },
+  {
+   "page": "conv/r3_friends_n20",
+   "tier": "pro",
+   "title": "사흘 놀러 온다더니 큰 가방 두 개 끌고 온 친구"
   },
   {
    "page": "conv/r3_life_l2_d01_1",
@@ -555,6 +915,71 @@
    "page": "conv/r3_life_l2_d19_2",
    "tier": "pro",
    "title": "시험 ②"
+  },
+  {
+   "page": "conv/r3_life_n21",
+   "tier": "pro",
+   "title": "룸메이트가 같은 노래만 종일 틀 때"
+  },
+  {
+   "page": "conv/r3_life_n22",
+   "tier": "pro",
+   "title": "공포 영화 보자는 친구와 표 끊기 직전"
+  },
+  {
+   "page": "conv/r3_life_n23",
+   "tier": "pro",
+   "title": "연휴 여행을 산으로 갈지 바다로 갈지 정하기"
+  },
+  {
+   "page": "conv/r3_life_n24",
+   "tier": "pro",
+   "title": "한 달 내내 운동했는데 살이 더 찐 친구"
+  },
+  {
+   "page": "conv/r3_life_n25",
+   "tier": "pro",
+   "title": "처음 만든 토마토 달걀 볶음이 너무 짠 날"
+  },
+  {
+   "page": "conv/r3_life_n26",
+   "tier": "pro",
+   "title": "돈이 어디로 새는지 몰라 가계부 앱을 깔아 본 날"
+  },
+  {
+   "page": "conv/r3_life_n27",
+   "tier": "pro",
+   "title": "친구 전기 자전거 뒤에 탔는데 빨간불을 그냥 지날 때"
+  },
+  {
+   "page": "conv/r3_life_n35",
+   "tier": "pro",
+   "title": "노트북 사러 갔다가 예산보다 비싼 것에 꽂힐 때"
+  },
+  {
+   "page": "conv/r3_life_n36",
+   "tier": "pro",
+   "title": "친구 쇼핑을 세 시간째 따라다니다 지친 오후"
+  },
+  {
+   "page": "conv/r3_life_n37",
+   "tier": "pro",
+   "title": "영수증 없이 외투를 한 치수 큰 걸로 바꾸기"
+  },
+  {
+   "page": "conv/r3_life_n38",
+   "tier": "pro",
+   "title": "야시장에서 백팔십 위안짜리 가방 값 깎기"
+  },
+  {
+   "page": "conv/r3_life_n39",
+   "tier": "pro",
+   "title": "버스 떠나기 직전 기념품 가게에서 가족 선물 고르기"
+  },
+  {
+   "page": "conv/r3_life_n40",
+   "tier": "pro",
+   "title": "동네 국숫집에서 고수 빼 달라고 했는데 얹혀 나올 때"
   },
   {
    "page": "conv/r3_love_l1_ep2_5",
@@ -645,6 +1070,76 @@
    "page": "conv/r3_love_l4_d12",
    "tier": "pro",
    "title": "포장마차"
+  },
+  {
+   "page": "conv/r3_love_n08",
+   "tier": "pro",
+   "title": "표가 두 장 생겼다는 동아리 그 애"
+  },
+  {
+   "page": "conv/r3_love_n09",
+   "tier": "pro",
+   "title": "소개로 만난 사람의 두 번째 약속 거절하기"
+  },
+  {
+   "page": "conv/r3_love_n10",
+   "tier": "pro",
+   "title": "또 사십 분 늦은 남자 친구"
+  },
+  {
+   "page": "conv/r3_love_n11",
+   "tier": "pro",
+   "title": "밤 열두 시에 다른 여자 사진에 좋아요 누른 날"
+  },
+  {
+   "page": "conv/r3_love_n12",
+   "tier": "pro",
+   "title": "다이어트 첫날 치킨 사 온 남자 친구"
+  },
+  {
+   "page": "conv/r3_love_n13",
+   "tier": "pro",
+   "title": "여자 친구 부모님 뵙기 오 분 전"
+  },
+  {
+   "page": "conv/r3_love_n14",
+   "tier": "pro",
+   "title": "싸운 다음 날 회사 앞에서 기다리던 남자 친구"
+  },
+  {
+   "page": "conv/r3_work_n28",
+   "tier": "pro",
+   "title": "시험 전날 밤 도서관에서 벼락치기"
+  },
+  {
+   "page": "conv/r3_work_n29",
+   "tier": "pro",
+   "title": "시험 끝나자마자 답 맞춰 보자는 친구"
+  },
+  {
+   "page": "conv/r3_work_n30",
+   "tier": "pro",
+   "title": "발표 잘한 동기를 칭찬했다가 같이 하자는 말을 들을 때"
+  },
+  {
+   "page": "conv/r3_work_n31",
+   "tier": "pro",
+   "title": "딱 한 잔만 하자는 회사 선배를 따라간 저녁"
+  },
+  {
+   "page": "conv/r3_work_n32",
+   "tier": "pro",
+   "title": "이사한 동료가 빈손으로 오라는 집들이"
+  },
+  {
+   "page": "conv/r3_work_n33",
+   "tier": "pro",
+   "title": "축구 내기에 져서 일주일 점심을 사게 된 날"
+  },
+  {
+   "page": "conv/r3_work_n34",
+   "tier": "pro",
+   "title": "학교 앞 카페에 알바 자리를 물어보러 간 날"
   },
   {
    "page": "conv/r4_life_l2_d02_2",
