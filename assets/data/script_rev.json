@@ -230,10 +230,13 @@
 "dialogues/R4/love/r4_love_l4_d08.json": "0973c4c00b26",
 "dialogues/R4/love/r4_love_l4_d09.json": "39b4c1c18eb6",
 "dialogues/R4/love/r4_love_l4_d10.json": "7d284600adea",
+"freq/conv_words_zh.json": "add6652a9d0f",
 "grammar/hanzi_info.json": "090f3febc697",
 "grammar/lesson1.json": "fd0fbd6043a5",
 "grammar/sense_course.json": "f08d46589f7e",
-"grammar/steps.json": "973f1b2ca373"
+"grammar/steps.json": "973f1b2ca373",
+"sentences/zh_l0_sentences.json": "0280ced900e9",
+"topics/topics_zh.json": "6ad5866ec92d"
 },
-"rev": 9
+"rev": 10
 }

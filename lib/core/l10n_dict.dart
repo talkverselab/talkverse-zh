@@ -4,6 +4,9 @@
 // ignore_for_file: lines_longer_than_80_chars
 
 const Map<String, String> kDictEn = {
+  '연애': 'Romance',
+  '친구·문화': 'Friends & culture',
+  '일·공부': 'Work & study',
   // L0 자주 쓰는 문장(2026-12-02)
   '자주 쓰는 문장': 'Everyday sentences',
   '하루 20문장 · 전날까지 누적 복습': '20 a day · review everything so far',
@@ -595,6 +598,9 @@ const Map<String, String> kDictEn = {
 };
 
 const Map<String, String> kDictJa = {
+  '연애': '恋愛',
+  '친구·문화': '友だち・文化',
+  '일·공부': '仕事・勉強',
   // L0 자주 쓰는 문장(2026-12-02)
   '자주 쓰는 문장': 'よく使う文',
   '하루 20문장 · 전날까지 누적 복습': '1日20文・前日までを累積復習',
@@ -1173,6 +1179,9 @@ const Map<String, String> kDictJa = {
 };
 
 const Map<String, String> kDictZh = {
+  '연애': '恋爱',
+  '친구·문화': '朋友·文化',
+  '일·공부': '工作·学习',
   // L0 자주 쓰는 문장(2026-12-02)
   '자주 쓰는 문장': '常用句子',
   '하루 20문장 · 전날까지 누적 복습': '每天20句 · 累积复习',

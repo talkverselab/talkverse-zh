@@ -333,7 +333,7 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
             Expanded(
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                 Text(d.title, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w700, color: AppColors.mo)),
-                Text('${tr(DialogueService.islandKo[d.island] ?? d.island)} · ${trf('{0}줄', [d.turns.length])}', style: const TextStyle(fontSize: 12, color: AppColors.muted)),
+                Text('${tr(DialogueService.topicKo(d.island))} · ${trf('{0}줄', [d.turns.length])}', style: const TextStyle(fontSize: 12, color: AppColors.muted)),
               ]),
             ),
             if (c.practiced.contains(d.id)) const Icon(Icons.check_circle, color: AppColors.feiCui) else _pill(tr('연습'), AppColors.zhuHong),
@@ -416,7 +416,7 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
             Expanded(
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                 Text(d.title, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w700, color: AppColors.mo)),
-                Text('${tr(DialogueService.islandKo[d.island] ?? d.island)} · ${trf('{0}줄', [d.turns.length])}', style: const TextStyle(fontSize: 12, color: AppColors.muted)),
+                Text('${tr(DialogueService.topicKo(d.island))} · ${trf('{0}줄', [d.turns.length])}', style: const TextStyle(fontSize: 12, color: AppColors.muted)),
               ]),
             ),
             if (passed.contains(d.id)) _pill(tr('통과'), AppColors.feiCui),

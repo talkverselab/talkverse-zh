@@ -195,6 +195,31 @@ class DialogueService {
     'work': '💼',
     'study': '🎓',
   };
+  // ── 회화 주제 묶음(다섯 주제) — 편의 주제(island = 폴더 이름)를 화면의 주제로 묶는다.
+  // 기본값은 아래 표, 서버 원고 `topics/topics_zh.json` 이 있으면 그것(새 빌드 없이 이름·차례·묶음을 바꿈, 2026-12-03).
+  static List<String> topicOrder = ['travel', 'life', 'love', 'friends', 'work'];
+  static Map<String, String> topicLabel = {'travel': '여행', 'life': '생활', 'love': '연애', 'friends': '친구·문화', 'work': '일·공부'};
+  static Map<String, String> topicEmojiMap = {'travel': '✈️', 'life': '🏠', 'love': '💘', 'friends': '🤝', 'work': '💼'};
+  static Map<String, String> topicMerge = {'culture': 'friends', 'study': 'work', 'survival': 'travel'};
+
+  /// 편의 주제(island)가 속한 화면 주제.
+  static String topicOf(String island) => topicMerge[island] ?? island;
+  static String topicKo(String islandOrTopic) => topicLabel[topicOf(islandOrTopic)] ?? islandKo[islandOrTopic] ?? islandOrTopic;
+  static String topicEmoji(String islandOrTopic) => topicEmojiMap[topicOf(islandOrTopic)] ?? islandEmoji[islandOrTopic] ?? '💬';
+
+  /// 주제 표를 원고에서 읽는다 — 깨졌거나 없으면 기본값 그대로.
+  static void applyTopics(String raw) {
+    try {
+      final j = json.decode(raw) as Map<String, dynamic>;
+      final list = [for (final x in (j['list'] as List? ?? const []).whereType<Map>()) if ((x['key'] as String? ?? '').isNotEmpty) x];
+      if (list.isEmpty) return;
+      topicOrder = [for (final x in list) x['key'] as String];
+      topicLabel = {for (final x in list) x['key'] as String: (x['label'] as String?) ?? x['key'] as String};
+      topicEmojiMap = {for (final x in list) x['key'] as String: (x['emoji'] as String?) ?? '💬'};
+      topicMerge = {for (final e in ((j['merge'] as Map?) ?? const {}).entries) '${e.key}': '${e.value}'};
+    } catch (_) {}
+  }
+
   static const levels = ['R0', 'R1', 'R2', 'R3', 'R4'];
   static const levelKo = {'R0': '왕초보', 'R1': '초보', 'R2': '중급', 'R3': '고급', 'R4': '최상급'};
   static const _prefLevel = 'dialogue_level';
@@ -268,6 +293,9 @@ class DialogueService {
   Future<void> _readAll() async {
     final sync = ScriptSync.instance;
     await sync.init();
+    try {
+      applyTopics(await sync.load('topics/topics_zh.json'));
+    } catch (_) {}
     final manifest = await AssetManifest.loadFromAssetBundle(rootBundle);
     final pat = RegExp(r'^assets/data/dialogues/R[0-4]/[^/]+/[^/]+\.json$');
     // 매니페스트 키는 통합 앱이면 packages/chinese_universe/ 가 붙어 있다 — 접두를 떼고 견준다
@@ -295,9 +323,12 @@ class DialogueService {
   List<Dialogue> get all => _byId.values.toList();
 
   /// 레벨·주제의 편 목록(편 순서대로). R0/R1 은 사용자 모드로 묶어서 본다.
-  List<Dialogue> list({String? region, String? island}) {
+  /// [island] = 편의 주제 그대로, [topic] = 묶은 화면 주제(다섯 주제).
+  List<Dialogue> list({String? region, String? island, String? topic}) {
     final r = region ?? _level;
-    final out = _byId.values.where((d) => d.region == r && (island == null || d.island == island)).toList();
+    final out = _byId.values
+        .where((d) => d.region == r && (island == null || d.island == island) && (topic == null || topicOf(d.island) == topic))
+        .toList();
     out.sort((a, b) => a.orderKey.compareTo(b.orderKey));
     return out;
   }
@@ -306,6 +337,12 @@ class DialogueService {
   List<String> islandsOf(String region) {
     final has = _byId.values.where((d) => d.region == region).map((d) => d.island).toSet();
     return islands.where(has.contains).toList();
+  }
+
+  /// 레벨별 화면 주제 목록(편이 있는 것만, 표의 차례 — 표에 없는 주제는 뒤에).
+  List<String> topicsOf(String region) {
+    final has = _byId.values.where((d) => d.region == region).map((d) => topicOf(d.island)).toSet();
+    return [...topicOrder.where(has.contains), ...has.where((t) => !topicOrder.contains(t))];
   }
 
   int count(String region) => _byId.values.where((d) => d.region == region).length;

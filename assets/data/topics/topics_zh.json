@@ -1,0 +1,11 @@
+{
+  "_meta": "회화 주제 묶음 표 — list 는 화면에 보이는 주제와 차례, merge 는 편의 주제(폴더 이름)를 어느 주제로 묶는지. 서버 원고로 올리면 새 빌드 없이 바뀐다.",
+  "list": [
+    {"key": "travel", "label": "여행", "emoji": "✈️"},
+    {"key": "life", "label": "생활", "emoji": "🏠"},
+    {"key": "love", "label": "연애", "emoji": "💘"},
+    {"key": "friends", "label": "친구·문화", "emoji": "🤝"},
+    {"key": "work", "label": "일·공부", "emoji": "💼"}
+  ],
+  "merge": {"culture": "friends", "study": "work", "survival": "travel"}
+}

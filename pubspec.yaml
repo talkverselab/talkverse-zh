@@ -92,6 +92,7 @@ flutter:
     - assets/data/grammar/sense_course.json   # 언어감각 과정(tools/sense/build_sense_course.py) — 서버 원고로도 받음
     - assets/data/script_rev.json   # 회화 원고 기준표(rev·파일별 sha) — tools/script_publish.py, 서버 판이 더 새것이면 앱이 받는다
     - assets/data/sentences/zh_l0_sentences.json   # L0 자주 쓰는 문장(tools/l0/build_l0.py)
+    - assets/data/topics/topics_zh.json   # 회화 주제 묶음 표(다섯 주제) — 서버 원고로도 받음
     - assets/data/tone_drill.json   # 성조연습 묶음(tools/build_tone_drill.py)
     - assets/data/version.json   # DB 업데이트 번호(db) — 데이터 바꾸면 이 번호만 올린다
     - assets/data/dialogues/north/L1.json

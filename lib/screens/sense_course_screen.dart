@@ -1,6 +1,7 @@
 import 'dart:convert';
 
 import 'package:flutter/material.dart';
+import 'package:http/http.dart' as http;
 import '../services/script_sync.dart';
 import 'package:video_player/video_player.dart';
 
@@ -370,7 +371,7 @@ class _Memorize extends StatelessWidget {
     final jaStyle = AppFonts.zhText(size: 19, weight: FontWeight.w700);
     const koStyle = TextStyle(fontSize: 14, color: AppColors.mo, height: 1.45);
     return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-      if (video.isNotEmpty) ...[LessonVideo(url: video), const SizedBox(height: 12)],   // 영상이 없으면 빈 「영상 준비 중」 칸을 안 보인다(11/22 심사 대비)
+      _ServerLessonVideo(lessonId: (lesson['id'] as String?) ?? '', video: video),   // 영상이 없으면 빈 「영상 준비 중」 칸을 안 보인다(11/22 심사 대비)
       Container(
         padding: const EdgeInsets.all(12),
         decoration: BoxDecoration(color: AppColors.xuanZhiDeep, borderRadius: BorderRadius.circular(10)),
@@ -414,6 +415,52 @@ class _Memorize extends StatelessWidget {
       ],
     ]);
   }
+}
+
+/// 서버의 정해진 자리(`video/zh/sense_L<n>.mp4`)에 영상이 있으면 보여 준다 — 없으면 아무것도 안 그린다.
+/// 원고의 video(서버 파일 이름 「sense_L3」 또는 전체 주소)가 먼저, 없으면 회차 id(`L3-talk`)에서 자리를 정한다.
+/// 재생 주소에 파일 지문(etag)을 붙여, 영상을 바꿔 올리면 옛 영상이 남지 않고 새 영상이 나온다(2026-12-03).
+class _ServerLessonVideo extends StatefulWidget {
+  final String lessonId;
+  final String video;
+  const _ServerLessonVideo({required this.lessonId, this.video = ''});
+
+  static const _root = 'https://auth.talkverse.uk/art/video/zh/';
+
+  static String? urlFor(String lessonId, [String video = '']) {
+    if (video.startsWith('http')) return video;
+    if (video.isNotEmpty) return '$_root${video.endsWith('.mp4') ? video : '$video.mp4'}';
+    final m = RegExp(r'^L(\d+)-talk$').firstMatch(lessonId);
+    return m == null ? null : '${_root}sense_L${m.group(1)}.mp4';
+  }
+
+  @override
+  State<_ServerLessonVideo> createState() => _ServerLessonVideoState();
+}
+
+class _ServerLessonVideoState extends State<_ServerLessonVideo> {
+  String? _url;
+
+  @override
+  void initState() {
+    super.initState();
+    final u = _ServerLessonVideo.urlFor(widget.lessonId, widget.video);
+    if (u == null) return;
+    () async {
+      try {
+        // 서버가 영상을 오래 캐시하므로, 물어볼 때는 시각을 붙여 캐시를 피한다.
+        final r = await http.head(Uri.parse('$u${u.contains('?') ? '&' : '?'}t=${DateTime.now().millisecondsSinceEpoch ~/ 60000}')).timeout(const Duration(seconds: 6));
+        if (r.statusCode != 200) return;
+        final tag = (r.headers['etag'] ?? r.headers['content-length'] ?? '').replaceAll(RegExp(r'[^A-Za-z0-9]'), '');
+        if (mounted) setState(() => _url = tag.isEmpty || u.contains('?') ? u : '$u?v=${tag.length > 12 ? tag.substring(0, 12) : tag}');
+      } catch (_) {}
+    }();
+  }
+
+  @override
+  Widget build(BuildContext context) => _url == null
+      ? const SizedBox.shrink()
+      : Padding(padding: const EdgeInsets.only(bottom: 12), child: LessonVideo(key: ValueKey(_url), url: _url!));
 }
 
 /// 회차 영상 — 주소가 비었으면 「영상 준비 중」 칸, 있으면 서버에서 바로 틀기(앱에 넣지 않는다). 탭 = 재생/멈춤.

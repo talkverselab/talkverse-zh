@@ -1,9 +1,8 @@
 import 'dart:convert';
+import '../services/script_sync.dart';
 
 import 'package:flutter/material.dart';
-import 'package:flutter/services.dart' show rootBundle;
 
-import '../core/embed_env.dart';
 import '../core/l10n.dart';
 import '../core/pane.dart';
 import '../core/prefs.dart';
@@ -28,7 +27,8 @@ class L0Data {
   static const _kRate = 'l0_rate';
   static Future<List<L0Item>>? _f;
 
-  static Future<List<L0Item>> load() => _f ??= rootBundle.loadString(assetPath(asset)).then(parse);
+  // 서버 원고 우선 — 문장을 고치거나 늘려 올리면 새 빌드 없이 바뀐다(2026-12-03).
+  static Future<List<L0Item>> load() => _f ??= ScriptSync.instance.load(asset.substring('assets/data/'.length)).then(parse);
 
   static List<L0Item> parse(String raw) => [
         for (final s in (jsonDecode(raw) as Map<String, dynamic>)['sets'] as List)

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """원고를 서버에 올려 깔린 앱이 심사·새 빌드 없이 받게 한다(사용자 지시 2026-11-17). 규격 = docs/CONTENT_SYNC.md §6.
 
-대상: 회화 편 `assets/data/dialogues/R1~R4/**.json` + 문법 파트 `assets/data/grammar/*.json`(스텝 목록 steps.json·스텝 파일 lesson<n>.json·hanzi_info·언어감각 sense_course).
+대상(원본 = 이 저장소의 `assets/data/` 아래 파일, 다른 곳에서 덮어쓰지 말 것): 회화 편 `assets/data/dialogues/R1~R4/**.json` + 자주 쓰는 문장 `sentences/*.json` + 주제 묶음 표 `topics/*.json` + 회화 단어 `freq/conv_words_zh.json` + 문법 파트 `assets/data/grammar/*.json`(스텝 목록 steps.json·스텝 파일 lesson<n>.json·hanzi_info·언어감각 sense_course).
 앱 안 기준표 `assets/data/script_rev.json`(rev·파일별 sha1 앞 12자리)과 지금 파일을 견주어 바뀐 것만 올린다.
 
   python3 tools/script_publish.py             # 무엇이 바뀌었는지만 본다(아무것도 안 올림)
@@ -29,6 +29,8 @@ PREFIX = 'script/zh'
 
 def current():
     paths = sorted(glob.glob(str(DATA / 'dialogues/R[0-4]/*/*.json'))) + sorted(glob.glob(str(DATA / 'grammar/*.json')))  # 문법 파트 전부(스텝 목록·스텝 파일·언어감각, 11/23)
+    # 12/03: 자주 쓰는 문장(L0)·주제 묶음 표·절벽 단어의 「회화 단어」도 서버로 — 앱이 ScriptSync.load 로 읽는 것만 넣는다
+    paths += sorted(glob.glob(str(DATA / 'sentences/*.json'))) + sorted(glob.glob(str(DATA / 'topics/*.json'))) + [str(DATA / 'freq/conv_words_zh.json')]
     out = {}
     for p in paths:
         b = Path(p).read_bytes()

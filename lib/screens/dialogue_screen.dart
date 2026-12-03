@@ -124,11 +124,11 @@ class DialogueHomeList {
               child: Text(tr('준비 중 — 새 회화가 곧 들어와요. 지금은 아래 레벨부터 읽어 보세요.'), style: AppFonts.captionText(size: 12)),
             )
           else
-            for (final isl in svc.islandsOf(lv))
+            for (final isl in svc.topicsOf(lv))
               _IslandRow(
                 lv: lv,
                 island: isl,
-                count: svc.list(region: lv, island: isl).length,
+                count: svc.list(region: lv, topic: isl).length,
                 onTap: () => openPane(context, (_) => DialogueListScreen(region: lv, island: isl)),
               ),
           const SizedBox(height: 6),
@@ -168,7 +168,7 @@ class _ContinueReadingCardState extends State<ContinueReadingCard> {
     final level = last == null ? svc.startLevel : widget.level;
     final d = last ?? (svc.list(region: level).isNotEmpty ? svc.list(region: level).first : null);
     if (d == null) return const SizedBox.shrink();
-    final same = svc.list(region: d.region, island: d.island);
+    final same = svc.list(region: d.region, topic: DialogueService.topicOf(d.island));
     final done = same.where((e) => AchievementService.instance.isDone(e.id)).length;
     final pos = same.indexWhere((e) => e.id == d.id);
     Future<void> open() async {
@@ -205,7 +205,7 @@ class _ContinueReadingCardState extends State<ContinueReadingCard> {
                       ),
                       const SizedBox(width: 10),
                       Text(
-                        '${tr(DialogueService.islandKo[d.island] ?? d.island)} ${pos < 0 ? '' : '${pos + 1}/${same.length}'}',
+                        '${tr(DialogueService.topicKo(d.island))} ${pos < 0 ? '' : '${pos + 1}/${same.length}'}',
                         style: AppFonts.captionText(size: 11),
                       ),
                     ]),
@@ -262,9 +262,9 @@ class _IslandRow extends StatelessWidget {
     child: Padding(
       padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 9),
       child: Row(children: [
-        Text(DialogueService.islandEmoji[island] ?? '💬', style: const TextStyle(fontSize: 18)),
+        Text(DialogueService.topicEmoji(island), style: const TextStyle(fontSize: 18)),
         const SizedBox(width: 12),
-        Expanded(child: Text(tr(DialogueService.islandKo[island] ?? island), style: AppFonts.uiText(size: 14.5, color: AppColors.mo))),
+        Expanded(child: Text(tr(DialogueService.topicKo(island)), style: AppFonts.uiText(size: 14.5, color: AppColors.mo))),
         Text(trf('{0}편', [count]), style: AppFonts.captionText(size: 11)),
         const SizedBox(width: 4),
         const Icon(Icons.chevron_right, color: AppColors.line, size: 18),
@@ -281,11 +281,11 @@ class DialogueListScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final list = DialogueService.instance.list(region: region, island: island);
+    final list = DialogueService.instance.list(region: region, topic: island);
     return Scaffold(
       backgroundColor: AppColors.xuanZhi,
       appBar: AppBar(
-        title: Text('${DialogueService.islandEmoji[island] ?? ''} ${tr(DialogueService.islandKo[island] ?? island)} · $region'),
+        title: Text('${DialogueService.topicEmoji(island)} ${tr(DialogueService.topicKo(island))} · $region'),
       ),
       body: SafeArea(
         top: false,
@@ -363,7 +363,7 @@ class _DialogueScreenState extends State<DialogueScreen> {
           children: [
             Text('${d.emoji} ${d.title}', style: AppFonts.titleText(size: 18)),
             const SizedBox(height: 1),
-            Text('${dialogueL(d.region)} · ${tr(DialogueService.islandKo[d.island] ?? d.island)} · ${d.turns.length}${tr('턴')}', style: AppFonts.captionText(size: 10.5)),
+            Text('${dialogueL(d.region)} · ${tr(DialogueService.topicKo(d.island))} · ${d.turns.length}${tr('턴')}', style: AppFonts.captionText(size: 10.5)),
           ],
         ),
         actions: [
