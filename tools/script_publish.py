@@ -30,7 +30,7 @@ PREFIX = 'script/zh'
 def current():
     paths = sorted(glob.glob(str(DATA / 'dialogues/R[0-4]/*/*.json'))) + sorted(glob.glob(str(DATA / 'grammar/*.json')))  # 문법 파트 전부(스텝 목록·스텝 파일·언어감각, 11/23)
     # 12/03: 자주 쓰는 문장(L0)·주제 묶음 표·절벽 단어의 「회화 단어」도 서버로 — 앱이 ScriptSync.load 로 읽는 것만 넣는다
-    paths += sorted(glob.glob(str(DATA / 'sentences/*.json'))) + sorted(glob.glob(str(DATA / 'topics/*.json'))) + [str(DATA / 'freq/conv_words_zh.json')]
+    paths += sorted(glob.glob(str(DATA / 'sentences/*.json'))) + sorted(glob.glob(str(DATA / 'topics/*.json'))) + [str(DATA / 'freq/conv_words_zh.json')] + sorted(glob.glob(str(DATA / 'i18n/*.json')))   # 화면 언어 번역 묶음
     out = {}
     for p in paths:
         b = Path(p).read_bytes()

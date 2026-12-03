@@ -1,0 +1,30 @@
+import 'package:chinese_universe/core/l10n.dart';
+import 'package:flutter_test/flutter_test.dart';
+
+void main() {
+  tearDown(() => AppLangPrefs.debugSet(AppLang.ko, const {}));
+
+  test('화면 언어: 22개(번체 없음), 코드가 겹치지 않는다', () {
+    expect(AppLang.values.length, 22);
+    expect(AppLang.values.map((l) => l.code).toSet().length, 22);
+    expect(AppLang.values.any((l) => l.code == 'zh-Hant'), isFalse);
+  });
+
+  test('찾는 차례: 번역 묶음 → 앱 안 사전 → 영어 → 한국어', () {
+    AppLangPrefs.debugSet(AppLang.ko, const {});
+    expect(tr('다음'), '다음');
+    AppLangPrefs.debugSet(AppLang.th, const {'다음': 'ถัดไป', '{0}편 남음': 'เหลือ {0} ตอน'});
+    expect(tr('다음'), 'ถัดไป');
+    expect(trf('{0}편 남음', [3]), 'เหลือ 3 ตอน');
+    expect(tr('건너뛰기'), 'Skip'); // 묶음에 없으면 영어
+    expect(tr('사전에 없는 말'), '사전에 없는 말');
+    AppLangPrefs.debugSet(AppLang.ja, const {});
+    expect(tr('건너뛰기'), 'スキップ');
+    AppLangPrefs.debugSet(AppLang.ja, const {'건너뛰기': '飛ばす'});
+    expect(tr('건너뛰기'), '飛ばす'); // 묶음이 앱 안 사전을 덮는다
+  });
+
+  test('묶음 읽기: 빈 값은 버린다', () {
+    expect(AppLangPrefs.parseBundle('{"s":{"가":"a","나":""}}'), {'가': 'a'});
+  });
+}

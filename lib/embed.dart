@@ -1,3 +1,4 @@
+import 'screens/ui_lang_select_screen.dart';
 import 'dart:async';
 
 import 'package:flutter/material.dart';
@@ -125,7 +126,15 @@ class ChineseUniverseApp extends StatelessWidget {
           themeMode: ThemeMode.light,
           // 갤럭시·아이폰 글자 배율을 같은 범위로 (PlatformUi 참고)
           builder: PlatformUi.clampTextScale,
-          home: syncFirst ? const SyncScreen(next: MainScreen()) : const MainScreen(),
+          // 처음 켰으면 화면 언어부터 고른다(12-03) — 고르면 앱이 그 언어로 다시 떠서 아래 화면으로 간다
+          home: ValueListenableBuilder<bool>(
+            valueListenable: AppLangPrefs.chosenN,
+            builder: (context, chosen, _) => !chosen
+                ? UiLangSelectScreen(onDone: () {})
+                : syncFirst
+                    ? const SyncScreen(next: MainScreen())
+                    : const MainScreen(),
+          ),
         );
       },
     );

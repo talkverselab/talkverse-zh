@@ -1,3 +1,4 @@
+import 'ui_lang_select_screen.dart';
 import 'package:flutter/material.dart';
 import '../embed.dart' show switchLanguage;
 import 'package:package_info_plus/package_info_plus.dart';
@@ -160,8 +161,8 @@ class _ProfileScreenState extends State<ProfileScreen> {
           _SettingItem(
             icon: Icons.language,
             title: tr('언어 / Language'),
-            subtitle: '${AppLangPrefs.lang.value.label}  →  ${AppLangPrefs.peekNext().label}',
-            onTap: AppLangPrefs.next,
+            subtitle: AppLangPrefs.lang.value.label,
+            onTap: () => openFull(context, (_) => const UiLangSelectScreen()),
           ),
           _SettingItem(
             icon: Icons.translate,
