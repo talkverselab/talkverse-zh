@@ -228,6 +228,43 @@ for l in ('L1', 'L2', 'L3'):
     rv += f'<tr><th>{dot(l)}{l}</th><td class="m">{meter(len(xs), GOAL[l][2], COL[l])}</td><td>{sum(bool(x.get("reviewed")) for x in xs)}편</td><td>{sum(bool(x.get("in_app")) for x in xs)}편</td></tr>'
 rvlink = (f'<a href="{e(NEW["review_url"])}">{e(NEW["review_url"])}</a>' if NEW.get('review_url') else f'없음 — 초안 {len(NEW["items"])}편')
 now = datetime.datetime.now()
+# ── 지금 상태(uk 12-03 「진행률 아티팩트 모두 업데이트」): 무료 범위·화면 언어·음성·그림·빌드
+import glob as _g, urllib.request as _u
+def _get(url):
+    try:
+        return json.load(_u.urlopen(_u.Request(url, headers={'User-Agent': 'curl/8'}), timeout=20))
+    except Exception:
+        return None
+NDRAFT = len(_g.glob('data/review/new_dialogues/l*_new_*.json'))
+NPARA = len([f for f in _g.glob('data/review/new_dialogues/_para/*.json')])
+CAT = json.load(open('tool/usage_catalog.json'))['pages']
+conv = [x for x in CAT if x['page'].startswith('conv/')]
+AUD = json.load(open('data/tts/audio_zh.json'))
+a_l0 = sum(len(v) for k, v in AUD.items() if k.startswith('l0')); a_cv = sum(len(v) for k, v in AUD.items() if not k.startswith('l0'))
+a_min = sum(x['ms'] for v in AUD.values() for x in v) // 60000
+UI = json.load(open('data/i18n/ui_src.json'))['keys']
+ui_langs = len(_g.glob('assets/data/i18n/*.json')) + 1
+ct = {os.path.basename(d): sum(sum(len(k.strip()) > 1 for k in json.load(open(f))) for f in _g.glob(d + '/c*.json')) for d in _g.glob('data/i18n/content_tr/*')}
+ct_src = sum(sum(len(r['ko'].strip()) > 1 for r in json.load(open(f))) for f in _g.glob('data/i18n/content_src/*.json'))
+art = _get('https://auth.talkverse.uk/art/zh/manifest'); sc = _get('https://auth.talkverse.uk/art/zh/scene/manifest'); lj = _get('https://github.com/talkverselab/talkverse-zh/releases/download/latest/latest.json')
+aw = {x['word'] for x in (art or {}).get('items', []) if x.get('key_512') or x.get('key_1024')}
+artrow = ''.join(f'<tr><th>{dot(l)}{l}</th><td>{N(sum(1 for r in W if r["level"] == l))}</td><td>{N(sum(1 for r in W if r["level"] == l and r["word"] in aw))}</td><td>{N(sum(1 for r in W if r["level"] == l and r["word"] not in aw))}</td></tr>' for l in LV) if art else '<tr><td colspan="4">서버 목록을 읽지 못했습니다</td></tr>'
+scn = f'{N(len(sc["items"]))}장({len({x["episode"] for x in sc["items"]})}편)' if sc else '확인 못 함'
+bld = f'안드로이드 빌드 {lj["build"]}({lj["date"][:10]}) — 앱 안 「앱 업데이트」로 받음' if lj else '확인 못 함'
+status = f'''<section><h2>지금 상태 — 무료 범위 · 화면 언어 · 음성 · 그림 · 빌드</h2>
+<div class="tw"><table><thead><tr><th style="text-align:left">갈래</th><th style="text-align:left">지금</th><th style="text-align:left">남은 것</th></tr></thead><tbody>
+<tr><th>무료 범위</th><td class="tx">L0 전부 · L1 절반 · L2~L4 다섯 편씩 — 회화 무료 {sum(x["tier"] == "free" for x in conv)}편 · 이용권 {sum(x["tier"] != "free" for x in conv)}편. 화면 목록 {N(len(CAT))}쪽(무료 {sum(x["tier"] == "free" for x in CAT)}쪽)</td><td class="tx">어느 편을 무료로 둘지는 주제·번호 차례로 골랐습니다. 바꾸려면 말씀해 주세요.</td></tr>
+<tr><th>화면 언어 — 문구</th><td class="tx">{ui_langs}개 언어 · 문구 {N(len(UI))}개 모두 번역(서버 반영). 처음 켤 때 고르고 프로필에서 바꿉니다.</td><td class="tx">원어민 검수 없음. 가르치는 말인 중국어(간체) 화면을 목록에서 뺄지 결정 대기.</td></tr>
+<tr><th>화면 언어 — 뜻풀이</th><td class="tx">영어 {N(ct.get("en", 0))} / {N(ct_src)}문장(회화 뜻·낱말 뜻·한자 뜻·문법 설명, 서버 반영)</td><td class="tx">영어 밖 20개 언어는 차례 대기. 한글 독음 줄을 다른 화면 언어에서 가릴지 결정 대기.</td></tr>
+<tr><th>음성</th><td class="tx">녹음 {N(a_l0 + a_cv)}줄(약 {a_min}분) — L0 문장 {N(a_l0)}줄 · 회화 {N(a_cv)}줄(남·여 판). 지금 본문과 녹음 본문이 다른 줄 0.</td><td class="tx">기기 음성: 받아쓰기 미달로 뺀 9턴, 언어감각 문장, 회화 앞 「새 단어」 낱말. 대기: 새 회화 {NDRAFT}편(확정 뒤).</td></tr>
+<tr><th>장면 그림</th><td class="tx">{scn}</td><td class="tx">나머지 편은 그림 작업이 멈춰 있습니다(첫 출시 준비로 보류).</td></tr>
+<tr><th>빌드</th><td class="tx">{bld}</td><td class="tx">무선 설치 페이지와 아이폰(TestFlight)은 맥 디스크 여유가 모자라 아직 — 정리 뒤 함께 냅니다.</td></tr>
+</tbody></table></div>
+<h2 style="margin-top:22px">낱말 그림 — 구간별</h2>
+<div class="tw"><table><thead><tr><th>구간</th><th>낱말 수</th><th>그림 있음</th><th>그림 없음</th></tr></thead><tbody>{artrow}</tbody></table></div>
+<h2 style="margin-top:22px">사용자가 정할 것</h2>
+<p>① 맥 디스크 정리(지금 여유가 기준 30GB에 못 미쳐 아이폰 빌드가 막힘) ② 중국어(간체) 화면을 화면 언어 목록에서 뺄지 ③ 다른 화면 언어에서 한글 독음 줄을 가릴지 ④ 시험 대비 메뉴의 이름과 범위 ⑤ L0 문장 12개 묶음·지도 핀을 넣을지 ⑥ 부록에 넣을 내용 ⑦ 언어감각 문장·새 단어 낱말도 녹음으로 구울지</p></section>
+"""'''.replace('\"\"\"', '')
 page = f'''<!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>중국어 절벽구간과 진행률</title>
@@ -282,8 +319,9 @@ svg{{width:100%;height:auto;display:block}}.g{{stroke:var(--line);stroke-width:1
 <p class="mut" style="margin-top:10px">「그 레벨까지 배우면서 만나는 낱말」은 이런 뜻입니다. 예를 들어 L1 줄은, L0 문장과 L1 회화를 모두 공부한 사람이 L1 낱말 {N(WS["L1"]["learn"])}개 가운데 실제로 한 번이라도 본 낱말 수입니다. 목표는 학습 낱말의 {PCT}%입니다. 「더 넣을 낱말」이 목표까지 남은 수이고, 새 회화로 채웁니다. L4는 주제별로 골라 배우는 단계라 낱말 목표를 두지 않습니다. 오른쪽 칸은 레벨과 상관없이 앱의 어느 회화·문장에든 나오는 낱말 수입니다. 「제외」는 그 구간 자리에 있던 사람 이름과 사전에 없는 말입니다. 뜻풀이와 병음은 앱 단어장에 있는 낱말에만 붙어 있습니다.</p></section>
 <section><h2>새 회화 리뷰 진행</h2>
 <div class="tw"><table><thead><tr><th>레벨</th><th style="text-align:left">쓴 편 / 목표</th><th>사용자 리뷰를 마친 편</th><th>앱에 넣은 편</th></tr></thead><tbody>{rv}</tbody></table></div>
-<p class="mut" style="margin-top:10px">리뷰 페이지: {rvlink}. 새 회화는 Grok 으로 쓰는데, 언어 세션 Grok 이 멈춰 있어 아직 한 편도 쓰지 않았습니다. 10편이 되면 리뷰 페이지(편마다 판정·메모 칸)를 올립니다.</p>
+<p class="mut" style="margin-top:10px">리뷰 페이지: {rvlink}. 모자란 회화 {NDRAFT}편은 밑글을 써 두었고, 바꿔쓰기 모델 차례를 기다리고 있습니다(바꿔 쓴 것 {NPARA}편). 바꿔쓰기와 검토가 끝나면 리뷰 페이지(편마다 판정·메모 칸)를 올립니다.</p>
 <p class="mut" style="margin-top:6px">L0 「자주 쓰는 문장」 {len(L0S)}개는 검수·리뷰 없이 바로 앱에 넣었습니다(사용자 12-02 「L0는 리뷰없이 바로 게시」). 리뷰 페이지는 없습니다.</p></section>
+{status}
 <h1 style="margin-top:14px">절벽구간</h1>
 <section><h2>구간 — L0 · L1 · L2 · L3 · L4</h2>
 {bars(rows, ("낱말 수", 100 - cumT(LAST)))}
