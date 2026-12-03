@@ -4,6 +4,7 @@
 // ignore_for_file: lines_longer_than_80_chars
 
 const Map<String, String> kDictEn = {
+  '건너뛰기': 'Skip',
   '연애': 'Romance',
   '친구·문화': 'Friends & culture',
   '일·공부': 'Work & study',
@@ -598,6 +599,7 @@ const Map<String, String> kDictEn = {
 };
 
 const Map<String, String> kDictJa = {
+  '건너뛰기': 'スキップ',
   '연애': '恋愛',
   '친구·문화': '友だち・文化',
   '일·공부': '仕事・勉強',
@@ -1179,6 +1181,7 @@ const Map<String, String> kDictJa = {
 };
 
 const Map<String, String> kDictZh = {
+  '건너뛰기': '跳过',
   '연애': '恋爱',
   '친구·문화': '朋友·文化',
   '일·공부': '工作·学习',

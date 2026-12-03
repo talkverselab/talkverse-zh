@@ -387,6 +387,18 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen>
     _finish(SpeakMatch.pass(_cur.zh, _heard));
   }
 
+  /// 건너뛰기 — 이 문장은 틀린 것으로 적고 바로 다음 문장으로(2026-12-03).
+  void _skip() {
+    if (_phase != _Phase.preview && _phase != _Phase.starting && _phase != _Phase.listening) return;
+    _delay?.cancel();
+    _seq++; // 늦게 오는 인식 결과를 막는다
+    _timer.stop();
+    SpeechService.instance.cancel();
+    _results[_index] = false;
+    _heardBy[_index] = _heard;
+    _advance();
+  }
+
   void _finish(bool passed) {
     _seq++;
     _timer.stop();
@@ -574,6 +586,18 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen>
                   ),
                 const SizedBox(height: 28),
                 _statusPanel(),
+                const SizedBox(height: 6),
+                // 건너뛰기 — 자리는 늘 차지해 판정 때 화면이 흔들리지 않게 한다
+                Center(
+                  child: Visibility(
+                    visible: _phase == _Phase.preview || _phase == _Phase.starting || _phase == _Phase.listening,
+                    maintainSize: true,
+                    maintainAnimation: true,
+                    maintainState: true,
+                    child: OutlinedButton.icon(
+                        key: const ValueKey('speak-skip'), onPressed: _skip, icon: const Icon(Icons.skip_next, size: 18), label: Text(tr('건너뛰기'))),
+                  ),
+                ),
               ],
             ),
           ),
