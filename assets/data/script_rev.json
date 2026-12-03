@@ -233,10 +233,11 @@
 "freq/conv_words_zh.json": "add6652a9d0f",
 "grammar/hanzi_info.json": "090f3febc697",
 "grammar/lesson1.json": "fd0fbd6043a5",
+"grammar/points_zh.json": "1d92825b73cb",
 "grammar/sense_course.json": "f08d46589f7e",
 "grammar/steps.json": "973f1b2ca373",
 "sentences/zh_l0_sentences.json": "0280ced900e9",
 "topics/topics_zh.json": "6ad5866ec92d"
 },
-"rev": 10
+"rev": 11
 }

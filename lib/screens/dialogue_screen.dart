@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import '../widgets/episode_grammar_intro.dart';
+import '../widgets/episode_word_intro.dart';
 
 import '../core/l10n.dart';
 import '../core/platform.dart';
@@ -339,6 +341,7 @@ class DialogueScreen extends StatefulWidget {
 
 class _DialogueScreenState extends State<DialogueScreen> {
   Dialogue get d => widget.dialogue;
+  int _stage = 0; // 0 새 단어 → 1 문법 한 장 → 2 회화 (2026-12-03, 낱말·문법 사항이 없으면 바로 넘어간다)
 
   @override
   void initState() {
@@ -377,7 +380,11 @@ class _DialogueScreenState extends State<DialogueScreen> {
       // 폰·아이패드 모두 같은 리더(장면 컷 위 · 지금 대사 크게 · 나머지 접힘). ▶ 를 누르면 순차 재생.
       body: SafeArea(
         top: false,
-        child: EpisodePlayPane(key: ValueKey(d.id), dialogue: d, autoPlay: false),
+        child: switch (_stage) {
+          0 => EpisodeWordIntro(key: ValueKey('wi-${d.id}'), dialogue: d, onDone: () => setState(() => _stage = 1)),
+          1 => EpisodeGrammarIntro(key: ValueKey('gi-${d.id}'), dialogue: d, onDone: () => setState(() => _stage = 2)),
+          _ => EpisodePlayPane(key: ValueKey(d.id), dialogue: d, autoPlay: false),
+        },
       ),
     );
   }
