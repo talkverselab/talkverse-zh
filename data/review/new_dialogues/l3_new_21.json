@@ -22,57 +22,57 @@
   {
    "num": 2,
    "speaker": "B",
-   "zh": "没几遍吧，这歌真的太好听了。",
-   "pinyin": "Méi jǐ biàn ba, zhè gē zhēnde tài hǎotīng le.",
-   "ko": "몇 번 안 틀었는데. 이 노래 진짜 너무 좋단 말이야.",
+   "zh": "没几遍吧，这歌简直太好听了。",
+   "pinyin": "Méi jǐ biàn ba, zhè gē jiǎnzhí tài hǎotīng le.",
+   "ko": "몇 번 안 틀었는데. 이 노래 그야말로 너무 좋단 말이야.",
    "emotion": "cheerful"
   },
   {
    "num": 3,
    "speaker": "A",
-   "zh": "没几遍？我从早上听到现在，都会唱了。",
-   "pinyin": "Méi jǐ biàn? Wǒ cóng zǎoshang tīng dào xiànzài, dōu huì chàng le.",
-   "ko": "몇 번 안 틀어? 아침부터 지금까지 들어서 나 이제 따라 불러.",
+   "zh": "没几遍？你从早上起来就不停地放，我都会唱了。",
+   "pinyin": "Méi jǐ biàn? Nǐ cóng zǎoshang qǐlái jiù bù tíng de fàng, wǒ dōu huì chàng le.",
+   "ko": "몇 번 안 틀어? 아침에 일어나서부터 쉬지 않고 틀어서 나 이제 따라 불러.",
    "emotion": "tsukkomi"
   },
   {
    "num": 4,
    "speaker": "B",
-   "zh": "那说明它好听啊，你听听这段，绝了！",
-   "pinyin": "Nà shuōmíng tā hǎotīng a, nǐ tīng ting zhè duàn, jué le!",
-   "ko": "그만큼 좋다는 거지. 이 부분 들어 봐, 미쳤어!",
+   "zh": "那说明它好听啊。嘘，你听听这段，绝了！",
+   "pinyin": "Nà shuōmíng tā hǎotīng a. Xū, nǐ tīng ting zhè duàn, jué le!",
+   "ko": "그만큼 좋다는 거지. 쉿, 이 부분 들어 봐, 미쳤어!",
    "emotion": "excited"
   },
   {
    "num": 5,
    "speaker": "A",
-   "zh": "再好听的歌，也不能一天放二十遍吧。",
-   "pinyin": "Zài hǎo tīng de gē, yě bùnéng yì tiān fàng èr shí biàn ba.",
-   "ko": "아무리 좋은 노래라도 하루에 스무 번은 아니잖아.",
+   "zh": "再好听的歌，一天听二十遍也很痛苦好吗。",
+   "pinyin": "Zài hǎo tīng de gē, yì tiān tīng èr shí biàn yě hěn tòngkǔ hǎo ma.",
+   "ko": "아무리 좋은 노래라도 하루에 스무 번 들으면 괴롭거든.",
    "emotion": "annoyed"
   },
   {
    "num": 6,
    "speaker": "B",
-   "zh": "我一喜欢上哪首歌，就会一直听到腻为止。",
-   "pinyin": "Wǒ yì xǐhuan shàng nǎ shǒugē, jiù huì yìzhí tīng dào nì wéizhǐ.",
-   "ko": "난 어떤 노래에 꽂히면 질릴 때까지 계속 듣거든.",
+   "zh": "我一喜欢上哪首歌，就会疯狂地听，停不下来。",
+   "pinyin": "Wǒ yì xǐhuan shàng nǎ shǒugē, jiù huì fēngkuáng de tīng, tíng bu xiàlái.",
+   "ko": "난 어떤 노래에 꽂히면 미친 듯이 들어. 멈출 수가 없어.",
    "emotion": "neutral"
   },
   {
    "num": 7,
    "speaker": "A",
    "zh": "那你戴耳机听行不行？我还要写报告呢。",
-   "pinyin": "Nà nǐ dài ěrjī tīng xíng buxíng? Wǒ hái yào xiě bàogào ne.",
+   "pinyin": "Nà nǐ dài ěrjī tīng xíng bu xíng? Wǒ hái yào xiě bàogào ne.",
    "ko": "그럼 이어폰 끼고 들으면 안 돼? 나 리포트 써야 한단 말이야.",
    "emotion": "annoyed"
   },
   {
    "num": 8,
    "speaker": "B",
-   "zh": "我耳机昨天坏了，新的还在路上。",
-   "pinyin": "Wǒ ěrjī zuótiān huài le, xīn de hái zài lùshang.",
-   "ko": "내 이어폰 어제 고장 났어. 새 건 아직 배송 중이고.",
+   "zh": "我耳机昨天坏了，新的还在路上，你暂时忍一忍。",
+   "pinyin": "Wǒ ěrjī zuótiān huài le, xīn de hái zài lùshang, nǐ zànshí rěn yi rěn.",
+   "ko": "내 이어폰 어제 고장 났어. 새 건 아직 배송 중이니까 당분간 좀 참아 줘.",
    "emotion": "flustered"
   },
   {
@@ -94,9 +94,9 @@
   {
    "num": 11,
    "speaker": "A",
-   "zh": "一点都不夸张，我刚才洗澡的时候都在唱这首歌。",
-   "pinyin": "Yìdiǎn dōu bù kuāzhāng, wǒ gāngcái xǐzǎo de shíhou dōu zài chàng zhè shǒugē.",
-   "ko": "오버 아니거든. 나 아까 샤워하면서도 이 노래 부르고 있었어.",
+   "zh": "一点都不夸张，我洗澡的时候都听见自己在唱这首歌。",
+   "pinyin": "Yìdiǎn dōu bù kuāzhāng, wǒ xǐzǎo de shíhou dōu tīngjiàn zìjǐ zài chàng zhè shǒugē.",
+   "ko": "오버 아니거든. 샤워하는데 내가 이 노래 부르고 있는 게 들리더라.",
    "emotion": "tsukkomi"
   },
   {
@@ -110,17 +110,17 @@
   {
    "num": 13,
    "speaker": "A",
-   "zh": "少来，我是被你洗脑了好吗。",
-   "pinyin": "Shǎo lái, wǒ shì bèi nǐ xǐnǎo le hǎo ma.",
-   "ko": "웃기지 마. 너한테 세뇌당한 거거든.",
+   "zh": "少来，我是被你洗脑了，想忘记都难。",
+   "pinyin": "Shǎo lái, wǒ shì bèi nǐ xǐnǎo le, xiǎng wàngjì dōu nán.",
+   "ko": "웃기지 마. 너한테 세뇌당한 거야. 잊으려 해도 안 돼.",
    "emotion": "tsukkomi"
   },
   {
    "num": 14,
    "speaker": "B",
-   "zh": "那明天换一首，保证让你也上头。",
-   "pinyin": "Nà míngtiān huàn yì shǒu, bǎozhèng ràng nǐ yě shàngtou.",
-   "ko": "그럼 내일은 다른 곡으로 바꿀게. 너도 무조건 빠져들걸.",
+   "zh": "那过一会儿换一首，保证让你也上头。",
+   "pinyin": "Nà guò yíhuìr huàn yì shǒu, bǎozhèng ràng nǐ yě shàngtou.",
+   "ko": "그럼 조금 있다가 다른 곡으로 바꿀게. 너도 무조건 빠져들걸.",
    "emotion": "teasing"
   }
  ],
@@ -168,12 +168,12 @@
  ],
  "outside": [
   {
-   "zh": "为止",
-   "ko": "~까지(到…为止)"
-  },
-  {
    "zh": "夸张",
    "ko": "과장하다, 오버하다"
+  },
+  {
+   "zh": "忍",
+   "ko": "참다"
   },
   {
    "zh": "段",
@@ -194,10 +194,6 @@
   {
    "zh": "耳机",
    "ko": "이어폰"
-  },
-  {
-   "zh": "腻",
-   "ko": "질리다"
   },
   {
    "zh": "遍",

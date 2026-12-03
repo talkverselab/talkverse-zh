@@ -3,15 +3,12 @@
  "level": "L1",
  "part": "친구·문화",
  "title": "답장이 늦은 이유",
- "scene": "어젯밤 답장을 못 받은 浩然이 따지자 {name}가 휴대폰을 쥔 채 잠들었다고 털어놓는다.",
+ "scene": "어젯밤 답장을 못 받은 浩然이 따지자 {name}가 불도 못 끄고 잠들었다고 털어놓는다.",
  "speakers": {
   "A": "{name}",
   "B": "浩然(자주 채팅하는 친구)"
  },
- "learner_gender": [
-  "杯",
-  "잔, 컵"
- ],
+ "learner_gender": "F",
  "register": "chat",
  "turns": [
   {
@@ -25,9 +22,9 @@
   {
    "num": 2,
    "speaker": "A",
-   "zh": "对不起，我睡着了。",
-   "pinyin": "Duìbuqǐ, wǒ shuìzháo le.",
-   "ko": "미안, 잠들어 버렸어.",
+   "zh": "抱歉，我当时睡着了。",
+   "pinyin": "Bàoqiàn, wǒ dāngshí shuìzháo le.",
+   "ko": "미안, 그때 잠들어 버렸어.",
    "emotion": "flustered"
   },
   {
@@ -41,17 +38,17 @@
   {
    "num": 4,
    "speaker": "A",
-   "zh": "我太累了，手机还在手里。",
-   "pinyin": "Wǒ tài lèi le, shǒujī hái zài shǒu li.",
-   "ko": "너무 피곤했어, 휴대폰도 손에 쥔 채였어.",
+   "zh": "我太累了，甚至没关灯。",
+   "pinyin": "Wǒ tài lèi le, shènzhì méi guān dēng.",
+   "ko": "너무 피곤해서 불도 못 끄고 잤어.",
    "emotion": "sad"
   },
   {
    "num": 5,
    "speaker": "B",
-   "zh": "我等了你一个晚上。",
-   "pinyin": "Wǒ děng le nǐ yí ge wǎnshang.",
-   "ko": "나 밤새 너 기다렸단 말이야.",
+   "zh": "我还担心发生了什么事。",
+   "pinyin": "Wǒ hái dānxīn fāshēng le shénme shì.",
+   "ko": "난 또 무슨 일 생긴 줄 알고 걱정했잖아.",
    "emotion": "teasing"
   },
   {
@@ -117,8 +114,8 @@
    "ko": "피곤하다"
   },
   {
-   "zh": "手机",
-   "ko": "휴대폰"
+   "zh": "灯",
+   "ko": "전등, 불"
   },
   {
    "zh": "假",

@@ -30,17 +30,17 @@
   {
    "num": 3,
    "speaker": "B",
-   "zh": "我朋友给了我两张演唱会的票，她自己去不了了。",
-   "pinyin": "Wǒ péngyou gěi le wǒ liǎng zhāng yǎnchànghuì de piào, tā zìjǐ qù bu liǎo le.",
-   "ko": "친구가 콘서트 표를 두 장 줬거든. 자기는 못 가게 됐대.",
+   "zh": "我抽到了两张乐队表演的票，可是我朋友去不了了。",
+   "pinyin": "Wǒ chōu dào le liǎng zhāng yuèduì biǎoyǎn de piào, kěshì wǒ péngyou qù bu liǎo le.",
+   "ko": "나 밴드 공연 표 두 장에 당첨됐거든. 근데 같이 가려던 친구가 못 가게 됐어.",
    "emotion": "cheerful"
   },
   {
    "num": 4,
    "speaker": "A",
-   "zh": "哇，那你运气真好，找谁一起去啊？",
-   "pinyin": "Wā, nà nǐ yùnqi zhēn hǎo, zhǎo shéi yìqǐ qù a?",
-   "ko": "와, 운 좋네. 누구랑 같이 갈 건데?",
+   "zh": "哇，那个乐队很棒啊，你找谁一起去？",
+   "pinyin": "Wā, nàge yuèduì hěn bàng a, nǐ zhǎo shéi yìqǐ qù?",
+   "ko": "와, 그 밴드 진짜 잘하잖아. 누구랑 같이 갈 건데?",
    "emotion": "cheerful"
   },
   {
@@ -54,9 +54,9 @@
   {
    "num": 6,
    "speaker": "A",
-   "zh": "你室友呢？她不是最喜欢看演出了吗？",
-   "pinyin": "Nǐ shìyǒu ne? Tā bú shì zuì xǐhuan kàn yǎnchū le ma?",
-   "ko": "네 룸메이트는? 걔 공연 보는 거 제일 좋아하잖아.",
+   "zh": "你室友呢？她不是最喜欢听音乐了吗？",
+   "pinyin": "Nǐ shìyǒu ne? Tā bú shì zuì xǐhuan tīng yīnyuè le ma?",
+   "ko": "네 룸메이트는? 걔 음악 듣는 거 제일 좋아하잖아.",
    "emotion": "neutral"
   },
   {
@@ -94,9 +94,9 @@
   {
    "num": 11,
    "speaker": "B",
-   "zh": "那你到底去不去？不去我就问别人了。",
-   "pinyin": "Nà nǐ dàodǐ qù bu qù? Bú qù wǒ jiù wèn biérén le.",
-   "ko": "그래서 갈 거야, 말 거야? 안 가면 다른 사람한테 물어본다.",
+   "zh": "那你到底去不去？不去我就立刻问别人了。",
+   "pinyin": "Nà nǐ dàodǐ qù bu qù? Bú qù wǒ jiù lìkè wèn biérén le.",
+   "ko": "그래서 갈 거야, 말 거야? 안 가면 당장 다른 사람한테 물어본다.",
    "emotion": "teasing"
   },
   {
@@ -118,17 +118,17 @@
   {
    "num": 14,
    "speaker": "A",
-   "zh": "那看完以后我请你吃饭，算是道歉。",
-   "pinyin": "Nà kàn wán yǐhòu wǒ qǐng nǐ chī fàn, suàn shì dàoqiàn.",
-   "ko": "그럼 보고 나서 내가 밥 살게. 사과하는 셈 치고.",
+   "zh": "是我不够勇敢。那看完以后我请你吃饭，算是道歉。",
+   "pinyin": "Shì wǒ bú gòu yǒnggǎn. Nà kàn wán yǐhòu wǒ qǐng nǐ chī fàn, suàn shì dàoqiàn.",
+   "ko": "내가 용기가 없었어. 그럼 보고 나서 내가 밥 살게. 사과하는 셈 치고.",
    "emotion": "gentle"
   },
   {
    "num": 15,
    "speaker": "B",
-   "zh": "这可是你说的，周六六点，别迟到。",
-   "pinyin": "Zhè kě shì nǐ shuō de, zhōuliù liù diǎn, bié chídào.",
-   "ko": "네 입으로 말한 거다. 토요일 여섯 시, 늦지 마.",
+   "zh": "这可是你说的，周六六点，地点我发给你，别迟到。",
+   "pinyin": "Zhè kě shì nǐ shuō de, zhōuliù liù diǎn, dìdiǎn wǒ fā gěi nǐ, bié chídào.",
+   "ko": "네 입으로 말한 거다. 토요일 여섯 시, 장소는 내가 보내 줄게. 늦지 마.",
    "emotion": "cheerful"
   },
   {
@@ -190,20 +190,12 @@
  ],
  "outside": [
   {
-   "zh": "演唱会",
-   "ko": "콘서트"
-  },
-  {
    "zh": "票",
    "ko": "표"
   },
   {
    "zh": "室友",
    "ko": "룸메이트"
-  },
-  {
-   "zh": "运气",
-   "ko": "운"
   }
  ]
 }

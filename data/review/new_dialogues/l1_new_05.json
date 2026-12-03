@@ -8,10 +8,7 @@
   "A": "{name}",
   "B": "雨桐(언어교류 앱에서 만난 친구)"
  },
- "learner_gender": [
-  "分钟",
-  "분(시간)"
- ],
+ "learner_gender": "M",
  "register": "chat",
  "turns": [
   {
@@ -25,9 +22,9 @@
   {
    "num": 2,
    "speaker": "A",
-   "zh": "现在吗？我有点紧张。",
-   "pinyin": "Xiànzài ma? Wǒ yǒudiǎn jǐnzhāng.",
-   "ko": "지금? 나 좀 긴장되는데.",
+   "zh": "你确定吗？我有些紧张。",
+   "pinyin": "Nǐ quèdìng ma? Wǒ yǒuxiē jǐnzhāng.",
+   "ko": "정말이야? 나 좀 긴장되는데.",
    "emotion": "flustered"
   },
   {
@@ -41,17 +38,17 @@
   {
    "num": 4,
    "speaker": "A",
-   "zh": "我中文说得很慢。",
-   "pinyin": "Wǒ Zhōngwén shuō de hěn màn.",
-   "ko": "나 중국어 말하는 거 엄청 느려.",
+   "zh": "对我来说，打电话太难了。",
+   "pinyin": "Duì wǒ lái shuō, dǎ diànhuà tài nán le.",
+   "ko": "나한테는 전화가 너무 어려워.",
    "emotion": "shy"
   },
   {
    "num": 5,
    "speaker": "B",
-   "zh": "没关系，我慢慢听。",
-   "pinyin": "Méi guānxi, wǒ mànmàn tīng.",
-   "ko": "괜찮아, 내가 천천히 들을게.",
+   "zh": "没关系，相信我，我慢慢听。",
+   "pinyin": "Méi guānxi, xiāngxìn wǒ, wǒ mànmàn tīng.",
+   "ko": "괜찮아, 나 믿어, 천천히 들을게.",
    "emotion": "gentle"
   },
   {
@@ -121,8 +118,8 @@
    "ko": "무서워하다"
   },
   {
-   "zh": "中文",
-   "ko": "중국어"
+   "zh": "难",
+   "ko": "어렵다"
   },
   {
    "zh": "慢",

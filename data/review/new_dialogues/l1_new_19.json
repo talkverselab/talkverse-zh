@@ -8,10 +8,7 @@
   "A": "{name}",
   "B": "一凡(호감 가는 친구)"
  },
- "learner_gender": [
-  "介意",
-  "개의하다, 신경 쓰다"
- ],
+ "learner_gender": "F",
  "register": "chat",
  "turns": [
   {
@@ -33,17 +30,17 @@
   {
    "num": 3,
    "speaker": "A",
-   "zh": "我有一把，过去找你吧。",
-   "pinyin": "Wǒ yǒu yì bǎ, guòqu zhǎo nǐ ba.",
-   "ko": "나 하나 있어, 내가 그리로 갈게.",
+   "zh": "我有一把，你在哪儿？",
+   "pinyin": "Wǒ yǒu yì bǎ, nǐ zài nǎr?",
+   "ko": "나 하나 있어, 너 어디야?",
    "emotion": "cheerful"
   },
   {
    "num": 4,
    "speaker": "B",
-   "zh": "太麻烦你了吧？",
-   "pinyin": "Tài máfan nǐ le ba?",
-   "ko": "너무 폐 끼치는 거 아니야?",
+   "zh": "在学校门口，太麻烦你了吧？",
+   "pinyin": "Zài xuéxiào ménkǒu, tài máfan nǐ le ba?",
+   "ko": "학교 정문인데, 너무 폐 끼치는 거 아니야?",
    "emotion": "polite"
   },
   {
@@ -57,9 +54,9 @@
   {
    "num": 6,
    "speaker": "B",
-   "zh": "那我在门口等你。",
-   "pinyin": "Nà wǒ zài ménkǒu děng nǐ.",
-   "ko": "그럼 입구에서 기다릴게.",
+   "zh": "那我就在这儿等你。",
+   "pinyin": "Nà wǒ jiù zài zhèr děng nǐ.",
+   "ko": "그럼 나 여기서 기다릴게.",
    "emotion": "shy"
   },
   {

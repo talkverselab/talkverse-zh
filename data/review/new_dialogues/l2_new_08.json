@@ -31,7 +31,7 @@
    "num": 3,
    "speaker": "B",
    "zh": "啊！发错了！你快忘掉！",
-   "pinyin": "A! Fā cuò le! Nǐ kuài wàngdiào!",
+   "pinyin": "Ā! Fā cuò le! Nǐ kuài wàngdiào!",
    "ko": "악! 잘못 보냈어! 얼른 잊어!",
    "emotion": "shout"
   },
@@ -54,9 +54,9 @@
   {
    "num": 6,
    "speaker": "A",
-   "zh": "那你说的{name}，是我吗？",
-   "pinyin": "Nà nǐ shuō de {name}, shì wǒ ma?",
-   "ko": "그럼 네가 말한 {name}가 나야?",
+   "zh": "我确认一下，你说的{name}是我吗？",
+   "pinyin": "Wǒ quèrèn yíxià, nǐ shuō de {name} shì wǒ ma?",
+   "ko": "확인 좀 할게, 네가 말한 {name}가 나야?",
    "emotion": "teasing"
   },
   {
@@ -70,9 +70,9 @@
   {
    "num": 8,
    "speaker": "A",
-   "zh": "我就是想听你再说一次。",
-   "pinyin": "Wǒ jiùshì xiǎng tīng nǐ zài shuō yí cì.",
-   "ko": "네가 한 번 더 말하는 걸 듣고 싶어서.",
+   "zh": "我不敢相信，想听你再说一次。",
+   "pinyin": "Wǒ bù gǎn xiāngxìn, xiǎng tīng nǐ zài shuō yí cì.",
+   "ko": "믿기지가 않아서, 네가 한 번 더 말하는 걸 듣고 싶어.",
    "emotion": "gentle"
   },
   {
@@ -86,17 +86,17 @@
   {
    "num": 10,
    "speaker": "A",
-   "zh": "那换我说，明天下班别走。",
-   "pinyin": "Nà huàn wǒ shuō, míngtiān xiàbān bié zǒu.",
-   "ko": "그럼 내가 말할게, 내일 끝나고 가지 마.",
+   "zh": "那换我说，明天下班你留下。",
+   "pinyin": "Nà huàn wǒ shuō, míngtiān xiàbān nǐ liúxià.",
+   "ko": "그럼 내가 말할게, 내일 끝나고 남아 있어.",
    "emotion": "gentle"
   },
   {
    "num": 11,
    "speaker": "B",
-   "zh": "……那你别迟到。",
-   "pinyin": "…… Nà nǐ bié chídào.",
-   "ko": "…그럼 너 늦지 마.",
+   "zh": "……那你别让我等太久。",
+   "pinyin": "…… Nà nǐ bié ràng wǒ děng tài jiǔ.",
+   "ko": "…그럼 나 너무 오래 기다리게 하지 마.",
    "emotion": "shy"
   }
  ],

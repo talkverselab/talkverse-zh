@@ -38,9 +38,9 @@
   {
    "num": 4,
    "speaker": "A",
-   "zh": "我昨天不是跟你说了吗，从今天开始我要减肥！",
-   "pinyin": "Wǒ zuótiān bú shì gēn nǐ shuō le ma, cóng jīntiān kāishǐ wǒ yào jiǎnféi!",
-   "ko": "내가 어제 말했잖아. 오늘부터 다이어트한다고!",
+   "zh": "我不是说了要减肥吗，不能吃炸鸡之类的东西！",
+   "pinyin": "Wǒ bú shì shuō le yào jiǎnféi ma, bù néng chī zhájī zhī lèi de dōngxi!",
+   "ko": "내가 다이어트한다고 했잖아. 치킨 같은 건 먹으면 안 된다고!",
    "emotion": "annoyed"
   },
   {
@@ -54,9 +54,9 @@
   {
    "num": 6,
    "speaker": "A",
-   "zh": "这次是认真的！我今天中午只喝了一杯水。",
-   "pinyin": "Zhè cì shì rènzhēn de! Wǒ jīntiān zhōngwǔ zhǐ hē le yì bēi shuǐ.",
-   "ko": "이번엔 진심이야! 오늘 점심에 물 한 잔만 마셨다고.",
+   "zh": "这次是认真的！我早上运动了，中午只喝了一杯水。",
+   "pinyin": "Zhè cì shì rènzhēn de! Wǒ zǎoshang yùndòng le, zhōngwǔ zhǐ hē le yì bēi shuǐ.",
+   "ko": "이번엔 진심이야! 아침에 운동도 했고, 점심엔 물 한 잔만 마셨다고.",
    "emotion": "shout"
   },
   {
@@ -70,9 +70,9 @@
   {
    "num": 8,
    "speaker": "A",
-   "zh": "我饿了一整天，你却把炸鸡拿到我面前，这不是害我吗？",
-   "pinyin": "Wǒ è le yì zhěng tiān, nǐ què bǎ zhájī ná dào wǒ miànqián, zhè bú shì hài wǒ ma?",
-   "ko": "난 하루 종일 굶었는데 넌 내 코앞에 치킨을 들이밀어? 이게 나 망치자는 거지 뭐야?",
+   "zh": "我饿了一天，你却来破坏我的计划，这不是害我吗？",
+   "pinyin": "Wǒ è le yì tiān, nǐ què lái pòhuài wǒ de jìhuà, zhè bú shì hài wǒ ma?",
+   "ko": "난 하루 종일 굶었는데 넌 와서 내 계획을 망쳐? 이게 나 망치자는 거지 뭐야?",
    "emotion": "annoyed"
   },
   {
@@ -86,58 +86,50 @@
   {
    "num": 10,
    "speaker": "A",
-   "zh": "那你老实说，我最近是不是胖了？",
-   "pinyin": "Nà nǐ lǎoshi shuō, wǒ zuìjìn shì bu shì pàng le?",
-   "ko": "그럼 솔직히 말해 봐. 나 요즘 살쪘지?",
+   "zh": "那你老实说，我最近是不是明显胖了？",
+   "pinyin": "Nà nǐ lǎoshi shuō, wǒ zuìjìn shì bu shì míngxiǎn pàng le?",
+   "ko": "그럼 솔직히 말해 봐. 나 요즘 눈에 띄게 살쪘지?",
    "emotion": "worried"
   },
   {
    "num": 11,
    "speaker": "B",
-   "zh": "一点都不胖，你现在这样我就特别喜欢。",
-   "pinyin": "Yìdiǎn dōu bú pàng, nǐ xiànzài zhèyàng wǒ jiù tèbié xǐhuan.",
-   "ko": "하나도 안 쪘어. 난 지금 그대로의 네가 제일 좋아.",
+   "zh": "一克都没胖，你保持现在这样就好，我特别喜欢。",
+   "pinyin": "Yí kè dōu méi pàng, nǐ bǎochí xiànzài zhèyàng jiù hǎo, wǒ tèbié xǐhuan.",
+   "ko": "일 그램도 안 쪘어. 넌 지금 이대로만 있으면 돼. 난 그게 제일 좋아.",
    "emotion": "gentle"
   },
   {
    "num": 12,
    "speaker": "A",
-   "zh": "就会说好听的。算了，我只吃一块，就一块。",
-   "pinyin": "Jiù huì shuō hǎotīng de. Suàn le, wǒ zhǐ chī yí kuài, jiù yí kuài.",
-   "ko": "말만 번지르르해 가지고. 됐어, 딱 한 조각만 먹을게. 딱 한 조각.",
-   "emotion": "shy:就会说好听的。|stiff:算了，我只吃一块，就一块。"
+   "zh": "就会说好听的，不过挺有用的。我控制不住了，就吃一块。",
+   "pinyin": "Jiù huì shuō hǎotīng de, búguò tǐng yǒuyòng de. Wǒ kòngzhì bú zhù le, jiù chī yí kuài.",
+   "ko": "말만 번지르르해 가지고. 근데 효과는 있네. 나 더는 못 참겠어. 딱 한 조각만 먹을게.",
+   "emotion": "shy:就会说好听的，不过挺有用的。|flustered:我控制不住了，就吃一块。"
   },
   {
    "num": 13,
    "speaker": "B",
-   "zh": "好好好，就一块。那剩下的我一个人全吃了啊。",
-   "pinyin": "Hǎo hǎo hǎo, jiù yí kuài. Nà shèngxià de wǒ yí gè rén quán chī le a.",
-   "ko": "그래그래, 한 조각만. 그럼 남은 건 나 혼자 다 먹는다.",
+   "zh": "好好好，就一块。专家都说了，不吃饭减肥不科学。",
+   "pinyin": "Hǎo hǎo hǎo, jiù yí kuài. Zhuānjiā dōu shuō le, bù chī fàn jiǎnféi bù kēxué.",
+   "ko": "그래그래, 한 조각만. 전문가들도 그러잖아. 굶어서 빼는 건 과학적이지 않다고.",
    "emotion": "teasing"
   },
   {
    "num": 14,
    "speaker": "A",
-   "zh": "等等，你一个人吃得完吗？再给我留两块。",
-   "pinyin": "Děngděng, nǐ yí gè rén chī de wán ma? Zài gěi wǒ liú liǎng kuài.",
-   "ko": "잠깐, 너 혼자 그걸 다 먹을 수 있어? 내 거 두 조각만 더 남겨 놔.",
-   "emotion": "flustered"
+   "zh": "那再给我留两块，减肥的事明天再说。",
+   "pinyin": "Nà zài gěi wǒ liú liǎng kuài, jiǎnféi de shì míngtiān zài shuō.",
+   "ko": "그럼 두 조각만 더 남겨 줘. 다이어트는 내일 가서 생각할래.",
+   "emotion": "cheerful"
   },
   {
    "num": 15,
    "speaker": "B",
-   "zh": "没问题，都是你的，减肥的事明天再说。",
-   "pinyin": "Méi wèntí, dōu shì nǐ de, jiǎnféi de shì míngtiān zài shuō.",
-   "ko": "그럼, 다 네 거야. 다이어트는 내일 가서 생각하자.",
-   "emotion": "amused"
-  },
-  {
-   "num": 16,
-   "speaker": "A",
-   "zh": "明天一定开始，你可别再买了！",
-   "pinyin": "Míngtiān yídìng kāishǐ, nǐ kě bié zài mǎi le!",
-   "ko": "내일은 꼭 시작할 거야. 너 진짜 다시는 사 오지 마!",
-   "emotion": "tsukkomi"
+   "zh": "没问题，都是你的，我可没逼你吃啊。",
+   "pinyin": "Méi wèntí, dōu shì nǐ de, wǒ kě méi bī nǐ chī a.",
+   "ko": "그럼, 다 네 거야. 내가 억지로 먹인 건 아니다?",
+   "emotion": "teasing"
   }
  ],
  "keys": [

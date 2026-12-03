@@ -14,9 +14,9 @@
   {
    "num": 1,
    "speaker": "B",
-   "zh": "{name}？你不是说发烧躺在床上吗？",
-   "pinyin": "{name}? Nǐ bú shì shuō fāshāo tǎng zài chuáng shang ma?",
-   "ko": "{name}? 너 열나서 누워 있다며?",
+   "zh": "{name}？你不是说病了，躺在床上起不来吗？",
+   "pinyin": "{name}? Nǐ bú shì shuō bìng le, tǎng zài chuáng shang qǐ bu lái ma?",
+   "ko": "{name}? 너 아파서 누워서 못 일어난다며?",
    "emotion": "surprised"
   },
   {
@@ -30,25 +30,25 @@
   {
    "num": 3,
    "speaker": "B",
-   "zh": "我先问的，你先说，烧到多少度了？",
-   "pinyin": "Wǒ xiān wèn de, nǐ xiān shuō, shāo dào duōshao dù le?",
-   "ko": "내가 먼저 물었으니까 너부터 말해. 열이 몇 도까지 올랐는데?",
+   "zh": "我先问的，你先解释，你这副样子哪里像病了？",
+   "pinyin": "Wǒ xiān wèn de, nǐ xiān jiěshì, nǐ zhè fù yàngzi nǎlǐ xiàng bìng le?",
+   "ko": "내가 먼저 물었으니까 너부터 해명해. 이 꼴이 어딜 봐서 아픈 사람이야?",
    "emotion": "teasing"
   },
   {
    "num": 4,
    "speaker": "A",
-   "zh": "好吧我说实话，我没发烧，就是这周太累了不想出门。",
-   "pinyin": "Hǎo ba wǒ shuō shíhuà, wǒ méi fāshāo, jiùshì zhè zhōu tài lèi le bù xiǎng chūmén.",
-   "ko": "알았어, 솔직히 말할게. 열 안 났어. 그냥 이번 주에 너무 피곤해서 나가기 싫었어.",
+   "zh": "好吧我说实话，我没病，就是这周太累了不想出门。",
+   "pinyin": "Hǎo ba wǒ shuō shíhuà, wǒ méi bìng, jiùshì zhè zhōu tài lèi le bù xiǎng chūmén.",
+   "ko": "알았어, 솔직히 말할게. 안 아파. 그냥 이번 주에 너무 피곤해서 나가기 싫었어.",
    "emotion": "flustered"
   },
   {
    "num": 5,
    "speaker": "B",
-   "zh": "不想出门，那你现在站在超市里干嘛？",
-   "pinyin": "Bù xiǎng chūmén, nà nǐ xiànzài zhàn zài chāoshì lǐ gàn ma?",
-   "ko": "나가기 싫었다는 애가 지금 마트에는 왜 서 있는데?",
+   "zh": "我就怀疑你是假装的！那你站在超市里干嘛？",
+   "pinyin": "Wǒ jiù huáiyí nǐ shì jiǎzhuāng de! Nà nǐ zhàn zài chāoshì lǐ gàn ma?",
+   "ko": "내 그럴 줄 알았어, 꾀병인 거! 그런 애가 마트에는 왜 서 있는데?",
    "emotion": "tsukkomi"
   },
   {
@@ -78,42 +78,42 @@
   {
    "num": 9,
    "speaker": "B",
-   "zh": "其实我也不想去，你先说不去了，我就顺着说要加班。",
-   "pinyin": "Qíshí wǒ yě bù xiǎng qù, nǐ xiān shuō bú qù le, wǒ jiù shùnzhe shuō yào jiābān.",
-   "ko": "사실 나도 가기 싫었어. 네가 먼저 못 간다길래 나도 그냥 야근한다고 한 거야.",
+   "zh": "事实上我也不想去，你临时取消，我就顺着说要加班。",
+   "pinyin": "Shìshí shang wǒ yě bù xiǎng qù, nǐ línshí qǔxiāo, wǒ jiù shùnzhe shuō yào jiābān.",
+   "ko": "사실은 나도 가기 싫었어. 네가 갑자기 취소하길래 나도 그냥 야근한다고 한 거야.",
    "emotion": "shy"
   },
   {
    "num": 10,
    "speaker": "A",
-   "zh": "所以咱们俩都在骗对方，谁也别说谁。",
-   "pinyin": "Suǒyǐ zánmen liǎ dōu zài piàn duìfāng, shéi yě bié shuō shéi.",
-   "ko": "그러니까 우리 둘 다 서로 속인 거네. 누가 누구한테 뭐라 할 처지가 아니다.",
+   "zh": "所以咱们俩都在骗对方，还正好碰上了，谁也别说谁。",
+   "pinyin": "Suǒyǐ zánmen liǎ dōu zài piàn duìfāng, hái zhènghǎo pèng shàng le, shéi yě bié shuō shéi.",
+   "ko": "그러니까 우리 둘 다 서로 속이고는 딱 마주친 거네. 누가 누구한테 뭐라 할 처지가 아니다.",
    "emotion": "amused"
   },
   {
    "num": 11,
    "speaker": "B",
-   "zh": "说实话，看到你消息的时候我松了一口气。",
-   "pinyin": "Shuō shíhuà, kàn dào nǐ xiāoxi de shíhou wǒ sōng le yì kǒu qì.",
-   "ko": "솔직히 네 메시지 보고 나 한숨 돌렸어.",
+   "zh": "说实话，看到你消息的那一秒，我松了一口气。",
+   "pinyin": "Shuō shíhuà, kàn dào nǐ xiāoxi de nà yì miǎo, wǒ sōng le yì kǒu qì.",
+   "ko": "솔직히 네 메시지 본 그 순간, 나 한숨 돌렸어.",
    "emotion": "amused"
   },
   {
    "num": 12,
    "speaker": "A",
-   "zh": "我也是！发完那条消息我高兴得差点跳起来。",
-   "pinyin": "Wǒ yě shì! Fā wán nà tiáo xiāoxi wǒ gāoxìng de chàdiǎn tiào qǐlái.",
-   "ko": "나도! 그 메시지 보내고 좋아서 펄쩍 뛸 뻔했어.",
+   "zh": "我也是！发完消息我兴奋得差点跳起来。",
+   "pinyin": "Wǒ yě shì! Fā wán xiāoxi wǒ xīngfèn de chàdiǎn tiào qǐlái.",
+   "ko": "나도! 메시지 보내고 신나서 펄쩍 뛸 뻔했어.",
    "emotion": "excited"
   },
   {
    "num": 13,
    "speaker": "B",
-   "zh": "那既然都出来了，一起吃个饭再回去？",
-   "pinyin": "Nà jìrán dōu chūlái le, yìqǐ chī gè fàn zài huíqù?",
-   "ko": "어차피 둘 다 나온 김에 밥이나 먹고 들어갈까?",
-   "emotion": "cheerful"
+   "zh": "咱们俩可真够傻的。那既然都出来了，一起吃个饭？",
+   "pinyin": "Zánmen liǎ kě zhēn gòu shǎ de. Nà jìrán dōu chūlái le, yìqǐ chī gè fàn?",
+   "ko": "우리 둘 다 참 바보 같다. 어차피 나온 김에 같이 밥이나 먹을까?",
+   "emotion": "amused"
   },
   {
    "num": 14,
@@ -168,16 +168,16 @@
  ],
  "outside": [
   {
-   "zh": "发烧",
-   "ko": "열이 나다"
-  },
-  {
    "zh": "超市",
    "ko": "마트"
   },
   {
    "zh": "加班",
    "ko": "야근하다"
+  },
+  {
+   "zh": "临时",
+   "ko": "갑자기, 임박해서"
   }
  ]
 }

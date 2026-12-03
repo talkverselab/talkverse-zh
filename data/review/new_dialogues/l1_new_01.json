@@ -8,10 +8,7 @@
   "A": "{name}",
   "B": "小丽(언어교류 앱에서 처음 만난 친구)"
  },
- "learner_gender": [
-  "聊",
-  "이야기하다"
- ],
+ "learner_gender": "M",
  "register": "chat",
  "turns": [
   {
@@ -25,9 +22,9 @@
   {
    "num": 2,
    "speaker": "B",
-   "zh": "嗨，你中文不错啊！",
-   "pinyin": "Hāi, nǐ Zhōngwén búcuò a!",
-   "ko": "안녕, 너 중국어 잘하네!",
+   "zh": "嘿，你中文非常不错啊！",
+   "pinyin": "Hēi, nǐ Zhōngwén fēicháng búcuò a!",
+   "ko": "어, 너 중국어 진짜 잘하네!",
    "emotion": "cheerful"
   },
   {
@@ -49,9 +46,9 @@
   {
    "num": 5,
    "speaker": "A",
-   "zh": "都可以，你说慢一点。",
-   "pinyin": "Dōu kěyǐ, nǐ shuō màn yìdiǎn.",
-   "ko": "다 좋아, 좀 천천히 말해 줘.",
+   "zh": "都可以，但是你说慢一点。",
+   "pinyin": "Dōu kěyǐ, dànshì nǐ shuō màn yìdiǎn.",
+   "ko": "다 좋아, 근데 좀 천천히 말해 줘.",
    "emotion": "polite"
   },
   {
@@ -65,16 +62,16 @@
   {
    "num": 7,
    "speaker": "A",
-   "zh": "对哦，我太紧张了。",
-   "pinyin": "Duì o, wǒ tài jǐnzhāng le.",
-   "ko": "아 맞다, 내가 너무 긴장했나 봐.",
+   "zh": "噢，对哦，我太紧张了。",
+   "pinyin": "Ō, duì o, wǒ tài jǐnzhāng le.",
+   "ko": "아, 맞다, 내가 너무 긴장했나 봐.",
    "emotion": "flustered"
   },
   {
    "num": 8,
    "speaker": "B",
-   "zh": "哈哈没事，明天再聊！",
-   "pinyin": "Hāhā méi shì, míngtiān zài liáo!",
+   "zh": "哈哈没事啦，明天再聊！",
+   "pinyin": "Hāhā méi shì la, míngtiān zài liáo!",
    "ko": "하하 괜찮아, 내일 또 얘기하자!",
    "emotion": "amused"
   }

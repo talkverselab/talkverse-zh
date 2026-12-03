@@ -8,10 +8,7 @@
   "A": "{name}",
   "B": "小晴(회사 다니는 친구)"
  },
- "learner_gender": [
-  "老板",
-  "사장"
- ],
+ "learner_gender": "M",
  "register": "chat",
  "turns": [
   {
@@ -33,17 +30,17 @@
   {
    "num": 3,
    "speaker": "A",
-   "zh": "这么晚了，吃饭了没有？",
-   "pinyin": "Zhème wǎn le, chī fàn le méiyǒu?",
-   "ko": "이렇게 늦었는데, 밥은 먹었어?",
+   "zh": "这么晚还没结束？吃饭了吗？",
+   "pinyin": "Zhème wǎn hái méi jiéshù? Chī fàn le ma?",
+   "ko": "이렇게 늦었는데 아직 안 끝났어? 밥은 먹었어?",
    "emotion": "worried"
   },
   {
    "num": 4,
    "speaker": "B",
-   "zh": "没时间吃，事情太多了。",
-   "pinyin": "Méi shíjiān chī, shìqing tài duō le.",
-   "ko": "먹을 시간 없어, 일이 너무 많아.",
+   "zh": "没时间吃，还有事情要处理。",
+   "pinyin": "Méi shíjiān chī, hái yǒu shìqing yào chǔlǐ.",
+   "ko": "먹을 시간 없어, 처리할 일이 아직 남았어.",
    "emotion": "sad"
   },
   {
@@ -73,9 +70,9 @@
   {
    "num": 8,
    "speaker": "B",
-   "zh": "吃完还得干，我先忙了。",
-   "pinyin": "Chī wán hái děi gàn, wǒ xiān máng le.",
-   "ko": "먹고 또 일해야 해, 나 먼저 일하러 갈게.",
+   "zh": "吃完还得继续，我先忙了。",
+   "pinyin": "Chī wán hái děi jìxù, wǒ xiān máng le.",
+   "ko": "먹고 또 계속해야 해, 나 먼저 일하러 갈게.",
    "emotion": "tsukkomi"
   }
  ],

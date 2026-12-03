@@ -14,17 +14,17 @@
   {
    "num": 1,
    "speaker": "B",
-   "zh": "你怎么一个人坐在这？",
-   "pinyin": "Nǐ zěnme yí ge rén zuò zài zhè?",
-   "ko": "왜 여기 혼자 앉아 있어?",
+   "zh": "我到处找你，你怎么一个人在这喝酒？",
+   "pinyin": "Wǒ dàochù zhǎo nǐ, nǐ zěnme yí ge rén zài zhè hē jiǔ?",
+   "ko": "한참 찾았잖아, 왜 여기서 혼자 술 마시고 있어?",
    "emotion": "gentle"
   },
   {
    "num": 2,
    "speaker": "A",
-   "zh": "你不是聊得很开心吗？不用管我。",
-   "pinyin": "Nǐ bú shì liáo de hěn kāixīn ma? Búyòng guǎn wǒ.",
-   "ko": "재밌게 얘기하고 있었잖아, 난 신경 쓰지 마.",
+   "zh": "你不是聊得很愉快吗？不用管我。",
+   "pinyin": "Nǐ bú shì liáo de hěn yúkuài ma? Búyòng guǎn wǒ.",
+   "ko": "아주 즐겁게 얘기하고 있었잖아, 난 신경 쓰지 마.",
    "emotion": "annoyed"
   },
   {
@@ -70,9 +70,9 @@
   {
    "num": 8,
    "speaker": "A",
-   "zh": "你当着你姐的面说这个？",
-   "pinyin": "Nǐ dāngzhe nǐ jiě de miàn shuō zhège?",
-   "ko": "누나 앞에서 그런 말을 했다고?",
+   "zh": "你当着家人的面说这个？",
+   "pinyin": "Nǐ dāngzhe jiārén de miàn shuō zhège?",
+   "ko": "가족 앞에서 그런 말을 했다고?",
    "emotion": "surprised"
   },
   {
@@ -86,17 +86,17 @@
   {
    "num": 10,
    "speaker": "A",
-   "zh": "那我刚才不是很丢人吗？",
-   "pinyin": "Nà wǒ gāngcái bú shì hěn diūrén ma?",
-   "ko": "그럼 나 방금 엄청 창피했던 거잖아.",
+   "zh": "那我刚才不是跟小孩一样吗？",
+   "pinyin": "Nà wǒ gāngcái bú shì gēn xiǎohái yíyàng ma?",
+   "ko": "그럼 나 방금 완전 애 같았던 거잖아.",
    "emotion": "flustered"
   },
   {
    "num": 11,
    "speaker": "B",
-   "zh": "不丢人，你吃醋的样子挺可爱的。",
-   "pinyin": "Bù diūrén, nǐ chīcù de yàngzi tǐng kě'ài de.",
-   "ko": "안 창피해, 너 질투하는 모습 꽤 귀여웠어.",
+   "zh": "像啊，不过你吃醋的样子挺可爱的。",
+   "pinyin": "Xiàng a, búguò nǐ chīcù de yàngzi tǐng kě'ài de.",
+   "ko": "그랬지, 근데 너 질투하는 모습 꽤 귀여웠어.",
    "emotion": "gentle"
   },
   {
@@ -156,10 +156,6 @@
   {
    "zh": "吃醋",
    "ko": "질투하다"
-  },
-  {
-   "zh": "丢人",
-   "ko": "창피하다"
   }
  ]
 }

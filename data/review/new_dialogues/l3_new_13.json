@@ -14,8 +14,8 @@
   {
    "num": 1,
    "speaker": "A",
-   "zh": "等一下，先别按门铃，让我再练一遍。",
-   "pinyin": "Děng yíxià, xiān bié àn ménlíng, ràng wǒ zài liàn yí biàn.",
+   "zh": "等一下，先别按门铃，让我再练习一遍。",
+   "pinyin": "Děng yíxià, xiān bié àn ménlíng, ràng wǒ zài liànxí yí biàn.",
    "ko": "잠깐만, 아직 초인종 누르지 마. 한 번만 더 연습할게.",
    "emotion": "flustered"
   },
@@ -30,9 +30,9 @@
   {
    "num": 3,
    "speaker": "A",
-   "zh": "我手心全是汗，连你爸爸姓什么都快忘了。",
-   "pinyin": "Wǒ shǒuxīn quán shì hàn, lián nǐ bàba xìng shénme dōu kuài wàng le.",
-   "ko": "손바닥이 땀으로 흥건해. 너희 아버지 성이 뭔지도 까먹을 것 같아.",
+   "zh": "我压力太大了，手心全是汗，连你爸爸姓什么都快忘了。",
+   "pinyin": "Wǒ yālì tài dà le, shǒuxīn quán shì hàn, lián nǐ bàba xìng shénme dōu kuài wàng le.",
+   "ko": "나 부담이 너무 커. 손바닥은 땀으로 흥건하고, 너희 아버지 성이 뭔지도 까먹을 것 같아.",
    "emotion": "worried"
   },
   {
@@ -70,17 +70,17 @@
   {
    "num": 8,
    "speaker": "B",
-   "zh": "那你就两个一起叫！你再问下去菜都凉了。",
-   "pinyin": "Nà nǐ jiù liǎng gè yìqǐ jiào! Nǐ zài wèn xiàqù cài dōu liáng le.",
-   "ko": "그럼 두 분을 같이 불러! 너 계속 물어보다간 음식 다 식어.",
+   "zh": "那你就两个一起叫！只是吃个饭，又不是来娶我的。",
+   "pinyin": "Nà nǐ jiù liǎng gè yìqǐ jiào! Zhǐshì chī gè fàn, yòu bú shì lái qǔ wǒ de.",
+   "ko": "그럼 두 분을 같이 불러! 그냥 밥 한 끼 먹는 거지, 나 데려가겠다고 온 것도 아니잖아.",
    "emotion": "annoyed"
   },
   {
    "num": 9,
    "speaker": "A",
-   "zh": "还有，我买的这个茶，你爸爸真的会喜欢吗？",
-   "pinyin": "Hái yǒu, wǒ mǎi de zhège chá, nǐ bàba zhēn de huì xǐhuan ma?",
-   "ko": "그리고 내가 산 이 차, 아버님이 정말 좋아하실까?",
+   "zh": "还有，我今天穿得够不够正式？这个茶你爸爸会喜欢吗？",
+   "pinyin": "Hái yǒu, wǒ jīntiān chuān de gòu bu gòu zhèngshì? Zhège chá nǐ bàba huì xǐhuan ma?",
+   "ko": "그리고 나 오늘 옷은 충분히 격식 있게 입었어? 이 차는 아버님이 좋아하실까?",
    "emotion": "worried"
   },
   {
@@ -94,9 +94,9 @@
   {
    "num": 11,
    "speaker": "A",
-   "zh": "真的吗？听你这么一说，我好像没那么怕了。",
-   "pinyin": "Zhēn de ma? Tīng nǐ zhème yì shuō, wǒ hǎoxiàng méi nàme pà le.",
-   "ko": "정말? 그 말 들으니까 좀 덜 무서운 것 같다.",
+   "zh": "真的吗？听你这么一说，他们应该不会反对了。",
+   "pinyin": "Zhēn de ma? Tīng nǐ zhème yì shuō, tāmen yīnggāi bú huì fǎnduì le.",
+   "ko": "정말? 그 말 들으니까 반대는 안 하실 것 같네.",
    "emotion": "surprised"
   },
   {
@@ -110,17 +110,17 @@
   {
    "num": 13,
    "speaker": "A",
-   "zh": "你这句话比什么都管用，好，我准备好了。",
-   "pinyin": "Nǐ zhè jù huà bǐ shénme dōu guǎnyòng, hǎo, wǒ zhǔnbèi hǎo le.",
-   "ko": "그 말이 무엇보다 힘이 된다. 좋아, 나 준비됐어.",
+   "zh": "你这句话像魔法一样，比什么都管用，我准备好了。",
+   "pinyin": "Nǐ zhè jù huà xiàng mófǎ yíyàng, bǐ shénme dōu guǎnyòng, wǒ zhǔnbèi hǎo le.",
+   "ko": "네 그 말이 마법 같다. 무엇보다 힘이 돼. 나 준비됐어.",
    "emotion": "cheerful"
   },
   {
    "num": 14,
    "speaker": "B",
-   "zh": "那我按了啊，记得笑一笑，别一脸紧张。",
-   "pinyin": "Nà wǒ àn le a, jìde xiào yi xiào, bié yì liǎn jǐnzhāng.",
-   "ko": "그럼 누른다. 웃는 거 잊지 말고, 얼굴에 긴장한 티 내지 마.",
+   "zh": "那我按了啊，记得笑自然一点，一定会顺利的。",
+   "pinyin": "Nà wǒ àn le a, jìde xiào zìrán yìdiǎn, yídìng huì shùnlì de.",
+   "ko": "그럼 누른다. 자연스럽게 웃는 거 잊지 말고. 분명 잘될 거야.",
    "emotion": "cheerful"
   },
   {

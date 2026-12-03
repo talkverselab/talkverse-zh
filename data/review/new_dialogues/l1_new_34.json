@@ -8,10 +8,7 @@
   "A": "{name}",
   "B": "小玉(친한 친구)"
  },
- "learner_gender": [
-  "上山",
-  "산에 오르다"
- ],
+ "learner_gender": "M",
  "register": "chat",
  "turns": [
   {
@@ -41,9 +38,9 @@
   {
    "num": 4,
    "speaker": "B",
-   "zh": "我想去海边，不想走路。",
-   "pinyin": "Wǒ xiǎng qù hǎibiān, bù xiǎng zǒu lù.",
-   "ko": "난 바닷가 갈래, 걷기 싫어.",
+   "zh": "我认为海边更好，不想走路。",
+   "pinyin": "Wǒ rènwéi hǎibiān gèng hǎo, bù xiǎng zǒu lù.",
+   "ko": "난 바닷가가 더 낫다고 봐, 걷기 싫어.",
    "emotion": "neutral"
   },
   {
@@ -73,9 +70,9 @@
   {
    "num": 8,
    "speaker": "B",
-   "zh": "好吧，那你得背我上山。",
-   "pinyin": "Hǎo ba, nà nǐ děi bēi wǒ shàng shān.",
-   "ko": "알았어, 대신 네가 날 업고 올라가야 해.",
+   "zh": "好吧，无论如何你得背我。",
+   "pinyin": "Hǎo ba, wúlùn rúhé nǐ děi bēi wǒ.",
+   "ko": "알았어, 대신 무슨 일이 있어도 네가 날 업어야 해.",
    "emotion": "teasing"
   }
  ],
@@ -137,12 +134,12 @@
    "ko": "지다"
   },
   {
-   "zh": "背",
-   "ko": "업다"
+   "zh": "无论",
+   "ko": "~을 막론하고"
   },
   {
-   "zh": "上山",
-   "ko": "산에 오르다"
+   "zh": "背",
+   "ko": "업다"
   }
  ]
 }

@@ -46,17 +46,17 @@
   {
    "num": 5,
    "speaker": "A",
-   "zh": "也不多，就两个人的。",
-   "pinyin": "Yě bù duō, jiù liǎng ge rén de.",
-   "ko": "많지는 않고, 딱 이 인분.",
-   "emotion": "shy"
+   "zh": "两个人的，本来我弟弟要来。",
+   "pinyin": "Liǎng ge rén de, běnlái wǒ dìdi yào lái.",
+   "ko": "이 인분, 원래 내 남동생이 오기로 했거든.",
+   "emotion": "stiff"
   },
   {
    "num": 6,
    "speaker": "B",
-   "zh": "你一个人怎么会点两个人的？",
-   "pinyin": "Nǐ yí ge rén zěnme huì diǎn liǎng ge rén de?",
-   "ko": "혼자인데 어쩌다 이 인분을 시켰어?",
+   "zh": "你弟弟？我怎么从没见过他？",
+   "pinyin": "Nǐ dìdi? Wǒ zěnme cóng méi jiànguo tā?",
+   "ko": "네 남동생? 난 왜 한 번도 본 적이 없지?",
    "emotion": "teasing"
   },
   {
@@ -70,17 +70,17 @@
   {
    "num": 8,
    "speaker": "B",
-   "zh": "来！我带喝的，你喜欢喝什么？",
-   "pinyin": "Lái! Wǒ dài hē de, nǐ xǐhuan hē shénme?",
-   "ko": "가야지! 마실 건 내가 가져갈게, 뭐 좋아해?",
+   "zh": "来！喝的我来提供，你喜欢喝什么？",
+   "pinyin": "Lái! Hē de wǒ lái tígōng, nǐ xǐhuan hē shénme?",
+   "ko": "가야지! 마실 건 내가 댈게, 뭐 좋아해?",
    "emotion": "excited"
   },
   {
    "num": 9,
    "speaker": "A",
-   "zh": "都行。其实……我是特地给你点的。",
-   "pinyin": "Dōu xíng. Qíshí…… wǒ shì tèdì gěi nǐ diǎn de.",
-   "ko": "아무거나. 사실… 일부러 네 것까지 시킨 거야.",
+   "zh": "德国啤酒就行。其实……我是特地给你点的。",
+   "pinyin": "Déguó píjiǔ jiù xíng. Qíshí…… wǒ shì tèdì gěi nǐ diǎn de.",
+   "ko": "독일 맥주면 돼. 사실… 일부러 네 것까지 시킨 거야.",
    "emotion": "shy"
   },
   {
@@ -90,6 +90,22 @@
    "pinyin": "Zǎo shuō a, wǒ liǎng fēnzhōng jiù dào.",
    "ko": "진작 말하지, 이 분이면 가.",
    "emotion": "cheerful"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "zh": "另外，走的时候把垃圾带走。",
+   "pinyin": "Lìngwài, zǒu de shíhou bǎ lājī dàizǒu.",
+   "ko": "그리고 갈 때 쓰레기도 좀 가지고 나가 줘.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "zh": "原来这才是你邀请我的目的！",
+   "pinyin": "Yuánlái zhè cái shì nǐ yāoqǐng wǒ de mùdì!",
+   "ko": "알고 보니 이게 나를 부른 진짜 목적이었구나!",
+   "emotion": "tsukkomi"
   }
  ],
  "keys": [
@@ -104,12 +120,6 @@
    "pinyin": "dàodǐ lái bu lái",
    "ko": "그래서 올 거야 말 거야",
    "when": "상대가 자꾸 딴소리해서 답을 재촉할 때"
-  },
-  {
-   "zh": "都行",
-   "pinyin": "dōu xíng",
-   "ko": "아무거나 좋아",
-   "when": "고르라는데 딱히 가리는 게 없을 때"
   },
   {
    "zh": "特地",

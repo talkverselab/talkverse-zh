@@ -22,24 +22,24 @@
   {
    "num": 2,
    "speaker": "B",
-   "zh": "招啊，你是学生吧？以前做过吗？",
-   "pinyin": "Zhāo a, nǐ shì xuésheng ba? Yǐqián zuò guò ma?",
-   "ko": "구하죠. 학생이죠? 전에 해 본 적 있어요?",
+   "zh": "招啊，你是学生吧？以前有服务经验吗？",
+   "pinyin": "Zhāo a, nǐ shì xuésheng ba? Yǐqián yǒu fúwù jīngyàn ma?",
+   "ko": "구하죠. 학생이죠? 전에 서비스 일 해 본 경험 있어요?",
    "emotion": "cheerful"
   },
   {
    "num": 3,
    "speaker": "A",
-   "zh": "没做过，不过我学东西很快的。",
-   "pinyin": "Méi zuò guò, búguò wǒ xué dōngxi hěn kuài de.",
-   "ko": "해 본 적은 없는데, 저 뭐든 빨리 배워요.",
+   "zh": "没做过，不过我对咖啡很有兴趣，学东西很快的。",
+   "pinyin": "Méi zuò guò, búguò wǒ duì kāfēi hěn yǒu xìngqù, xué dōngxi hěn kuài de.",
+   "ko": "해 본 적은 없는데, 커피에 관심이 많고 뭐든 빨리 배워요.",
    "emotion": "shy"
   },
   {
    "num": 4,
    "speaker": "B",
-   "zh": "那你一个星期能来几天？周末可以吗？",
-   "pinyin": "Nà nǐ yí ge xīngqī néng lái jǐ tiān? Zhōumò kěyǐ ma?",
+   "zh": "那你一周能来几天？周末可以吗？",
+   "pinyin": "Nà nǐ yì zhōu néng lái jǐ tiān? Zhōumò kěyǐ ma?",
    "ko": "그럼 일주일에 며칠 나올 수 있어요? 주말도 돼요?",
    "emotion": "neutral"
   },
@@ -62,17 +62,17 @@
   {
    "num": 7,
    "speaker": "A",
-   "zh": "可以可以。那我主要做什么呢？",
-   "pinyin": "Kěyǐ kěyǐ. Nà wǒ zhǔyào zuò shénme ne?",
-   "ko": "네, 괜찮아요. 그럼 저는 주로 뭘 하면 되나요?",
+   "zh": "可以可以，我很需要这份工作。那我主要做什么呢？",
+   "pinyin": "Kěyǐ kěyǐ, wǒ hěn xūyào zhè fèn gōngzuò. Nà wǒ zhǔyào zuò shénme ne?",
+   "ko": "네, 괜찮아요. 저 이 일이 꼭 필요해요. 그럼 저는 주로 뭘 하면 되나요?",
    "emotion": "excited"
   },
   {
    "num": 8,
    "speaker": "B",
-   "zh": "刚开始就是点单、收拾桌子，咖啡以后慢慢教你。",
-   "pinyin": "Gāng kāishǐ jiùshì diǎn dān, shōushi zhuōzi, kāfēi yǐhòu mànmàn jiāo nǐ.",
-   "ko": "처음엔 주문받고 테이블 치우는 거예요. 커피는 나중에 천천히 가르쳐 줄게요.",
+   "zh": "刚开始就是给客人点单、收拾桌子，咖啡以后教你。",
+   "pinyin": "Gāng kāishǐ jiùshì gěi kèren diǎn dān, shōushi zhuōzi, kāfēi yǐhòu jiāo nǐ.",
+   "ko": "처음엔 손님 주문받고 테이블 치우는 거예요. 커피는 나중에 가르쳐 줄게요.",
    "emotion": "gentle"
   },
   {
@@ -126,9 +126,9 @@
   {
    "num": 15,
    "speaker": "A",
-   "zh": "太好了，谢谢店长，我一定准时到！",
-   "pinyin": "Tài hǎo le, xièxie diànzhǎng, wǒ yídìng zhǔnshí dào!",
-   "ko": "잘됐다! 감사합니다, 점장님. 꼭 시간 맞춰 올게요!",
+   "zh": "太好了，非常感谢，我一定准时到！",
+   "pinyin": "Tài hǎo le, fēicháng gǎnxiè, wǒ yídìng zhǔnshí dào!",
+   "ko": "잘됐다! 정말 감사합니다. 꼭 시간 맞춰 올게요!",
    "emotion": "excited"
   }
  ],

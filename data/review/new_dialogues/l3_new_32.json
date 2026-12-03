@@ -22,9 +22,9 @@
   {
    "num": 2,
    "speaker": "A",
-   "zh": "你已经搬好了？这么快，我还以为要下个月呢。",
-   "pinyin": "Nǐ yǐjīng bān hǎo le? Zhème kuài, wǒ hái yǐwéi yào xià ge yuè ne.",
-   "ko": "벌써 이사 다 했어? 엄청 빠르네. 난 다음 달에나 하는 줄 알았어.",
+   "zh": "恭喜恭喜！你已经搬好了？这么快！",
+   "pinyin": "Gōngxǐ gōngxǐ! Nǐ yǐjīng bān hǎo le? Zhème kuài!",
+   "ko": "축하해 축하해! 벌써 이사 다 했어? 엄청 빠르네!",
    "emotion": "surprised"
   },
   {
@@ -46,17 +46,17 @@
   {
    "num": 5,
    "speaker": "B",
-   "zh": "什么都不用带，人来就行了。",
-   "pinyin": "Shénme dōu búyòng dài, rén lái jiù xíng le.",
-   "ko": "아무것도 안 가져와도 돼. 몸만 오면 돼.",
+   "zh": "什么都不用带，你是客人，人来就行了。",
+   "pinyin": "Shénme dōu búyòng dài, nǐ shì kèren, rén lái jiù xíng le.",
+   "ko": "아무것도 안 가져와도 돼. 넌 손님이잖아. 몸만 오면 돼.",
    "emotion": "gentle"
   },
   {
    "num": 6,
    "speaker": "A",
-   "zh": "那怎么行，第一次去哪能空着手啊。",
-   "pinyin": "Nà zěnme xíng, dìyīcì qù nǎ néng kōng zhe shǒu a.",
-   "ko": "그게 말이 돼? 처음 가는데 어떻게 빈손으로 가.",
+   "zh": "那怎么行，哪能空着手啊，总得送给你一份礼物。",
+   "pinyin": "Nà zěnme xíng, nǎ néng kōng zhe shǒu a, zǒng děi sònggěi nǐ yí fèn lǐwù.",
+   "ko": "그게 말이 돼? 어떻게 빈손으로 가. 선물 하나는 줘야지.",
    "emotion": "tsukkomi"
   },
   {
@@ -78,9 +78,9 @@
   {
    "num": 9,
    "speaker": "B",
-   "zh": "酒可以，别的就别买了，家里真的放不下了。",
-   "pinyin": "Jiǔ kěyǐ, biéde jiù bié mǎi le, jiāli zhēnde fàng bu xià le.",
-   "ko": "술은 괜찮아. 다른 건 사지 마. 집에 진짜 둘 데가 없어.",
+   "zh": "酒可以，别的就别买了，家里空间小，还有一只猫。",
+   "pinyin": "Jiǔ kěyǐ, biéde jiù bié mǎi le, jiāli kōngjiān xiǎo, hái yǒu yì zhī māo.",
+   "ko": "술은 괜찮아. 다른 건 사지 마. 집이 좁은 데다 고양이도 한 마리 있어.",
    "emotion": "amused"
   },
   {
@@ -102,9 +102,9 @@
   {
    "num": 12,
    "speaker": "A",
-   "zh": "他会做饭？那我可得多吃点。",
-   "pinyin": "Tā huì zuòfàn? Nà wǒ kě děi duō chī diǎn.",
-   "ko": "남자 친구가 요리를 해? 그럼 나 많이 먹어야겠다.",
+   "zh": "他给你做饭？你也太幸福了，到时候介绍一下。",
+   "pinyin": "Tā gěi nǐ zuòfàn? Nǐ yě tài xìngfú le, dàoshíhou jièshào yíxià.",
+   "ko": "남자 친구가 밥을 해 줘? 너 진짜 행복하겠다. 그때 소개 좀 해 줘.",
    "emotion": "excited"
   },
   {

@@ -8,10 +8,7 @@
   "A": "{name}",
   "B": "小雨(썸 타는 사이)"
  },
- "learner_gender": [
-  "见面",
-  "만나다"
- ],
+ "learner_gender": "M",
  "register": "chat",
  "turns": [
   {
@@ -33,9 +30,9 @@
   {
    "num": 3,
    "speaker": "B",
-   "zh": "再忙也有时间回你啊。",
-   "pinyin": "Zài máng yě yǒu shíjiān huí nǐ a.",
-   "ko": "아무리 바빠도 너한테 답할 시간은 있어.",
+   "zh": "如果是你，再忙我也回。",
+   "pinyin": "Rúguǒ shì nǐ, zài máng wǒ yě huí.",
+   "ko": "너라면 아무리 바빠도 답하지.",
    "emotion": "gentle"
   },
   {

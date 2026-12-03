@@ -8,10 +8,7 @@
   "A": "{name}",
   "B": "子豪(호감 가는 친구)"
  },
- "learner_gender": [
-  "提前",
-  "미리, 앞당겨"
- ],
+ "learner_gender": "F",
  "register": "chat",
  "turns": [
   {
@@ -57,9 +54,9 @@
   {
    "num": 6,
    "speaker": "B",
-   "zh": "我就知道，那我请你吃饭。",
-   "pinyin": "Wǒ jiù zhīdào, nà wǒ qǐng nǐ chī fàn.",
-   "ko": "그럴 줄 알았어, 그럼 밥은 내가 살게.",
+   "zh": "我就知道，你成功约到我了。",
+   "pinyin": "Wǒ jiù zhīdào, nǐ chénggōng yuē dào wǒ le.",
+   "ko": "그럴 줄 알았어, 너 나랑 약속 잡기 성공했어.",
    "emotion": "amused"
   },
   {
@@ -125,8 +122,8 @@
    "ko": "공교롭다, 우연이다"
   },
   {
-   "zh": "饭",
-   "ko": "밥"
+   "zh": "约",
+   "ko": "약속을 잡다"
   },
   {
    "zh": "不许",

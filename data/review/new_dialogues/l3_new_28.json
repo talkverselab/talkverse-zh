@@ -38,33 +38,33 @@
   {
    "num": 4,
    "speaker": "A",
-   "zh": "我知道，所以今天晚上我不打算睡了。",
-   "pinyin": "Wǒ zhīdao, suǒyǐ jīntiān wǎnshang wǒ bù dǎsuan shuì le.",
-   "ko": "알아. 그래서 오늘 밤은 안 자려고.",
+   "zh": "我知道，所以今天晚上我不得不放弃睡觉了。",
+   "pinyin": "Wǒ zhīdao, suǒyǐ jīntiān wǎnshang wǒ bù dé bù fàngqì shuìjiào le.",
+   "ko": "알아. 그래서 오늘 밤은 어쩔 수 없이 잠을 포기해야 돼.",
    "emotion": "stiff"
   },
   {
    "num": 5,
    "speaker": "B",
-   "zh": "你平时都干嘛去了？",
-   "pinyin": "Nǐ píngshí dōu gàn má qù le?",
-   "ko": "너 평소엔 뭐 하고 다닌 거야?",
+   "zh": "你平时都干嘛去了？高中的时候你也这样吗？",
+   "pinyin": "Nǐ píngshí dōu gàn má qù le? Gāozhōng de shíhou nǐ yě zhèyàng ma?",
+   "ko": "너 평소엔 뭐 하고 다닌 거야? 고등학교 때도 이랬어?",
    "emotion": "tsukkomi"
   },
   {
    "num": 6,
    "speaker": "A",
-   "zh": "我每天都想着明天再看，结果一拖就拖到了今天。",
-   "pinyin": "Wǒ měitiān dōu xiǎng zhe míngtiān zài kàn, jiéguǒ yì tuō jiù tuō dào le jīntiān.",
-   "ko": "매일 내일 봐야지 했는데, 미루고 미루다 보니 오늘이 됐어.",
+   "zh": "我每天都想着等到明天再看，结果一拖就拖到了今天。",
+   "pinyin": "Wǒ měitiān dōu xiǎng zhe děngdào míngtiān zài kàn, jiéguǒ yì tuō jiù tuō dào le jīntiān.",
+   "ko": "매일 내일 되면 봐야지 했는데, 미루고 미루다 보니 오늘이 됐어.",
    "emotion": "flustered"
   },
   {
    "num": 7,
    "speaker": "B",
-   "zh": "真拿你没办法。给，这是我划的重点，先借你。",
-   "pinyin": "Zhēn ná nǐ méi bànfǎ. Gěi, zhè shì wǒ huà de zhòngdiǎn, xiānjiè nǐ.",
-   "ko": "너 진짜 못 말린다. 자, 이거 내가 정리한 요점이야. 일단 빌려줄게.",
+   "zh": "真拿你没办法。给，这是我划了重点的资料，先借你。",
+   "pinyin": "Zhēn ná nǐ méi bànfǎ. Gěi, zhè shì wǒ huà le zhòngdiǎn de zīliào, xiān jiè nǐ.",
+   "ko": "너 진짜 못 말린다. 자, 이거 내가 요점 표시해 둔 자료야. 일단 빌려줄게.",
    "emotion": "gentle"
   },
   {
@@ -86,41 +86,41 @@
   {
    "num": 10,
    "speaker": "A",
-   "zh": "这哪是重点，这不就是整本书吗？",
-   "pinyin": "Zhè nǎ shì zhòngdiǎn, zhè bú jiùshì zhěngběnshū ma?",
-   "ko": "이게 어디 요점이야. 그냥 책 한 권 전체잖아?",
+   "zh": "这哪是重点，这不就是整本书吗？博士也看不完啊。",
+   "pinyin": "Zhè nǎ shì zhòngdiǎn, zhè bú jiùshì zhěng běn shū ma? Bóshì yě kàn bu wán a.",
+   "ko": "이게 어디 요점이야. 그냥 책 한 권 전체잖아? 박사도 다 못 보겠다.",
    "emotion": "tsukkomi"
   },
   {
    "num": 11,
    "speaker": "B",
-   "zh": "那你看不看？不看还给我。",
-   "pinyin": "Nà nǐ kàn bu kàn? Bú kàn huán gěi wǒ.",
-   "ko": "그래서 볼 거야 말 거야? 안 볼 거면 돌려줘.",
+   "zh": "那你看不看？不看还给我，笨蛋。",
+   "pinyin": "Nà nǐ kàn bu kàn? Bú kàn huán gěi wǒ, bèndàn.",
+   "ko": "그래서 볼 거야 말 거야? 안 볼 거면 돌려줘, 바보야.",
    "emotion": "annoyed"
   },
   {
    "num": 12,
    "speaker": "A",
-   "zh": "看看看！考完我请你喝一个星期的咖啡。",
-   "pinyin": "Kàn kàn kàn! Kǎo wán wǒ qǐng nǐ hē yí ge xīngqī de kāfēi.",
-   "ko": "볼게 볼게! 시험 끝나면 일주일 동안 커피 살게.",
+   "zh": "看看看！你就是我的神，考完请你喝一个星期的咖啡。",
+   "pinyin": "Kàn kàn kàn! Nǐ jiùshì wǒ de shén, kǎo wán qǐng nǐ hē yí ge xīngqī de kāfēi.",
+   "ko": "볼게 볼게! 넌 나의 신이야. 시험 끝나면 일주일 동안 커피 살게.",
    "emotion": "flustered"
   },
   {
    "num": 13,
    "speaker": "B",
-   "zh": "这可是你说的。来，从第四章开始，我陪你看。",
-   "pinyin": "Zhè kěshì nǐ shuō de. Lái, cóng dì sì zhāng kāishǐ, wǒ péi nǐ kàn.",
-   "ko": "그 말 네가 한 거다. 자, 4장부터 시작해. 내가 같이 봐 줄게.",
+   "zh": "这可是你说的。来，从第四章开始，不懂就讨论。",
+   "pinyin": "Zhè kěshì nǐ shuō de. Lái, cóng dì sì zhāng kāishǐ, bù dǒng jiù tǎolùn.",
+   "ko": "그 말 네가 한 거다. 자, 4장부터 시작해. 모르는 건 같이 얘기해 보고.",
    "emotion": "cheerful"
   },
   {
    "num": 14,
    "speaker": "A",
-   "zh": "有你在，我觉得我还能抢救一下。",
-   "pinyin": "Yǒu nǐ zài, wǒ juéde wǒ hái néng qiǎngjiù yíxià.",
-   "ko": "네가 있으니까 나 아직 살아날 가망이 있는 것 같아.",
+   "zh": "有你这么聪明的人在，我觉得我还能抢救一下。",
+   "pinyin": "Yǒu nǐ zhème cōngming de rén zài, wǒ juéde wǒ hái néng qiǎngjiù yíxià.",
+   "ko": "너처럼 똑똑한 사람이 있으니까 나 아직 살아날 가망이 있는 것 같아.",
    "emotion": "amused"
   }
  ],

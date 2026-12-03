@@ -8,10 +8,7 @@
   "A": "{name}",
   "B": "可可(사귄 지 얼마 안 된 여자 친구)"
  },
- "learner_gender": [
-  "接",
-  "(전화를) 받다, 마중하다"
- ],
+ "learner_gender": "M",
  "register": "chat",
  "turns": [
   {
@@ -25,9 +22,9 @@
   {
    "num": 2,
    "speaker": "A",
-   "zh": "都行，听你的。",
-   "pinyin": "Dōu xíng, tīng nǐ de.",
-   "ko": "다 좋아, 네 말대로 할게.",
+   "zh": "都行，听你的，长官！",
+   "pinyin": "Dōu xíng, tīng nǐ de, zhǎngguān!",
+   "ko": "다 좋아, 분부대로 하겠습니다, 대장님!",
    "emotion": "gentle"
   },
   {
@@ -65,17 +62,17 @@
   {
    "num": 7,
    "speaker": "B",
-   "zh": "你这个人，真没意思！",
-   "pinyin": "Nǐ zhège rén, zhēn méi yìsi!",
-   "ko": "너 진짜, 재미없어!",
+   "zh": "你们男人，真没意思！",
+   "pinyin": "Nǐmen nánrén, zhēn méi yìsi!",
+   "ko": "남자들은 진짜, 재미없어!",
    "emotion": "tsukkomi"
   },
   {
    "num": 8,
    "speaker": "A",
-   "zh": "开玩笑的，明天我去接你。",
-   "pinyin": "Kāi wánxiào de, míngtiān wǒ qù jiē nǐ.",
-   "ko": "농담이야, 내일 내가 데리러 갈게.",
+   "zh": "开玩笑的，宝贝，明天去接你。",
+   "pinyin": "Kāi wánxiào de, bǎobèi, míngtiān qù jiē nǐ.",
+   "ko": "농담이야, 자기야, 내일 데리러 갈게.",
    "emotion": "amused"
   }
  ],

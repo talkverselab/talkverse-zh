@@ -22,8 +22,8 @@
   {
    "num": 2,
    "speaker": "A",
-   "zh": "人民公园？大爷，我也刚来这边，我帮您查一下。",
-   "pinyin": "Rénmín Gōngyuán? Dàye, wǒ yě gāng lái zhèbiān, wǒ bāng nín chá yíxià.",
+   "zh": "人民公园？爷爷，我也刚来这边，我帮您查一下。",
+   "pinyin": "Rénmín Gōngyuán? Yéye, wǒ yě gāng lái zhèbiān, wǒ bāng nín chá yíxià.",
    "ko": "인민공원이요? 할아버지, 저도 여기 온 지 얼마 안 돼서요. 찾아봐 드릴게요.",
    "emotion": "polite"
   },
@@ -38,9 +38,9 @@
   {
    "num": 4,
    "speaker": "A",
-   "zh": "不麻烦。查到了，往前走，过两个路口再往右。",
-   "pinyin": "Bù máfan. Chá dào le, wǎng qián zǒu, guò liǎng gè lùkǒu zài wǎng yòu.",
-   "ko": "아니에요. 찾았어요. 쭉 가시다가 사거리 두 개 지나서 오른쪽이에요.",
+   "zh": "不麻烦。查到了，经过一家银行，过四个路口再往右。",
+   "pinyin": "Bù máfan. Chá dào le, jīngguò yì jiā yínháng, guò sì gè lùkǒu zài wǎng yòu.",
+   "ko": "아니에요. 찾았어요. 은행 하나 지나서 사거리 네 개 더 가서 오른쪽이에요.",
    "emotion": "cheerful"
   },
   {
@@ -54,9 +54,9 @@
   {
    "num": 6,
    "speaker": "A",
-   "zh": "等一下大爷，不对，我好像把方向看反了。",
-   "pinyin": "Děng yíxià dàye, bú duì, wǒ hǎoxiàng bǎ fāngxiàng kàn fǎn le.",
-   "ko": "할아버지, 잠깐만요. 아니다, 제가 방향을 거꾸로 본 것 같아요.",
+   "zh": "等一下爷爷，您先停下，我好像把方向看反了。",
+   "pinyin": "Děng yíxià yéye, nín xiān tíngxià, wǒ hǎoxiàng bǎ fāngxiàng kàn fǎn le.",
+   "ko": "할아버지, 잠깐만요. 일단 멈추세요. 제가 방향을 거꾸로 본 것 같아요.",
    "emotion": "flustered"
   },
   {
@@ -110,18 +110,18 @@
   {
    "num": 13,
    "speaker": "B",
-   "zh": "行，那咱们走！到了我请你喝茶。",
-   "pinyin": "Xíng, nà zánmen zǒu! Dào le wǒ qǐng nǐ hē chá.",
-   "ko": "좋아, 그럼 갑시다! 도착하면 내가 차 한잔 살게.",
+   "zh": "行，那咱们走！我每天去那里跳舞，今天恐怕要迟到了。",
+   "pinyin": "Xíng, nà zánmen zǒu! Wǒ měi tiān qù nàlǐ tiàowǔ, jīntiān kǒngpà yào chídào le.",
+   "ko": "좋아, 그럼 갑시다! 내가 날마다 거기 춤추러 가는데, 오늘은 아무래도 늦겠어.",
    "emotion": "cheerful"
   },
   {
    "num": 14,
    "speaker": "A",
-   "zh": "好，这次我看清楚了再走，您慢点。",
-   "pinyin": "Hǎo, zhè cì wǒ kàn qīngchu le zài zǒu, nín màn diǎn.",
-   "ko": "네, 이번엔 제대로 보고 갈게요. 천천히 오세요.",
-   "emotion": "gentle"
+   "zh": "那咱们赶紧走，这次我看清楚了，您跟我来。",
+   "pinyin": "Nà zánmen gǎnjǐn zǒu, zhè cì wǒ kàn qīngchu le, nín gēn wǒ lái.",
+   "ko": "그럼 얼른 가요. 이번엔 제대로 봤어요. 저만 따라오세요.",
+   "emotion": "cheerful"
   }
  ],
  "keys": [

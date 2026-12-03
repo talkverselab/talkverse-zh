@@ -14,9 +14,9 @@
   {
    "num": 1,
    "speaker": "A",
-   "zh": "你好，这里有人坐吗？",
-   "pinyin": "Nǐ hǎo, zhèlǐ yǒu rén zuò ma?",
-   "ko": "저기요, 여기 자리 있어요?",
+   "zh": "打扰一下，这里有人坐吗？",
+   "pinyin": "Dǎrǎo yíxià, zhèlǐ yǒu rén zuò ma?",
+   "ko": "실례지만 여기 자리 있어요?",
    "emotion": "polite"
   },
   {
@@ -30,9 +30,9 @@
   {
    "num": 3,
    "speaker": "A",
-   "zh": "谢谢。你也是周三那个课的吧？",
-   "pinyin": "Xièxie. Nǐ yě shì zhōusān nàge kè de ba?",
-   "ko": "고마워요. 수요일 그 수업 같이 듣죠?",
+   "zh": "谢谢。你也是周三历史课的吧？",
+   "pinyin": "Xièxie. Nǐ yě shì zhōusān lìshǐ kè de ba?",
+   "ko": "고마워요. 수요일 역사 수업 같이 듣죠?",
    "emotion": "cheerful"
   },
   {
@@ -54,9 +54,9 @@
   {
    "num": 6,
    "speaker": "B",
-   "zh": "当然记得，你每次都迟到。",
-   "pinyin": "Dāngrán jìde, nǐ měi cì dōu chídào.",
-   "ko": "당연히 기억하죠, 매번 지각하잖아요.",
+   "zh": "当然记得，教授每次都说你迟到。",
+   "pinyin": "Dāngrán jìde, jiàoshòu měi cì dōu shuō nǐ chídào.",
+   "ko": "당연히 기억하죠, 교수님이 매번 지각한다고 하시잖아요.",
    "emotion": "teasing"
   },
   {
@@ -70,42 +70,42 @@
   {
    "num": 8,
    "speaker": "B",
-   "zh": "开玩笑的。你叫什么名字？",
-   "pinyin": "Kāi wánxiào de. Nǐ jiào shénme míngzi?",
-   "ko": "농담이에요. 이름이 뭐예요?",
+   "zh": "开玩笑的。我该怎么称呼你？",
+   "pinyin": "Kāi wánxiào de. Wǒ gāi zěnme chēnghu nǐ?",
+   "ko": "농담이에요. 뭐라고 부르면 돼요?",
    "emotion": "amused"
   },
   {
    "num": 9,
    "speaker": "A",
-   "zh": "我叫{name}。你呢？",
-   "pinyin": "Wǒ jiào {name}. Nǐ ne?",
-   "ko": "{name}예요. 그쪽은요?",
+   "zh": "我叫{name}。你在读什么书？",
+   "pinyin": "Wǒ jiào {name}. Nǐ zài dú shénme shū?",
+   "ko": "{name}예요. 무슨 책 읽고 있어요?",
    "emotion": "cheerful"
   },
   {
    "num": 10,
    "speaker": "B",
-   "zh": "子轩。其实我早就想问你了。",
-   "pinyin": "Zǐxuān. Qíshí wǒ zǎo jiù xiǎng wèn nǐ le.",
-   "ko": "쯔쉬안이에요. 사실 진작부터 물어보고 싶었어요.",
+   "zh": "我叫子轩。其实我早就想认识你了。",
+   "pinyin": "Wǒ jiào Zǐxuān. Qíshí wǒ zǎo jiù xiǎng rènshi nǐ le.",
+   "ko": "쯔쉬안이에요. 사실 진작부터 알고 지내고 싶었어요.",
    "emotion": "shy"
   },
   {
    "num": 11,
    "speaker": "A",
-   "zh": "那你怎么不早点问？",
-   "pinyin": "Nà nǐ zěnme bù zǎodiǎn wèn?",
-   "ko": "그럼 왜 진작 안 물어봤어요?",
+   "zh": "那你怎么不早点说？",
+   "pinyin": "Nà nǐ zěnme bù zǎodiǎn shuō?",
+   "ko": "그럼 왜 진작 말 안 했어요?",
    "emotion": "teasing"
   },
   {
    "num": 12,
    "speaker": "B",
-   "zh": "现在问也不晚吧，加个好友？",
-   "pinyin": "Xiànzài wèn yě bù wǎn ba, jiā ge hǎoyǒu?",
-   "ko": "지금 물어도 안 늦었잖아요, 친구 추가할래요?",
-   "emotion": "gentle"
+   "zh": "我比较内向。现在能留个号码吗？",
+   "pinyin": "Wǒ bǐjiào nèixiàng. Xiànzài néng liú ge hàomǎ ma?",
+   "ko": "제가 좀 내성적이라서요. 지금 번호 받을 수 있을까요?",
+   "emotion": "shy"
   }
  ],
  "keys": [
@@ -128,15 +128,15 @@
    "when": "놀려 놓고 상대가 발끈하면 수습할 때"
   },
   {
-   "zh": "早就想问你了",
-   "pinyin": "zǎo jiù xiǎng wèn nǐ le",
-   "ko": "진작부터 묻고 싶었어",
+   "zh": "早就想认识你了",
+   "pinyin": "zǎo jiù xiǎng rènshi nǐ le",
+   "ko": "진작부터 알고 지내고 싶었어",
    "when": "오래 마음에 두고 있었다는 걸 슬쩍 흘릴 때"
   },
   {
-   "zh": "加个好友",
-   "pinyin": "jiā ge hǎoyǒu",
-   "ko": "친구 추가하자",
+   "zh": "留个号码",
+   "pinyin": "liú ge hàomǎ",
+   "ko": "번호를 남기다",
    "when": "처음 말 튼 사람과 연락처를 주고받을 때"
   }
  ],
@@ -154,8 +154,12 @@
    "ko": "수업"
   },
   {
-   "zh": "好友",
-   "ko": "(메신저) 친구"
+   "zh": "内向",
+   "ko": "내성적이다"
+  },
+  {
+   "zh": "称呼",
+   "ko": "부르다, 호칭"
   }
  ]
 }

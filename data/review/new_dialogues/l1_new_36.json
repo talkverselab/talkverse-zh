@@ -8,10 +8,7 @@
   "A": "{name}",
   "B": "青青(현지를 안내해 주는 친구)"
  },
- "learner_gender": [
-  "接",
-  "(전화를) 받다, 마중하다"
- ],
+ "learner_gender": "M",
  "register": "chat",
  "turns": [
   {
@@ -57,17 +54,17 @@
   {
    "num": 6,
    "speaker": "B",
-   "zh": "你不是去买水吗？",
-   "pinyin": "Nǐ bú shì qù mǎi shuǐ ma?",
-   "ko": "너 물 사러 간 거 아니었어?",
+   "zh": "你搞什么？不是去买水吗？",
+   "pinyin": "Nǐ gǎo shénme? Bú shì qù mǎi shuǐ ma?",
+   "ko": "너 뭐 하는 거야? 물 사러 간 거 아니었어?",
    "emotion": "tsukkomi"
   },
   {
    "num": 7,
    "speaker": "A",
-   "zh": "是啊，我也不知道为什么。",
-   "pinyin": "Shì a, wǒ yě bù zhīdào wèi shénme.",
-   "ko": "그러게, 나도 왜 이런지 모르겠어.",
+   "zh": "是啊，原因我也不知道。",
+   "pinyin": "Shì a, yuányīn wǒ yě bù zhīdào.",
+   "ko": "그러게, 이유는 나도 몰라.",
    "emotion": "sad"
   },
   {

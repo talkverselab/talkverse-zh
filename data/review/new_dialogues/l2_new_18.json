@@ -38,9 +38,9 @@
   {
    "num": 4,
    "speaker": "B",
-   "zh": "笑脸更可怕，你太年轻了。",
-   "pinyin": "Xiàoliǎn gèng kěpà, nǐ tài niánqīng le.",
-   "ko": "웃는 얼굴이 더 무서운 거야, 넌 아직 멀었다.",
+   "zh": "笑脸不代表什么，我曾经也收到过。",
+   "pinyin": "Xiàoliǎn bú dàibiǎo shénme, wǒ céngjīng yě shōudào guo.",
+   "ko": "웃는 얼굴은 아무 의미 없어, 나도 예전에 받아 봤거든.",
    "emotion": "tsukkomi"
   },
   {
@@ -78,17 +78,17 @@
   {
    "num": 9,
    "speaker": "A",
-   "zh": "真的？那我应该怎么回？",
-   "pinyin": "Zhēn de? Nà wǒ yīnggāi zěnme huí?",
-   "ko": "진짜? 그럼 뭐라고 답해야 돼?",
+   "zh": "真的？大哥，那我应该怎么回？",
+   "pinyin": "Zhēn de? Dàgē, nà wǒ yīnggāi zěnme huí?",
+   "ko": "진짜? 형님, 그럼 뭐라고 답해야 돼?",
    "emotion": "excited"
   },
   {
    "num": 10,
    "speaker": "B",
-   "zh": "回个好，别的什么都别说。",
-   "pinyin": "Huí ge hǎo, biéde shénme dōu bié shuō.",
-   "ko": "좋다고만 보내, 다른 말은 아무것도 하지 말고.",
+   "zh": "正确答案就一个字，好。别的都别说。",
+   "pinyin": "Zhèngquè dá'àn jiù yí ge zì, hǎo. Biéde dōu bié shuō.",
+   "ko": "정답은 딱 한 글자, 좋아. 다른 말은 하지 마.",
    "emotion": "stiff"
   },
   {
@@ -102,9 +102,9 @@
   {
    "num": 12,
    "speaker": "B",
-   "zh": "……我真是服了你了。",
-   "pinyin": "…… Wǒ zhēn shì fú le nǐ le.",
-   "ko": "…너한테는 진짜 두 손 두 발 다 들었다.",
+   "zh": "……比我想象的还厉害，我服了你了。",
+   "pinyin": "…… Bǐ wǒ xiǎngxiàng de hái lìhai, wǒ fú le nǐ le.",
+   "ko": "…내 상상보다 더 대단하네, 너한테 두 손 들었다.",
    "emotion": "tsukkomi"
   }
  ],

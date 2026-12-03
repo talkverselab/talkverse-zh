@@ -22,17 +22,17 @@
   {
    "num": 2,
    "speaker": "B",
-   "zh": "这还用问，当然去海边啊，吹吹海风多舒服。",
-   "pinyin": "Zhè hái yòng wèn, dāngrán qù hǎibiān a, chuī chui hǎifēng duō shūfu.",
-   "ko": "그걸 말이라고 해? 당연히 바다지. 바닷바람 쐬면 얼마나 좋은데.",
+   "zh": "这还用问，当然去海边啊，吹吹海风多轻松。",
+   "pinyin": "Zhè hái yòng wèn, dāngrán qù hǎibiān a, chuī chui hǎifēng duō qīngsōng.",
+   "ko": "그걸 말이라고 해? 당연히 바다지. 바닷바람 쐬면 얼마나 편한데.",
    "emotion": "cheerful"
   },
   {
    "num": 3,
    "speaker": "A",
-   "zh": "去年去海边，我晒黑了，三个月才白回来。",
-   "pinyin": "Qùnián qù hǎibiān, wǒ shàihēi le, sān ge yuè cái bái huílái.",
-   "ko": "작년에 바다 갔다가 나 새까맣게 타서 석 달 만에 겨우 돌아왔어.",
+   "zh": "去年去海边，太阳太大，我三个月才白回来。",
+   "pinyin": "Qùnián qù hǎibiān, tàiyáng tài dà, wǒ sān ge yuè cái bái huílái.",
+   "ko": "작년에 바다 갔다가 해가 너무 세서 석 달 만에야 겨우 하얘졌어.",
    "emotion": "annoyed"
   },
   {
@@ -46,9 +46,9 @@
   {
    "num": 5,
    "speaker": "A",
-   "zh": "这次去爬山吧，山上凉快，空气也好。",
-   "pinyin": "Zhècì qù páshān ba, shānshàng liángkuai, kōngqì yě hǎo.",
-   "ko": "이번엔 등산 가자. 산은 시원하고 공기도 좋잖아.",
+   "zh": "这次去爬山吧，离开城市，呼吸点好空气，对健康也好。",
+   "pinyin": "Zhècì qù páshān ba, líkāi chéngshì, hūxī diǎn hǎo kōngqì, duì jiànkāng yě hǎo.",
+   "ko": "이번엔 등산 가자. 도시를 벗어나서 좋은 공기 좀 마시면 건강에도 좋잖아.",
    "emotion": "cheerful"
   },
   {
@@ -62,9 +62,9 @@
   {
    "num": 7,
    "speaker": "A",
-   "zh": "你就是懒。到了山顶看日出，那感觉绝了。",
-   "pinyin": "Nǐ jiùshì lǎn. Dào le shāndǐng kàn rìchū, nà gǎnjué jué le.",
-   "ko": "넌 그냥 게으른 거야. 정상에서 해돋이 보면 그 기분 끝내준다고.",
+   "zh": "你就是懒。到达山顶看日出的那一刻，绝对值得。",
+   "pinyin": "Nǐ jiùshì lǎn. Dàodá shāndǐng kàn rìchū de nà yí kè, juéduì zhí dé.",
+   "ko": "넌 그냥 게으른 거야. 정상에 도착해서 해돋이 보는 그 순간, 무조건 그럴 가치가 있어.",
    "emotion": "excited"
   },
   {
@@ -94,17 +94,17 @@
   {
    "num": 11,
    "speaker": "A",
-   "zh": "那这样，找个有山又有海的地方，行了吧？",
-   "pinyin": "Nà zhèyàng, zhǎo ge yǒu shān yòu yǒu hǎi de dìfang, xíng le ba?",
-   "ko": "그럼 이렇게 해. 산도 있고 바다도 있는 데로 찾자, 됐지?",
+   "zh": "那这样，找个没去过的、有山又有海的地方，行了吧？",
+   "pinyin": "Nà zhèyàng, zhǎo ge méi qù guò de, yǒu shān yòu yǒu hǎi de dìfang, xíng le ba?",
+   "ko": "그럼 이렇게 해. 안 가 본 데로, 산도 있고 바다도 있는 곳을 찾자. 됐지?",
    "emotion": "neutral"
   },
   {
    "num": 12,
    "speaker": "B",
-   "zh": "这个可以有！上午你爬你的山，我躺我的沙滩。",
-   "pinyin": "Zhège kěyǐ yǒu! Shàngwǔ nǐ pá nǐ de shān, wǒ tǎng wǒ de shātān.",
-   "ko": "그거 괜찮네! 오전에 넌 네 산 타고, 난 내 모래사장에 누워 있고.",
+   "zh": "这个可以有！完美，你爬你的山，我躺我的沙滩。",
+   "pinyin": "Zhège kěyǐ yǒu! Wánměi, nǐ pá nǐ de shān, wǒ tǎng wǒ de shātān.",
+   "ko": "그거 괜찮네! 완벽해. 넌 네 산 타고, 난 내 모래사장에 누워 있고.",
    "emotion": "excited"
   },
   {
@@ -118,16 +118,16 @@
   {
    "num": 14,
    "speaker": "B",
-   "zh": "晚上一起吃海鲜啊，这不就一起了嘛。",
-   "pinyin": "Wǎnshang yìqǐ chī hǎixiān a, zhè bú jiù yìqǐ le ma.",
-   "ko": "저녁에 같이 해산물 먹으면 되지. 그럼 같이 간 거잖아.",
+   "zh": "晚上一起吃海鲜啊，白天各玩各的多自由。",
+   "pinyin": "Wǎnshang yìqǐ chī hǎixiān a, báitiān gè wán gè de duō zìyóu.",
+   "ko": "저녁에 같이 해산물 먹으면 되지. 낮엔 각자 놀면 얼마나 자유로워.",
    "emotion": "amused"
   },
   {
    "num": 15,
    "speaker": "A",
    "zh": "行吧，说不过你，那酒店你来订。",
-   "pinyin": "Xíng ba, shuō buguò nǐ, nà jiǔdiàn nǐ lái dìng.",
+   "pinyin": "Xíng ba, shuō bu guò nǐ, nà jiǔdiàn nǐ lái dìng.",
    "ko": "그래, 말로는 널 못 이기겠다. 대신 호텔은 네가 예약해.",
    "emotion": "gentle"
   },
@@ -173,7 +173,7 @@
   },
   {
    "zh": "说不过你",
-   "pinyin": "Shuō buguò nǐ",
+   "pinyin": "Shuō bu guò nǐ",
    "ko": "말로는 널 못 이기겠다",
    "when": "말싸움에서 져 주며 물러설 때"
   },
@@ -190,16 +190,8 @@
  ],
  "outside": [
   {
-   "zh": "上午",
-   "ko": "오전"
-  },
-  {
    "zh": "中午",
    "ko": "점심때"
-  },
-  {
-   "zh": "凉快",
-   "ko": "시원하다"
   },
   {
    "zh": "受罪",
@@ -210,12 +202,12 @@
    "ko": "해산물을 먹다"
   },
   {
-   "zh": "山",
-   "ko": "산"
+   "zh": "各",
+   "ko": "각자"
   },
   {
-   "zh": "山上",
-   "ko": "산 위"
+   "zh": "山",
+   "ko": "산"
   },
   {
    "zh": "山顶",
@@ -224,10 +216,6 @@
   {
    "zh": "懒",
    "ko": "게으르다"
-  },
-  {
-   "zh": "晒黑",
-   "ko": "햇볕에 타다"
   },
   {
    "zh": "有山",
@@ -268,10 +256,6 @@
   {
    "zh": "空气",
    "ko": "공기"
-  },
-  {
-   "zh": "绝",
-   "ko": "끝내주다(绝了)"
   },
   {
    "zh": "起床",

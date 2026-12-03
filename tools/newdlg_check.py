@@ -35,6 +35,7 @@ def check(f):
     for k in ('id', 'title', 'scene', 'speakers', 'register', 'learner_gender', 'part'):
         if not e.get(k): err.append(f'{k} 없음')
     if Path(f).stem != e.get('id'): err.append('파일 이름 ≠ id')
+    if e.get('learner_gender') not in ('M', 'F'): err.append(f"learner_gender {e.get('learner_gender')!r}")
     sp = [t['speaker'] for t in T]
     if any(a == b for a, b in zip(sp, sp[1:])): err.append('같은 화자가 잇달아 말함')
     cnt = {s: sum(len(HAN.findall(t['zh'])) for t in T if t['speaker'] == s) for s in set(sp)}
@@ -73,7 +74,7 @@ def check(f):
     return err, tot, out
 
 
-fs = sys.argv[1:] or sorted(glob.glob(str(D / '*.json'))); bad = 0; T = O = 0; titles = {}
+fs = sys.argv[1:] or sorted(glob.glob(str(D / 'l*_new_*.json'))); bad = 0; T = O = 0; titles = {}
 for f in fs:
     err, tot, out = check(f); T += tot; O += out
     t = json.load(open(f, encoding='utf-8')).get('title'); 

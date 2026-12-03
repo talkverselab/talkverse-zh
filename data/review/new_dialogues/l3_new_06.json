@@ -14,25 +14,25 @@
   {
    "num": 1,
    "speaker": "A",
-   "zh": "你好，请问这里是小雪的生日聚会吗？",
-   "pinyin": "Nǐ hǎo, qǐngwèn zhèlǐ shì Xiǎoxuě de shēngrì jùhuì ma?",
-   "ko": "안녕하세요, 혹시 여기가 샤오쉐 생일 모임 맞나요?",
+   "zh": "你好，请问这里是小雪的生日派对吗？",
+   "pinyin": "Nǐ hǎo, qǐngwèn zhèlǐ shì Xiǎoxuě de shēngrì pàiduì ma?",
+   "ko": "안녕하세요, 혹시 여기가 샤오쉐 생일 파티 맞나요?",
    "emotion": "polite"
   },
   {
    "num": 2,
    "speaker": "B",
-   "zh": "是这里，可是小雪自己还没到呢。",
-   "pinyin": "Shì zhèlǐ, kěshì Xiǎoxuě zìjǐ hái méi dào ne.",
-   "ko": "여기 맞아요. 근데 정작 샤오쉐가 아직 안 왔어요.",
+   "zh": "是这里，本来想给她一个惊喜，可是她自己还没到呢。",
+   "pinyin": "Shì zhèlǐ, běnlái xiǎng gěi tā yí gè jīngxǐ, kěshì tā zìjǐ hái méi dào ne.",
+   "ko": "여기 맞아요. 원래 깜짝 놀라게 해 주려고 했는데, 정작 본인이 아직 안 왔어요.",
    "emotion": "amused"
   },
   {
    "num": 3,
    "speaker": "A",
-   "zh": "过生日的人还没来？那这些人你都认识吗？",
-   "pinyin": "Guò shēngrì de rén hái méi lái? Nà zhèxiē rén nǐ dōu rènshi ma?",
-   "ko": "생일인 사람이 아직 안 왔다고요? 그럼 여기 분들은 다 아세요?",
+   "zh": "她自己还没来？这是什么状况？那这一群人你认识吗？",
+   "pinyin": "Tā zìjǐ hái méi lái? Zhè shì shénme zhuàngkuàng? Nà zhè yì qún rén nǐ rènshi ma?",
+   "ko": "본인이 아직 안 왔다고요? 이게 무슨 상황이죠? 그럼 여기 분들은 아세요?",
    "emotion": "surprised"
   },
   {
@@ -62,17 +62,17 @@
   {
    "num": 7,
    "speaker": "A",
-   "zh": "我叫{name}，跟她一起上过课。她怎么还不来啊？",
-   "pinyin": "Wǒ jiào {name}, gēn tā yìqǐ shàng guo kè. Tā zěnme hái bù lái a?",
-   "ko": "저는 {name}예요. 샤오쉐랑 수업을 같이 들었어요. 근데 왜 이렇게 안 와요?",
-   "emotion": "neutral:我叫{name}，跟她一起上过课。|worried:她怎么还不来啊？"
+   "zh": "我叫{name}，第一次参加她的生日。她怎么还不来啊？",
+   "pinyin": "Wǒ jiào {name}, dì yī cì cānjiā tā de shēngrì. Tā zěnme hái bù lái a?",
+   "ko": "저는 {name}예요. 샤오쉐 생일에는 처음 와 봐요. 근데 왜 이렇게 안 와요?",
+   "emotion": "neutral:我叫{name}，第一次参加她的生日。|worried:她怎么还不来啊？"
   },
   {
    "num": 8,
    "speaker": "B",
-   "zh": "刚打过电话，她去拿蛋糕，结果店里把蛋糕卖给别人了。",
-   "pinyin": "Gāng dǎ guo diànhuà, tā qù ná dàngāo, jiéguǒ diàn lǐ bǎ dàngāo mài gěi biérén le.",
-   "ko": "방금 통화했는데요, 케이크 찾으러 갔더니 가게에서 그 케이크를 다른 사람한테 팔아 버렸대요.",
+   "zh": "她刚挂电话，说去拿蛋糕，结果店里把蛋糕卖给别人了。",
+   "pinyin": "Tā gāng guà diànhuà, shuō qù ná dàngāo, jiéguǒ diàn lǐ bǎ dàngāo mài gěi biérén le.",
+   "ko": "방금 전화 끊었는데요, 케이크 찾으러 갔더니 가게에서 그 케이크를 다른 사람한테 팔아 버렸대요.",
    "emotion": "amused"
   },
   {
@@ -94,9 +94,9 @@
   {
    "num": 11,
    "speaker": "A",
-   "zh": "那咱们就这么干等着吗？我肚子都饿了。",
-   "pinyin": "Nà zánmen jiù zhème gān děngzhe ma? Wǒ dùzi dōu è le.",
-   "ko": "그럼 우리 이렇게 마냥 기다려야 해요? 저 벌써 배고픈데.",
+   "zh": "那咱们就这么干等着吗？我期待了一天，中午都没吃。",
+   "pinyin": "Nà zánmen jiù zhème gān děngzhe ma? Wǒ qīdài le yì tiān, zhōngwǔ dōu méi chī.",
+   "ko": "그럼 우리 이렇게 마냥 기다려야 해요? 저 하루 종일 기대하느라 점심도 안 먹었는데.",
    "emotion": "annoyed"
   },
   {
@@ -110,10 +110,10 @@
   {
    "num": 13,
    "speaker": "A",
-   "zh": "你倒是不客气！那我也来一块。",
-   "pinyin": "Nǐ dàoshì bú kèqi! Nà wǒ yě lái yí kuài.",
-   "ko": "사양을 모르시네요! 그럼 저도 한 조각 먹을게요.",
-   "emotion": "tsukkomi:你倒是不客气！|amused:那我也来一块。"
+   "zh": "你倒是不客气！那我也加入，来一块。",
+   "pinyin": "Nǐ dàoshì bú kèqi! Nà wǒ yě jiārù, lái yí kuài.",
+   "ko": "사양을 모르시네요! 그럼 저도 끼어서 한 조각 먹을게요.",
+   "emotion": "tsukkomi:你倒是不客气！|amused:那我也加入，来一块。"
   },
   {
    "num": 14,
@@ -183,10 +183,6 @@
   15
  ],
  "outside": [
-  {
-   "zh": "聚会",
-   "ko": "모임"
-  },
   {
    "zh": "倒霉",
    "ko": "재수 없다"

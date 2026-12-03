@@ -38,9 +38,9 @@
   {
    "num": 4,
    "speaker": "B",
-   "zh": "你每次都有理由。",
-   "pinyin": "Nǐ měi cì dōu yǒu lǐyóu.",
-   "ko": "너는 매번 핑계가 있더라.",
+   "zh": "又有理由？上次是送狗去医院做手术。",
+   "pinyin": "Yòu yǒu lǐyóu? Shàng cì shì sòng gǒu qù yīyuàn zuò shǒushù.",
+   "ko": "또 핑계야? 저번에는 강아지 수술시키러 병원 갔다며.",
    "emotion": "stiff"
   },
   {
@@ -86,9 +86,9 @@
   {
    "num": 10,
    "speaker": "B",
-   "zh": "下不为例啊，下次迟到你就别来了。",
-   "pinyin": "Xià bù wéi lì a, xià cì chídào nǐ jiù bié lái le.",
-   "ko": "이번 한 번만이야, 다음에 또 늦으면 아예 오지 마.",
+   "zh": "下不为例啊，迟到冠军，下次你就别来了。",
+   "pinyin": "Xià bù wéi lì a, chídào guànjūn, xià cì nǐ jiù bié lái le.",
+   "ko": "이번 한 번만이야, 지각 대장, 다음엔 아예 오지 마.",
    "emotion": "teasing"
   }
  ],
@@ -144,6 +144,10 @@
   {
    "zh": "下不为例",
    "ko": "이번 한 번만 봐준다"
+  },
+  {
+   "zh": "冠军",
+   "ko": "챔피언, 1등"
   }
  ]
 }

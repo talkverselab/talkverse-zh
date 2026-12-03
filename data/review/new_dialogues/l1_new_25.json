@@ -8,10 +8,7 @@
   "A": "{name}",
   "B": "乐乐(같은 반 친구)"
  },
- "learner_gender": [
-  "路上",
-  "가는 길, 도중"
- ],
+ "learner_gender": "F",
  "register": "chat",
  "turns": [
   {
@@ -25,25 +22,25 @@
   {
    "num": 2,
    "speaker": "A",
-   "zh": "我感冒了，头很疼。",
-   "pinyin": "Wǒ gǎnmào le, tóu hěn téng.",
-   "ko": "감기 걸렸어, 머리가 너무 아파.",
+   "zh": "还好，就是感冒了头疼。",
+   "pinyin": "Hái hǎo, jiùshì gǎnmào le tóu téng.",
+   "ko": "괜찮아, 그냥 감기 걸려서 머리가 아파.",
    "emotion": "sad"
   },
   {
    "num": 3,
    "speaker": "B",
-   "zh": "吃药了吗？多喝热水。",
-   "pinyin": "Chī yào le ma? Duō hē rè shuǐ.",
-   "ko": "약 먹었어? 따뜻한 물 많이 마셔.",
+   "zh": "看医生了吗？多喝热水。",
+   "pinyin": "Kàn yīshēng le ma? Duō hē rè shuǐ.",
+   "ko": "병원은 갔어? 따뜻한 물 많이 마셔.",
    "emotion": "gentle"
   },
   {
    "num": 4,
    "speaker": "A",
-   "zh": "又是多喝热水啊。",
-   "pinyin": "Yòu shì duō hē rè shuǐ a.",
-   "ko": "또 따뜻한 물 많이 마시래.",
+   "zh": "医生也让我多喝热水。",
+   "pinyin": "Yīshēng yě ràng wǒ duō hē rè shuǐ.",
+   "ko": "의사도 따뜻한 물 많이 마시래.",
    "emotion": "tsukkomi"
   },
   {
@@ -113,16 +110,8 @@
    "ko": "감기에 걸리다"
   },
   {
-   "zh": "头",
-   "ko": "머리"
-  },
-  {
    "zh": "疼",
    "ko": "아프다"
-  },
-  {
-   "zh": "药",
-   "ko": "약"
   },
   {
    "zh": "热水",

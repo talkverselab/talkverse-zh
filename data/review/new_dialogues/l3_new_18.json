@@ -30,9 +30,9 @@
   {
    "num": 3,
    "speaker": "A",
-   "zh": "是两个月以前！自从你谈了恋爱，人就消失了。",
-   "pinyin": "Shì liǎng gè yuè yǐqián! Zìcóng nǐ tán le liàn'ài, rén jiù xiāoshī le.",
-   "ko": "두 달 전이거든! 너 연애 시작하고부터 사람이 아예 사라졌어.",
+   "zh": "是两个月以前！你以前从不这样，谈了恋爱人就消失了。",
+   "pinyin": "Shì liǎng gè yuè yǐqián! Nǐ yǐqián cóng bú zhèyàng, tán le liàn'ài rén jiù xiāoshī le.",
+   "ko": "두 달 전이거든! 너 예전엔 절대 안 이랬는데, 연애하더니 사람이 아예 사라졌어.",
    "emotion": "annoyed"
   },
   {
@@ -46,9 +46,9 @@
   {
    "num": 5,
    "speaker": "A",
-   "zh": "你回的全是，哈哈，好的，改天约，这也算回消息？",
-   "pinyin": "Nǐ huí de quán shì, hāhā, hǎo de, gǎitiān yuē, zhè yě suàn huí xiāoxi?",
-   "ko": "네 답장은 전부 '하하', '응', '다음에 보자'잖아. 그것도 답장이라고 쳐?",
+   "zh": "你回的全是，哈哈，好的，在陪宝宝，这也算回消息？",
+   "pinyin": "Nǐ huí de quán shì, hāhā, hǎo de, zài péi bǎobao, zhè yě suàn huí xiāoxi?",
+   "ko": "네 답장은 전부 '하하', '응', '우리 자기랑 있어'잖아. 그것도 답장이라고 쳐?",
    "emotion": "tsukkomi"
   },
   {
@@ -102,42 +102,26 @@
   {
    "num": 12,
    "speaker": "B",
-   "zh": "被你发现了。行，我关机，今天一整天都是你的。",
-   "pinyin": "Bèi nǐ fāxiàn le. Xíng, wǒ guānjī, jīntiān yì zhěng tiān dōu shì nǐ de.",
-   "ko": "들켰네. 알았어, 전원 끌게. 오늘 하루는 통째로 네 거야.",
+   "zh": "被你发现了。行，别管他了，我关机，今天都是你的。",
+   "pinyin": "Bèi nǐ fāxiàn le. Xíng, bié guǎn tā le, wǒ guānjī, jīntiān dōu shì nǐ de.",
+   "ko": "들켰네. 알았어, 걔는 신경 끄고 전원 끌게. 오늘은 통째로 네 거야.",
    "emotion": "amused"
   },
   {
    "num": 13,
    "speaker": "A",
-   "zh": "真的？他要是找不到你，急了怎么办？",
-   "pinyin": "Zhēn de? Tā yàoshi zhǎo bu dào nǐ, jí le zěnme bàn?",
-   "ko": "진짜? 걔가 너 연락 안 된다고 애타면 어쩌려고?",
+   "zh": "真的？那家伙要是找不到你，急了怎么办？",
+   "pinyin": "Zhēn de? Nà jiāhuo yàoshi zhǎo bu dào nǐ, jí le zěnme bàn?",
+   "ko": "진짜? 그 녀석이 너 연락 안 된다고 애타면 어쩌려고?",
    "emotion": "surprised"
   },
   {
    "num": 14,
    "speaker": "B",
-   "zh": "让他急去吧，男朋友可以再找，你这样的朋友只有一个。",
-   "pinyin": "Ràng tā jí qù ba, nánpéngyou kěyǐ zài zhǎo, nǐ zhèyàng de péngyou zhǐyǒu yí gè.",
-   "ko": "애타라고 해. 남자 친구는 또 만나면 되지만, 너 같은 친구는 하나뿐이야.",
+   "zh": "就让他急去吧，你这样的朋友只有一个。走，看电影去！",
+   "pinyin": "Jiù ràng tā jí qù ba, nǐ zhèyàng de péngyou zhǐyǒu yí gè. Zǒu, kàn diànyǐng qù!",
+   "ko": "애타라고 해. 너 같은 친구는 하나뿐이니까. 가자, 영화 보러!",
    "emotion": "gentle"
-  },
-  {
-   "num": 15,
-   "speaker": "A",
-   "zh": "这话我爱听，你再说一遍，我要录下来。",
-   "pinyin": "Zhè huà wǒ ài tīng, nǐ zài shuō yí biàn, wǒ yào lù xiàlái.",
-   "ko": "그 말 듣기 좋다. 한 번만 더 해 봐. 녹음해 두게.",
-   "emotion": "excited"
-  },
-  {
-   "num": 16,
-   "speaker": "B",
-   "zh": "想得美，只说一次！走，看电影去。",
-   "pinyin": "Xiǎng de měi, zhǐ shuō yí cì! Zǒu, kàn diànyǐng qù.",
-   "ko": "꿈도 크다. 딱 한 번만 하는 말이야! 가자, 영화 보러.",
-   "emotion": "teasing"
   }
  ],
  "keys": [
@@ -172,16 +156,10 @@
    "when": "숨기던 걸 상대가 알아챘을 때"
   },
   {
-   "zh": "这话我爱听",
-   "pinyin": "zhè huà wǒ ài tīng",
-   "ko": "그 말 듣기 좋다",
-   "when": "상대가 기분 좋은 말을 해 줬을 때"
-  },
-  {
-   "zh": "想得美",
-   "pinyin": "xiǎng de měi",
-   "ko": "꿈도 크다",
-   "when": "상대가 바라는 걸 장난스럽게 잘라 낼 때"
+   "zh": "没多久",
+   "pinyin": "méi duō jiǔ",
+   "ko": "얼마 안 됐다",
+   "when": "시간이 별로 지나지 않았다고 할 때"
   }
  ],
  "dictation": [
@@ -200,10 +178,6 @@
   {
    "zh": "关机",
    "ko": "전원을 끄다"
-  },
-  {
-   "zh": "录",
-   "ko": "녹음하다"
   }
  ]
 }

@@ -8,26 +8,23 @@
   "A": "{name}",
   "B": "志强(회사 다니는 친구)"
  },
- "learner_gender": [
-  "拍",
-  "(사진을) 찍다"
- ],
+ "learner_gender": "F",
  "register": "chat",
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "zh": "你到海边了吗？",
-   "pinyin": "Nǐ dào hǎibiān le ma?",
-   "ko": "바닷가에 도착했어?",
+   "zh": "你到海边了吗？那里怎样？",
+   "pinyin": "Nǐ dào hǎibiān le ma? Nàli zěnyàng?",
+   "ko": "바닷가에 도착했어? 거기 어때?",
    "emotion": "cheerful"
   },
   {
    "num": 2,
    "speaker": "A",
-   "zh": "到了，这里太美了！",
-   "pinyin": "Dào le, zhèli tài měi le!",
-   "ko": "도착했어, 여기 너무 예뻐!",
+   "zh": "到了，这里的一切都太美了！",
+   "pinyin": "Dào le, zhèli de yíqiè dōu tài měi le!",
+   "ko": "도착했어, 여기는 전부 다 너무 예뻐!",
    "emotion": "excited"
   },
   {

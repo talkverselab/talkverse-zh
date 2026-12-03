@@ -14,9 +14,9 @@
   {
    "num": 1,
    "speaker": "A",
-   "zh": "小凯，你慢点骑，我快掉下去了！",
-   "pinyin": "Xiǎokǎi, nǐ màndiǎn qí, wǒ kuài diàoxiàqù le!",
-   "ko": "샤오카이, 좀 천천히 몰아. 나 떨어지겠어!",
+   "zh": "小凯，你这速度太快了，我屁股都快飞起来了！",
+   "pinyin": "Xiǎokǎi, nǐ zhè sùdù tài kuài le, wǒ pìgu dōu kuài fēi qǐlái le!",
+   "ko": "샤오카이, 너무 빨라. 나 엉덩이가 붕 뜰 것 같아!",
    "emotion": "shout"
   },
   {
@@ -31,32 +31,32 @@
    "num": 3,
    "speaker": "A",
    "zh": "刚才那个红灯，你是不是没看见？",
-   "pinyin": "Gāngcái nàge hóngdēng, nǐ shì bushì méi kànjiàn?",
+   "pinyin": "Gāngcái nàge hóngdēng, nǐ shì bu shì méi kànjiàn?",
    "ko": "방금 그 빨간불, 너 못 본 거 아니야?",
    "emotion": "worried"
   },
   {
    "num": 4,
    "speaker": "B",
-   "zh": "看见了啊，可是路上又没车，等着多浪费时间。",
-   "pinyin": "Kànjiàn le a, kěshì lùshang yòu méi chē, děng zhe duō làngfèi shíjiān.",
-   "ko": "봤지. 근데 길에 차도 없는데 기다리면 시간 아깝잖아.",
+   "zh": "看见了啊，可是路上一辆汽车都没有，等着多浪费时间。",
+   "pinyin": "Kànjiàn le a, kěshì lùshang yí liàng qìchē dōu méiyǒu, děng zhe duō làngfèi shíjiān.",
+   "ko": "봤지. 근데 길에 차가 한 대도 없는데 기다리면 시간 아깝잖아.",
    "emotion": "neutral"
   },
   {
    "num": 5,
    "speaker": "A",
-   "zh": "没车也不能闯啊，被拍到要罚钱的。",
-   "pinyin": "Méi chē yě bùnéng chuǎng a, bèi pāi dào yào fáqián de.",
-   "ko": "차가 없어도 그냥 지나가면 안 되지. 찍히면 벌금 내야 돼.",
+   "zh": "没车也不能闯啊，我警告你，出了事你要负责任的。",
+   "pinyin": "Méi chē yě bùnéng chuǎng a, wǒ jǐnggào nǐ, chū le shì nǐ yào fùzé rèn de.",
+   "ko": "차가 없어도 그냥 지나가면 안 되지. 경고하는데, 사고 나면 네가 책임져야 돼.",
    "emotion": "annoyed"
   },
   {
    "num": 6,
    "speaker": "B",
-   "zh": "你怎么跟我妈说的一模一样。",
-   "pinyin": "Nǐ zěnme gēn wǒ mā shuō de yì mú yíyàng.",
-   "ko": "넌 어쩜 우리 엄마랑 하는 말이 똑같냐.",
+   "zh": "你怎么跟我妈说的一模一样，要不要报警抓我啊？",
+   "pinyin": "Nǐ zěnme gēn wǒ mā shuō de yì mú yíyàng, yào bu yào bàojǐng zhuā wǒ a?",
+   "ko": "넌 어쩜 우리 엄마랑 하는 말이 똑같냐. 아예 신고해서 날 잡아가라고 하지?",
    "emotion": "teasing"
   },
   {
@@ -86,24 +86,24 @@
   {
    "num": 10,
    "speaker": "B",
-   "zh": "电影七点开始，现在都六点五十了，再慢就赶不上了。",
-   "pinyin": "Diànyǐng qī diǎn kāishǐ, xiànzài dōu liù diǎn wǔ shí le, zài màn jiù gǎn bu shàng le.",
-   "ko": "영화가 일곱 시 시작인데 지금 벌써 여섯 시 오십 분이야. 더 느리면 못 맞춰.",
+   "zh": "电影七点开始，现在都六点五十了，不赶快就赶不上了。",
+   "pinyin": "Diànyǐng qī diǎn kāishǐ, xiànzài dōu liù diǎn wǔ shí le, bù gǎnkuài jiù gǎn bu shàng le.",
+   "ko": "영화가 일곱 시 시작인데 지금 벌써 여섯 시 오십 분이야. 서두르지 않으면 못 맞춰.",
    "emotion": "worried"
   },
   {
    "num": 11,
    "speaker": "A",
-   "zh": "赶不上就看下一场，命比电影重要。",
-   "pinyin": "Gǎn bu shàng jiù kàn xiàyìchǎng, mìng bǐ diànyǐng zhòngyào.",
-   "ko": "못 맞추면 다음 회차 보면 되지. 영화보다 목숨이 중요해.",
+   "zh": "赶不上就看下一场，我还想活着看电影呢。",
+   "pinyin": "Gǎn bu shàng jiù kàn xiàyìchǎng, wǒ hái xiǎng huó zhe kàn diànyǐng ne.",
+   "ko": "못 맞추면 다음 회차 보면 되지. 난 살아서 영화 보고 싶거든.",
    "emotion": "stiff"
   },
   {
    "num": 12,
    "speaker": "B",
    "zh": "行行行，听你的，我慢点总行了吧。",
-   "pinyin": "Xíng xíng xíng, tīng nǐ de, wǒ màndiǎn zǒngxíng le ba.",
+   "pinyin": "Xíng xíng xíng, tīng nǐ de, wǒ màndiǎn zǒng xíng le ba.",
    "ko": "알았어 알았어, 네 말대로 할게. 천천히 가면 되잖아.",
    "emotion": "annoyed"
   },
@@ -126,9 +126,9 @@
   {
    "num": 15,
    "speaker": "A",
-   "zh": "我就知道。掉头吧，这回老实等红灯。",
-   "pinyin": "Wǒ jiù zhīdao. Diàotóu ba, zhè huí lǎoshí děng hóngdēng.",
-   "ko": "내 그럴 줄 알았어. 돌려. 이번엔 얌전히 빨간불 기다리고.",
+   "zh": "我就知道。停下来，掉头吧，这回老实等红灯。",
+   "pinyin": "Wǒ jiù zhīdao. Tíngxiàlái, diàotóu ba, zhè huí lǎoshí děng hóngdēng.",
+   "ko": "내 그럴 줄 알았어. 세워, 돌려. 이번엔 얌전히 빨간불 기다리고.",
    "emotion": "tsukkomi"
   }
  ],
@@ -159,7 +159,7 @@
   },
   {
    "zh": "总行了吧",
-   "pinyin": "Zǒngxíng le ba",
+   "pinyin": "Zǒng xíng le ba",
    "ko": "그럼 되잖아",
    "when": "마지못해 양보하며 됐냐고 할 때"
   },
@@ -208,10 +208,6 @@
   {
    "zh": "红灯",
    "ko": "빨간불"
-  },
-  {
-   "zh": "罚钱",
-   "ko": "벌금을 물리다"
   },
   {
    "zh": "耳朵",

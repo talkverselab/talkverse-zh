@@ -14,17 +14,17 @@
   {
    "num": 1,
    "speaker": "B",
-   "zh": "{name}！真的是你啊，好多年没见了！",
-   "pinyin": "{name}! Zhēn de shì nǐ a, hǎo duō nián méi jiàn le!",
-   "ko": "{name}! 진짜 너구나, 이게 몇 년 만이야!",
+   "zh": "哟，这不是{name}吗！好几年没见了！",
+   "pinyin": "Yō, zhè bú shì {name} ma! Hǎo jǐ nián méi jiàn le!",
+   "ko": "어, 이거 {name} 아니야! 이게 몇 년 만이야!",
    "emotion": "excited"
   },
   {
    "num": 2,
    "speaker": "A",
-   "zh": "哇，是你呀！好久不见，你一点都没变。",
-   "pinyin": "Wā, shì nǐ ya! Hǎojiǔ bú jiàn, nǐ yìdiǎn dōu méi biàn.",
-   "ko": "와, 너구나! 오랜만이다. 너 하나도 안 변했네.",
+   "zh": "哇，是你呀！好久不见，你看上去一点都没变。",
+   "pinyin": "Wā, shì nǐ ya! Hǎojiǔ bú jiàn, nǐ kàn shàngqù yìdiǎn dōu méi biàn.",
+   "ko": "와, 너구나! 오랜만이다. 넌 하나도 안 변한 것 같네.",
    "emotion": "flustered"
   },
   {
@@ -38,9 +38,9 @@
   {
    "num": 4,
    "speaker": "A",
-   "zh": "早就搬走了。你呢，最近在忙什么？",
-   "pinyin": "Zǎo jiù bān zǒu le. Nǐ ne, zuìjìn zài máng shénme?",
-   "ko": "이사 간 지 한참 됐지. 너는 요즘 뭐 하고 지내?",
+   "zh": "早就搬走了。你呢，后来去哪里了？目前在忙什么？",
+   "pinyin": "Zǎo jiù bān zǒu le. Nǐ ne, hòulái qù nǎlǐ le? Mùqián zài máng shénme?",
+   "ko": "이사 간 지 한참 됐지. 너는 그 뒤로 어디 갔었어? 지금은 뭐 하고 지내?",
    "emotion": "neutral"
   },
   {
@@ -70,9 +70,9 @@
   {
    "num": 8,
    "speaker": "A",
-   "zh": "怎么可能！咱们当年坐得那么近。",
-   "pinyin": "Zěnme kěnéng! Zánmen dāngnián zuò de nàme jìn.",
-   "ko": "그럴 리가! 우리 그때 자리도 엄청 가까웠잖아.",
+   "zh": "怎么可能！咱们当年坐得那么近，中间就一个人。",
+   "pinyin": "Zěnme kěnéng! Zánmen dāngnián zuò de nàme jìn, zhōngjiān jiù yí gè rén.",
+   "ko": "그럴 리가! 우리 그때 자리도 엄청 가까웠잖아. 사이에 딱 한 명 있었는데.",
    "emotion": "flustered"
   },
   {
@@ -86,9 +86,9 @@
   {
    "num": 10,
    "speaker": "A",
-   "zh": "对不起，你的名字就在嘴边，可是我怎么也想不起来。",
-   "pinyin": "Duìbuqǐ, nǐ de míngzi jiù zài zuǐ biān, kěshì wǒ zěnme yě xiǎng bu qǐlái.",
-   "ko": "미안해. 네 이름이 입안에서 맴도는데 아무리 해도 생각이 안 나.",
+   "zh": "对不起，你的名字就在嘴边，你能不能提醒我一个字？",
+   "pinyin": "Duìbuqǐ, nǐ de míngzi jiù zài zuǐ biān, nǐ néng bu néng tíxǐng wǒ yí gè zì?",
+   "ko": "미안해. 네 이름이 입안에서 맴도는데, 한 글자만 힌트 주면 안 돼?",
    "emotion": "shy"
   },
   {
@@ -102,9 +102,9 @@
   {
    "num": 12,
    "speaker": "A",
-   "zh": "我记得你的脸，还记得你上课总是偷偷吃东西。",
-   "pinyin": "Wǒ jìde nǐ de liǎn, hái jìde nǐ shàngkè zǒngshì tōutōu chī dōngxi.",
-   "ko": "얼굴은 기억나. 수업 시간에 맨날 몰래 뭐 먹던 것도 기억나고.",
+   "zh": "我的记忆里只有你的脸，还有你上课总是偷偷吃东西。",
+   "pinyin": "Wǒ de jìyì lǐ zhǐyǒu nǐ de liǎn, hái yǒu nǐ shàngkè zǒngshì tōutōu chī dōngxi.",
+   "ko": "내 기억엔 네 얼굴하고, 수업 시간에 맨날 몰래 뭐 먹던 것밖에 없어.",
    "emotion": "amused"
   },
   {

@@ -38,9 +38,9 @@
   {
    "num": 4,
    "speaker": "B",
-   "zh": "这样啊，没有小票的话，我们一般是不能换的。",
-   "pinyin": "Zhèyàng a, méiyǒu xiǎopiào dehuà, wǒmen yìbān shì bùnéng huàn de.",
-   "ko": "그러시군요. 영수증이 없으면 보통은 교환이 안 돼요.",
+   "zh": "这样啊，没有小票的话，正常情况下是不能换的。",
+   "pinyin": "Zhèyàng a, méiyǒu xiǎopiào dehuà, zhèngcháng qíngkuàng xià shì bùnéng huàn de.",
+   "ko": "그러시군요. 영수증이 없으면 원래는 교환이 안 돼요.",
    "emotion": "polite"
   },
   {
@@ -54,9 +54,9 @@
   {
    "num": 6,
    "speaker": "B",
-   "zh": "我明白，不过这是店里的规定，我也做不了主。",
-   "pinyin": "Wǒ míngbai, búguò zhè shì diànli de guīdìng, wǒ yě zuò bu liǎo zhǔ.",
-   "ko": "이해해요. 그런데 가게 규정이라 저도 제 마음대로 할 수가 없어요.",
+   "zh": "我明白，不过店里的规定必须执行，我也做不了主。",
+   "pinyin": "Wǒ míngbai, búguò diànli de guīdìng bìxū zhíxíng, wǒ yě zuò bu liǎo zhǔ.",
+   "ko": "이해해요. 그런데 가게 규정은 꼭 지켜야 해서 저도 제 마음대로 할 수가 없어요.",
    "emotion": "polite"
   },
   {
@@ -70,9 +70,9 @@
   {
    "num": 8,
    "speaker": "B",
-   "zh": "有这个就好办了，您稍等，我帮您查一下。",
-   "pinyin": "Yǒu zhège jiù hǎo bàn le, nín shāo děng, wǒ bāng nín chá yíxià.",
-   "ko": "이게 있으면 쉽죠. 잠시만요, 조회해 드릴게요.",
+   "zh": "有这个就好办了，属于特殊情况。您稍等，我查一下。",
+   "pinyin": "Yǒu zhège jiù hǎo bàn le, shǔyú tèshū qíngkuàng. Nín shāo děng, wǒ chá yíxià.",
+   "ko": "이게 있으면 쉽죠. 특수한 경우에 해당해요. 잠시만요, 조회해 볼게요.",
    "emotion": "cheerful"
   },
   {
@@ -86,9 +86,9 @@
   {
    "num": 10,
    "speaker": "B",
-   "zh": "查到了。不过大一号的黑色卖完了，只有灰色的了。",
-   "pinyin": "Chá dào le. Búguò dà yí hào de hēisè màiwán le, zhǐyǒu huīsè de le.",
-   "ko": "찾았어요. 그런데 한 치수 큰 검은색은 다 팔렸고 회색만 남았어요.",
+   "zh": "查到了。不过大一号的黑色暂时没货，只有灰色的了。",
+   "pinyin": "Chá dào le. Búguò dà yí hào de hēisè zànshí méi huò, zhǐyǒu huīsè de le.",
+   "ko": "찾았어요. 그런데 한 치수 큰 검은색은 지금 물건이 없고 회색만 있어요.",
    "emotion": "polite"
   },
   {
@@ -102,9 +102,9 @@
   {
    "num": 12,
    "speaker": "B",
-   "zh": "大概下个星期三，到了我给您打电话，可以吗？",
-   "pinyin": "Dàgài xià ge xīngqī sān, dào le wǒ gěi nín dǎdiànhuà, kěyǐ ma?",
-   "ko": "다음 주 수요일쯤이요. 들어오면 전화드릴게요. 괜찮으세요?",
+   "zh": "大概一周以后，到了我尽快联络您，可以吗？",
+   "pinyin": "Dàgài yì zhōu yǐhòu, dào le wǒ jǐnkuài liánluò nín, kěyǐ ma?",
+   "ko": "일주일쯤 뒤예요. 들어오면 최대한 빨리 연락드릴게요. 괜찮으세요?",
    "emotion": "polite"
   },
   {
@@ -126,9 +126,9 @@
   {
    "num": 15,
    "speaker": "A",
-   "zh": "一定一定，我回去就把它贴在墙上。",
-   "pinyin": "Yídìng yídìng, wǒ huíqù jiù bǎ tā tiē zài qiángshang.",
-   "ko": "그럼요 그럼요. 집에 가자마자 벽에 붙여 놓을게요.",
+   "zh": "一定一定，我回去就把它贴在墙上。多谢！",
+   "pinyin": "Yídìng yídìng, wǒ huíqù jiù bǎ tā tiē zài qiángshang. Duōxiè!",
+   "ko": "그럼요 그럼요. 집에 가자마자 벽에 붙여 놓을게요. 감사합니다!",
    "emotion": "amused"
   }
  ],

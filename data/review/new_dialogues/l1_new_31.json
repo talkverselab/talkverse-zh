@@ -8,10 +8,7 @@
   "A": "{name}",
   "B": "小海(가까이 사는 친구)"
  },
- "learner_gender": [
-  "客气",
-  "사양하다, 예의 차리다"
- ],
+ "learner_gender": "F",
  "register": "chat",
  "turns": [
   {
@@ -26,7 +23,7 @@
    "num": 2,
    "speaker": "B",
    "zh": "啊？那你现在在哪里？",
-   "pinyin": "A? Nà nǐ xiànzài zài nǎli?",
+   "pinyin": "Á? Nà nǐ xiànzài zài nǎli?",
    "ko": "어? 그럼 지금 어디야?",
    "emotion": "surprised"
   },
@@ -73,9 +70,9 @@
   {
    "num": 8,
    "speaker": "B",
-   "zh": "别客气，快过来吧！",
-   "pinyin": "Bié kèqi, kuài guòlai ba!",
-   "ko": "별말을, 얼른 와!",
+   "zh": "别客气，门开着，直接进来！",
+   "pinyin": "Bié kèqi, mén kāi zhe, zhíjiē jìnlái!",
+   "ko": "별말을, 문 열어 놨으니까 그냥 들어와!",
    "emotion": "cheerful"
   }
  ],
@@ -127,6 +124,14 @@
   {
    "zh": "客气",
    "ko": "사양하다, 예의 차리다"
+  },
+  {
+   "zh": "门",
+   "ko": "문"
+  },
+  {
+   "zh": "直接",
+   "ko": "바로, 곧장"
   }
  ]
 }

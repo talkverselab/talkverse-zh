@@ -62,9 +62,9 @@
   {
    "num": 7,
    "speaker": "B",
-   "zh": "你明天不是要早起吗？",
-   "pinyin": "Nǐ míngtiān bú shì yào zǎoqǐ ma?",
-   "ko": "너 내일 일찍 일어나야 하잖아.",
+   "zh": "你明天不是要早起赶火车吗？",
+   "pinyin": "Nǐ míngtiān bú shì yào zǎoqǐ gǎn huǒchē ma?",
+   "ko": "너 내일 일찍 일어나서 기차 타야 하잖아.",
    "emotion": "worried"
   },
   {
@@ -94,9 +94,9 @@
   {
    "num": 11,
    "speaker": "B",
-   "zh": "好，你打过来，我等着。",
-   "pinyin": "Hǎo, nǐ dǎ guòlai, wǒ děngzhe.",
-   "ko": "좋아, 네가 걸어, 기다릴게.",
+   "zh": "好，不过我这信号不好，你打过来。",
+   "pinyin": "Hǎo, búguò wǒ zhè xìnhào bù hǎo, nǐ dǎ guòlai.",
+   "ko": "좋아, 근데 여기 신호가 안 좋으니까 네가 걸어.",
    "emotion": "shy"
   }
  ],

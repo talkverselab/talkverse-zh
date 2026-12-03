@@ -8,10 +8,7 @@
   "A": "{name}",
   "B": "甜甜(다이어트 같이 하는 친구)"
  },
- "learner_gender": [
-  "减肥",
-  "살을 빼다"
- ],
+ "learner_gender": "M",
  "register": "chat",
  "turns": [
   {
@@ -41,9 +38,9 @@
   {
    "num": 4,
    "speaker": "B",
-   "zh": "对，我们要忍住。",
-   "pinyin": "Duì, wǒmen yào rěn zhù.",
-   "ko": "맞아, 우리 참아야 해.",
+   "zh": "对，我们必须忍住。",
+   "pinyin": "Duì, wǒmen bìxū rěn zhù.",
+   "ko": "맞아, 우리 반드시 참아야 해.",
    "emotion": "stiff"
   },
   {
@@ -57,9 +54,9 @@
   {
    "num": 6,
    "speaker": "B",
-   "zh": "你别说了，我受不了了！",
-   "pinyin": "Nǐ bié shuō le, wǒ shòu bu liǎo le!",
-   "ko": "그만 말해, 못 참겠어!",
+   "zh": "你闭嘴，我受不了了！",
+   "pinyin": "Nǐ bìzuǐ, wǒ shòu bu liǎo le!",
+   "ko": "입 다물어, 못 참겠어!",
    "emotion": "shout"
   },
   {
@@ -87,10 +84,10 @@
    "when": "배고프다고 투덜댈 때"
   },
   {
-   "zh": "别说了",
-   "pinyin": "bié shuō le",
-   "ko": "그만 말해",
-   "when": "더 듣고 싶지 않거나 유혹을 못 견딜 때"
+   "zh": "闭嘴",
+   "pinyin": "bìzuǐ",
+   "ko": "입 다물어",
+   "when": "친한 사이에 장난으로 그만 말하라고 할 때"
   },
   {
    "zh": "受不了了",

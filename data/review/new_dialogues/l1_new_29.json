@@ -8,10 +8,7 @@
   "A": "{name}",
   "B": "文文(만나기로 한 친구)"
  },
- "learner_gender": [
-  "百分之",
-  "퍼센트"
- ],
+ "learner_gender": "F",
  "register": "chat",
  "turns": [
   {
@@ -49,9 +46,9 @@
   {
    "num": 5,
    "speaker": "B",
-   "zh": "好吧，那你几点到？",
-   "pinyin": "Hǎo ba, nà nǐ jǐ diǎn dào?",
-   "ko": "알았어, 그럼 몇 시에 도착해?",
+   "zh": "原来如此，那你几点到？",
+   "pinyin": "Yuánlái rúcǐ, nà nǐ jǐ diǎn dào?",
+   "ko": "아 그러셔, 그럼 몇 시에 도착해?",
    "emotion": "neutral"
   },
   {
@@ -65,9 +62,9 @@
   {
    "num": 7,
    "speaker": "B",
-   "zh": "什么？快把位置发给我！",
-   "pinyin": "Shénme? Kuài bǎ wèizhi fā gěi wǒ!",
-   "ko": "뭐? 빨리 위치 보내 줘!",
+   "zh": "什么？你快去找警察！",
+   "pinyin": "Shénme? Nǐ kuài qù zhǎo jǐngchá!",
+   "ko": "뭐? 빨리 경찰한테 가 봐!",
    "emotion": "shout"
   },
   {
@@ -125,16 +122,12 @@
    "ko": "(전기·돈이) 들다"
   },
   {
+   "zh": "原来",
+   "ko": "알고 보니"
+  },
+  {
    "zh": "迷路",
    "ko": "길을 잃다"
-  },
-  {
-   "zh": "位置",
-   "ko": "위치"
-  },
-  {
-   "zh": "发",
-   "ko": "보내다, (월급이) 나오다"
   },
   {
    "zh": "来不及",

@@ -3,15 +3,12 @@
  "level": "L1",
  "part": "일·공부",
  "title": "숙제에서 틀린 딱 한 글자",
- "scene": "{name}가 밤새 쓴 중국어 숙제를 俊杰에게 봐 달라고 하는데, 틀린 글자는 하필 선생님 이름이다.",
+ "scene": "{name}가 아버지에 대해 쓴 중국어 숙제를 俊杰에게 봐 달라고 하는데, 하필 ‘아버지’를 ‘어머니’로 잘못 썼다.",
  "speakers": {
   "A": "{name}",
   "B": "俊杰(중국어를 봐 주는 친구)"
  },
- "learner_gender": [
-  "发",
-  "보내다, (월급이) 나오다"
- ],
+ "learner_gender": "F",
  "register": "chat",
  "turns": [
   {
@@ -33,9 +30,9 @@
   {
    "num": 3,
    "speaker": "A",
-   "zh": "发了，我写了一个晚上。",
-   "pinyin": "Fā le, wǒ xiě le yí ge wǎnshang.",
-   "ko": "보냈어, 나 밤새 썼어.",
+   "zh": "发了，是关于我父亲的。",
+   "pinyin": "Fā le, shì guānyú wǒ fùqīn de.",
+   "ko": "보냈어, 우리 아버지에 관한 글이야.",
    "emotion": "neutral"
   },
   {
@@ -57,17 +54,17 @@
   {
    "num": 6,
    "speaker": "B",
-   "zh": "你把老师的名字写错了。",
-   "pinyin": "Nǐ bǎ lǎoshī de míngzi xiě cuò le.",
-   "ko": "너 선생님 이름을 틀리게 썼어.",
+   "zh": "你把父亲写成母亲了。",
+   "pinyin": "Nǐ bǎ fùqīn xiě chéng mǔqīn le.",
+   "ko": "너 ‘아버지’를 ‘어머니’라고 썼어.",
    "emotion": "amused"
   },
   {
    "num": 7,
    "speaker": "A",
-   "zh": "天啊，老师会生气的！",
-   "pinyin": "Tiān a, lǎoshī huì shēngqì de!",
-   "ko": "세상에, 선생님 화내시겠다!",
+   "zh": "天啊，写错了，老师会笑的！",
+   "pinyin": "Tiān a, xiě cuò le, lǎoshī huì xiào de!",
+   "ko": "세상에, 잘못 썼네, 선생님이 웃으시겠다!",
    "emotion": "surprised"
   },
   {
@@ -101,7 +98,7 @@
  ],
  "dictation": [
   1,
-  6
+  7
  ],
  "outside": [
   {
@@ -119,10 +116,6 @@
   {
    "zh": "老师",
    "ko": "선생님"
-  },
-  {
-   "zh": "生气",
-   "ko": "화내다"
   },
   {
    "zh": "改",

@@ -22,25 +22,25 @@
   {
    "num": 2,
    "speaker": "A",
-   "zh": "给我的？今天又不是我生日。",
-   "pinyin": "Gěi wǒ de? Jīntiān yòu bú shì wǒ shēngrì.",
-   "ko": "나 주는 거야? 오늘 내 생일도 아닌데.",
+   "zh": "礼物？今天又不是我生日。",
+   "pinyin": "Lǐwù? Jīntiān yòu bú shì wǒ shēngrì.",
+   "ko": "선물? 오늘 내 생일도 아닌데.",
    "emotion": "surprised"
   },
   {
    "num": 3,
    "speaker": "B",
-   "zh": "不是生日就不能送吗？",
-   "pinyin": "Bú shì shēngrì jiù bù néng sòng ma?",
-   "ko": "생일 아니면 주면 안 돼?",
+   "zh": "非要庆祝什么才能送吗？",
+   "pinyin": "Fēi yào qìngzhù shénme cái néng sòng ma?",
+   "ko": "꼭 뭘 축하해야만 줄 수 있어?",
    "emotion": "tsukkomi"
   },
   {
    "num": 4,
    "speaker": "A",
-   "zh": "能能能，我可以现在打开吗？",
-   "pinyin": "Néng néng néng, wǒ kěyǐ xiànzài dǎkāi ma?",
-   "ko": "돼 돼, 지금 열어 봐도 돼?",
+   "zh": "不用不用，我可以现在打开吗？",
+   "pinyin": "Búyòng búyòng, wǒ kěyǐ xiànzài dǎkāi ma?",
+   "ko": "아니 아니, 지금 열어 봐도 돼?",
    "emotion": "excited"
   },
   {
@@ -62,17 +62,17 @@
   {
    "num": 7,
    "speaker": "B",
-   "zh": "你这个人怎么这样啊！",
-   "pinyin": "Nǐ zhège rén zěnme zhèyàng a!",
-   "ko": "너는 사람이 왜 그래!",
+   "zh": "住手！你这个人怎么这样啊！",
+   "pinyin": "Zhùshǒu! Nǐ zhège rén zěnme zhèyàng a!",
+   "ko": "손 떼! 너는 사람이 왜 그래!",
    "emotion": "annoyed"
   },
   {
    "num": 8,
    "speaker": "A",
-   "zh": "哇，是手套。你怎么知道我想要？",
-   "pinyin": "Wā, shì shǒutào. Nǐ zěnme zhīdào wǒ xiǎng yào?",
-   "ko": "와, 장갑이네. 내가 갖고 싶어 한 거 어떻게 알았어?",
+   "zh": "哇，是手套。你是从哪知道我想要的？",
+   "pinyin": "Wā, shì shǒutào. Nǐ shì cóng nǎ zhīdào wǒ xiǎng yào de?",
+   "ko": "와, 장갑이네. 내가 갖고 싶어 한 건 어디서 알았어?",
    "emotion": "excited"
   },
   {
@@ -86,9 +86,9 @@
   {
    "num": 10,
    "speaker": "A",
-   "zh": "我随便说的话你都记得啊。",
-   "pinyin": "Wǒ suíbiàn shuō de huà nǐ dōu jìde a.",
-   "ko": "내가 그냥 한 말도 다 기억하는구나.",
+   "zh": "我的确说过，你居然都记得。",
+   "pinyin": "Wǒ díquè shuō guo, nǐ jūrán dōu jìde.",
+   "ko": "그런 말 하긴 했는데, 그걸 다 기억하고 있었구나.",
    "emotion": "gentle"
   },
   {

@@ -8,10 +8,7 @@
   "A": "{name}",
   "B": "月月(친한 친구)"
  },
- "learner_gender": [
-  "动",
-  "움직이다"
- ],
+ "learner_gender": "M",
  "register": "chat",
  "turns": [
   {
@@ -41,17 +38,17 @@
   {
    "num": 4,
    "speaker": "B",
-   "zh": "你今天不是要出去吗？",
-   "pinyin": "Nǐ jīntiān bú shì yào chūqu ma?",
-   "ko": "너 오늘 나간다고 하지 않았어?",
+   "zh": "你今天不是计划出去吗？",
+   "pinyin": "Nǐ jīntiān bú shì jìhuà chūqu ma?",
+   "ko": "너 오늘 나갈 계획 아니었어?",
    "emotion": "surprised"
   },
   {
    "num": 5,
    "speaker": "A",
-   "zh": "外面太冷了，不想动。",
-   "pinyin": "Wàimiàn tài lěng le, bù xiǎng dòng.",
-   "ko": "밖이 너무 추워서 꼼짝하기 싫어.",
+   "zh": "外面太冷，我改变计划了。",
+   "pinyin": "Wàimiàn tài lěng, wǒ gǎibiàn jìhuà le.",
+   "ko": "밖이 너무 추워서 계획 바꿨어.",
    "emotion": "neutral"
   },
   {
@@ -65,9 +62,9 @@
   {
    "num": 7,
    "speaker": "A",
-   "zh": "那我们一起躺到晚上吧。",
-   "pinyin": "Nà wǒmen yìqǐ tǎng dào wǎnshang ba.",
-   "ko": "그럼 우리 저녁까지 같이 누워 있자.",
+   "zh": "也许我们能躺到明天。",
+   "pinyin": "Yěxǔ wǒmen néng tǎng dào míngtiān.",
+   "ko": "어쩌면 우리 내일까지 누워 있을 수도 있겠다.",
    "emotion": "teasing"
   },
   {
@@ -121,12 +118,12 @@
    "ko": "춥다"
   },
   {
-   "zh": "动",
-   "ko": "움직이다"
-  },
-  {
    "zh": "聊",
    "ko": "이야기하다"
+  },
+  {
+   "zh": "动",
+   "ko": "움직이다"
   }
  ]
 }

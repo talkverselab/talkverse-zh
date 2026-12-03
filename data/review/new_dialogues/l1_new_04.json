@@ -8,10 +8,7 @@
   "A": "{name}",
   "B": "子轩(같은 반 친구)"
  },
- "learner_gender": [
-  "晚安",
-  "잘 자"
- ],
+ "learner_gender": "F",
  "register": "chat",
  "turns": [
   {
@@ -41,9 +38,9 @@
   {
    "num": 4,
    "speaker": "A",
-   "zh": "你什么意思啊？",
-   "pinyin": "Nǐ shénme yìsi a?",
-   "ko": "그게 무슨 뜻이야?",
+   "zh": "你这家伙什么意思啊？",
+   "pinyin": "Nǐ zhè jiāhuo shénme yìsi a?",
+   "ko": "너 이 녀석, 그게 무슨 뜻이야?",
    "emotion": "tsukkomi"
   },
   {
@@ -57,17 +54,17 @@
   {
    "num": 6,
    "speaker": "A",
-   "zh": "我也有一个，发给你。",
-   "pinyin": "Wǒ yě yǒu yí ge, fā gěi nǐ.",
-   "ko": "나도 하나 있어, 보내 줄게.",
+   "zh": "我也有一些，发给你。",
+   "pinyin": "Wǒ yě yǒu yìxiē, fā gěi nǐ.",
+   "ko": "나도 몇 장 있어, 보내 줄게.",
    "emotion": "teasing"
   },
   {
    "num": 7,
    "speaker": "B",
-   "zh": "这不是我的照片吗？",
-   "pinyin": "Zhè bú shì wǒ de zhàopiàn ma?",
-   "ko": "이거 내 사진 아니야?",
+   "zh": "这不都是我的照片吗？",
+   "pinyin": "Zhè bù dōu shì wǒ de zhàopiàn ma?",
+   "ko": "이거 전부 내 사진 아니야?",
    "emotion": "surprised"
   },
   {

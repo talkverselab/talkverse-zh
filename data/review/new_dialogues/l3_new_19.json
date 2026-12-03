@@ -30,37 +30,21 @@
   {
    "num": 3,
    "speaker": "B",
-   "zh": "你怎么知道我要借钱？我还什么都没说呢。",
-   "pinyin": "Nǐ zěnme zhīdào wǒ yào jiè qián? Wǒ hái shénme dōu méi shuō ne.",
-   "ko": "내가 돈 빌리려는 걸 어떻게 알았어? 아직 아무 말도 안 했는데.",
-   "emotion": "surprised"
+   "zh": "就五百，求求你了，下周一发工资我马上还。",
+   "pinyin": "Jiù wǔbǎi, qiúqiu nǐ le, xià zhōuyī fā gōngzī wǒ mǎshàng huán.",
+   "ko": "딱 오백만. 제발 부탁이야. 다음 주 월요일에 월급 나오면 바로 갚을게.",
+   "emotion": "polite"
   },
   {
    "num": 4,
    "speaker": "A",
-   "zh": "你每次月底都这样，先说朋友，再说钱。",
-   "pinyin": "Nǐ měi cì yuèdǐ dōu zhèyàng, xiān shuō péngyou, zài shuō qián.",
-   "ko": "넌 월말마다 이러잖아. 친구 얘기부터 꺼내고 그다음이 돈 얘기.",
-   "emotion": "amused"
-  },
-  {
-   "num": 5,
-   "speaker": "B",
-   "zh": "就五百，下周一发工资，我马上还你。",
-   "pinyin": "Jiù wǔbǎi, xià zhōuyī fā gōngzī, wǒ mǎshàng huán nǐ.",
-   "ko": "딱 오백만. 다음 주 월요일이 월급날이니까 바로 갚을게.",
-   "emotion": "polite"
-  },
-  {
-   "num": 6,
-   "speaker": "A",
-   "zh": "上次借的三百你还没还呢，你是不是忘了？",
-   "pinyin": "Shàng cì jiè de sānbǎi nǐ hái méi huán ne, nǐ shì bu shì wàng le?",
-   "ko": "지난번에 빌려 간 삼백도 아직 안 갚았거든. 까먹은 거 아니야?",
+   "zh": "上次的三百你才还了一部分，你是不是忘了？",
+   "pinyin": "Shàng cì de sānbǎi nǐ cái huán le yí bùfen, nǐ shì bu shì wàng le?",
+   "ko": "지난번 삼백도 겨우 일부만 갚았거든. 까먹은 거 아니야?",
    "emotion": "annoyed"
   },
   {
-   "num": 7,
+   "num": 5,
    "speaker": "B",
    "zh": "没忘没忘，我都记在手机里了，一分都不会少你的。",
    "pinyin": "Méi wàng méi wàng, wǒ dōu jì zài shǒujī lǐ le, yì fēn dōu bú huì shǎo nǐ de.",
@@ -68,7 +52,7 @@
    "emotion": "flustered"
   },
   {
-   "num": 8,
+   "num": 6,
    "speaker": "A",
    "zh": "你的工资到底花到哪里去了？才月底就一分不剩。",
    "pinyin": "Nǐ de gōngzī dàodǐ huā dào nǎlǐ qù le? Cái yuèdǐ jiù yì fēn bú shèng.",
@@ -76,7 +60,7 @@
    "emotion": "tsukkomi"
   },
   {
-   "num": 9,
+   "num": 7,
    "speaker": "B",
    "zh": "这个月我妹妹过生日，我咬咬牙给她买了个新手机。",
    "pinyin": "Zhège yuè wǒ mèimei guò shēngrì, wǒ yǎoyao yá gěi tā mǎi le gè xīn shǒujī.",
@@ -84,7 +68,7 @@
    "emotion": "shy"
   },
   {
-   "num": 10,
+   "num": 8,
    "speaker": "A",
    "zh": "给妹妹买手机，然后自己没钱吃饭？你可真行。",
    "pinyin": "Gěi mèimei mǎi shǒujī, ránhòu zìjǐ méi qián chī fàn? Nǐ kě zhēn xíng.",
@@ -92,15 +76,15 @@
    "emotion": "surprised"
   },
   {
-   "num": 11,
+   "num": 9,
    "speaker": "B",
-   "zh": "她高兴得都哭了，我觉得值，就是这几天只能吃面了。",
-   "pinyin": "Tā gāoxìng de dōu kū le, wǒ juéde zhí, jiùshì zhè jǐ tiān zhǐ néng chī miàn le.",
-   "ko": "걔가 좋아서 울기까지 했어. 난 그럴 만했다고 생각해. 다만 요 며칠은 국수만 먹어야 되지만.",
+   "zh": "她从小跟着我长大，高兴得都哭了，我觉得值。",
+   "pinyin": "Tā cóngxiǎo gēnzhe wǒ zhǎngdà, gāoxìng de dōu kū le, wǒ juéde zhí.",
+   "ko": "걔는 어릴 때부터 나만 따라다니며 컸거든. 좋아서 울기까지 했어. 난 그럴 만했다고 생각해.",
    "emotion": "gentle"
   },
   {
-   "num": 12,
+   "num": 10,
    "speaker": "A",
    "zh": "行了行了，别说得那么可怜，五百够不够？",
    "pinyin": "Xíng le xíng le, bié shuō de nàme kělián, wǔbǎi gòu bu gòu?",
@@ -108,15 +92,15 @@
    "emotion": "gentle"
   },
   {
-   "num": 13,
+   "num": 11,
    "speaker": "B",
-   "zh": "够了够了！我就知道你最好了，回头请你吃饭。",
-   "pinyin": "Gòu le gòu le! Wǒ jiù zhīdào nǐ zuì hǎo le, huítóu qǐng nǐ chī fàn.",
-   "ko": "충분해! 역시 네가 최고야. 조만간 밥 살게.",
+   "zh": "够了够了！你就是我的天使，回头请你吃饭。",
+   "pinyin": "Gòu le gòu le! Nǐ jiùshì wǒ de tiānshǐ, huítóu qǐng nǐ chī fàn.",
+   "ko": "충분해! 넌 진짜 내 천사야. 조만간 밥 살게.",
    "emotion": "excited"
   },
   {
-   "num": 14,
+   "num": 12,
    "speaker": "A",
    "zh": "你拿什么请？用我借给你的钱请我吗？",
    "pinyin": "Nǐ ná shénme qǐng? Yòng wǒ jiè gěi nǐ de qián qǐng wǒ ma?",
@@ -124,7 +108,7 @@
    "emotion": "tsukkomi"
   },
   {
-   "num": 15,
+   "num": 13,
    "speaker": "B",
    "zh": "也不是不行啊，反正最后都是要还的嘛。",
    "pinyin": "Yě bú shì bùxíng a, fǎnzhèng zuìhòu dōu shì yào huán de ma.",
@@ -132,7 +116,7 @@
    "emotion": "teasing"
   },
   {
-   "num": 16,
+   "num": 14,
    "speaker": "A",
    "zh": "少废话，转过去了，下周一我可等着啊。",
    "pinyin": "Shǎo fèihuà, zhuǎn guòqù le, xià zhōuyī wǒ kě děngzhe a.",
@@ -185,8 +169,8 @@
   }
  ],
  "dictation": [
-  7,
-  10
+  5,
+  8
  ],
  "outside": [
   {

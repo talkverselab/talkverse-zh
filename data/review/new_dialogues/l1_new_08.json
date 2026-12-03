@@ -8,10 +8,7 @@
   "A": "{name}",
   "B": "小北(동네 친구)"
  },
- "learner_gender": [
-  "定",
-  "정하다"
- ],
+ "learner_gender": "F",
  "register": "chat",
  "turns": [
   {
@@ -25,25 +22,25 @@
   {
    "num": 2,
    "speaker": "B",
-   "zh": "还没想好，你呢？",
-   "pinyin": "Hái méi xiǎng hǎo, nǐ ne?",
-   "ko": "아직 생각 안 했어, 너는?",
+   "zh": "还没想好，你决定吧。",
+   "pinyin": "Hái méi xiǎng hǎo, nǐ juédìng ba.",
+   "ko": "아직 생각 안 했어, 네가 정해.",
    "emotion": "neutral"
   },
   {
    "num": 3,
    "speaker": "A",
-   "zh": "我想去公园走走。",
-   "pinyin": "Wǒ xiǎng qù gōngyuán zǒuzou.",
-   "ko": "난 공원에 가서 좀 걸으려고.",
+   "zh": "我想去公园，或者看电影。",
+   "pinyin": "Wǒ xiǎng qù gōngyuán, huòzhě kàn diànyǐng.",
+   "ko": "난 공원에 가거나 영화 보고 싶어.",
    "emotion": "cheerful"
   },
   {
    "num": 4,
    "speaker": "B",
-   "zh": "就你一个人去吗？",
-   "pinyin": "Jiù nǐ yí ge rén qù ma?",
-   "ko": "너 혼자 가?",
+   "zh": "公园吧，就你一个人去吗？",
+   "pinyin": "Gōngyuán ba, jiù nǐ yí ge rén qù ma?",
+   "ko": "공원이 낫겠다, 너 혼자 가려고?",
    "emotion": "surprised"
   },
   {
@@ -65,9 +62,9 @@
   {
    "num": 7,
    "speaker": "A",
-   "zh": "那下午两点，可以吧？",
-   "pinyin": "Nà xiàwǔ liǎng diǎn, kěyǐ ba?",
-   "ko": "그럼 오후 두 시, 그건 되지?",
+   "zh": "那下午两点之后，可以吧？",
+   "pinyin": "Nà xiàwǔ liǎng diǎn zhīhòu, kěyǐ ba?",
+   "ko": "그럼 오후 두 시 이후로, 그건 되지?",
    "emotion": "teasing"
   },
   {

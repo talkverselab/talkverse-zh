@@ -14,9 +14,9 @@
   {
    "num": 1,
    "speaker": "B",
-   "zh": "来了，坐这边吧。今天想吃点什么？",
-   "pinyin": "Lái le, zuò zhè biān ba. Jīntiān xiǎng chī diǎn shénme?",
-   "ko": "왔어요? 이쪽에 앉아요. 오늘은 뭐 먹을래요?",
+   "zh": "来了，一位吗？坐这边吧。今天想吃点什么？",
+   "pinyin": "Lái le, yí wèi ma? Zuò zhè biān ba. Jīntiān xiǎng chī diǎn shénme?",
+   "ko": "왔어요? 한 분이에요? 이쪽에 앉아요. 오늘은 뭐 먹을래요?",
    "emotion": "cheerful"
   },
   {
@@ -31,7 +31,7 @@
    "num": 3,
    "speaker": "B",
    "zh": "好的。辣椒要不要？我们家的辣椒可香了。",
-   "pinyin": "Hǎo de. Làjiāo yào buyào? Wǒmen jiā de làjiāo kě xiāng le.",
+   "pinyin": "Hǎo de. Làjiāo yào bu yào? Wǒmen jiā de làjiāo kě xiāng le.",
    "ko": "알았어요. 고추 양념은 넣을까요? 우리 집 고추 양념 엄청 고소해요.",
    "emotion": "cheerful"
   },
@@ -62,8 +62,8 @@
   {
    "num": 7,
    "speaker": "B",
-   "zh": "怎么不吃午饭啊？年轻人也得注意身体。",
-   "pinyin": "Zěnme bù chī wǔfàn a? Niánqīngrén yě děi zhùyì shēntǐ.",
+   "zh": "干吗不吃午饭啊？年轻人也得注意身体。",
+   "pinyin": "Gàn má bù chī wǔfàn a? Niánqīngrén yě děi zhùyì shēntǐ.",
    "ko": "점심을 왜 안 먹어요? 젊은 사람도 몸 챙겨야지.",
    "emotion": "worried"
   },
@@ -86,9 +86,9 @@
   {
    "num": 10,
    "speaker": "A",
-   "zh": "真的吗？老板娘你太好了，谢谢！",
-   "pinyin": "Zhēnde ma? Lǎobǎnniáng nǐ tài hǎo le, xièxie!",
-   "ko": "정말요? 사장님 너무 좋으세요, 감사합니다!",
+   "zh": "真的吗？好极了，老板娘你太好了！",
+   "pinyin": "Zhēnde ma? Hǎo jí le, lǎobǎnniáng nǐ tài hǎo le!",
+   "ko": "정말요? 너무 좋아요. 사장님 최고예요!",
    "emotion": "excited"
   },
   {
@@ -118,9 +118,9 @@
   {
    "num": 14,
    "speaker": "A",
-   "zh": "不用换不用换，太浪费了，我自己挑出来就行。",
-   "pinyin": "Búyòng huàn búyòng huàn, tài làngfèi le, wǒ zìjǐ tiāochūlái jiù xíng.",
-   "ko": "안 바꿔 주셔도 돼요. 너무 아깝잖아요. 제가 골라내면 돼요.",
+   "zh": "不用换不用换，浪费食物不好，我自己挑出来就行。",
+   "pinyin": "Búyòng huàn búyòng huàn, làngfèi shíwù bù hǎo, wǒ zìjǐ tiāochūlái jiù xíng.",
+   "ko": "안 바꿔 주셔도 돼요. 음식 버리면 안 좋잖아요. 제가 골라내면 돼요.",
    "emotion": "gentle"
   },
   {

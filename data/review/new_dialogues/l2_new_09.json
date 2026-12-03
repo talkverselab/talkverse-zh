@@ -14,9 +14,9 @@
   {
    "num": 1,
    "speaker": "B",
-   "zh": "你最近怎么老看手机笑？",
-   "pinyin": "Nǐ zuìjìn zěnme lǎo kàn shǒujī xiào?",
-   "ko": "너 요즘 왜 자꾸 폰 보면서 웃냐?",
+   "zh": "你最近怎么老盯着手机笑？",
+   "pinyin": "Nǐ zuìjìn zěnme lǎo dīngzhe shǒujī xiào?",
+   "ko": "너 요즘 왜 자꾸 폰만 쳐다보면서 웃냐?",
    "emotion": "teasing"
   },
   {
@@ -46,9 +46,9 @@
   {
    "num": 5,
    "speaker": "B",
-   "zh": "谁啊？快说，我认识吗？",
-   "pinyin": "Shéi a? Kuài shuō, wǒ rènshi ma?",
-   "ko": "누군데? 빨리 말해, 내가 아는 사람이야?",
+   "zh": "谁啊？快告诉哥们，我认识吗？",
+   "pinyin": "Shéi a? Kuài gàosu gēmen, wǒ rènshi ma?",
+   "ko": "누군데? 형님한테 빨리 말해 봐, 내가 아는 사람이야?",
    "emotion": "excited"
   },
   {
@@ -70,33 +70,33 @@
   {
    "num": 8,
    "speaker": "A",
-   "zh": "可是我不知道怎么开口。",
-   "pinyin": "Kěshì wǒ bù zhīdào zěnme kāikǒu.",
-   "ko": "근데 말을 어떻게 꺼내야 할지 모르겠어.",
+   "zh": "可是我不知道怎么开口，怕失败。",
+   "pinyin": "Kěshì wǒ bù zhīdào zěnme kāikǒu, pà shībài.",
+   "ko": "근데 말을 어떻게 꺼내야 할지 모르겠어, 잘 안 될까 봐 겁나.",
    "emotion": "worried"
   },
   {
    "num": 9,
    "speaker": "B",
-   "zh": "这还不简单，明天直接问她叫什么。",
-   "pinyin": "Zhè hái bù jiǎndān, míngtiān zhíjiē wèn tā jiào shénme.",
-   "ko": "그게 뭐가 어려워, 내일 그냥 이름이 뭐냐고 물어봐.",
+   "zh": "这还不简单，我建议你直接问她叫啥。",
+   "pinyin": "Zhè hái bù jiǎndān, wǒ jiànyì nǐ zhíjiē wèn tā jiào shá.",
+   "ko": "그게 뭐가 어려워, 그냥 이름이 뭐냐고 물어보는 걸 추천한다.",
    "emotion": "cheerful"
   },
   {
    "num": 10,
    "speaker": "A",
-   "zh": "说得容易，你去问啊。",
-   "pinyin": "Shuō de róngyì, nǐ qù wèn a.",
-   "ko": "말은 쉽지, 네가 가서 물어보든가.",
+   "zh": "说得容易，你有能力你去问啊。",
+   "pinyin": "Shuō de róngyì, nǐ yǒu nénglì nǐ qù wèn a.",
+   "ko": "말은 쉽지, 능력 있으면 네가 가서 물어보든가.",
    "emotion": "annoyed"
   },
   {
    "num": 11,
    "speaker": "B",
-   "zh": "行啊，那她要是喜欢上我怎么办？",
-   "pinyin": "Xíng a, nà tā yàoshi xǐhuan shàng wǒ zěnme bàn?",
-   "ko": "좋지, 근데 걔가 나를 좋아하게 되면 어쩌려고?",
+   "zh": "行啊，我帮忙，那她喜欢上我怎么办？",
+   "pinyin": "Xíng a, wǒ bāngmáng, nà tā xǐhuan shàng wǒ zěnme bàn?",
+   "ko": "좋지, 내가 도와줄게, 근데 걔가 나를 좋아하게 되면 어쩌려고?",
    "emotion": "teasing"
   },
   {

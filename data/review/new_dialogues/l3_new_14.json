@@ -30,8 +30,8 @@
   {
    "num": 3,
    "speaker": "B",
-   "zh": "我知道，可是你一直不回消息，我实在坐不住了。",
-   "pinyin": "Wǒ zhīdào, kěshì nǐ yìzhí bù huí xiāoxi, wǒ shízài zuò bu zhù le.",
+   "zh": "我知道，可是你一直不回信息，我实在坐不住了。",
+   "pinyin": "Wǒ zhīdào, kěshì nǐ yìzhí bù huí xìnxī, wǒ shízài zuò bu zhù le.",
    "ko": "알아. 근데 네가 계속 답장을 안 하니까 도저히 가만히 있을 수가 없었어.",
    "emotion": "worried"
   },
@@ -70,9 +70,9 @@
   {
    "num": 8,
    "speaker": "A",
-   "zh": "你还知道啊！我在楼下站了十分钟，你都没追出来。",
-   "pinyin": "Nǐ hái zhīdào a! Wǒ zài lóu xià zhàn le shí fēnzhōng, nǐ dōu méi zhuī chūlái.",
-   "ko": "알긴 아네! 나 건물 앞에 십 분이나 서 있었는데 넌 쫓아 나오지도 않았잖아.",
+   "zh": "你还知道啊！我在楼下站了十分钟，你根本不在乎我。",
+   "pinyin": "Nǐ hái zhīdào a! Wǒ zài lóu xià zhàn le shí fēnzhōng, nǐ gēnběn bú zàihu wǒ.",
+   "ko": "알긴 아네! 나 건물 앞에 십 분이나 서 있었어. 넌 나한테 신경도 안 쓰잖아.",
    "emotion": "shout"
   },
   {
@@ -86,17 +86,17 @@
   {
    "num": 10,
    "speaker": "A",
-   "zh": "谁吵架以后真的想一个人待着啊！",
-   "pinyin": "Shéi chǎojià yǐhòu zhēn de xiǎng yí gè rén dāizhe a!",
-   "ko": "싸우고 나서 진짜 혼자 있고 싶은 사람이 어디 있어!",
-   "emotion": "tsukkomi"
+   "zh": "谁吵完架真的想一个人待着啊！我还以为你想分手呢。",
+   "pinyin": "Shéi chǎo wán jià zhēn de xiǎng yí gè rén dāizhe a! Wǒ hái yǐwéi nǐ xiǎng fēnshǒu ne.",
+   "ko": "싸우고 나서 진짜 혼자 있고 싶은 사람이 어디 있어! 난 네가 헤어지고 싶은 줄 알았잖아.",
+   "emotion": "tsukkomi:谁吵完架真的想一个人待着啊！|sad:我还以为你想分手呢。"
   },
   {
    "num": 11,
    "speaker": "B",
-   "zh": "我记住了，以后你一走，我马上就追，鞋都不换。",
-   "pinyin": "Wǒ jìzhù le, yǐhòu nǐ yì zǒu, wǒ mǎshàng jiù zhuī, xié dōu bú huàn.",
-   "ko": "알았어, 기억할게. 앞으로는 네가 나가면 바로 쫓아갈게. 신발도 안 갈아 신고.",
+   "zh": "怎么可能！以后你一走，我立刻放下游戏去追，鞋都不换。",
+   "pinyin": "Zěnme kěnéng! Yǐhòu nǐ yì zǒu, wǒ lìkè fàngxià yóuxì qù zhuī, xié dōu bú huàn.",
+   "ko": "그럴 리가! 앞으로는 네가 나가면 바로 게임 내려놓고 쫓아갈게. 신발도 안 갈아 신고.",
    "emotion": "gentle"
   },
   {
@@ -110,9 +110,9 @@
   {
    "num": 13,
    "speaker": "B",
-   "zh": "是我自己做的饭，做了三遍，前两遍太难吃都倒了。",
-   "pinyin": "Shì wǒ zìjǐ zuò de fàn, zuò le sān biàn, qián liǎng biàn tài nánchī dōu dào le.",
-   "ko": "내가 직접 한 밥이야. 세 번 만들었는데, 앞에 두 번은 너무 맛없어서 다 버렸어.",
+   "zh": "我刚学会的菜，做了三遍，厨房都快被我毁了。",
+   "pinyin": "Wǒ gāng xuéhuì de cài, zuò le sān biàn, chúfáng dōu kuài bèi wǒ huǐ le.",
+   "ko": "내가 방금 배운 요리야. 세 번 만들었는데, 주방이 거의 난장판이 됐어.",
    "emotion": "shy"
   },
   {

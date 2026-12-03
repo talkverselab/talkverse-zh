@@ -3,39 +3,36 @@
  "level": "L1",
  "part": "친구·문화",
  "title": "컴퓨터를 차지한 고양이",
- "scene": "{name}가 一鸣에게 고양이 사진을 보내며 자랑하는데, 고양이는 컴퓨터 위에 앉아 비켜 주지 않는다.",
+ "scene": "{name}가 一鸣에게 ‘아들’이라며 고양이 사진을 보내는데, 고양이는 컴퓨터 위에 앉아 비켜 주지 않는다.",
  "speakers": {
   "A": "{name}",
   "B": "一鸣(SNS 친구)"
  },
- "learner_gender": [
-  "摸",
-  "쓰다듬다"
- ],
+ "learner_gender": "F",
  "register": "chat",
  "turns": [
   {
    "num": 1,
    "speaker": "A",
-   "zh": "给你看看我家的猫。",
-   "pinyin": "Gěi nǐ kànkan wǒ jiā de māo.",
-   "ko": "우리 집 고양이 보여 줄게.",
+   "zh": "给你看看我儿子。",
+   "pinyin": "Gěi nǐ kànkan wǒ érzi.",
+   "ko": "우리 아들 보여 줄게.",
    "emotion": "cheerful"
   },
   {
    "num": 2,
    "speaker": "B",
-   "zh": "哇，好可爱，它叫什么？",
-   "pinyin": "Wā, hǎo kě'ài, tā jiào shénme?",
-   "ko": "와, 진짜 귀엽다, 이름이 뭐야?",
+   "zh": "你儿子？原来是猫，好可爱！",
+   "pinyin": "Nǐ érzi? Yuánlái shì māo, hǎo kě'ài!",
+   "ko": "네 아들? 아, 고양이구나, 진짜 귀엽다!",
    "emotion": "excited"
   },
   {
    "num": 3,
    "speaker": "A",
-   "zh": "叫包子，因为它很胖。",
-   "pinyin": "Jiào Bāozi, yīnwèi tā hěn pàng.",
-   "ko": "만두야, 뚱뚱해서.",
+   "zh": "它叫包子，今年两岁了。",
+   "pinyin": "Tā jiào Bāozi, jīnnián liǎng suì le.",
+   "ko": "이름은 만두고, 올해 두 살이야.",
    "emotion": "amused"
   },
   {
@@ -105,6 +102,10 @@
  ],
  "outside": [
   {
+   "zh": "原来",
+   "ko": "알고 보니"
+  },
+  {
    "zh": "猫",
    "ko": "고양이"
   },
@@ -113,8 +114,12 @@
    "ko": "만두(찐빵)"
   },
   {
-   "zh": "胖",
-   "ko": "뚱뚱하다"
+   "zh": "今年",
+   "ko": "올해"
+  },
+  {
+   "zh": "两",
+   "ko": "둘"
   },
   {
    "zh": "哈哈",

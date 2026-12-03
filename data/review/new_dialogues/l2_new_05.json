@@ -30,9 +30,9 @@
   {
    "num": 3,
    "speaker": "A",
-   "zh": "可是他刚才发朋友圈了！",
-   "pinyin": "Kěshì tā gāngcái fā péngyouquān le!",
-   "ko": "근데 걔 방금 모멘트에 글 올렸어!",
+   "zh": "我没法不想，他刚才居然发朋友圈了！",
+   "pinyin": "Wǒ méifǎ bù xiǎng, tā gāngcái jūrán fā péngyouquān le!",
+   "ko": "생각을 안 할 수가 없어, 걔 방금 모멘트에 글까지 올렸단 말이야!",
    "emotion": "annoyed"
   },
   {
@@ -54,9 +54,9 @@
   {
    "num": 6,
    "speaker": "B",
-   "zh": "你最后一句发的什么？",
-   "pinyin": "Nǐ zuìhòu yí jù fā de shénme?",
-   "ko": "마지막에 뭐라고 보냈는데?",
+   "zh": "你最后究竟发了什么？",
+   "pinyin": "Nǐ zuìhòu jiūjìng fā le shénme?",
+   "ko": "마지막에 도대체 뭐라고 보냈는데?",
    "emotion": "neutral"
   },
   {
@@ -70,9 +70,9 @@
   {
    "num": 8,
    "speaker": "B",
-   "zh": "这有什么错？他太过分了！",
-   "pinyin": "Zhè yǒu shénme cuò? Tā tài guòfèn le!",
-   "ko": "그게 뭐가 잘못이야? 걔 너무하네!",
+   "zh": "这有什么错？这个臭小子太过分了！",
+   "pinyin": "Zhè yǒu shénme cuò? Zhège chòu xiǎozi tài guòfèn le!",
+   "ko": "그게 뭐가 잘못이야? 이 녀석 너무하네!",
    "emotion": "shout"
   },
   {
@@ -86,9 +86,9 @@
   {
    "num": 10,
    "speaker": "B",
-   "zh": "那我刚才白生气了。",
-   "pinyin": "Nà wǒ gāngcái bái shēngqì le.",
-   "ko": "그럼 나 방금 괜히 화낸 거네.",
+   "zh": "那我刚才白生气了，像个疯子。",
+   "pinyin": "Nà wǒ gāngcái bái shēngqì le, xiàng ge fēngzi.",
+   "ko": "그럼 나 방금 괜히 화낸 거네, 미친 사람처럼.",
    "emotion": "tsukkomi"
   },
   {
@@ -102,9 +102,9 @@
   {
    "num": 12,
    "speaker": "B",
-   "zh": "快回他啊，别让他也等三个小时！",
-   "pinyin": "Kuài huí tā a, bié ràng tā yě děng sān ge xiǎoshí!",
-   "ko": "빨리 답해, 걔도 세 시간 기다리게 하지 말고!",
+   "zh": "快回他啊，别让未来老公等三个小时！",
+   "pinyin": "Kuài huí tā a, bié ràng wèilái lǎogōng děng sān ge xiǎoshí!",
+   "ko": "빨리 답해, 미래의 남편을 세 시간 기다리게 하지 말고!",
    "emotion": "teasing"
   }
  ],

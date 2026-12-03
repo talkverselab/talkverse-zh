@@ -8,10 +8,7 @@
   "A": "{name}",
   "B": "阿杰(회사 동기)"
  },
- "learner_gender": [
-  "泡面",
-  "라면"
- ],
+ "learner_gender": "M",
  "register": "chat",
  "turns": [
   {
@@ -65,9 +62,9 @@
   {
    "num": 7,
    "speaker": "B",
-   "zh": "我更少，那还吃烤肉吗？",
-   "pinyin": "Wǒ gèng shǎo, nà hái chī kǎoròu ma?",
-   "ko": "난 더 적어, 그래도 고기 먹어?",
+   "zh": "这就是生活，还吃烤肉吗？",
+   "pinyin": "Zhè jiù shì shēnghuó, hái chī kǎoròu ma?",
+   "ko": "이게 인생이지, 그래도 고기 먹어?",
    "emotion": "worried"
   },
   {
@@ -127,10 +124,6 @@
   {
    "zh": "百",
    "ko": "백"
-  },
-  {
-   "zh": "少",
-   "ko": "적다"
   },
   {
    "zh": "算了",

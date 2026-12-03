@@ -14,9 +14,9 @@
   {
    "num": 1,
    "speaker": "A",
-   "zh": "一诺，才二十号，我这个月的钱又花完了。",
-   "pinyin": "Yīnuò, cái èr shí hào, wǒ zhège yuè de qián yòu huāwán le.",
-   "ko": "이눠, 이제 겨우 20일인데 나 이번 달 돈 또 다 썼어.",
+   "zh": "一诺，才二十号，我这个月的钱又全部花完了。",
+   "pinyin": "Yīnuò, cái èr shí hào, wǒ zhège yuè de qián yòu quánbù huāwán le.",
+   "ko": "이눠, 이제 겨우 20일인데 나 이번 달 돈 또 전부 다 썼어.",
    "emotion": "sad"
   },
   {
@@ -30,17 +30,17 @@
   {
    "num": 3,
    "speaker": "A",
-   "zh": "我也不知道啊，感觉什么都没买，钱就没了。",
-   "pinyin": "Wǒ yě bù zhīdao a, gǎnjué shénme dōu méi mǎi, qián jiù méi le.",
+   "zh": "我也不知道啊，似乎什么都没买，钱就没了。",
+   "pinyin": "Wǒ yě bù zhīdao a, sìhū shénme dōu méi mǎi, qián jiù méi le.",
    "ko": "나도 모르겠어. 아무것도 안 산 것 같은데 돈이 그냥 없어졌어.",
    "emotion": "worried"
   },
   {
    "num": 4,
    "speaker": "B",
-   "zh": "那你下个记账的软件吧，我用了半年，特别好用。",
-   "pinyin": "Nà nǐ xià ge jìzhàng de ruǎnjiàn ba, wǒ yòng le bàn nián, tèbié hǎo yòng.",
-   "ko": "그럼 가계부 앱 하나 깔아. 나 반년 썼는데 진짜 쓰기 편해.",
+   "zh": "那你下个记账的软件吧，我用了大约半年，特别好用。",
+   "pinyin": "Nà nǐ xià ge jìzhàng de ruǎnjiàn ba, wǒ yòng le dàyuē bàn nián, tèbié hǎo yòng.",
+   "ko": "그럼 가계부 앱 하나 깔아. 나 반년쯤 썼는데 진짜 쓰기 편해.",
    "emotion": "cheerful"
   },
   {
@@ -70,9 +70,9 @@
   {
    "num": 8,
    "speaker": "B",
-   "zh": "下好了吗？点这里，能看到你这个月花在哪了。",
-   "pinyin": "Xià hǎo le ma? Diǎn zhèlǐ, néng kàndào nǐ zhège yuè huā zài nǎ le.",
-   "ko": "다 깔았어? 여기 눌러 봐. 이번 달에 어디다 썼는지 보여.",
+   "zh": "下好了吗？点这里，它会显示你这个月花在哪了。",
+   "pinyin": "Xià hǎo le ma? Diǎn zhèlǐ, tā huì xiǎnshì nǐ zhège yuè huā zài nǎ le.",
+   "ko": "다 깔았어? 여기 눌러 봐. 이번 달에 어디다 썼는지 보여 줘.",
    "emotion": "neutral"
   },
   {
@@ -86,17 +86,17 @@
   {
    "num": 10,
    "speaker": "B",
-   "zh": "哈哈，一天两杯的人是谁啊？",
-   "pinyin": "Hāhā, yì tiān liǎng bēi de rén shì shéi a?",
-   "ko": "하하, 하루에 두 잔씩 마시는 사람이 누구더라?",
+   "zh": "哈哈，这就是真相，一天两杯的人是谁啊？",
+   "pinyin": "Hāhā, zhè jiùshì zhēnxiàng, yì tiān liǎng bēi de rén shì shéi a?",
+   "ko": "하하, 이게 바로 진실이야. 하루에 두 잔씩 마시는 사람이 누구더라?",
    "emotion": "teasing"
   },
   {
    "num": 11,
    "speaker": "A",
-   "zh": "我以为一杯才十几块，没多少钱呢。",
-   "pinyin": "Wǒ yǐwéi yì bēi cái shí jǐ kuài, méi duōshao qián ne.",
-   "ko": "한 잔에 십몇 위안밖에 안 하니까 얼마 안 되는 줄 알았지.",
+   "zh": "我以为一杯才十几块而已，没多少钱呢。",
+   "pinyin": "Wǒ yǐwéi yì bēi cái shí jǐ kuài éryǐ, méi duōshao qián ne.",
+   "ko": "한 잔에 겨우 십몇 위안일 뿐이라 얼마 안 되는 줄 알았지.",
    "emotion": "flustered"
   },
   {
@@ -110,17 +110,17 @@
   {
    "num": 13,
    "speaker": "A",
-   "zh": "别说了，我的心好痛。",
-   "pinyin": "Biéshuō le, wǒ de xīn hǎo tòng.",
-   "ko": "그만 말해, 마음이 너무 아파.",
+   "zh": "别说了，我不想面对现实，我的心好痛。",
+   "pinyin": "Biéshuō le, wǒ bù xiǎng miànduì xiànshí, wǒ de xīn hǎo tòng.",
+   "ko": "그만 말해. 현실을 마주하고 싶지 않아. 마음이 너무 아파.",
    "emotion": "sad"
   },
   {
    "num": 14,
    "speaker": "B",
-   "zh": "那从明天开始，跟我一起喝白开水吧。",
-   "pinyin": "Nà cóng míngtiān kāishǐ, gēn wǒ yìqǐ hē báikāishuǐ ba.",
-   "ko": "그럼 내일부터 나랑 같이 맹물이나 마시자.",
+   "zh": "你又不是有钱人，从明天开始，跟我一起喝白开水吧。",
+   "pinyin": "Nǐ yòu búshì yǒuqián rén, cóng míngtiān kāishǐ, gēn wǒ yìqǐ hē báikāishuǐ ba.",
+   "ko": "네가 부자도 아니잖아. 내일부터 나랑 같이 맹물이나 마시자.",
    "emotion": "teasing"
   },
   {

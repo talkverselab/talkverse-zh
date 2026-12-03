@@ -8,10 +8,7 @@
   "A": "{name}",
   "B": "家明(썸 타는 사이)"
  },
- "learner_gender": [
-  "晚安",
-  "잘 자"
- ],
+ "learner_gender": "F",
  "register": "chat",
  "turns": [
   {
@@ -25,9 +22,9 @@
   {
    "num": 2,
    "speaker": "A",
-   "zh": "到了，今天谢谢你送我。",
-   "pinyin": "Dào le, jīntiān xièxie nǐ sòng wǒ.",
-   "ko": "응, 오늘 바래다줘서 고마워.",
+   "zh": "到了，刚进去，谢谢你送我。",
+   "pinyin": "Dào le, gāng jìnqu, xièxie nǐ sòng wǒ.",
+   "ko": "응, 방금 들어왔어, 바래다줘서 고마워.",
    "emotion": "cheerful"
   },
   {
@@ -57,16 +54,16 @@
   {
    "num": 6,
    "speaker": "A",
-   "zh": "啊？你怎么还不走？",
-   "pinyin": "A? Nǐ zěnme hái bù zǒu?",
+   "zh": "啊？你怎么还没离开？",
+   "pinyin": "Á? Nǐ zěnme hái méi líkāi?",
    "ko": "어? 왜 아직 안 갔어?",
    "emotion": "surprised"
   },
   {
    "num": 7,
    "speaker": "B",
-   "zh": "想等你房间的灯亮了再走。",
-   "pinyin": "Xiǎng děng nǐ fángjiān de dēng liàng le zài zǒu.",
+   "zh": "想看着你房间的灯亮了再走。",
+   "pinyin": "Xiǎng kàn zhe nǐ fángjiān de dēng liàng le zài zǒu.",
    "ko": "네 방에 불 켜지는 거 보고 가려고.",
    "emotion": "gentle"
   },
@@ -104,6 +101,10 @@
   3
  ],
  "outside": [
+  {
+   "zh": "刚",
+   "ko": "방금"
+  },
   {
    "zh": "客气",
    "ko": "사양하다, 예의 차리다"

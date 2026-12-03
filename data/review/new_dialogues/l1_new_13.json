@@ -8,18 +8,15 @@
   "A": "{name}",
   "B": "婷婷(매일 채팅하는 친구)"
  },
- "learner_gender": [
-  "早饭",
-  "아침밥"
- ],
+ "learner_gender": "M",
  "register": "chat",
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "zh": "我要睡了，晚安。",
-   "pinyin": "Wǒ yào shuì le, wǎn'ān.",
-   "ko": "나 잘게, 잘 자.",
+   "zh": "我就要睡了，晚安。",
+   "pinyin": "Wǒ jiù yào shuì le, wǎn'ān.",
+   "ko": "나 이제 잘 거야, 잘 자.",
    "emotion": "gentle"
   },
   {
@@ -41,17 +38,17 @@
   {
    "num": 4,
    "speaker": "A",
-   "zh": "不，你先下，我再下。",
-   "pinyin": "Bù, nǐ xiān xià, wǒ zài xià.",
-   "ko": "아니, 네가 먼저 나가면 나도 나갈게.",
+   "zh": "不，你先下，我才能下。",
+   "pinyin": "Bù, nǐ xiān xià, wǒ cái néng xià.",
+   "ko": "아니, 네가 먼저 나가야 나도 나가지.",
    "emotion": "teasing"
   },
   {
    "num": 5,
    "speaker": "B",
-   "zh": "你怎么还在线啊？",
-   "pinyin": "Nǐ zěnme hái zàixiàn a?",
-   "ko": "너 왜 아직도 접속해 있어?",
+   "zh": "你刚刚不是下了吗？",
+   "pinyin": "Nǐ gānggāng bú shì xià le ma?",
+   "ko": "너 방금 나간 거 아니었어?",
    "emotion": "tsukkomi"
   },
   {
@@ -111,10 +108,6 @@
   {
    "zh": "梦",
    "ko": "꿈"
-  },
-  {
-   "zh": "在线",
-   "ko": "접속 중"
   },
   {
    "zh": "亮",

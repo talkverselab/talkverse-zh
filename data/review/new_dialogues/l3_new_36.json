@@ -30,9 +30,9 @@
   {
    "num": 3,
    "speaker": "A",
-   "zh": "这句话你一个小时以前就说过了。",
-   "pinyin": "Zhè jù huà nǐ yí ge xiǎoshí yǐqián jiù shuō guò le.",
-   "ko": "그 말 한 시간 전에도 했거든.",
+   "zh": "这句话你一个小时以前就说过了，我只想坐在地上。",
+   "pinyin": "Zhè jù huà nǐ yí ge xiǎoshí yǐqián jiù shuō guò le, wǒ zhǐ xiǎng zuòzài dìshang.",
+   "ko": "그 말 한 시간 전에도 했거든. 나 그냥 바닥에 주저앉고 싶어.",
    "emotion": "tsukkomi"
   },
   {
@@ -46,8 +46,8 @@
   {
    "num": 5,
    "speaker": "A",
-   "zh": "都好看，你随便买一条吧。",
-   "pinyin": "Dōu hǎokàn, nǐ suíbiàn mǎi yì tiáo ba.",
+   "zh": "都很漂亮，你随便买一条吧。",
+   "pinyin": "Dōu hěn piàoliang, nǐ suíbiàn mǎi yì tiáo ba.",
    "ko": "다 예뻐. 아무거나 하나 사.",
    "emotion": "annoyed"
   },
@@ -55,24 +55,24 @@
    "num": 6,
    "speaker": "B",
    "zh": "你能不能认真点？左边这条显瘦，右边这条颜色好。",
-   "pinyin": "Nǐ néng bunéng rènzhēn diǎn? Zuǒbiān zhè tiáo xiǎn shòu, yòubiān zhè tiáo yánsè hǎo.",
+   "pinyin": "Nǐ néng bu néng rènzhēn diǎn? Zuǒbiān zhè tiáo xiǎn shòu, yòubiān zhè tiáo yánsè hǎo.",
    "ko": "좀 진지하게 봐 줄래? 왼쪽 건 날씬해 보이고 오른쪽 건 색이 예쁘단 말이야.",
    "emotion": "annoyed"
   },
   {
    "num": 7,
    "speaker": "A",
-   "zh": "那就买左边这条吧。",
-   "pinyin": "Nà jiù mǎi zuǒbiān zhè tiáo ba.",
-   "ko": "그럼 왼쪽 걸로 사.",
+   "zh": "我的意见是，买左边这条吧。",
+   "pinyin": "Wǒ de yìjiàn shì, mǎi zuǒbiān zhè tiáo ba.",
+   "ko": "내 의견은, 왼쪽 걸로 사.",
    "emotion": "neutral"
   },
   {
    "num": 8,
    "speaker": "B",
-   "zh": "可是左边的有点贵，而且我好像有一条差不多的。",
-   "pinyin": "Kěshì zuǒbiān de yǒudiǎn guì, érqiě wǒ hǎoxiàng yǒu yì tiáo chàbuduō de.",
-   "ko": "근데 왼쪽 건 좀 비싸고, 나 비슷한 게 하나 있는 것 같기도 해.",
+   "zh": "可是左边的有点贵，而且我有一条同样颜色的。",
+   "pinyin": "Kěshì zuǒbiān de yǒudiǎn guì, érqiě wǒ yǒu yì tiáo tóngyàng yánsè de.",
+   "ko": "근데 왼쪽 건 좀 비싸고, 나 똑같은 색이 하나 있단 말이야.",
    "emotion": "worried"
   },
   {
@@ -94,25 +94,25 @@
   {
    "num": 11,
    "speaker": "A",
-   "zh": "再想天都黑了。这样，两条都买，一条我送你。",
-   "pinyin": "Zài xiǎng tiān dōu hēi le. Zhèyàng, liǎng tiáo dōu mǎi, yì tiáo wǒ sòng nǐ.",
-   "ko": "더 생각하다간 해 지겠다. 이렇게 해. 둘 다 사. 하나는 내가 사 줄게.",
+   "zh": "再想天都黑了。要么两条都买，一条我送你。",
+   "pinyin": "Zài xiǎng tiān dōu hēi le. Yàome liǎng tiáo dōu mǎi, yì tiáo wǒ sòng nǐ.",
+   "ko": "더 생각하다간 해 지겠다. 아니면 둘 다 사. 하나는 내가 사 줄게.",
    "emotion": "tsukkomi"
   },
   {
    "num": 12,
    "speaker": "B",
-   "zh": "真的？你怎么突然这么大方？",
-   "pinyin": "Zhēnde? Nǐ zěnme tūrán zhème dàfang?",
-   "ko": "진짜? 너 왜 갑자기 이렇게 통이 커졌어?",
+   "zh": "真的？你怎么突然这么大方，跟有钱人似的？",
+   "pinyin": "Zhēnde? Nǐ zěnme tūrán zhème dàfang, gēn yǒuqián rén shìde?",
+   "ko": "진짜? 너 왜 갑자기 이렇게 통이 커졌어? 부자라도 된 것처럼.",
    "emotion": "surprised"
   },
   {
    "num": 13,
    "speaker": "A",
-   "zh": "只要现在能坐下来吃饭，让我干什么都行。",
-   "pinyin": "Zhǐyào xiànzài néng zuòxià lái chīfàn, ràng wǒ gànshénme dōu xíng.",
-   "ko": "지금 당장 앉아서 밥만 먹을 수 있으면 뭐든 다 할 수 있어.",
+   "zh": "只要现在能找个餐厅坐下来，让我干什么都行。",
+   "pinyin": "Zhǐyào xiànzài néng zhǎo ge cāntīng zuòxià lái, ràng wǒ gànshénme dōu xíng.",
+   "ko": "지금 당장 식당 찾아서 앉을 수만 있으면 뭐든 다 할 수 있어.",
    "emotion": "sad"
   },
   {
@@ -126,9 +126,9 @@
   {
    "num": 15,
    "speaker": "A",
-   "zh": "快快快，结账去，别再看别的了。",
-   "pinyin": "Kuài kuài kuài, jiézhàng qù, bié zài kàn biéde le.",
-   "ko": "빨리빨리, 계산하러 가. 다른 건 이제 보지 말고.",
+   "zh": "快快快，结账去，公主殿下，别再看别的了。",
+   "pinyin": "Kuài kuài kuài, jiézhàng qù, gōngzhǔ diànxià, bié zài kàn biéde le.",
+   "ko": "빨리빨리, 계산하러 가시죠, 공주 마마. 다른 건 이제 보지 말고.",
    "emotion": "shout"
   }
  ],
@@ -147,7 +147,7 @@
   },
   {
    "zh": "你能不能认真点",
-   "pinyin": "Nǐ néng bunéng rènzhēn diǎn",
+   "pinyin": "Nǐ néng bu néng rènzhēn diǎn",
    "ko": "좀 진지하게 해 줄래?",
    "when": "건성으로 대답하는 상대에게"
   },

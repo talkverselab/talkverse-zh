@@ -30,33 +30,33 @@
   {
    "num": 3,
    "speaker": "A",
-   "zh": "一百八？太贵了，便宜点吧。",
-   "pinyin": "Yì bǎi bā? Tài guì le, piányi diǎn ba.",
-   "ko": "백팔십이요? 너무 비싸요. 좀 깎아 주세요.",
+   "zh": "一百八？太贵了，我还是学生，便宜点吧。",
+   "pinyin": "Yì bǎi bā? Tài guì le, wǒ háishi xuésheng, piányi diǎn ba.",
+   "ko": "백팔십이요? 너무 비싸요. 저 아직 학생이에요. 좀 깎아 주세요.",
    "emotion": "surprised"
   },
   {
    "num": 4,
    "speaker": "B",
-   "zh": "这已经是最低价了，你摸摸这质量，背十年都不会坏。",
-   "pinyin": "Zhè yǐjīng shì zuì dījià le, nǐ mōmo zhè zhìliàng, bēi shí nián dōu búhuì huài.",
-   "ko": "이게 이미 제일 싼 값이야. 이 품질 좀 만져 봐. 10년을 메도 안 망가져.",
+   "zh": "这是最低价了，法国设计的，背十年都不会坏。",
+   "pinyin": "Zhè shì zuì dījià le, Fǎguó shèjì de, bēi shí nián dōu búhuì huài.",
+   "ko": "이게 제일 싼 값이야. 프랑스 디자인이라고. 10년을 메도 안 망가져.",
    "emotion": "stiff"
   },
   {
    "num": 5,
    "speaker": "A",
-   "zh": "八十，行的话我现在就拿走。",
-   "pinyin": "Bā shí, xíng dehuà wǒ xiànzài jiù názǒu.",
-   "ko": "팔십이요. 되면 지금 바로 가져갈게요.",
-   "emotion": "stiff"
+   "zh": "法国设计？我看是本地制造吧。八十，行我就拿走。",
+   "pinyin": "Fǎguó shèjì? Wǒ kàn shì běndì zhìzào ba. Bā shí, xíng wǒ jiù názǒu.",
+   "ko": "프랑스 디자인이요? 제가 보기엔 이 동네에서 만든 것 같은데요. 팔십이요. 되면 가져갈게요.",
+   "emotion": "tsukkomi"
   },
   {
    "num": 6,
    "speaker": "B",
-   "zh": "八十？小兄弟，我进货都不止这个价，你这是要我的命啊。",
-   "pinyin": "Bā shí? Xiǎoxiōngdi, wǒ jìnhuò dōu bù zhǐ zhège jià, nǐ zhè shì yào wǒ de mìng a.",
-   "ko": "팔십? 이 사람아, 떼 오는 값만 해도 그것보다 비싸. 나 죽으라는 소리네.",
+   "zh": "八十？小兄弟，做生意不容易，你这是要我的命啊。",
+   "pinyin": "Bā shí? Xiǎoxiōngdi, zuò shēngyì bù róngyì, nǐ zhè shì yào wǒ de mìng a.",
+   "ko": "팔십? 이 사람아, 장사하기 쉽지 않아. 나 죽으라는 소리네.",
    "emotion": "shout"
   },
   {
@@ -70,25 +70,25 @@
   {
    "num": 8,
    "speaker": "B",
-   "zh": "别走别走！一百二，再送你一个小钱包。",
-   "pinyin": "Bié zǒu bié zǒu! Yì bǎi'èr, zài sòng nǐ yí ge xiǎo qiánbāo.",
-   "ko": "가지 마, 가지 마! 백이십. 작은 지갑도 하나 얹어 줄게.",
+   "zh": "别走别走！你这是威胁我啊。一百二，送你个小钱包。",
+   "pinyin": "Bié zǒu bié zǒu! Nǐ zhè shì wēixié wǒ a. Yì bǎi èr, sòng nǐ ge xiǎo qiánbāo.",
+   "ko": "가지 마, 가지 마! 이거 협박이네. 백이십. 작은 지갑 하나 줄게.",
    "emotion": "flustered"
   },
   {
    "num": 9,
    "speaker": "A",
    "zh": "钱包我用不上，就一百，行不行？",
-   "pinyin": "Qiánbāo wǒ yòng bu shàng, jiù yì bǎi, xíng buxíng?",
+   "pinyin": "Qiánbāo wǒ yòng bu shàng, jiù yì bǎi, xíng bu xíng?",
    "ko": "지갑은 쓸 일이 없어요. 딱 백이요, 안 될까요?",
    "emotion": "stiff"
   },
   {
    "num": 10,
    "speaker": "B",
-   "zh": "你这孩子真会讲价。一百一，交个朋友。",
-   "pinyin": "Nǐ zhè háizi zhēn huì jiǎngjià. Yì bǎi yī, jiāoge péngyou.",
-   "ko": "이 친구 흥정 참 잘하네. 백십. 친구 삼는 셈 치자고.",
+   "zh": "你这孩子真会讲价，比我奶奶还厉害。一百一，交个朋友。",
+   "pinyin": "Nǐ zhè háizi zhēn huì jiǎngjià, bǐ wǒ nǎinai hái lìhai. Yì bǎi yī, jiāo ge péngyou.",
+   "ko": "이 친구 흥정 참 잘하네. 우리 할머니보다 더 세. 백십. 친구 삼는 셈 치자고.",
    "emotion": "amused"
   },
   {
@@ -102,17 +102,17 @@
   {
    "num": 12,
    "speaker": "B",
-   "zh": "行行行，算我怕了你了，拿去吧。",
-   "pinyin": "Xíng xíng xíng, suàn wǒ pà le nǐ le, ná qù ba.",
-   "ko": "그래그래, 내가 졌다. 가져가.",
+   "zh": "行行行，算我怕了你了，今天我大出血，拿去吧。",
+   "pinyin": "Xíng xíng xíng, suàn wǒ pà le nǐ le, jīntiān wǒ dàchūxiě, ná qù ba.",
+   "ko": "그래그래, 내가 졌다. 오늘 내가 크게 손해 본다. 가져가.",
    "emotion": "annoyed"
   },
   {
    "num": 13,
    "speaker": "A",
-   "zh": "谢谢老板！那个小钱包还送吗？",
-   "pinyin": "Xièxie lǎobǎn! Nàge xiǎo qiánbāo hái sòng ma?",
-   "ko": "감사합니다, 사장님! 그 작은 지갑은 아직 주시는 거예요?",
+   "zh": "谢谢老板，祝你生意越来越好！那个小钱包还送吗？",
+   "pinyin": "Xièxie lǎobǎn, zhù nǐ shēngyì yuèláiyuè hǎo! Nàge xiǎo qiánbāo hái sòng ma?",
+   "ko": "감사합니다, 사장님. 장사 더 잘되세요! 그 작은 지갑은 아직 주시는 거예요?",
    "emotion": "teasing"
   },
   {
@@ -157,7 +157,7 @@
   },
   {
    "zh": "交个朋友",
-   "pinyin": "Jiāoge péngyou",
+   "pinyin": "Jiāo ge péngyou",
    "ko": "친구 삼는 셈 치자",
    "when": "손해 보는 척 인심 쓰며 값을 맞춰 줄 때"
   },
@@ -174,14 +174,6 @@
  ],
  "outside": [
   {
-   "zh": "不止",
-   "ko": "~에 그치지 않다, ~보다 더 되다"
-  },
-  {
-   "zh": "价",
-   "ko": "값"
-  },
-  {
    "zh": "便宜",
    "ko": "싸다"
   },
@@ -192,10 +184,6 @@
   {
    "zh": "帅哥",
    "ko": "총각, 잘생긴 청년(젊은 남자 손님을 부르는 말)"
-  },
-  {
-   "zh": "摸",
-   "ko": "만지다"
   },
   {
    "zh": "最低价",
@@ -214,16 +202,8 @@
    "ko": "값을 흥정하다"
   },
   {
-   "zh": "质量",
-   "ko": "품질"
-  },
-  {
    "zh": "贵",
    "ko": "비싸다"
-  },
-  {
-   "zh": "进货",
-   "ko": "물건을 떼 오다"
   },
   {
    "zh": "黑色",

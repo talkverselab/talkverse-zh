@@ -8,33 +8,30 @@
   "A": "{name}",
   "B": "娜娜(썸 타는 사이)"
  },
- "learner_gender": [
-  "差不多",
-  "비슷하다, 그럭저럭 괜찮다"
- ],
+ "learner_gender": "M",
  "register": "chat",
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "zh": "你照片里的女生是谁？",
-   "pinyin": "Nǐ zhàopiàn li de nǚshēng shì shéi?",
-   "ko": "네 사진에 있는 여자 누구야?",
+   "zh": "你照片里那个女人是谁？",
+   "pinyin": "Nǐ zhàopiàn li nàge nǚrén shì shéi?",
+   "ko": "네 사진에 있는 그 여자 누구야?",
    "emotion": "stiff"
   },
   {
    "num": 2,
    "speaker": "A",
-   "zh": "哪个？那是我姐姐。",
-   "pinyin": "Nǎge? Nà shì wǒ jiějie.",
-   "ko": "누구? 그거 우리 누나야.",
+   "zh": "哪个？那是我姐姐，结婚了。",
+   "pinyin": "Nǎge? Nà shì wǒ jiějie, jiéhūn le.",
+   "ko": "누구? 그거 우리 누나야, 결혼했어.",
    "emotion": "neutral"
   },
   {
    "num": 3,
    "speaker": "B",
    "zh": "哦，你姐姐真漂亮。",
-   "pinyin": "O, nǐ jiějie zhēn piàoliang.",
+   "pinyin": "Ò, nǐ jiějie zhēn piàoliang.",
    "ko": "아, 너희 누나 진짜 예쁘다.",
    "emotion": "flustered"
   },
@@ -49,17 +46,17 @@
   {
    "num": 5,
    "speaker": "B",
-   "zh": "谁吃醋了，我就问问。",
-   "pinyin": "Shéi chīcù le, wǒ jiù wènwen.",
-   "ko": "누가 질투했대, 그냥 물어본 거야.",
+   "zh": "我并没有吃醋，就问问。",
+   "pinyin": "Wǒ bìng méiyǒu chīcù, jiù wènwen.",
+   "ko": "나 질투한 거 전혀 아니야, 그냥 물어본 거지.",
    "emotion": "flustered"
   },
   {
    "num": 6,
    "speaker": "A",
-   "zh": "放心，我只跟你聊天。",
-   "pinyin": "Fàngxīn, wǒ zhǐ gēn nǐ liáotiān.",
-   "ko": "걱정 마, 나 너하고만 채팅해.",
+   "zh": "放心，我唯一想聊的是你。",
+   "pinyin": "Fàngxīn, wǒ wéiyī xiǎng liáo de shì nǐ.",
+   "ko": "걱정 마, 내가 얘기하고 싶은 사람은 너 하나야.",
    "emotion": "gentle"
   },
   {
@@ -109,10 +106,6 @@
    "ko": "사진"
   },
   {
-   "zh": "女生",
-   "ko": "여자(젊은 여성)"
-  },
-  {
    "zh": "姐姐",
    "ko": "누나, 언니"
   },
@@ -125,8 +118,8 @@
    "ko": "안심하다"
   },
   {
-   "zh": "聊天",
-   "ko": "채팅하다, 수다 떨다"
+   "zh": "聊",
+   "ko": "이야기하다"
   },
   {
    "zh": "差不多",

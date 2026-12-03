@@ -14,9 +14,9 @@
   {
    "num": 1,
    "speaker": "A",
-   "zh": "一鸣，今天上午的报告讲得太好了！",
-   "pinyin": "Yīmíng, jīntiān shàngwǔ de bàogào jiǎng de tài hǎo le!",
-   "ko": "이밍, 오늘 오전 발표 진짜 잘하더라!",
+   "zh": "一鸣，今天上午你在客户面前的表现太好了！",
+   "pinyin": "Yīmíng, jīntiān shàngwǔ nǐ zài kèhù miànqián de biǎoxiàn tài hǎo le!",
+   "ko": "이밍, 오늘 오전에 고객 앞에서 진짜 잘하더라!",
    "emotion": "excited"
   },
   {
@@ -30,25 +30,25 @@
   {
    "num": 3,
    "speaker": "A",
-   "zh": "完全看不出来，连老板都一直在点头。",
-   "pinyin": "Wánquán kàn bu chūlái, lián lǎobǎn dōu yìzhí zài diǎntóu.",
-   "ko": "전혀 티 안 났어. 사장님까지 계속 고개를 끄덕이시던데.",
+   "zh": "完全看不出来，老板和其他人都一直在点头。",
+   "pinyin": "Wánquán kàn bu chūlái, lǎobǎn hé qítārén dōu yìzhí zài diǎntóu.",
+   "ko": "전혀 티 안 났어. 사장님이랑 다른 사람들도 계속 고개를 끄덕이던데.",
    "emotion": "cheerful"
   },
   {
    "num": 4,
    "speaker": "B",
-   "zh": "那就好，我昨天晚上准备到两点，就怕讲不清楚。",
-   "pinyin": "Nà jiù hǎo, wǒ zuótiān wǎnshang zhǔnbèi dào liǎng diǎn, jiù pà jiǎng bu qīngchu.",
-   "ko": "그럼 다행이다. 어젯밤 두 시까지 준비했거든. 제대로 설명 못 할까 봐.",
+   "zh": "那就好，我昨天晚上改文件改到两点，就怕讲不清楚。",
+   "pinyin": "Nà jiù hǎo, wǒ zuótiān wǎnshang gǎi wénjiàn gǎi dào liǎng diǎn, jiù pà jiǎng bu qīngchu.",
+   "ko": "그럼 다행이다. 어젯밤 두 시까지 파일을 고쳤거든. 제대로 설명 못 할까 봐.",
    "emotion": "gentle"
   },
   {
    "num": 5,
    "speaker": "A",
-   "zh": "怪不得那么好。尤其是最后那张图，一看就明白。",
-   "pinyin": "Guàibude nàme hǎo. Yóuqí shì zuìhòu nà zhāng tú, yí kàn jiù míngbai.",
-   "ko": "어쩐지 잘하더라. 특히 마지막 그 그림, 딱 보면 바로 이해되더라.",
+   "zh": "怪不得那么好。尤其是最后那张图，设计得一看就明白。",
+   "pinyin": "Guàibude nàme hǎo. Yóuqí shì zuìhòu nà zhāng tú, shèjì de yí kàn jiù míngbai.",
+   "ko": "어쩐지 잘하더라. 특히 마지막 그 그림, 딱 보면 바로 이해되게 만들었더라.",
    "emotion": "cheerful"
   },
   {
@@ -70,9 +70,9 @@
   {
    "num": 8,
    "speaker": "B",
-   "zh": "别这么说，你上次讲的那个，我也学到很多。",
-   "pinyin": "Bié zhème shuō, nǐ shàngcì jiǎng de nàge, wǒ yě xuédào hěnduō.",
-   "ko": "그런 말 마. 저번에 네가 발표한 것도 나 많이 배웠어.",
+   "zh": "别这么说，你上次给我的意见，我也学到很多。",
+   "pinyin": "Bié zhème shuō, nǐ shàngcì gěi wǒ de yìjiàn, wǒ yě xuédào hěnduō.",
+   "ko": "그런 말 마. 저번에 네가 준 의견에서 나도 많이 배웠어.",
    "emotion": "shy"
   },
   {
@@ -86,8 +86,8 @@
   {
    "num": 10,
    "speaker": "B",
-   "zh": "那说点别的。下个月的报告，老板让我找人一起做。",
-   "pinyin": "Nà shuō diǎn biéde. Xià ge yuè de bàogào, lǎobǎn ràng wǒ zhǎo rén yìqǐ zuò.",
+   "zh": "那说点别的。下个月的报告，老板让我找人合作。",
+   "pinyin": "Nà shuō diǎn biéde. Xià ge yuè de bàogào, lǎobǎn ràng wǒ zhǎo rén hézuò.",
    "ko": "그럼 다른 얘기 하자. 다음 달 발표 있잖아, 사장님이 나보고 같이 할 사람 찾으래.",
    "emotion": "neutral"
   },
@@ -102,17 +102,17 @@
   {
    "num": 12,
    "speaker": "B",
-   "zh": "你刚才不是说我讲得好吗？跟着我，没错的。",
-   "pinyin": "Nǐ gāngcái búshì shuō wǒ jiǎng de hǎo ma? Gēn zhe wǒ, méicuò de.",
-   "ko": "방금 나 잘한다며? 나만 따라와, 틀림없어.",
+   "zh": "你刚才不是说我讲得好吗？我最信任的就是你。",
+   "pinyin": "Nǐ gāngcái búshì shuō wǒ jiǎng de hǎo ma? Wǒ zuì xìnrèn de jiùshì nǐ.",
+   "ko": "방금 나 잘한다며? 내가 제일 믿는 사람이 바로 너야.",
    "emotion": "teasing"
   },
   {
    "num": 13,
    "speaker": "A",
-   "zh": "我就不该夸你。行吧，那你得请我吃饭。",
-   "pinyin": "Wǒ jiù bù gāi kuā nǐ. Xíng ba, nà nǐ děi qǐng wǒ chīfàn.",
-   "ko": "괜히 칭찬했네. 그래, 대신 밥은 네가 사.",
+   "zh": "我就不该夸你。行吧，我支持你，那你得请我吃饭。",
+   "pinyin": "Wǒ jiù bù gāi kuā nǐ. Xíng ba, wǒ zhīchí nǐ, nà nǐ děi qǐng wǒ chīfàn.",
+   "ko": "괜히 칭찬했네. 그래, 도와줄게. 대신 밥은 네가 사.",
    "emotion": "tsukkomi"
   },
   {

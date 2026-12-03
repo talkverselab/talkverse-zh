@@ -30,9 +30,9 @@
   {
    "num": 3,
    "speaker": "A",
-   "zh": "好像是第三个吧，怎么了？",
-   "pinyin": "Hǎoxiàng shì dì sān ge ba, zěnme le?",
-   "ko": "세 번째였던 것 같은데, 왜?",
+   "zh": "好像是第三个吧，我是根据感觉选的，怎么了？",
+   "pinyin": "Hǎoxiàng shì dì sān ge ba, wǒ shì gēnjù gǎnjué xuǎn de, zěnme le?",
+   "ko": "세 번째였던 것 같은데. 난 느낌대로 골랐어. 왜?",
    "emotion": "neutral"
   },
   {
@@ -62,25 +62,25 @@
   {
    "num": 7,
    "speaker": "A",
-   "zh": "那我告诉你，那道题我其实是猜的。",
-   "pinyin": "Nà wǒ gàosu nǐ, nà dào tí wǒ qíshí shì cāi de.",
-   "ko": "그럼 말해 줄게. 그 문제 나 사실 찍은 거야.",
+   "zh": "那我告诉你一个好消息，那道题我其实是猜的。",
+   "pinyin": "Nà wǒ gàosu nǐ yí ge hǎo xiāoxi, nà dào tí wǒ qíshí shì cāi de.",
+   "ko": "그럼 좋은 소식 하나 알려 줄게. 그 문제 나 사실 찍은 거야.",
    "emotion": "shy"
   },
   {
    "num": 8,
    "speaker": "B",
-   "zh": "猜的？那我可能是对的！",
-   "pinyin": "Cāi de? Nà wǒ kěnéng shì duì de!",
-   "ko": "찍은 거라고? 그럼 내가 맞았을 수도 있겠네!",
+   "zh": "猜的？那意味着我可能是对的！",
+   "pinyin": "Cāi de? Nà yìwèi zhe wǒ kěnéng shì duì de!",
+   "ko": "찍은 거라고? 그럼 내가 맞았을 수도 있다는 거네!",
    "emotion": "excited"
   },
   {
    "num": 9,
    "speaker": "A",
-   "zh": "你看你，刚才还要死要活的，现在又高兴了。",
-   "pinyin": "Nǐ kàn nǐ, gāngcái hái yào sǐ yào huó de, xiànzài yòu gāoxìng le.",
-   "ko": "너 좀 봐라. 방금까진 죽네 사네 하더니 이제 또 신났네.",
+   "zh": "你看你，刚才还要死要活的，现在又觉得自己幸运了。",
+   "pinyin": "Nǐ kàn nǐ, gāngcái hái yào sǐ yào huó de, xiànzài yòu juéde zìjǐ xìngyùn le.",
+   "ko": "너 좀 봐라. 방금까진 죽네 사네 하더니 이제 또 자기가 운 좋다고 생각하네.",
    "emotion": "teasing"
   },
   {
@@ -94,17 +94,17 @@
   {
    "num": 11,
    "speaker": "A",
-   "zh": "写满了啊，虽然我也不知道自己写了什么。",
-   "pinyin": "Xiě mǎn le a, suīrán wǒ yě bù zhīdao zìjǐ xiě le shénme.",
+   "zh": "写满了啊，尽管我也不知道自己写了什么。",
+   "pinyin": "Xiě mǎn le a, jǐnguǎn wǒ yě bù zhīdao zìjǐ xiě le shénme.",
    "ko": "꽉 채워 썼지. 뭘 썼는지는 나도 모르겠지만.",
    "emotion": "amused"
   },
   {
    "num": 12,
    "speaker": "B",
-   "zh": "我只写了一半，时间根本不够用。",
-   "pinyin": "Wǒ zhǐ xiě le yíbàn, shíjiān gēnběn bú gòu yòng.",
-   "ko": "난 반밖에 못 썼어. 시간이 아예 모자랐단 말이야.",
+   "zh": "我只写了一半，时间根本不够用，太遗憾了。",
+   "pinyin": "Wǒ zhǐ xiě le yíbàn, shíjiān gēnběn bú gòu yòng, tài yíhàn le.",
+   "ko": "난 반밖에 못 썼어. 시간이 아예 모자랐어. 너무 아쉬워.",
    "emotion": "sad"
   },
   {

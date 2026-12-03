@@ -8,10 +8,7 @@
   "A": "{name}",
   "B": "子涵(같은 과 친구)"
  },
- "learner_gender": [
-  "迟到",
-  "지각하다"
- ],
+ "learner_gender": "F",
  "register": "chat",
  "turns": [
   {
@@ -41,9 +38,9 @@
   {
    "num": 4,
    "speaker": "A",
-   "zh": "那我们今晚一起看书吧。",
-   "pinyin": "Nà wǒmen jīnwǎn yìqǐ kàn shū ba.",
-   "ko": "그럼 우리 오늘 밤에 같이 공부하자.",
+   "zh": "那今晚一起看书，一定要通过！",
+   "pinyin": "Nà jīnwǎn yìqǐ kàn shū, yídìng yào tōngguò!",
+   "ko": "그럼 오늘 밤에 같이 공부해서 꼭 통과하자!",
    "emotion": "cheerful"
   },
   {
@@ -57,9 +54,9 @@
   {
    "num": 6,
    "speaker": "A",
-   "zh": "来就来，我今晚不睡了。",
-   "pinyin": "Lái jiù lái, wǒ jīnwǎn bú shuì le.",
-   "ko": "해 보자, 나 오늘 밤 안 잔다.",
+   "zh": "来就来，我现在就行动！",
+   "pinyin": "Lái jiù lái, wǒ xiànzài jiù xíngdòng!",
+   "ko": "해 보자, 나 지금 바로 시작한다!",
    "emotion": "excited"
   },
   {

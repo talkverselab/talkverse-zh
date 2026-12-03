@@ -62,9 +62,9 @@
   {
    "num": 7,
    "speaker": "A",
-   "zh": "对哦。我今天怎么回事啊。",
-   "pinyin": "Duì o. Wǒ jīntiān zěnme huí shì a.",
-   "ko": "아 맞다. 나 오늘 왜 이러지.",
+   "zh": "对哦。我明明做好准备了，怎么回事啊。",
+   "pinyin": "Duì o. Wǒ míngmíng zuòhǎo zhǔnbèi le, zěnme huí shì a.",
+   "ko": "아 맞다. 분명히 준비 다 하고 왔는데, 나 왜 이러지.",
    "emotion": "sad"
   },
   {
@@ -78,17 +78,17 @@
   {
    "num": 9,
    "speaker": "A",
-   "zh": "你怎么知道的！",
-   "pinyin": "Nǐ zěnme zhīdào de!",
-   "ko": "어떻게 알았어!",
+   "zh": "你怎么知道我的想法！",
+   "pinyin": "Nǐ zěnme zhīdào wǒ de xiǎngfǎ!",
+   "ko": "내 생각을 어떻게 알았어!",
    "emotion": "shout"
   },
   {
    "num": 10,
    "speaker": "B",
-   "zh": "因为我也紧张了一个晚上。",
-   "pinyin": "Yīnwèi wǒ yě jǐnzhāng le yí ge wǎnshang.",
-   "ko": "나도 저녁 내내 긴장했으니까.",
+   "zh": "因为这句话我也想说一年了。",
+   "pinyin": "Yīnwèi zhè jù huà wǒ yě xiǎng shuō yì nián le.",
+   "ko": "나도 그 말을 일 년째 하고 싶었으니까.",
    "emotion": "shy"
   },
   {
@@ -102,9 +102,9 @@
   {
    "num": 12,
    "speaker": "B",
-   "zh": "我想看你能说到什么时候。",
-   "pinyin": "Wǒ xiǎng kàn nǐ néng shuō dào shénme shíhou.",
-   "ko": "네가 언제까지 말하나 보고 싶었어.",
+   "zh": "我想看你接下来还能说什么。",
+   "pinyin": "Wǒ xiǎng kàn nǐ jiēxiàlái hái néng shuō shénme.",
+   "ko": "네가 다음엔 또 무슨 말을 하나 보고 싶었어.",
    "emotion": "teasing"
   }
  ],

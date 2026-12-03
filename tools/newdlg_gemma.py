@@ -27,7 +27,9 @@ def todo():
     out = []
     for f in sorted(glob.glob(str(D / 'l*_new_*.json'))):
         i = Path(f).stem
-        if (P / f'{i}.json').exists(): continue
+        if (P / f'{i}.json').exists():                                  # 받은 뒤 밑글이 바뀐 편은 다시 보낸다
+            cur = {str(t['num']): t['zh'] for t in json.load(open(f, encoding='utf-8'))['turns']}
+            if json.load(open(P / f'{i}.json', encoding='utf-8')).get('src') == cur: continue
         if time.time() - os.path.getmtime(f) < 120: continue          # 쓰는 중일 수 있음
         if subprocess.run([sys.executable, str(ROOT / 'tools/newdlg_check.py'), f], capture_output=True).returncode: continue
         out.append(f)

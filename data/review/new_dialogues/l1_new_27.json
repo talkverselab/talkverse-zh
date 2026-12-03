@@ -8,10 +8,7 @@
   "A": "{name}",
   "B": "安安(동네 친구)"
  },
- "learner_gender": [
-  "拜拜",
-  "안녕(헤어질 때)"
- ],
+ "learner_gender": "F",
  "register": "chat",
  "turns": [
   {
@@ -33,17 +30,17 @@
   {
    "num": 3,
    "speaker": "A",
-   "zh": "点了，一个小时了还没到。",
-   "pinyin": "Diǎn le, yí ge xiǎoshí le hái méi dào.",
-   "ko": "시켰지, 한 시간 됐는데 아직 안 왔어.",
+   "zh": "点了，一个小时了，什么情况？",
+   "pinyin": "Diǎn le, yí ge xiǎoshí le, shénme qíngkuàng?",
+   "ko": "시켰지, 한 시간 됐는데 이게 무슨 상황이야?",
    "emotion": "annoyed"
   },
   {
    "num": 4,
    "speaker": "B",
-   "zh": "下雨天都这样，再等等。",
-   "pinyin": "Xià yǔ tiān dōu zhèyàng, zài děngdeng.",
-   "ko": "비 오는 날은 다 그래, 좀 더 기다려 봐.",
+   "zh": "或许快到了，再等等。",
+   "pinyin": "Huòxǔ kuài dào le, zài děngdeng.",
+   "ko": "곧 올지도 몰라, 좀 더 기다려 봐.",
    "emotion": "gentle"
   },
   {
@@ -115,10 +112,6 @@
   {
    "zh": "外卖",
    "ko": "배달 음식"
-  },
-  {
-   "zh": "下雨",
-   "ko": "비가 오다"
   },
   {
    "zh": "饿",

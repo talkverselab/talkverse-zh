@@ -8,10 +8,7 @@
   "A": "{name}",
   "B": "明明(언어교류 앱 친구)"
  },
- "learner_gender": [
-  "甜甜",
-  "-"
- ],
+ "learner_gender": "F",
  "register": "chat",
  "turns": [
   {
@@ -25,9 +22,9 @@
   {
    "num": 2,
    "speaker": "B",
-   "zh": "当然可以，你喜欢什么？",
-   "pinyin": "Dāngrán kěyǐ, nǐ xǐhuan shénme?",
-   "ko": "당연하지, 넌 뭘 좋아해?",
+   "zh": "当然可以，先了解一下你。",
+   "pinyin": "Dāngrán kěyǐ, xiān liǎojiě yíxià nǐ.",
+   "ko": "당연하지, 먼저 너에 대해 좀 알아야겠다.",
    "emotion": "cheerful"
   },
   {
@@ -57,25 +54,25 @@
   {
    "num": 6,
    "speaker": "B",
-   "zh": "那叫甜甜，怎么样？",
-   "pinyin": "Nà jiào Tiántian, zěnmeyàng?",
-   "ko": "그럼 ‘톈톈’은 어때?",
+   "zh": "其他的啊，甜甜怎么样？",
+   "pinyin": "Qítā de a, Tiántian zěnmeyàng?",
+   "ko": "다른 거라, ‘톈톈’은 어때?",
    "emotion": "gentle"
   },
   {
    "num": 7,
    "speaker": "A",
-   "zh": "这个好，我很喜欢！",
-   "pinyin": "Zhège hǎo, wǒ hěn xǐhuan!",
-   "ko": "이거 좋다, 마음에 들어!",
+   "zh": "喔，这个好，我很喜欢！",
+   "pinyin": "Ō, zhège hǎo, wǒ hěn xǐhuan!",
+   "ko": "오, 이거 좋다, 마음에 들어!",
    "emotion": "excited"
   },
   {
    "num": 8,
    "speaker": "B",
-   "zh": "好的甜甜，明天见！",
-   "pinyin": "Hǎo de Tiántian, míngtiān jiàn!",
-   "ko": "그래 톈톈, 내일 봐!",
+   "zh": "好的甜甜，明天再见！",
+   "pinyin": "Hǎo de Tiántian, míngtiān zàijiàn!",
+   "ko": "그래 톈톈, 내일 또 봐!",
    "emotion": "cheerful"
   }
  ],

@@ -14,25 +14,25 @@
   {
    "num": 1,
    "speaker": "B",
-   "zh": "小林出去接电话了，好像一时回不来。",
-   "pinyin": "Xiǎolín chūqù jiē diànhuà le, hǎoxiàng yìshí huí bu lái.",
-   "ko": "샤오린이 전화 받으러 나갔는데, 금방은 못 올 것 같아요.",
+   "zh": "小乔出去接电话了，好像一时回不来。",
+   "pinyin": "Xiǎo Qiáo chūqù jiē diànhuà le, hǎoxiàng yìshí huí bu lái.",
+   "ko": "샤오차오가 전화 받으러 나갔는데, 금방은 못 올 것 같아요.",
    "emotion": "stiff"
   },
   {
    "num": 2,
    "speaker": "A",
-   "zh": "是啊，她一接电话就没完没了。",
-   "pinyin": "Shì a, tā yì jiē diànhuà jiù méi wán méi liǎo.",
-   "ko": "그러게요. 걔는 전화만 받으면 끝이 없어요.",
+   "zh": "是啊，她上个厕所都要半天，一接电话更是没完没了。",
+   "pinyin": "Shì a, tā shàng gè cèsuǒ dōu yào bàntiān, yì jiē diànhuà gèng shì méi wán méi liǎo.",
+   "ko": "그러게요. 걔는 화장실만 가도 한참인데, 전화를 받으면 더 끝이 없어요.",
    "emotion": "amused"
   },
   {
    "num": 3,
    "speaker": "B",
-   "zh": "你们俩认识很久了吧？她经常提起你。",
-   "pinyin": "Nǐmen liǎ rènshi hěn jiǔ le ba? Tā jīngcháng tíqǐ nǐ.",
-   "ko": "둘이 안 지 오래됐죠? 샤오린이 그쪽 얘기 자주 해요.",
+   "zh": "你们俩认识很久了吧？她经常提到你。",
+   "pinyin": "Nǐmen liǎ rènshi hěn jiǔ le ba? Tā jīngcháng tídào nǐ.",
+   "ko": "둘이 안 지 오래됐죠? 샤오차오가 그쪽 얘기 자주 해요.",
    "emotion": "polite"
   },
   {
@@ -78,9 +78,9 @@
   {
    "num": 9,
    "speaker": "B",
-   "zh": "她是不是还说，路上堵车，不能怪她？",
-   "pinyin": "Tā shì bu shì hái shuō, lù shang dǔchē, bù néng guài tā?",
-   "ko": "그러고는 길이 막혔으니 자기 탓 아니라고 했죠?",
+   "zh": "她是不是还发誓，路上堵车，不能怪她？",
+   "pinyin": "Tā shì bu shì hái fāshì, lù shang dǔchē, bù néng guài tā?",
+   "ko": "그러고는 맹세코 길이 막혔다고, 자기 탓 아니라고 했죠?",
    "emotion": "teasing"
   },
   {
@@ -94,16 +94,16 @@
   {
    "num": 11,
    "speaker": "B",
-   "zh": "因为她每次都这么说，可是她明明是坐地铁来的。",
-   "pinyin": "Yīnwèi tā měi cì dōu zhème shuō, kěshì tā míngmíng shì zuò dìtiě lái de.",
-   "ko": "매번 그렇게 말하거든요. 분명히 지하철 타고 왔으면서.",
+   "zh": "因为她通常都这么说，可是她明明是坐地铁来的。",
+   "pinyin": "Yīnwèi tā tōngcháng dōu zhème shuō, kěshì tā míngmíng shì zuò dìtiě lái de.",
+   "ko": "보통 그렇게 말하거든요. 분명히 지하철 타고 왔으면서.",
    "emotion": "tsukkomi"
   },
   {
    "num": 12,
    "speaker": "A",
-   "zh": "我怎么觉得，跟你聊天比跟她聊天还有意思。",
-   "pinyin": "Wǒ zěnme juéde, gēn nǐ liáotiān bǐ gēn tā liáotiān hái yǒu yìsi.",
+   "zh": "我怎么觉得，跟你聊天比跟她聊天还有趣。",
+   "pinyin": "Wǒ zěnme juéde, gēn nǐ liáotiān bǐ gēn tā liáotiān hái yǒuqù.",
    "ko": "어쩐지 걔랑 얘기하는 것보다 그쪽이랑 얘기하는 게 더 재밌네요.",
    "emotion": "cheerful"
   },
@@ -118,17 +118,17 @@
   {
    "num": 14,
    "speaker": "A",
-   "zh": "好啊，以后她再迟到，咱们俩就先吃。",
-   "pinyin": "Hǎo a, yǐhòu tā zài chídào, zánmen liǎ jiù xiān chī.",
-   "ko": "좋아요. 앞으로 걔가 또 늦으면 우리끼리 먼저 먹어요.",
+   "zh": "好啊，以后她再迟到，咱们俩就先吃，再也不等她了。",
+   "pinyin": "Hǎo a, yǐhòu tā zài chídào, zánmen liǎ jiù xiān chī, zài yě bù děng tā le.",
+   "ko": "좋아요. 앞으로 걔가 또 늦으면 우리끼리 먼저 먹어요. 다시는 안 기다리고.",
    "emotion": "amused"
   },
   {
    "num": 15,
    "speaker": "B",
-   "zh": "她回来了，快，装作什么都没说过。",
-   "pinyin": "Tā huílái le, kuài, zhuāngzuò shénme dōu méi shuō guo.",
-   "ko": "쟤 온다. 얼른요, 아무 말도 안 한 척해요.",
+   "zh": "她回来了，快，这是咱们的秘密，装作什么都没说过。",
+   "pinyin": "Tā huílái le, kuài, zhè shì zánmen de mìmì, zhuāngzuò shénme dōu méi shuō guo.",
+   "ko": "쟤 온다. 얼른요, 이건 우리끼리 비밀이에요. 아무 말도 안 한 척해요.",
    "emotion": "flustered"
   }
  ],

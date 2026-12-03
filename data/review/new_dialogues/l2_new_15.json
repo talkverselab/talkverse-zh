@@ -14,9 +14,9 @@
   {
    "num": 1,
    "speaker": "B",
-   "zh": "你今天怎么穿得这么漂亮？",
-   "pinyin": "Nǐ jīntiān zěnme chuān de zhème piàoliang?",
-   "ko": "너 오늘 왜 이렇게 예쁘게 입었어?",
+   "zh": "瞧瞧，你今天怎么穿得这么漂亮？",
+   "pinyin": "Qiáoqiao, nǐ jīntiān zěnme chuān de zhème piàoliang?",
+   "ko": "어머 얘 좀 봐, 오늘 왜 이렇게 예쁘게 입었어?",
    "emotion": "teasing"
   },
   {
@@ -30,9 +30,9 @@
   {
    "num": 3,
    "speaker": "B",
-   "zh": "少骗我，你还换了口红。",
-   "pinyin": "Shǎo piàn wǒ, nǐ hái huàn le kǒuhóng.",
-   "ko": "거짓말 마, 립스틱도 바꿨잖아.",
+   "zh": "少骗我，新口红就是线索。",
+   "pinyin": "Shǎo piàn wǒ, xīn kǒuhóng jiùshì xiànsuǒ.",
+   "ko": "거짓말 마, 새 립스틱이 딱 단서잖아.",
    "emotion": "amused"
   },
   {
@@ -54,33 +54,33 @@
   {
    "num": 6,
    "speaker": "A",
-   "zh": "就是上次帮我修电脑的那个人。",
-   "pinyin": "Jiùshì shàng cì bāng wǒ xiū diànnǎo de nàge rén.",
-   "ko": "저번에 내 컴퓨터 고쳐 준 그 사람.",
+   "zh": "就是技术部帮我修电脑的那个男孩。",
+   "pinyin": "Jiùshì jìshùbù bāng wǒ xiū diànnǎo de nàge nánhái.",
+   "ko": "기술팀에서 내 컴퓨터 고쳐 준 그 남자.",
    "emotion": "shy"
   },
   {
    "num": 7,
    "speaker": "B",
-   "zh": "他啊！我早就看出来他对你有意思。",
-   "pinyin": "Tā a! Wǒ zǎo jiù kàn chūlai tā duì nǐ yǒu yìsi.",
-   "ko": "그 사람이구나! 너한테 마음 있는 거 난 진작 알아봤어.",
+   "zh": "他啊！所有人都看出来他对你有意思。",
+   "pinyin": "Tā a! Suǒyǒu rén dōu kàn chūlai tā duì nǐ yǒu yìsi.",
+   "ko": "그 사람이구나! 너한테 마음 있는 거 다들 알아봤는데.",
    "emotion": "excited"
   },
   {
    "num": 8,
    "speaker": "A",
-   "zh": "真的假的？我怎么没看出来？",
-   "pinyin": "Zhēn de jiǎ de? Wǒ zěnme méi kàn chūlai?",
-   "ko": "진짜야? 난 왜 몰랐지?",
+   "zh": "真的假的？我怎么一点都没意识到？",
+   "pinyin": "Zhēn de jiǎ de? Wǒ zěnme yìdiǎn dōu méi yìshi dào?",
+   "ko": "진짜야? 난 왜 전혀 눈치를 못 챘지?",
    "emotion": "surprised"
   },
   {
    "num": 9,
    "speaker": "B",
-   "zh": "他每天都来问你电脑好不好用。",
-   "pinyin": "Tā měi tiān dōu lái wèn nǐ diànnǎo hǎo bu hǎo yòng.",
-   "ko": "매일 와서 컴퓨터 잘 되냐고 물어봤잖아.",
+   "zh": "他每天都来看你，问系统好不好用。",
+   "pinyin": "Tā měi tiān dōu lái kàn nǐ, wèn xìtǒng hǎo bu hǎo yòng.",
+   "ko": "매일 너 보러 와서 시스템 잘 되냐고 물어봤잖아.",
    "emotion": "tsukkomi"
   },
   {
@@ -94,9 +94,9 @@
   {
    "num": 11,
    "speaker": "B",
-   "zh": "你快走吧，明天全都告诉我。",
-   "pinyin": "Nǐ kuài zǒu ba, míngtiān quán dōu gàosu wǒ.",
-   "ko": "얼른 가 봐, 내일 하나도 빼지 말고 다 말해 줘.",
+   "zh": "这可是大新闻，明天全都告诉我。",
+   "pinyin": "Zhè kě shì dà xīnwén, míngtiān quán dōu gàosu wǒ.",
+   "ko": "이거 완전 빅뉴스다, 내일 하나도 빼지 말고 다 말해 줘.",
    "emotion": "cheerful"
   }
  ],

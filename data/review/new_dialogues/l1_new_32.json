@@ -8,10 +8,7 @@
   "A": "{name}",
   "B": "丽丽(같이 여행 가는 친구)"
  },
- "learner_gender": [
-  "车厢",
-  "(기차) 객차"
- ],
+ "learner_gender": "M",
  "register": "chat",
  "turns": [
   {

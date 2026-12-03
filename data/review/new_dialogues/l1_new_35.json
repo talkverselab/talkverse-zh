@@ -8,10 +8,7 @@
   "A": "{name}",
   "B": "浩浩(처음 실제로 만나는 채팅 친구)"
  },
- "learner_gender": [
-  "辛苦",
-  "수고하다, 고생하다"
- ],
+ "learner_gender": "F",
  "register": "chat",
  "turns": [
   {
@@ -57,17 +54,17 @@
   {
    "num": 6,
    "speaker": "B",
-   "zh": "那不是我，那是我旁边的人。",
-   "pinyin": "Nà bú shì wǒ, nà shì wǒ pángbiān de rén.",
-   "ko": "그거 나 아니야, 내 옆 사람이야.",
+   "zh": "那不是我，是我旁边的先生。",
+   "pinyin": "Nà bú shì wǒ, shì wǒ pángbiān de xiānsheng.",
+   "ko": "그거 나 아니야, 내 옆에 계신 분이야.",
    "emotion": "amused"
   },
   {
    "num": 7,
    "speaker": "A",
-   "zh": "哈哈，找到你了，别动！",
-   "pinyin": "Hāhā, zhǎodào nǐ le, bié dòng!",
-   "ko": "하하, 찾았다, 가만있어!",
+   "zh": "哈哈，找到你了，站那儿别动！",
+   "pinyin": "Hāhā, zhǎodào nǐ le, zhàn nàr bié dòng!",
+   "ko": "하하, 찾았다, 거기 가만히 서 있어!",
    "emotion": "excited"
   },
   {

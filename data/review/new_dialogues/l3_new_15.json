@@ -46,9 +46,9 @@
   {
    "num": 5,
    "speaker": "B",
-   "zh": "行吧。那看个电影？你不是说有部新片特别好看吗？",
-   "pinyin": "Xíng ba. Nà kàn gè diànyǐng? Nǐ bú shì shuō yǒu bù xīn piàn tèbié hǎokàn ma?",
-   "ko": "그래, 뭐. 영화나 볼까? 새로 나온 거 진짜 재밌다고 했잖아.",
+   "zh": "行吧。那看个电影？你喜欢的那个演员不是有新作品吗？",
+   "pinyin": "Xíng ba. Nà kàn gè diànyǐng? Nǐ xǐhuan de nàge yǎnyuán bú shì yǒu xīn zuòpǐn ma?",
+   "ko": "그래, 뭐. 영화나 볼까? 네가 좋아하는 그 배우 새 작품 나왔다며.",
    "emotion": "neutral"
   },
   {
@@ -70,9 +70,9 @@
   {
    "num": 8,
    "speaker": "A",
-   "zh": "手柄只剩一个好的，另一个上次被你弄坏了。",
-   "pinyin": "Shǒubǐng zhǐ shèng yí gè hǎo de, lìng yí gè shàng cì bèi nǐ nòng huài le.",
-   "ko": "패드가 멀쩡한 게 하나밖에 없어. 다른 하나는 지난번에 네가 망가뜨렸잖아.",
+   "zh": "手柄只剩一个旧的，另一个上次被你弄坏了。",
+   "pinyin": "Shǒubǐng zhǐ shèng yí gè jiù de, lìng yí gè shàng cì bèi nǐ nòng huài le.",
+   "ko": "패드가 낡은 거 하나밖에 안 남았어. 다른 하나는 지난번에 네가 망가뜨렸잖아.",
    "emotion": "neutral"
   },
   {
@@ -86,37 +86,21 @@
   {
    "num": 10,
    "speaker": "A",
-   "zh": "好好好，算我的。那咱们出去走走？",
-   "pinyin": "Hǎo hǎo hǎo, suàn wǒ de. Nà zánmen chūqù zǒuzou?",
-   "ko": "알았어, 알았어. 내 잘못인 걸로 해. 그럼 나가서 좀 걸을까?",
+   "zh": "好好好，算我的。那就没办法了，咱们各玩各的手机吧。",
+   "pinyin": "Hǎo hǎo hǎo, suàn wǒ de. Nà jiù méi bànfǎ le, zánmen gè wán gè de shǒujī ba.",
+   "ko": "알았어, 알았어. 내 잘못인 걸로 해. 그럼 어쩔 수 없네. 각자 휴대폰이나 하자.",
    "emotion": "amused"
   },
   {
    "num": 11,
    "speaker": "B",
-   "zh": "外面三十八度，出去走一圈咱们俩都得热死。",
-   "pinyin": "Wàimiàn sānshíbā dù, chūqù zǒu yì quān zánmen liǎ dōu děi rè sǐ.",
-   "ko": "밖이 삼십팔 도야. 한 바퀴 돌았다간 우리 둘 다 더워 죽어.",
-   "emotion": "tsukkomi"
-  },
-  {
-   "num": 12,
-   "speaker": "A",
-   "zh": "那就没办法了，咱们各玩各的手机吧。",
-   "pinyin": "Nà jiù méi bànfǎ le, zánmen gè wán gè de shǒujī ba.",
-   "ko": "그럼 어쩔 수 없네. 각자 휴대폰이나 하자.",
-   "emotion": "neutral"
-  },
-  {
-   "num": 13,
-   "speaker": "B",
-   "zh": "我坐了四十分钟地铁过来，就是为了跟你一起玩手机？",
-   "pinyin": "Wǒ zuò le sìshí fēnzhōng dìtiě guòlái, jiùshì wèile gēn nǐ yìqǐ wán shǒujī?",
-   "ko": "내가 지하철을 사십 분이나 타고 온 게 너랑 같이 휴대폰 하려고야?",
+   "zh": "我坐四十分钟地铁，就为了跟你一起玩手机？滚吧你！",
+   "pinyin": "Wǒ zuò sìshí fēnzhōng dìtiě, jiù wèile gēn nǐ yìqǐ wán shǒujī? Gǔn ba nǐ!",
+   "ko": "내가 지하철을 사십 분 타고 온 게 너랑 같이 휴대폰 하려고야? 꺼져, 좀!",
    "emotion": "shout"
   },
   {
-   "num": 14,
+   "num": 12,
    "speaker": "A",
    "zh": "别生气，我点外卖，你想吃什么随便点。",
    "pinyin": "Bié shēngqì, wǒ diǎn wàimài, nǐ xiǎng chī shénme suíbiàn diǎn.",
@@ -124,7 +108,7 @@
    "emotion": "gentle"
   },
   {
-   "num": 15,
+   "num": 13,
    "speaker": "B",
    "zh": "早说嘛！那我可要多点几个菜了，你别心疼。",
    "pinyin": "Zǎo shuō ma! Nà wǒ kě yào duō diǎn jǐ gè cài le, nǐ bié xīnténg.",
@@ -132,11 +116,11 @@
    "emotion": "excited"
   },
   {
-   "num": 16,
+   "num": 14,
    "speaker": "A",
-   "zh": "点吧点吧，吃完你得陪我待到晚上。",
-   "pinyin": "Diǎn ba diǎn ba, chī wán nǐ děi péi wǒ dāi dào wǎnshang.",
-   "ko": "시켜, 시켜. 대신 다 먹고 저녁까지 나랑 있어 줘야 돼.",
+   "zh": "点吧点吧，吃的我来搞定，你得陪我待到晚上。",
+   "pinyin": "Diǎn ba diǎn ba, chī de wǒ lái gǎodìng, nǐ děi péi wǒ dāi dào wǎnshang.",
+   "ko": "시켜, 시켜. 먹을 건 내가 책임질게. 대신 저녁까지 나랑 있어 줘야 돼.",
    "emotion": "cheerful"
   }
  ],
@@ -186,7 +170,7 @@
  ],
  "dictation": [
   6,
-  12
+  10
  ],
  "outside": [
   {
@@ -200,10 +184,6 @@
   {
    "zh": "地铁",
    "ko": "지하철"
-  },
-  {
-   "zh": "新片",
-   "ko": "새로 나온 영화"
   }
  ]
 }

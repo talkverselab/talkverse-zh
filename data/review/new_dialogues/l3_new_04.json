@@ -22,9 +22,9 @@
   {
    "num": 2,
    "speaker": "A",
-   "zh": "没问题，你站过去一点，后面的山特别好看。",
-   "pinyin": "Méi wèntí, nǐ zhàn guòqù yìdiǎn, hòumiàn de shān tèbié hǎokàn.",
-   "ko": "그럼요. 저쪽으로 조금만 가 보세요. 뒤에 산이 진짜 예뻐요.",
+   "zh": "没问题，你再靠近那边一点，后面的森林特别好看。",
+   "pinyin": "Méi wèntí, nǐ zài kàojìn nàbiān yìdiǎn, hòumiàn de sēnlín tèbié hǎokàn.",
+   "ko": "그럼요. 저쪽으로 조금만 더 가 보세요. 뒤에 숲이 진짜 예뻐요.",
    "emotion": "cheerful"
   },
   {
@@ -38,9 +38,9 @@
   {
    "num": 4,
    "speaker": "A",
-   "zh": "对不起对不起，我拍照确实不怎么样。",
-   "pinyin": "Duìbuqǐ duìbuqǐ, wǒ pāizhào quèshí bù zěnmeyàng.",
-   "ko": "죄송해요, 죄송해요. 제가 사진을 진짜 잘 못 찍어요.",
+   "zh": "对不起对不起，我尽力了，我拍照确实不怎么样。",
+   "pinyin": "Duìbuqǐ duìbuqǐ, wǒ jìnlì le, wǒ pāizhào quèshí bù zěnmeyàng.",
+   "ko": "죄송해요, 죄송해요. 나름 최선을 다한 건데, 제가 사진을 진짜 잘 못 찍어요.",
    "emotion": "flustered"
   },
   {
@@ -54,33 +54,33 @@
   {
    "num": 6,
    "speaker": "A",
-   "zh": "这样吗？好，我数到三，一，二，三！",
-   "pinyin": "Zhèyàng ma? Hǎo, wǒ shǔ dào sān, yī, èr, sān!",
-   "ko": "이렇게요? 자, 셋 셀게요. 하나, 둘, 셋!",
+   "zh": "这样吗？好，把帽子拿下来，一，二，三！",
+   "pinyin": "Zhèyàng ma? Hǎo, bǎ màozi ná xiàlái, yī, èr, sān!",
+   "ko": "이렇게요? 좋아요, 모자 벗어 보세요. 하나, 둘, 셋!",
    "emotion": "cheerful"
   },
   {
    "num": 7,
    "speaker": "B",
-   "zh": "这张好多了！你也是一个人来爬山的吗？",
-   "pinyin": "Zhè zhāng hǎo duō le! Nǐ yě shì yí gè rén lái páshān de ma?",
-   "ko": "이건 훨씬 낫네요! 그쪽도 혼자 산에 온 거예요?",
+   "zh": "这张太棒了！你也是一个人来爬山的吗？",
+   "pinyin": "Zhè zhāng tài bàng le! Nǐ yě shì yí gè rén lái páshān de ma?",
+   "ko": "이건 너무 잘 나왔어요! 그쪽도 혼자 산에 온 거예요?",
    "emotion": "excited"
   },
   {
    "num": 8,
    "speaker": "A",
-   "zh": "对，本来约了朋友，他早上起不来，我就自己来了。",
-   "pinyin": "Duì, běnlái yuē le péngyou, tā zǎoshang qǐ bu lái, wǒ jiù zìjǐ lái le.",
-   "ko": "네, 원래 친구랑 오기로 했는데 걔가 아침에 못 일어나서 그냥 혼자 왔어요.",
+   "zh": "对，本来约了朋友，他早上起不来，我就自己出发了。",
+   "pinyin": "Duì, běnlái yuē le péngyou, tā zǎoshang qǐ bu lái, wǒ jiù zìjǐ chūfā le.",
+   "ko": "네, 원래 친구랑 오기로 했는데 걔가 아침에 못 일어나서 그냥 혼자 출발했어요.",
    "emotion": "amused"
   },
   {
    "num": 9,
    "speaker": "B",
-   "zh": "我也差不多，我朋友爬到一半说腿疼，坐车下去了。",
-   "pinyin": "Wǒ yě chàbuduō, wǒ péngyou pá dào yíbàn shuō tuǐ téng, zuò chē xiàqù le.",
-   "ko": "저도 비슷해요. 제 친구는 반쯤 올라오다 다리 아프다고 차 타고 내려갔어요.",
+   "zh": "我也差不多，我朋友爬到一半说脚疼，坐车下去了。",
+   "pinyin": "Wǒ yě chàbuduō, wǒ péngyou pá dào yíbàn shuō jiǎo téng, zuò chē xiàqù le.",
+   "ko": "저도 비슷해요. 제 친구는 반쯤 올라오다 발 아프다고 차 타고 내려갔어요.",
    "emotion": "amused"
   },
   {
@@ -94,17 +94,17 @@
   {
    "num": 11,
    "speaker": "B",
-   "zh": "就是！来，我也给你拍一张，包你满意。",
-   "pinyin": "Jiùshì! Lái, wǒ yě gěi nǐ pāi yì zhāng, bāo nǐ mǎnyì.",
-   "ko": "그러니까요! 자, 저도 한 장 찍어 줄게요. 마음에 쏙 들 거예요.",
+   "zh": "就是！来，我也给你拍一张，保证完成任务，包你满意。",
+   "pinyin": "Jiùshì! Lái, wǒ yě gěi nǐ pāi yì zhāng, bǎozhèng wánchéng rènwu, bāo nǐ mǎnyì.",
+   "ko": "그러니까요! 자, 저도 한 장 찍어 줄게요. 임무 완수 보장, 마음에 쏙 들 거예요.",
    "emotion": "cheerful"
   },
   {
    "num": 12,
    "speaker": "A",
-   "zh": "那麻烦你了，把我拍得高一点啊。",
-   "pinyin": "Nà máfan nǐ le, bǎ wǒ pāi de gāo yìdiǎn a.",
-   "ko": "그럼 부탁할게요. 저는 좀 길게 찍어 줘요.",
+   "zh": "那麻烦你了，距离远一点，把我拍得高一点啊。",
+   "pinyin": "Nà máfan nǐ le, jùlí yuǎn yìdiǎn, bǎ wǒ pāi de gāo yìdiǎn a.",
+   "ko": "그럼 부탁할게요. 좀 멀리서, 저는 길게 찍어 줘요.",
    "emotion": "teasing"
   },
   {
@@ -118,9 +118,9 @@
   {
    "num": 14,
    "speaker": "A",
-   "zh": "认识，一起走吧，路上还能互相拍照。",
-   "pinyin": "Rènshi, yìqǐ zǒu ba, lù shang hái néng hùxiāng pāizhào.",
-   "ko": "알아요. 같이 가요. 가면서 서로 사진도 찍어 주고요.",
+   "zh": "认识，一起走吧，一边走一边拍，什么都不会错过。",
+   "pinyin": "Rènshi, yìqǐ zǒu ba, yìbiān zǒu yìbiān pāi, shénme dōu bú huì cuòguò.",
+   "ko": "알아요. 같이 가요. 걸으면서 찍으면 하나도 안 놓칠 거예요.",
    "emotion": "gentle"
   },
   {
@@ -138,12 +138,6 @@
    "pinyin": "bù zěnmeyàng",
    "ko": "별로다, 잘 못한다",
    "when": "솜씨나 수준이 좋지 않다고 말할 때"
-  },
-  {
-   "zh": "好多了",
-   "pinyin": "hǎo duō le",
-   "ko": "훨씬 낫다",
-   "when": "아까보다 눈에 띄게 나아졌을 때"
   },
   {
    "zh": "起不来",

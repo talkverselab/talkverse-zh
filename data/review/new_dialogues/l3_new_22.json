@@ -14,17 +14,17 @@
   {
    "num": 1,
    "speaker": "B",
-   "zh": "{name}，就看这部恐怖片吧，听说特别吓人。",
-   "pinyin": "{name}, jiù kàn zhè bù kǒngbùpiàn ba, tīngshuō tèbié xiàrén.",
-   "ko": "{name}, 그냥 이 공포 영화 보자. 엄청 무섭대.",
+   "zh": "{name}，就看这部恐怖片吧，听说里面的鬼特别吓人。",
+   "pinyin": "{name}, jiù kàn zhè bù kǒngbùpiàn ba, tīngshuō lǐmian de guǐ tèbié xiàrén.",
+   "ko": "{name}, 그냥 이 공포 영화 보자. 거기 나오는 귀신이 엄청 무섭대.",
    "emotion": "excited"
   },
   {
    "num": 2,
    "speaker": "A",
-   "zh": "不要，我胆子小，看完晚上睡不着。",
-   "pinyin": "Búyào, wǒ dǎnzi xiǎo, kàn wán wǎnshang shuì bu zháo.",
-   "ko": "싫어, 나 겁 많아서 보고 나면 밤에 잠 못 자.",
+   "zh": "不要，我胆子小，心脏受不了，晚上会睡不着。",
+   "pinyin": "Búyào, wǒ dǎnzi xiǎo, xīnzàng shòubuliǎo, wǎnshang huì shuì bu zháo.",
+   "ko": "싫어, 나 겁 많아서 심장이 못 버텨. 밤에 잠도 못 잘 거야.",
    "emotion": "worried"
   },
   {
@@ -38,17 +38,17 @@
   {
    "num": 4,
    "speaker": "A",
-   "zh": "上次你也这么说，结果你叫得比我还大声。",
-   "pinyin": "Shàngcì nǐ yě zhème shuō, jiéguǒ nǐ jiào de bǐ wǒ hái dàshēng.",
-   "ko": "저번에도 그렇게 말해 놓고 네가 나보다 더 크게 소리 질렀잖아.",
+   "zh": "上次你也这么说，结果魔鬼一出来，你叫得比我还大声。",
+   "pinyin": "Shàngcì nǐ yě zhème shuō, jiéguǒ móguǐ yì chūlái, nǐ jiào de bǐ wǒ hái dàshēng.",
+   "ko": "저번에도 그렇게 말해 놓고, 악마가 나오자마자 네가 나보다 더 크게 소리 질렀잖아.",
    "emotion": "tsukkomi"
   },
   {
    "num": 5,
    "speaker": "B",
-   "zh": "那次是意外！旁边的人突然站起来，谁不害怕？",
-   "pinyin": "Nàcì shì yìwài! Pángbiān de rén tūrán zhàn qǐlai, shéi bú hàipà?",
-   "ko": "그건 사고였어! 옆 사람이 갑자기 일어나는데 누가 안 놀라?",
+   "zh": "那次是意外！那只怪物突然冲出来，谁能冷静？",
+   "pinyin": "Nàcì shì yìwài! Nà zhī guàiwù tūrán chōng chūlái, shéi néng lěngjìng?",
+   "ko": "그건 사고였어! 그 괴물이 갑자기 튀어나오는데 누가 침착할 수 있어?",
    "emotion": "flustered"
   },
   {
@@ -70,25 +70,25 @@
   {
    "num": 8,
    "speaker": "A",
-   "zh": "这部喜剧怎么样？评分挺高的。",
-   "pinyin": "Zhè bù xǐjù zěnmeyàng? Píngfēn tǐng gāo de.",
-   "ko": "이 코미디 어때? 평점 꽤 높던데.",
+   "zh": "这部喜剧怎么样？这个导演的电影我都看过。",
+   "pinyin": "Zhè bù xǐjù zěnmeyàng? Zhège dǎoyǎn de diànyǐng wǒ dōu kàn guò.",
+   "ko": "이 코미디 어때? 이 감독 영화는 내가 다 봤거든.",
    "emotion": "cheerful"
   },
   {
    "num": 9,
    "speaker": "B",
-   "zh": "喜剧在家也能看，来电影院就得看刺激的。",
-   "pinyin": "Xǐjù zàijiā yě néng kàn, lái diànyǐngyuàn jiù děi kàn cìjī de.",
-   "ko": "코미디는 집에서도 볼 수 있잖아. 영화관에 왔으면 짜릿한 걸 봐야지.",
+   "zh": "喜剧在家也能看，来电影院就该尝试点刺激的。",
+   "pinyin": "Xǐjù zàijiā yě néng kàn, lái diànyǐngyuàn jiù gāi chángshì diǎn cìjī de.",
+   "ko": "코미디는 집에서도 볼 수 있잖아. 영화관에 왔으면 좀 짜릿한 걸 시도해 봐야지.",
    "emotion": "annoyed"
   },
   {
    "num": 10,
    "speaker": "A",
-   "zh": "那这样吧，石头剪刀布，谁赢听谁的。",
-   "pinyin": "Nà zhèyàng ba, shítou jiǎndāo bù, shéi yíng tīng shéi de.",
-   "ko": "그럼 이렇게 하자. 가위바위보 해서 이긴 사람 말 듣기.",
+   "zh": "那这样吧，石头剪刀布，谁赢听谁的，这样最公平。",
+   "pinyin": "Nà zhèyàng ba, shítou jiǎndāo bù, shéi yíng tīng shéi de, zhèyàng zuì gōngpíng.",
+   "ko": "그럼 이렇게 하자. 가위바위보 해서 이긴 사람 말 듣기. 그게 제일 공평해.",
    "emotion": "neutral"
   },
   {
@@ -111,16 +111,16 @@
    "num": 13,
    "speaker": "B",
    "zh": "等一下，三局两胜行不行？",
-   "pinyin": "Děng yíxià, sān jú liǎng shèng xíng buxíng?",
+   "pinyin": "Děng yíxià, sān jú liǎng shèng xíng bu xíng?",
    "ko": "잠깐만, 삼세판으로 하면 안 돼?",
    "emotion": "flustered"
   },
   {
    "num": 14,
    "speaker": "A",
-   "zh": "说话不算话是吧？快去排队。",
-   "pinyin": "Shuōhuà bú suàn huà shì ba? Kuài qù páiduì.",
-   "ko": "말 바꾸기야? 얼른 가서 줄이나 서.",
+   "zh": "说话不算话是吧？别这么激动，快去排队。",
+   "pinyin": "Shuōhuà bú suàn huà shì ba? Bié zhème jīdòng, kuài qù páiduì.",
+   "ko": "말 바꾸기야? 그렇게 흥분하지 말고 얼른 가서 줄이나 서.",
    "emotion": "tsukkomi"
   }
  ],
@@ -224,10 +224,6 @@
   {
    "zh": "胆子",
    "ko": "담력, 배짱"
-  },
-  {
-   "zh": "评分",
-   "ko": "평점"
   }
  ]
 }

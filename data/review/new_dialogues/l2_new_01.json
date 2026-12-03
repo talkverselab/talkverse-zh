@@ -38,13 +38,29 @@
   {
    "num": 4,
    "speaker": "A",
-   "zh": "所以我就是个凑数的？",
-   "pinyin": "Suǒyǐ wǒ jiùshì ge còushù de?",
-   "ko": "그러니까 난 그냥 머릿수 채우는 거네?",
+   "zh": "什么电影？爱情的吗？",
+   "pinyin": "Shénme diànyǐng? Àiqíng de ma?",
+   "ko": "무슨 영화? 로맨스야?",
    "emotion": "teasing"
   },
   {
    "num": 5,
+   "speaker": "B",
+   "zh": "想得美，是探员抓凶手的那种。",
+   "pinyin": "Xiǎng de měi, shì tànyuán zhuā xiōngshǒu de nà zhǒng.",
+   "ko": "꿈 깨, 수사관이 범인 잡는 그런 거야.",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "zh": "所以我只是被你利用一下？",
+   "pinyin": "Suǒyǐ wǒ zhǐshì bèi nǐ lìyòng yíxià?",
+   "ko": "그러니까 난 그냥 잠깐 이용당하는 거네?",
+   "emotion": "teasing"
+  },
+  {
+   "num": 7,
    "speaker": "B",
    "zh": "你想多了，爱来不来。",
    "pinyin": "Nǐ xiǎng duō le, ài lái bù lái.",
@@ -52,31 +68,31 @@
    "emotion": "tsukkomi"
   },
   {
-   "num": 6,
+   "num": 8,
    "speaker": "A",
-   "zh": "来来来，我请你喝咖啡。",
-   "pinyin": "Lái lái lái, wǒ qǐng nǐ hē kāfēi.",
-   "ko": "갈게 갈게, 커피는 내가 살게.",
+   "zh": "来来来，这可是你第一次邀请我。",
+   "pinyin": "Lái lái lái, zhè kě shì nǐ dì yī cì yāoqǐng wǒ.",
+   "ko": "갈게 갈게, 네가 나를 부른 건 이번이 처음이잖아.",
    "emotion": "cheerful"
   },
   {
-   "num": 7,
+   "num": 9,
    "speaker": "B",
-   "zh": "这还差不多。",
-   "pinyin": "Zhè hái chàbuduō.",
-   "ko": "그래야 말이 되지.",
+   "zh": "这还差不多。咖啡你请，这是交易。",
+   "pinyin": "Zhè hái chàbuduō. Kāfēi nǐ qǐng, zhè shì jiāoyì.",
+   "ko": "그래야 말이 되지. 커피는 네가 사, 이건 거래야.",
    "emotion": "amused"
   },
   {
-   "num": 8,
+   "num": 10,
    "speaker": "A",
-   "zh": "不过你为什么第一个问我？",
-   "pinyin": "Búguò nǐ wèi shénme dì yī gè wèn wǒ?",
-   "ko": "근데 왜 나한테 제일 먼저 물어봤어?",
+   "zh": "不过你身边朋友不少，为什么问我？",
+   "pinyin": "Búguò nǐ shēnbiān péngyou bù shǎo, wèi shénme wèn wǒ?",
+   "ko": "근데 너 주변에 친구도 많은데 왜 나한테 물어봤어?",
    "emotion": "teasing"
   },
   {
-   "num": 9,
+   "num": 11,
    "speaker": "B",
    "zh": "因为……别人我也不想问。",
    "pinyin": "Yīnwèi…… biéren wǒ yě bù xiǎng wèn.",
@@ -84,7 +100,7 @@
    "emotion": "shy"
   },
   {
-   "num": 10,
+   "num": 12,
    "speaker": "A",
    "zh": "那明天见，我去接你。",
    "pinyin": "Nà míngtiān jiàn, wǒ qù jiē nǐ.",
@@ -116,17 +132,19 @@
    "pinyin": "zhè hái chàbuduō",
    "ko": "그래야 말이 되지",
    "when": "상대가 태도를 고쳐서 그제야 마음에 들 때"
+  },
+  {
+   "zh": "想得美",
+   "pinyin": "xiǎng de měi",
+   "ko": "꿈 깨, 김칫국 마시지 마",
+   "when": "상대가 제멋대로 좋은 쪽으로 넘겨짚을 때"
   }
  ],
  "dictation": [
-  5,
-  7
+  7,
+  9
  ],
  "outside": [
-  {
-   "zh": "凑数",
-   "ko": "머릿수만 채우다"
-  },
   {
    "zh": "电影票",
    "ko": "영화표"

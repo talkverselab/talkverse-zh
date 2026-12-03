@@ -8,10 +8,7 @@
   "A": "{name}",
   "B": "天宇(썸 타는 사이)"
  },
- "learner_gender": [
-  "紧张",
-  "긴장하다"
- ],
+ "learner_gender": "F",
  "register": "chat",
  "turns": [
   {
@@ -57,9 +54,9 @@
   {
    "num": 6,
    "speaker": "B",
-   "zh": "等一下，我先喝口水。",
-   "pinyin": "Děng yíxià, wǒ xiān hē kǒu shuǐ.",
-   "ko": "잠깐만, 물 한 모금만 마시고.",
+   "zh": "呃，等一下，我先喝口水。",
+   "pinyin": "È, děng yíxià, wǒ xiān hē kǒu shuǐ.",
+   "ko": "어, 잠깐만, 물 한 모금만 마시고.",
    "emotion": "flustered"
   },
   {
@@ -73,9 +70,9 @@
   {
    "num": 8,
    "speaker": "B",
-   "zh": "谁紧张了，你快打吧！",
-   "pinyin": "Shéi jǐnzhāng le, nǐ kuài dǎ ba!",
-   "ko": "누가 긴장했대, 빨리 걸기나 해!",
+   "zh": "谁紧张了，我在练习说喂。",
+   "pinyin": "Shéi jǐnzhāng le, wǒ zài liànxí shuō wéi.",
+   "ko": "누가 긴장했대, ‘여보세요’ 연습하는 중이야.",
    "emotion": "tsukkomi"
   }
  ],
@@ -127,6 +124,10 @@
   {
    "zh": "紧张",
    "ko": "긴장하다"
+  },
+  {
+   "zh": "练习",
+   "ko": "연습하다"
   }
  ]
 }

@@ -38,9 +38,9 @@
   {
    "num": 4,
    "speaker": "B",
-   "zh": "你家不是在学校后面吗？",
-   "pinyin": "Nǐ jiā bú shì zài xuéxiào hòumiàn ma?",
-   "ko": "너희 집 학교 뒤쪽 아니야?",
+   "zh": "你的公寓不是在学校后面吗？",
+   "pinyin": "Nǐ de gōngyù bú shì zài xuéxiào hòumiàn ma?",
+   "ko": "네 원룸은 학교 뒤쪽 아니야?",
    "emotion": "surprised"
   },
   {
@@ -62,10 +62,10 @@
   {
    "num": 7,
    "speaker": "A",
-   "zh": "你一直都走这么快吗？",
-   "pinyin": "Nǐ yìzhí dōu zǒu zhème kuài ma?",
-   "ko": "너 원래 이렇게 빨리 걸어?",
-   "emotion": "teasing"
+   "zh": "你越来越快了，等等我！",
+   "pinyin": "Nǐ yuè lái yuè kuài le, děngděng wǒ!",
+   "ko": "너 점점 빨라지잖아, 같이 가!",
+   "emotion": "tsukkomi"
   },
   {
    "num": 8,
@@ -86,10 +86,26 @@
   {
    "num": 10,
    "speaker": "B",
-   "zh": "我送你回去吧，反正我也想多走走。",
-   "pinyin": "Wǒ sòng nǐ huíqu ba, fǎnzhèng wǒ yě xiǎng duō zǒuzou.",
-   "ko": "내가 데려다줄게, 어차피 나도 좀 더 걷고 싶어.",
+   "zh": "周围这么黑，我送你回去吧。",
+   "pinyin": "Zhōuwéi zhème hēi, wǒ sòng nǐ huíqu ba.",
+   "ko": "주변이 이렇게 어두운데, 내가 데려다줄게.",
    "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "zh": "那你可别走到一半就放弃。",
+   "pinyin": "Nà nǐ kě bié zǒu dào yíbàn jiù fàngqì.",
+   "ko": "그럼 가다가 중간에 포기하기 없기야.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "zh": "放心，走不动了你再送我回来。",
+   "pinyin": "Fàngxīn, zǒu bu dòng le nǐ zài sòng wǒ huílai.",
+   "ko": "걱정 마, 못 걷겠으면 네가 다시 나를 데려다주면 되지.",
+   "emotion": "amused"
   }
  ],
  "keys": [
@@ -116,12 +132,6 @@
    "pinyin": "wǒ sòng nǐ huíqu ba",
    "ko": "내가 데려다줄게",
    "when": "헤어지기 아쉬워 집까지 바래다주겠다고 할 때"
-  },
-  {
-   "zh": "反正",
-   "pinyin": "fǎnzhèng",
-   "ko": "어차피",
-   "when": "핑계를 대며 부담을 덜어 줄 때"
   }
  ],
  "dictation": [

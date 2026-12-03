@@ -8,10 +8,7 @@
   "A": "{name}",
   "B": "小美(친한 친구)"
  },
- "learner_gender": [
-  "发",
-  "보내다, (월급이) 나오다"
- ],
+ "learner_gender": "M",
  "register": "chat",
  "turns": [
   {
@@ -41,17 +38,17 @@
   {
    "num": 4,
    "speaker": "B",
-   "zh": "看不出来，你吃了没事吧？",
-   "pinyin": "Kàn bu chūlái, nǐ chī le méi shì ba?",
-   "ko": "안 보여, 너 먹고 괜찮은 거지?",
+   "zh": "看不出来，鸡蛋怎么变成这样？",
+   "pinyin": "Kàn bu chūlái, jīdàn zěnme biànchéng zhèyàng?",
+   "ko": "안 보여, 계란이 어쩌다 이렇게 됐어?",
    "emotion": "worried"
   },
   {
    "num": 5,
    "speaker": "A",
-   "zh": "味道还可以，就是有点苦。",
-   "pinyin": "Wèidào hái kěyǐ, jiùshì yǒudiǎn kǔ.",
-   "ko": "맛은 괜찮아, 좀 쓸 뿐이야.",
+   "zh": "味道还可以，没有生命危险。",
+   "pinyin": "Wèidào hái kěyǐ, méiyǒu shēngmìng wēixiǎn.",
+   "ko": "맛은 괜찮아, 목숨이 위험하진 않아.",
    "emotion": "flustered"
   },
   {
@@ -119,10 +116,6 @@
   {
    "zh": "味道",
    "ko": "맛"
-  },
-  {
-   "zh": "苦",
-   "ko": "쓰다(맛)"
   },
   {
    "zh": "下次",

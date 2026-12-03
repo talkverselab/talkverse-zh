@@ -3,7 +3,7 @@
  "level": "L3",
  "part": "쇼핑·맛집",
  "title": "버스 떠나기 직전 기념품 가게에서 가족 선물 고르기",
- "scene": "여행 마지막 날 기념품 가게, 버스 출발이 코앞인데 {name}이 아직 선물을 못 골라 팅팅이 재촉한다.",
+ "scene": "여행 마지막 날 기념품 가게, 공항 가는 버스 출발이 코앞인데 {name}이 아직 선물을 못 골라 팅팅이 재촉한다.",
  "speakers": {
   "A": "{name}",
   "B": "婷婷(같이 여행 온 친구)"
@@ -14,9 +14,9 @@
   {
    "num": 1,
    "speaker": "B",
-   "zh": "{name}，你挑好了没有？车快开了。",
-   "pinyin": "{name}, nǐ tiāo hǎo le méiyǒu? Chē kuài kāi le.",
-   "ko": "{name}, 다 골랐어? 버스 곧 출발해.",
+   "zh": "{name}，你挑好了没有？去机场的车快开了。",
+   "pinyin": "{name}, nǐ tiāo hǎo le méiyǒu? Qù jīchǎng de chē kuài kāi le.",
+   "ko": "{name}, 다 골랐어? 공항 가는 버스 곧 출발해.",
    "emotion": "worried"
   },
   {
@@ -30,9 +30,9 @@
   {
    "num": 3,
    "speaker": "B",
-   "zh": "买茶叶吧，这里的茶很有名，长辈都喜欢。",
-   "pinyin": "Mǎi cháyè ba, zhèlǐ de chá hěn yǒumíng, zhǎngbèi dōu xǐhuan.",
-   "ko": "찻잎 사. 여기 차 유명하잖아. 어른들은 다 좋아하셔.",
+   "zh": "来到这里就得买茶叶，这里的茶有名，大人都喜欢。",
+   "pinyin": "Lái dào zhèlǐ jiù děi mǎi cháyè, zhèlǐ de chá yǒumíng, dàren dōu xǐhuan.",
+   "ko": "여기까지 왔으면 찻잎을 사야지. 여기 차 유명하잖아. 어른들은 다 좋아하셔.",
    "emotion": "cheerful"
   },
   {
@@ -78,9 +78,9 @@
   {
    "num": 9,
    "speaker": "B",
-   "zh": "买点当地的特产吧，吃的最保险，吃完就没了，不占地方。",
-   "pinyin": "Mǎi diǎn dāngdì de tèchǎn ba, chī de zuì bǎoxiǎn, chī wán jiù méi le, bú zhàn dìfang.",
-   "ko": "여기 특산물 좀 사. 먹는 게 제일 무난해. 먹으면 없어지니까 자리도 안 차지하고.",
+   "zh": "买点当地的特产吧，比如吃的，吃完就没了，不占空间。",
+   "pinyin": "Mǎi diǎn dāngdì de tèchǎn ba, bǐrú chī de, chī wán jiù méi le, bú zhàn kōngjiān.",
+   "ko": "여기 특산물 좀 사. 예를 들면 먹을 거. 먹으면 없어지니까 자리도 안 차지하고.",
    "emotion": "neutral"
   },
   {
@@ -110,9 +110,9 @@
   {
    "num": 13,
    "speaker": "B",
-   "zh": "你到底有几个朋友啊？车真的要开了！",
-   "pinyin": "Nǐ dàodǐ yǒu jǐge péngyou a? Chē zhēnde yào kāi le!",
-   "ko": "넌 대체 친구가 몇 명이야? 버스 진짜 떠난다니까!",
+   "zh": "你到底有几个朋友啊？再不走，你就留下来吧！",
+   "pinyin": "Nǐ dàodǐ yǒu jǐge péngyou a? Zài bù zǒu, nǐ jiù liúxiàlái ba!",
+   "ko": "넌 대체 친구가 몇 명이야? 지금 안 가면 넌 그냥 여기 남아!",
    "emotion": "annoyed"
   },
   {
@@ -126,9 +126,9 @@
   {
    "num": 15,
    "speaker": "B",
-   "zh": "我先去让司机等一下，你快点！",
-   "pinyin": "Wǒ xiān qù ràng sījī děng yíxià, nǐ kuàidiǎn!",
-   "ko": "내가 먼저 가서 기사님한테 좀 기다려 달라고 할게. 빨리 와!",
+   "zh": "我先去让司机等一下，你别到处看了！",
+   "pinyin": "Wǒ xiān qù ràng sījī děng yíxià, nǐ bié dàochù kàn le!",
+   "ko": "내가 먼저 가서 기사님한테 좀 기다려 달라고 할게. 여기저기 그만 봐!",
    "emotion": "shout"
   },
   {
@@ -194,10 +194,6 @@
    "ko": "스카프"
   },
   {
-   "zh": "保险",
-   "ko": "무난하다, 안전하다"
-  },
-  {
    "zh": "冰箱",
    "ko": "냉장고"
   },
@@ -244,10 +240,6 @@
   {
    "zh": "道理",
    "ko": "일리, 이치"
-  },
-  {
-   "zh": "长辈",
-   "ko": "어른, 웃어른"
   },
   {
    "zh": "阿姨",

@@ -8,10 +8,7 @@
   "A": "{name}",
   "B": "欣欣(썸 타는 사이)"
  },
- "learner_gender": [
-  "晚安",
-  "잘 자"
- ],
+ "learner_gender": "M",
  "register": "chat",
  "turns": [
   {
@@ -65,8 +62,8 @@
   {
    "num": 7,
    "speaker": "A",
-   "zh": "你这么说，我更睡不着了。",
-   "pinyin": "Nǐ zhème shuō, wǒ gèng shuì bu zháo le.",
+   "zh": "你那样说，我更睡不着了。",
+   "pinyin": "Nǐ nàyàng shuō, wǒ gèng shuì bu zháo le.",
    "ko": "네가 그렇게 말하니까 더 잠이 안 오잖아.",
    "emotion": "flustered"
   },

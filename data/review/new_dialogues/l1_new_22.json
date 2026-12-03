@@ -8,10 +8,7 @@
   "A": "{name}",
   "B": "梦梦(오래 채팅해 온 친구)"
  },
- "learner_gender": [
-  "饭",
-  "밥"
- ],
+ "learner_gender": "M",
  "register": "chat",
  "turns": [
   {
@@ -25,9 +22,9 @@
   {
    "num": 2,
    "speaker": "A",
-   "zh": "行啊，你问吧。",
-   "pinyin": "Xíng a, nǐ wèn ba.",
-   "ko": "그럼, 물어봐.",
+   "zh": "行啊，任何问题，你问吧。",
+   "pinyin": "Xíng a, rènhé wèntí, nǐ wèn ba.",
+   "ko": "그럼, 무슨 질문이든 물어봐.",
    "emotion": "cheerful"
   },
   {

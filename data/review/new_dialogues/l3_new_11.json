@@ -38,10 +38,10 @@
   {
    "num": 4,
    "speaker": "A",
-   "zh": "点赞？我想想，哦，你说的是我表妹吧。",
-   "pinyin": "Diǎnzàn? Wǒ xiǎngxiang, ò, nǐ shuō de shì wǒ biǎomèi ba.",
-   "ko": "좋아요? 가만있자, 아, 내 사촌 동생 말하는 거구나.",
-   "emotion": "neutral"
+   "zh": "你这是在监视我吗？我想想，哦，那是我表妹。",
+   "pinyin": "Nǐ zhè shì zài jiānshì wǒ ma? Wǒ xiǎngxiang, ò, nà shì wǒ biǎomèi.",
+   "ko": "너 지금 나 감시하는 거야? 가만있자, 아, 그거 내 사촌 동생이야.",
+   "emotion": "surprised"
   },
   {
    "num": 5,
@@ -62,9 +62,9 @@
   {
    "num": 7,
    "speaker": "B",
-   "zh": "真的吗？那她为什么回你一个爱心？",
-   "pinyin": "Zhēn de ma? Nà tā wèi shénme huí nǐ yí gè àixīn?",
-   "ko": "진짜야? 그럼 걔는 왜 너한테 하트를 보냈는데?",
+   "zh": "那她为什么回你一个爱心？我可是有证据的。",
+   "pinyin": "Nà tā wèi shénme huí nǐ yí gè àixīn? Wǒ kě shì yǒu zhèngjù de.",
+   "ko": "그럼 걔는 왜 너한테 하트를 보냈는데? 나 증거 다 있어.",
    "emotion": "annoyed"
   },
   {
@@ -110,33 +110,17 @@
   {
    "num": 13,
    "speaker": "B",
-   "zh": "这张太难看了，快删掉！你怎么存这种照片啊！",
-   "pinyin": "Zhè zhāng tài nánkàn le, kuài shān diào! Nǐ zěnme cún zhè zhǒng zhàopiàn a!",
-   "ko": "이거 너무 못 나왔잖아. 빨리 지워! 이런 사진을 왜 갖고 있어!",
-   "emotion": "shout"
+   "zh": "这张太难看了！算了，这次就放过你，下次不准随便点赞。",
+   "pinyin": "Zhè zhāng tài nánkàn le! Suàn le, zhè cì jiù fàngguò nǐ, xià cì bù zhǔn suíbiàn diǎnzàn.",
+   "ko": "이건 너무 못 나왔잖아! 됐어, 이번엔 봐줄게. 다음부턴 아무 데나 좋아요 누르지 마.",
+   "emotion": "shout:这张太难看了！|amused:算了，这次就放过你，下次不准随便点赞。"
   },
   {
    "num": 14,
    "speaker": "A",
-   "zh": "不删，我觉得这张最可爱。",
-   "pinyin": "Bù shān, wǒ juéde zhè zhāng zuì kě'ài.",
-   "ko": "안 지워. 난 이 사진이 제일 귀여운데.",
-   "emotion": "gentle"
-  },
-  {
-   "num": 15,
-   "speaker": "B",
-   "zh": "算了，这次就放过你，下次点赞之前先告诉我。",
-   "pinyin": "Suàn le, zhè cì jiù fàngguò nǐ, xià cì diǎnzàn zhīqián xiān gàosu wǒ.",
-   "ko": "됐어, 이번엔 봐줄게. 다음엔 좋아요 누르기 전에 나한테 먼저 말해.",
-   "emotion": "amused"
-  },
-  {
-   "num": 16,
-   "speaker": "A",
-   "zh": "行，以后我只给你一个人点赞。",
-   "pinyin": "Xíng, yǐhòu wǒ zhǐ gěi nǐ yí gè rén diǎnzàn.",
-   "ko": "알았어. 앞으로는 너한테만 좋아요 누를게.",
+   "zh": "行，以后我的手指只给你一个人点赞。",
+   "pinyin": "Xíng, yǐhòu wǒ de shǒuzhǐ zhǐ gěi nǐ yí gè rén diǎnzàn.",
+   "ko": "알았어. 앞으로 내 손가락은 너한테만 좋아요 누를게.",
    "emotion": "cheerful"
   }
  ],
@@ -180,7 +164,7 @@
  ],
  "dictation": [
   10,
-  15
+  13
  ],
  "outside": [
   {
@@ -194,10 +178,6 @@
   {
    "zh": "舅舅",
    "ko": "외삼촌"
-  },
-  {
-   "zh": "删",
-   "ko": "지우다"
   }
  ]
 }

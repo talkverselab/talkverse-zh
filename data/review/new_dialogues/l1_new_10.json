@@ -8,10 +8,7 @@
   "A": "{name}",
   "B": "晨晨(SNS 친구)"
  },
- "learner_gender": [
-  "饭",
-  "밥"
- ],
+ "learner_gender": "F",
  "register": "chat",
  "turns": [
   {
@@ -41,17 +38,17 @@
   {
    "num": 4,
    "speaker": "A",
-   "zh": "哪里不像了？这就是我！",
-   "pinyin": "Nǎli bú xiàng le? Zhè jiù shì wǒ!",
-   "ko": "어디가 안 닮았어? 이게 바로 나야!",
+   "zh": "哪里不同了？这是真正的我！",
+   "pinyin": "Nǎli bùtóng le? Zhè shì zhēnzhèng de wǒ!",
+   "ko": "어디가 다른데? 이게 진짜 나야!",
    "emotion": "tsukkomi"
   },
   {
    "num": 5,
    "speaker": "B",
-   "zh": "照片里的人眼睛很大。",
-   "pinyin": "Zhàopiàn li de rén yǎnjing hěn dà.",
-   "ko": "사진 속 사람은 눈이 엄청 큰데.",
+   "zh": "照片里的小姐姐眼睛很大。",
+   "pinyin": "Zhàopiàn li de xiǎojiějie yǎnjing hěn dà.",
+   "ko": "사진 속 언니는 눈이 엄청 큰데.",
    "emotion": "teasing"
   },
   {
@@ -115,6 +112,10 @@
   {
    "zh": "照片",
    "ko": "사진"
+  },
+  {
+   "zh": "姐姐",
+   "ko": "누나, 언니"
   },
   {
    "zh": "眼睛",

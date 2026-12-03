@@ -38,9 +38,9 @@
   {
    "num": 4,
    "speaker": "A",
-   "zh": "你人真的很好，可是我觉得咱们更适合做朋友。",
-   "pinyin": "Nǐ rén zhēn de hěn hǎo, kěshì wǒ juéde zánmen gèng shìhé zuò péngyou.",
-   "ko": "정말 좋은 분인데요, 저희는 친구로 지내는 게 더 맞는 것 같아요.",
+   "zh": "你人很好，条件也好，可是咱们更适合做普通朋友。",
+   "pinyin": "Nǐ rén hěn hǎo, tiáojiàn yě hǎo, kěshì zánmen gèng shìhé zuò pǔtōng péngyou.",
+   "ko": "좋은 분이고 조건도 좋으신데요, 저희는 그냥 친구로 지내는 게 더 맞는 것 같아요.",
    "emotion": "polite"
   },
   {
@@ -54,17 +54,17 @@
   {
    "num": 6,
    "speaker": "A",
-   "zh": "第三次？对不起，我不是故意让你难过的。",
-   "pinyin": "Dì sān cì? Duìbuqǐ, wǒ bú shì gùyì ràng nǐ nánguò de.",
-   "ko": "세 번째요? 죄송해요. 일부러 속상하게 하려던 건 아니에요.",
+   "zh": "第三次？对不起，我不是故意伤害你的。",
+   "pinyin": "Dì sān cì? Duìbuqǐ, wǒ bú shì gùyì shānghài nǐ de.",
+   "ko": "세 번째요? 죄송해요. 일부러 상처 주려던 건 아니에요.",
    "emotion": "flustered"
   },
   {
    "num": 7,
    "speaker": "B",
-   "zh": "没事，我习惯了。能问一下是哪里不合适吗？",
-   "pinyin": "Méishì, wǒ xíguàn le. Néng wèn yíxià shì nǎlǐ bù héshì ma?",
-   "ko": "괜찮아요, 익숙해요. 어디가 안 맞았는지 물어봐도 돼요?",
+   "zh": "没事，我习惯了，不介意。能问一下是哪里不合适吗？",
+   "pinyin": "Méishì, wǒ xíguàn le, bú jièyì. Néng wèn yíxià shì nǎlǐ bù héshì ma?",
+   "ko": "괜찮아요, 익숙해서 아무렇지 않아요. 어디가 안 맞았는지 물어봐도 돼요?",
    "emotion": "gentle"
   },
   {
@@ -78,17 +78,17 @@
   {
    "num": 9,
    "speaker": "B",
-   "zh": "明白了，感觉这东西确实没办法。",
-   "pinyin": "Míngbai le, gǎnjué zhè dōngxi quèshí méi bànfǎ.",
-   "ko": "알겠어요. 느낌이란 건 정말 어쩔 수가 없죠.",
+   "zh": "明白了，感情这东西确实没办法。",
+   "pinyin": "Míngbai le, gǎnqíng zhè dōngxi quèshí méi bànfǎ.",
+   "ko": "알겠어요. 사람 마음이란 건 정말 어쩔 수가 없죠.",
    "emotion": "gentle"
   },
   {
    "num": 10,
    "speaker": "A",
-   "zh": "谢谢你理解，我本来特别怕你生气。",
-   "pinyin": "Xièxie nǐ lǐjiě, wǒ běnlái tèbié pà nǐ shēngqì.",
-   "ko": "이해해 주셔서 고마워요. 화내실까 봐 엄청 걱정했거든요.",
+   "zh": "谢谢你理解我的感受，我本来特别怕你生气。",
+   "pinyin": "Xièxie nǐ lǐjiě wǒ de gǎnshòu, wǒ běnlái tèbié pà nǐ shēngqì.",
+   "ko": "제 마음을 이해해 주셔서 고마워요. 화내실까 봐 엄청 걱정했거든요.",
    "emotion": "gentle"
   },
   {
@@ -118,9 +118,9 @@
   {
    "num": 14,
    "speaker": "A",
-   "zh": "不行不行，各付各的，不然我心里过意不去。",
-   "pinyin": "Bùxíng bùxíng, gè fù gè de, bùrán wǒ xīn lǐ guòyì bú qù.",
-   "ko": "안 돼요. 각자 내요. 안 그러면 제가 마음이 불편해요.",
+   "zh": "不行不行，没必要，各付各的，不然我心里过意不去。",
+   "pinyin": "Bùxíng bùxíng, méi bìyào, gè fù gè de, bùrán wǒ xīn lǐ guòyì bú qù.",
+   "ko": "안 돼요. 그러실 필요 없어요. 각자 내요. 안 그러면 제가 마음이 불편해요.",
    "emotion": "flustered"
   },
   {
@@ -134,9 +134,9 @@
  ],
  "keys": [
   {
-   "zh": "更适合做朋友",
-   "pinyin": "gèng shìhé zuò péngyou",
-   "ko": "친구로 지내는 게 더 맞다",
+   "zh": "更适合做普通朋友",
+   "pinyin": "gèng shìhé zuò pǔtōng péngyou",
+   "ko": "그냥 친구로 지내는 게 더 맞다",
    "when": "고백이나 만남 제안을 부드럽게 거절할 때"
   },
   {

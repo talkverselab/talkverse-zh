@@ -8,18 +8,15 @@
   "A": "{name}",
   "B": "佳佳(같은 반 친구)"
  },
- "learner_gender": [
-  "晚",
-  "늦다"
- ],
+ "learner_gender": "M",
  "register": "chat",
  "turns": [
   {
    "num": 1,
    "speaker": "A",
-   "zh": "妈，我没钱了，快打钱！",
-   "pinyin": "Mā, wǒ méi qián le, kuài dǎ qián!",
-   "ko": "엄마, 나 돈 떨어졌어, 빨리 돈 보내 줘!",
+   "zh": "亲爱的妈妈，快给我打钱！",
+   "pinyin": "Qīn'ài de māma, kuài gěi wǒ dǎ qián!",
+   "ko": "사랑하는 엄마, 빨리 돈 좀 보내 줘!",
    "emotion": "worried"
   },
   {
@@ -34,7 +31,7 @@
    "num": 3,
    "speaker": "A",
    "zh": "啊，发错了，对不起！",
-   "pinyin": "A, fā cuò le, duìbuqǐ!",
+   "pinyin": "Ā, fā cuò le, duìbuqǐ!",
    "ko": "아, 잘못 보냈다, 미안!",
    "emotion": "flustered"
   },
@@ -65,17 +62,17 @@
   {
    "num": 7,
    "speaker": "A",
-   "zh": "什么？快给我删了！",
-   "pinyin": "Shénme? Kuài gěi wǒ shān le!",
-   "ko": "뭐? 빨리 지워!",
+   "zh": "什么？拜托快删了！",
+   "pinyin": "Shénme? Bàituō kuài shān le!",
+   "ko": "뭐? 제발 빨리 지워!",
    "emotion": "shout"
   },
   {
    "num": 8,
    "speaker": "B",
-   "zh": "晚了，大家都在笑呢。",
-   "pinyin": "Wǎn le, dàjiā dōu zài xiào ne.",
-   "ko": "늦었어, 다들 웃고 있어.",
+   "zh": "晚了，她们都在笑呢。",
+   "pinyin": "Wǎn le, tāmen dōu zài xiào ne.",
+   "ko": "늦었어, 걔네 다 웃고 있어.",
    "emotion": "amused"
   }
  ],

@@ -22,9 +22,9 @@
   {
    "num": 2,
    "speaker": "B",
-   "zh": "到哪了？我在家啊。",
-   "pinyin": "Dào nǎ le? Wǒ zài jiā a.",
-   "ko": "어디에 도착해? 나 집인데.",
+   "zh": "到哪了？我在家陪老爸看电视啊。",
+   "pinyin": "Dào nǎ le? Wǒ zài jiā péi lǎobà kàn diànshì a.",
+   "ko": "어디에 도착해? 나 집에서 아빠랑 티브이 보는데.",
    "emotion": "surprised"
   },
   {
@@ -47,16 +47,16 @@
    "num": 5,
    "speaker": "A",
    "zh": "啊？我都已经点好菜了。",
-   "pinyin": "A? Wǒ dōu yǐjīng diǎn hǎo cài le.",
+   "pinyin": "Á? Wǒ dōu yǐjīng diǎn hǎo cài le.",
    "ko": "어? 나 벌써 음식 다 시켰는데.",
    "emotion": "surprised:啊？|sad:我都已经点好菜了。"
   },
   {
    "num": 6,
    "speaker": "B",
-   "zh": "你怎么不看清楚再出门？",
-   "pinyin": "Nǐ zěnme bú kàn qīngchu zài chūmén?",
-   "ko": "왜 제대로 안 보고 나갔어?",
+   "zh": "你怎么不看清楚再出门？你这脑袋。",
+   "pinyin": "Nǐ zěnme bú kàn qīngchu zài chūmén? Nǐ zhè nǎodai.",
+   "ko": "왜 제대로 안 보고 나갔어? 그 머리 하고는.",
    "emotion": "amused"
   },
   {
@@ -70,9 +70,9 @@
   {
    "num": 8,
    "speaker": "B",
-   "zh": "……你等着，我二十分钟到。",
-   "pinyin": "…… Nǐ děngzhe, wǒ èrshí fēnzhōng dào.",
-   "ko": "…기다려, 이십 분이면 가.",
+   "zh": "……你在那呆着别动，我二十分钟到。",
+   "pinyin": "…… Nǐ zài nà dāizhe bié dòng, wǒ èrshí fēnzhōng dào.",
+   "ko": "…거기 꼼짝 말고 있어, 이십 분이면 가.",
    "emotion": "shy"
   },
   {
@@ -90,6 +90,14 @@
    "pinyin": "Míngtiān yě chī, jīntiān zhè dùn suàn nǐ de.",
    "ko": "내일도 먹어야지, 오늘 건 네가 사는 거고.",
    "emotion": "teasing"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "zh": "两顿都能见你，我赚了。",
+   "pinyin": "Liǎng dùn dōu néng jiàn nǐ, wǒ zhuàn le.",
+   "ko": "두 끼 다 너를 볼 수 있으니 내가 이득이네.",
+   "emotion": "cheerful"
   }
  ],
  "keys": [
@@ -106,16 +114,22 @@
    "when": "글이나 시간을 잘못 읽은 걸 탓하거나 변명할 때"
   },
   {
-   "zh": "你等着",
-   "pinyin": "nǐ děngzhe",
-   "ko": "기다리고 있어",
-   "when": "곧 가겠다고 할 때"
+   "zh": "呆着别动",
+   "pinyin": "dāizhe bié dòng",
+   "ko": "꼼짝 말고 있어",
+   "when": "곧 갈 테니 그 자리에 있으라고 할 때"
   },
   {
    "zh": "算你的",
    "pinyin": "suàn nǐ de",
    "ko": "네가 내는 걸로 해",
    "when": "계산을 상대 몫으로 정해 버릴 때"
+  },
+  {
+   "zh": "我赚了",
+   "pinyin": "wǒ zhuàn le",
+   "ko": "내가 이득이네",
+   "when": "손해 본 것 같은 일이 오히려 좋게 풀렸을 때"
   }
  ],
  "dictation": [

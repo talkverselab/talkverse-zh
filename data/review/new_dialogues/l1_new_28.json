@@ -8,18 +8,15 @@
   "A": "{name}",
   "B": "小东(친한 친구)"
  },
- "learner_gender": [
-  "饭",
-  "밥"
- ],
+ "learner_gender": "M",
  "register": "chat",
  "turns": [
   {
    "num": 1,
    "speaker": "A",
-   "zh": "你到哪里了？我等半天了。",
-   "pinyin": "Nǐ dào nǎli le? Wǒ děng bàntiān le.",
-   "ko": "너 어디쯤이야? 나 한참 기다렸어.",
+   "zh": "你什么时候出现？我等半天了。",
+   "pinyin": "Nǐ shénme shíhou chūxiàn? Wǒ děng bàntiān le.",
+   "ko": "너 언제 나타날 거야? 나 한참 기다렸어.",
    "emotion": "annoyed"
   },
   {
@@ -65,9 +62,9 @@
   {
    "num": 7,
    "speaker": "A",
-   "zh": "我就知道！你太过分了！",
-   "pinyin": "Wǒ jiù zhīdào! Nǐ tài guòfèn le!",
-   "ko": "그럴 줄 알았어! 너 진짜 너무해!",
+   "zh": "我就知道！你这混蛋太过分了！",
+   "pinyin": "Wǒ jiù zhīdào! Nǐ zhè húndàn tài guòfèn le!",
+   "ko": "그럴 줄 알았어! 이 나쁜 놈, 진짜 너무해!",
    "emotion": "shout"
   },
   {

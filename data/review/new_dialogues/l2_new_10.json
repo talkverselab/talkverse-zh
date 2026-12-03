@@ -14,9 +14,9 @@
   {
    "num": 1,
    "speaker": "A",
-   "zh": "你上次说的那家火锅店叫什么？",
-   "pinyin": "Nǐ shàng cì shuō de nà jiā huǒguōdiàn jiào shénme?",
-   "ko": "네가 저번에 말한 그 훠궈집 이름이 뭐였지?",
+   "zh": "训练的时候你说的那家火锅店叫什么？",
+   "pinyin": "Xùnliàn de shíhou nǐ shuō de nà jiā huǒguōdiàn jiào shénme?",
+   "ko": "훈련 때 네가 말한 그 훠궈집 이름이 뭐였지?",
    "emotion": "neutral"
   },
   {
@@ -30,9 +30,9 @@
   {
    "num": 3,
    "speaker": "A",
-   "zh": "想啊，可是一个人吃火锅太奇怪了。",
-   "pinyin": "Xiǎng a, kěshì yí ge rén chī huǒguō tài qíguài le.",
-   "ko": "응, 근데 훠궈를 혼자 먹긴 너무 이상하잖아.",
+   "zh": "听说超级好吃，可是一个人去太奇怪了。",
+   "pinyin": "Tīngshuō chāojí hǎochī, kěshì yí ge rén qù tài qíguài le.",
+   "ko": "엄청 맛있다던데, 혼자 가기는 너무 이상하잖아.",
    "emotion": "cheerful"
   },
   {
@@ -55,7 +55,7 @@
    "num": 6,
    "speaker": "B",
    "zh": "哦！你是说我啊？",
-   "pinyin": "O! Nǐ shì shuō wǒ a?",
+   "pinyin": "Ò! Nǐ shì shuō wǒ a?",
    "ko": "아! 나 말하는 거야?",
    "emotion": "surprised"
   },
@@ -70,25 +70,25 @@
   {
    "num": 8,
    "speaker": "B",
-   "zh": "我还以为你不想跟我吃饭呢。",
-   "pinyin": "Wǒ hái yǐwéi nǐ bù xiǎng gēn wǒ chīfàn ne.",
-   "ko": "난 네가 나랑 밥 먹기 싫어하는 줄 알았지.",
+   "zh": "我还以为你从没考虑过我呢。",
+   "pinyin": "Wǒ hái yǐwéi nǐ cóng méi kǎolǜ guo wǒ ne.",
+   "ko": "난 네가 나는 생각해 본 적도 없는 줄 알았지.",
    "emotion": "shy"
   },
   {
    "num": 9,
    "speaker": "A",
-   "zh": "少想那些没用的，明天晚上？",
-   "pinyin": "Shǎo xiǎng nàxiē méi yòng de, míngtiān wǎnshang?",
-   "ko": "쓸데없는 생각 좀 하지 말고, 내일 저녁 어때?",
+   "zh": "少想那些没用的，明天或者后天？",
+   "pinyin": "Shǎo xiǎng nàxiē méi yòng de, míngtiān huòzhě hòutiān?",
+   "ko": "쓸데없는 생각 좀 하지 말고, 내일이나 모레 어때?",
    "emotion": "amused"
   },
   {
    "num": 10,
    "speaker": "B",
-   "zh": "明天可以，我来订，你别迟到。",
-   "pinyin": "Míngtiān kěyǐ, wǒ lái dìng, nǐ bié chídào.",
-   "ko": "내일 좋아, 자리는 내가 예약할게, 늦지 마.",
+   "zh": "明天吧，我来订。你别迟到，否则你请客。",
+   "pinyin": "Míngtiān ba, wǒ lái dìng. Nǐ bié chídào, fǒuzé nǐ qǐngkè.",
+   "ko": "내일로 하자, 예약은 내가 할게. 늦지 마, 늦으면 네가 사는 거야.",
    "emotion": "cheerful"
   }
  ],
@@ -140,6 +140,10 @@
   {
    "zh": "慢",
    "ko": "느리다"
+  },
+  {
+   "zh": "请客",
+   "ko": "한턱내다"
   }
  ]
 }

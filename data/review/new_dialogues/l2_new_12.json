@@ -38,9 +38,9 @@
   {
    "num": 4,
    "speaker": "B",
-   "zh": "你知道我等了你多久吗？",
-   "pinyin": "Nǐ zhīdào wǒ děng le nǐ duō jiǔ ma?",
-   "ko": "내가 널 얼마나 기다렸는지 알아?",
+   "zh": "你知道我一个人等了多久吗？像个白痴。",
+   "pinyin": "Nǐ zhīdào wǒ yí ge rén děng le duō jiǔ ma? Xiàng ge báichī.",
+   "ko": "내가 혼자 얼마나 기다렸는지 알아? 바보같이.",
    "emotion": "annoyed"
   },
   {
@@ -62,34 +62,50 @@
   {
    "num": 7,
    "speaker": "A",
-   "zh": "那我请你吃饭，你想吃什么都行。",
-   "pinyin": "Nà wǒ qǐng nǐ chīfàn, nǐ xiǎng chī shénme dōu xíng.",
-   "ko": "그럼 내가 밥 살게, 먹고 싶은 거 뭐든 좋아.",
+   "zh": "那我请你吃饭，吃什么都行。",
+   "pinyin": "Nà wǒ qǐng nǐ chīfàn, chī shénme dōu xíng.",
+   "ko": "그럼 내가 밥 살게, 뭘 먹든 좋아.",
    "emotion": "gentle"
   },
   {
    "num": 8,
    "speaker": "B",
-   "zh": "我要吃最贵的那家。",
-   "pinyin": "Wǒ yào chī zuì guì de nà jiā.",
-   "ko": "제일 비싼 그 집 갈 거야.",
+   "zh": "包括最贵的那家吗？",
+   "pinyin": "Bāokuò zuì guì de nà jiā ma?",
+   "ko": "제일 비싼 그 집도 포함이야?",
    "emotion": "teasing"
   },
   {
    "num": 9,
    "speaker": "A",
-   "zh": "行，只要你不生气，吃十次都行。",
-   "pinyin": "Xíng, zhǐyào nǐ bù shēngqì, chī shí cì dōu xíng.",
-   "ko": "좋아, 네 화만 풀리면 열 번이라도 살게.",
+   "zh": "包括！正好发了奖金，吃十次都行。",
+   "pinyin": "Bāokuò! Zhènghǎo fā le jiǎngjīn, chī shí cì dōu xíng.",
+   "ko": "포함이지! 마침 보너스도 받았으니까 열 번이라도 살게.",
    "emotion": "cheerful"
   },
   {
    "num": 10,
    "speaker": "B",
-   "zh": "这可是你说的，我截图了。",
-   "pinyin": "Zhè kě shì nǐ shuō de, wǒ jiétú le.",
-   "ko": "네 입으로 말한 거다, 나 캡처했어.",
+   "zh": "这可是你说的，我截图了，这就是证明。",
+   "pinyin": "Zhè kě shì nǐ shuō de, wǒ jiétú le, zhè jiùshì zhèngmíng.",
+   "ko": "네 입으로 말한 거다, 캡처했어, 이게 증거야.",
    "emotion": "amused"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "zh": "那你不恨我了吧？",
+   "pinyin": "Nà nǐ bú hèn wǒ le ba?",
+   "ko": "그럼 이제 나 안 미워하는 거지?",
+   "emotion": "worried"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "zh": "恨，吃完那十次再说。",
+   "pinyin": "Hèn, chī wán nà shí cì zài shuō.",
+   "ko": "미워, 그 열 번 다 먹고 나서 얘기하자.",
+   "emotion": "teasing"
   }
  ],
  "keys": [
@@ -136,6 +152,10 @@
   {
    "zh": "截图",
    "ko": "화면을 캡처하다"
+  },
+  {
+   "zh": "奖金",
+   "ko": "보너스"
   }
  ]
 }

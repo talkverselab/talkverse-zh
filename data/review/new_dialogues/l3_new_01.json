@@ -14,8 +14,8 @@
   {
    "num": 1,
    "speaker": "A",
-   "zh": "周阿姨您好，我是刚搬来的{name}，住您隔壁。",
-   "pinyin": "Zhōu āyí nín hǎo, wǒ shì gāng bān lái de {name}, zhù nín gébì.",
+   "zh": "阿姨您好，我是刚搬来的{name}，住您隔壁。",
+   "pinyin": "Āyí nín hǎo, wǒ shì gāng bān lái de {name}, zhù nín gébì.",
    "ko": "아주머니 안녕하세요, 저 얼마 전에 이사 온 {name}예요. 바로 옆집 살아요.",
    "emotion": "polite"
   },
@@ -30,25 +30,25 @@
   {
    "num": 3,
    "speaker": "A",
-   "zh": "找我？是不是我昨天晚上太吵了？",
-   "pinyin": "Zhǎo wǒ? Shì bu shì wǒ zuótiān wǎnshang tài chǎo le?",
-   "ko": "저를요? 혹시 어젯밤에 제가 너무 시끄러웠나요?",
+   "zh": "找我？是不是我昨天晚上不够安静，影响您休息了？",
+   "pinyin": "Zhǎo wǒ? Shì bu shì wǒ zuótiān wǎnshang bú gòu ānjìng, yǐngxiǎng nín xiūxi le?",
+   "ko": "저를요? 혹시 어젯밤에 제가 시끄러워서 쉬시는 데 방해가 됐나요?",
    "emotion": "worried"
   },
   {
    "num": 4,
    "speaker": "B",
-   "zh": "不是不是，你的快递送到我家来了，放了两天了。",
-   "pinyin": "Bú shì bú shì, nǐ de kuàidì sòng dào wǒ jiā lái le, fàng le liǎng tiān le.",
-   "ko": "아니 아니, 아가씨 택배가 우리 집으로 왔어. 벌써 이틀째야.",
+   "zh": "不是不是，你的快递放在我家两天了，一直没人来拿。",
+   "pinyin": "Bú shì bú shì, nǐ de kuàidì fàng zài wǒ jiā liǎng tiān le, yìzhí méi rén lái ná.",
+   "ko": "아니 아니, 아가씨 택배가 우리 집에 이틀째 있는데 아무도 찾으러 안 오더라고.",
    "emotion": "amused"
   },
   {
    "num": 5,
    "speaker": "A",
-   "zh": "怪不得！我还以为丢了，差点去找快递员吵架。",
-   "pinyin": "Guàibude! Wǒ hái yǐwéi diū le, chàdiǎn qù zhǎo kuàidìyuán chǎojià.",
-   "ko": "어쩐지! 잃어버린 줄 알고 택배 기사님한테 따지러 갈 뻔했어요.",
+   "zh": "怪不得！通知说送到了，我还以为丢了，竟然在您这里。",
+   "pinyin": "Guàibude! Tōngzhī shuō sòng dào le, wǒ hái yǐwéi diū le, jìngrán zài nín zhèlǐ.",
+   "ko": "어쩐지! 배송 완료라고 알림이 와서 잃어버린 줄 알았는데, 여기 있었네요.",
    "emotion": "surprised"
   },
   {
@@ -62,33 +62,33 @@
   {
    "num": 7,
    "speaker": "A",
-   "zh": "说出来不好意思，是一箱方便面。",
-   "pinyin": "Shuō chūlái bù hǎoyìsi, shì yì xiāng fāngbiànmiàn.",
-   "ko": "말씀드리기 좀 민망한데요, 라면 한 박스예요.",
+   "zh": "说出来不好意思，是一箱方便面，我有时候不想做饭。",
+   "pinyin": "Shuō chūlái bù hǎoyìsi, shì yì xiāng fāngbiànmiàn, wǒ yǒu shíhou bù xiǎng zuò fàn.",
+   "ko": "말씀드리기 민망한데요, 라면 한 박스예요. 가끔 밥하기 싫을 때가 있어서요.",
    "emotion": "shy"
   },
   {
    "num": 8,
    "speaker": "B",
-   "zh": "一个人住也不能天天吃这个呀！等一下。",
-   "pinyin": "Yí gè rén zhù yě bù néng tiāntiān chī zhège ya! Děng yíxià.",
-   "ko": "혼자 살아도 그렇지, 맨날 그런 걸 먹으면 어떡해! 잠깐만 있어 봐.",
+   "zh": "除了方便面你就不吃别的了？你等一下。",
+   "pinyin": "Chúle fāngbiànmiàn nǐ jiù bù chī bié de le? Nǐ děng yíxià.",
+   "ko": "라면 말고 다른 건 안 먹어? 잠깐만 있어 봐.",
    "emotion": "tsukkomi"
   },
   {
    "num": 9,
    "speaker": "A",
-   "zh": "您别忙了阿姨，我拿了快递就走。",
-   "pinyin": "Nín bié máng le āyí, wǒ ná le kuàidì jiù zǒu.",
+   "zh": "阿姨，您别忙了，我拿了快递就走。",
+   "pinyin": "Āyí, nín bié máng le, wǒ ná le kuàidì jiù zǒu.",
    "ko": "아주머니, 그러지 마세요. 택배만 가지고 바로 갈게요.",
    "emotion": "flustered"
   },
   {
    "num": 10,
    "speaker": "B",
-   "zh": "拿着，刚包的饺子，回去煮一下就能吃。",
-   "pinyin": "Názhe, gāng bāo de jiǎozi, huíqù zhǔ yíxià jiù néng chī.",
-   "ko": "자, 받아. 방금 빚은 만두야. 가서 삶기만 하면 돼.",
+   "zh": "拿着，刚做好的鱼，回去热一下就能吃。",
+   "pinyin": "Názhe, gāng zuò hǎo de yú, huíqù rè yíxià jiù néng chī.",
+   "ko": "자, 받아. 방금 한 생선이야. 가서 데우기만 하면 돼.",
    "emotion": "gentle"
   },
   {
@@ -102,9 +102,9 @@
   {
    "num": 12,
    "speaker": "B",
-   "zh": "客气什么，远亲不如近邻嘛。",
-   "pinyin": "Kèqi shénme, yuǎnqīn bùrú jìnlín ma.",
-   "ko": "뭘 그런 걸 가지고. 먼 친척보다 가까운 이웃이 낫다잖아.",
+   "zh": "客气什么，远亲不如近邻嘛，有事随时来找我。",
+   "pinyin": "Kèqi shénme, yuǎnqīn bùrú jìnlín ma, yǒu shì suíshí lái zhǎo wǒ.",
+   "ko": "뭘 그런 걸 가지고. 먼 친척보다 가까운 이웃이 낫다잖아. 무슨 일 있으면 언제든 와.",
    "emotion": "cheerful"
   },
   {
@@ -118,9 +118,9 @@
   {
    "num": 14,
    "speaker": "B",
-   "zh": "行，快回去吧，饺子凉了就不好吃了。",
-   "pinyin": "Xíng, kuài huíqù ba, jiǎozi liáng le jiù bù hǎochī le.",
-   "ko": "그래, 얼른 들어가. 만두 식으면 맛없어.",
+   "zh": "行，快回去吧，鱼凉了就不好吃了。",
+   "pinyin": "Xíng, kuài huíqù ba, yú liáng le jiù bù hǎochī le.",
+   "ko": "그래, 얼른 들어가. 생선 식으면 맛없어.",
    "emotion": "gentle"
   }
  ],
@@ -178,10 +178,6 @@
   {
    "zh": "方便面",
    "ko": "라면"
-  },
-  {
-   "zh": "饺子",
-   "ko": "만두"
   }
  ]
 }

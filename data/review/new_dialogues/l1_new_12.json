@@ -8,10 +8,7 @@
   "A": "{name}",
   "B": "大伟(같은 수업 듣는 친구)"
  },
- "learner_gender": [
-  "拜拜",
-  "안녕(헤어질 때)"
- ],
+ "learner_gender": "F",
  "register": "chat",
  "turns": [
   {
@@ -25,8 +22,8 @@
   {
    "num": 2,
    "speaker": "A",
-   "zh": "我一个晚上没睡。",
-   "pinyin": "Wǒ yí ge wǎnshang méi shuì.",
+   "zh": "我整个晚上都没睡。",
+   "pinyin": "Wǒ zhěnggè wǎnshang dōu méi shuì.",
    "ko": "나 밤새 한숨도 안 잤어.",
    "emotion": "neutral"
   },
@@ -57,9 +54,9 @@
   {
    "num": 6,
    "speaker": "A",
-   "zh": "太好看了，根本停不下来。",
-   "pinyin": "Tài hǎokàn le, gēnběn tíng bu xiàlai.",
-   "ko": "너무 재밌어서 도저히 멈출 수가 없었어.",
+   "zh": "故事太好看了，停不下来。",
+   "pinyin": "Gùshi tài hǎokàn le, tíng bu xiàlai.",
+   "ko": "이야기가 너무 재밌어서 멈출 수가 없었어.",
    "emotion": "excited"
   },
   {
