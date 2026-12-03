@@ -15,6 +15,11 @@ HAN = re.compile('[가-힣ㄱ-ㅎㅏ-ㅣ]')
 PH = re.compile(r'\{[^{}]*\}')
 
 
+def phs(x):
+    # {낱말|번호} 색칠 표시는 안의 낱말이 번역되므로 번호만 견준다
+    return sorted('|' + m.rsplit('|', 1)[1] if '|' in m else m for m in PH.findall(x))
+
+
 def rows(c): return json.loads((ROOT / f'data/i18n/content_chunks/{c}.json').read_text(encoding='utf-8'))
 
 
@@ -41,7 +46,7 @@ def main():
         rs = rows(c); p = out(code, c); d = json.loads(p.read_text(encoding='utf-8')) if p.exists() else {}
         miss = [i for i, r in enumerate(rs) if r['ko'] not in d]
         han = [i for i, r in enumerate(rs) if HAN.search(d.get(r['ko'], ''))]
-        ph = [i for i, r in enumerate(rs) if d.get(r['ko']) and sorted(PH.findall(r['ko'])) != sorted(PH.findall(d[r['ko']]))]
+        ph = [i for i, r in enumerate(rs) if d.get(r['ko']) and phs(r['ko']) != phs(d[r['ko']])]
         print(f'{code}/{c}: 전체 {len(rs)} · 빠짐 {len(miss)} {miss[:15]} · 한글 남음 {len(han)} {han[:15]} · 자리표 어긋남 {len(ph)} {ph[:15]}')
 
 

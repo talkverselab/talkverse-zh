@@ -66,7 +66,7 @@ def main():
     for a, out in by.items():
         rows = []
         for ko, zh in out:
-            if ko in seen: continue
+            if ko in seen or len(ko.strip()) == 1: continue  # 한 음절 = 한국 한자음(소리)
             seen.add(ko); rows.append({'ko': ko, 'zh': zh} if zh else {'ko': ko})
         (dst / f'{a}.json').write_text(json.dumps(rows, ensure_ascii=False, indent=0) + '\n', encoding='utf-8')
         rows_all += rows

@@ -18,11 +18,16 @@ HAN = re.compile('[가-힣ㄱ-ㅎㅏ-ㅣ]')
 PH = re.compile(r'\{[^{}]*\}')
 
 
+def phs(x):
+    # {낱말|번호} 색칠 표시는 안의 낱말이 번역되므로 번호만 견준다
+    return sorted('|' + m.rsplit('|', 1)[1] if '|' in m else m for m in PH.findall(x))
+
+
 def main():
     ui = set(json.loads((ROOT / 'data/i18n/ui_src.json').read_text(encoding='utf-8'))['keys'])
     src = set()
     for p in (ROOT / 'data/i18n/content_src').glob('*.json'):
-        src |= {r['ko'] for r in json.loads(p.read_text(encoding='utf-8'))}
+        src |= {r['ko'] for r in json.loads(p.read_text(encoding='utf-8')) if len(r['ko'].strip()) > 1}
     out_dir = ROOT / 'build/i18n_content'
     out_dir.mkdir(parents=True, exist_ok=True)
     for d in sorted((ROOT / 'data/i18n/content_tr').iterdir()):
@@ -30,10 +35,10 @@ def main():
         s, empty, han, ph = {}, 0, 0, 0
         for p in sorted(d.glob('*.json')):
             for ko, tr in json.loads(p.read_text(encoding='utf-8')).items():
-                if ko in ui: continue
+                if ko in ui or len(ko.strip()) == 1: continue  # 한 음절 = 한국 한자음(소리) — 옮기지 않는다
                 if not tr: empty += 1; continue
                 if HAN.search(tr): han += 1; continue
-                if sorted(PH.findall(ko)) != sorted(PH.findall(tr)): ph += 1; continue
+                if phs(ko) != phs(tr): ph += 1; continue
                 s[ko] = tr
         f = out_dir / f'{d.name}.json'
         f.write_text(json.dumps({'s': s}, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
