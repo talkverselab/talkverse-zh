@@ -28,12 +28,14 @@ void main() {
     expect(AppLangPrefs.parseBundle('{"s":{"가":"a","나":""}}'), {'가': 'a'});
   });
 
-  test('뜻풀이: 화면 문구 묶음 → 뜻풀이 묶음, 없으면 한국어 그대로(영어로 물러나지 않음), 한글 없는 글은 그대로', () {
+  test('뜻풀이: 화면 문구 묶음 → 뜻풀이 묶음 → 영어 뜻풀이, 없으면 한국어 그대로, 한글 없는 글은 그대로', () {
     AppLangPrefs.debugSet(AppLang.th, const {'다음': 'ถัดไป'}, const {'내 푸딩 없어졌어?': 'พุดดิ้งของฉันหายไปเหรอ', '다음': 'x'});
     expect(trc('내 푸딩 없어졌어?'), 'พุดดิ้งของฉันหายไปเหรอ');
     expect(trc(' 내 푸딩 없어졌어? '), ' พุดดิ้งของฉันหายไปเหรอ ');
     expect(trc('다음'), 'ถัดไป');
     expect(trc('건너뛰기'), '건너뛰기');
+    AppLangPrefs.debugSet(AppLang.th, const {}, const {}, const {'죽을 먹다': 'eat porridge'});
+    expect(trc('죽을 먹다'), 'eat porridge'); // 그 언어 뜻풀이가 없으면 영어 뜻풀이
     expect(trc('我的布丁没了？'), '我的布丁没了？');
     AppLangPrefs.debugSet(AppLang.ko, const {}, const {'가': 'a'});
     expect(trc('가'), '가');

@@ -62,6 +62,7 @@ class AppLangPrefs {
 
   /// 학습 자료 뜻풀이(한국어 → 고른 언어). 화면 문구 묶음에 없는 것만 여기서 찾는다.
   static Map<String, String> _content = const {};
+  static Map<String, String> _contentEn = const {};
 
   static Future<void> load() async {
     final p = await Prefs.getInstance();
@@ -97,6 +98,7 @@ class AppLangPrefs {
   static Future<void> _loadBundle(AppLang l) async {
     _bundle = const {};
     _content = const {};
+    _contentEn = const {};
     if (l == AppLang.ko) return;
     try {
       _bundle = parseBundle(
@@ -115,33 +117,45 @@ class AppLangPrefs {
   static Future<File> _contentFile(AppLang l) async =>
       File('${await dataDir()}/i18n_content_${l.code}.json');
 
+  /// 고른 언어의 뜻풀이 + (그 언어 묶음에 없는 것을 메울) 영어 뜻풀이. 영어 묶음도 없으면 한국어 그대로.
   static Future<void> _readContent(AppLang l) async {
+    _content = await _readOne(l);
+    _contentEn = l == AppLang.en ? const {} : await _readOne(AppLang.en);
+  }
+
+  static Future<Map<String, String>> _readOne(AppLang l) async {
     try {
       final f = await _contentFile(l);
-      if (f.existsSync()) _content = parseBundle(await f.readAsString());
+      if (f.existsSync()) return parseBundle(await f.readAsString());
     } catch (_) {}
+    return const {};
   }
 
   static Future<void> _fetchContent(AppLang l) async {
+    final own = await _fetchOne(l);
+    if (own != null && lang.value == l) _content = own;
+    if (l == AppLang.en) return;
+    final en = await _fetchOne(AppLang.en);
+    if (en != null && lang.value == l) _contentEn = en;
+  }
+
+  static Future<Map<String, String>?> _fetchOne(AppLang l) async {
     try {
       final p = await Prefs.getInstance();
       final tagKey = 'i18n_content_etag_${l.code}';
       final f = await _contentFile(l);
       final tag = f.existsSync() ? p.getString(tagKey) : null;
       final r = await http
-          .get(
-            Uri.parse('$contentRoot/${l.code}.json'),
-            headers: {if (tag != null) 'If-None-Match': tag},
-          )
+          .get(Uri.parse('$contentRoot/${l.code}.json'), headers: {if (tag != null) 'If-None-Match': tag})
           .timeout(const Duration(seconds: 40));
-      if (r.statusCode != 200) return;
+      if (r.statusCode != 200) return null;
       final m = parseBundle(utf8.decode(r.bodyBytes)); // 깨진 것은 쓰지 않는다
       await f.writeAsBytes(r.bodyBytes, flush: true);
       final t = r.headers['etag'];
       if (t != null) await p.setString(tagKey, t);
-      if (lang.value == l) _content = m;
+      return m;
     } catch (_) {
-      /* 없거나 끊기면 다음에 */
+      return null; // 없거나 끊기면 다음에
     }
   }
 
@@ -161,8 +175,8 @@ class AppLangPrefs {
   static void debugSet(
     AppLang l,
     Map<String, String> bundle, [
-    Map<String, String> content = const {},
-  ]) {
+    Map<String, String> content = const {}, Map<String, String> contentEn = const {}]) {
+    _contentEn = contentEn;
     _bundle = bundle;
     _content = content;
     lang.value = l;
@@ -198,19 +212,19 @@ String trf(String template, List<Object?> args) {
 
 final _hangul = RegExp('[가-힣]');
 
-/// 학습 자료의 한국어 뜻풀이 — 화면 문구 묶음 → 뜻풀이 묶음 → 앱 안 사전 차례로 찾고, 없으면 한국어 그대로
-/// (뜻풀이는 영어로 물러나지 않는다 — 영어 화면 문구 사전에 우연히 같은 낱말이 있어도 뜻이 다를 수 있다).
+/// 학습 자료의 한국어 뜻풀이 — 화면 문구 묶음 → 뜻풀이 묶음 → 앱 안 사전 차례로 찾고, 그 언어 뜻풀이가 없으면 영어 뜻풀이로,
+/// 그것도 없으면 한국어 그대로(한국어를 모르는 사용자에게는 영어 뜻이 낫다 — 베트남어앱과 같게).
 /// 한글이 없는 글(중국어·병음·이미 옮긴 문구)은 그대로 돌려준다. [Text](tr_text.dart)가 부른다.
 String trc(String s) {
   final l = AppLangPrefs.lang.value;
   if (l == AppLang.ko || s.isEmpty || !_hangul.hasMatch(s)) return s;
   final hit =
-      AppLangPrefs._bundle[s] ?? AppLangPrefs._content[s] ?? _builtin(l)?[s];
+      AppLangPrefs._bundle[s] ?? AppLangPrefs._content[s] ?? _builtin(l)?[s] ?? AppLangPrefs._contentEn[s];
   if (hit != null) return hit;
   final t = s.trim();
   if (t.length != s.length) {
     final h2 =
-        AppLangPrefs._bundle[t] ?? AppLangPrefs._content[t] ?? _builtin(l)?[t];
+        AppLangPrefs._bundle[t] ?? AppLangPrefs._content[t] ?? _builtin(l)?[t] ?? AppLangPrefs._contentEn[t];
     if (h2 != null) return s.replaceFirst(t, h2);
   }
   return s;
