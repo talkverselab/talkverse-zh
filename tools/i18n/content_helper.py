@@ -3,6 +3,7 @@
 
   python3 tools/i18n/content_helper.py dump c001            # 「번호<TAB>한국어<TAB>중국어」 (줄바꿈은 \\n)
   python3 tools/i18n/content_helper.py merge en c001 <파일>  # 「번호<TAB>번역」 줄 파일 → data/i18n/content_tr/en/c001.json
+  python3 tools/i18n/content_helper.py todo en c001             # 아직 번역이 없는 줄만
   python3 tools/i18n/content_helper.py check en c001        # 빠짐·한글 남음·자리표 어긋남
 """
 import json
@@ -31,6 +32,10 @@ def main():
     if cmd == 'dump':
         for i, r in enumerate(rows(sys.argv[2])):
             print(f"{i}\t{r['ko']}\t{r.get('zh', '')}".replace('\n', '\\n'))
+    elif cmd == 'todo':  # todo <코드> c001 — 아직 번역이 없는 줄만
+        code, c = sys.argv[2:4]; p = out(code, c); d = json.loads(p.read_text(encoding='utf-8')) if p.exists() else {}
+        for i, r in enumerate(rows(c)):
+            if r['ko'] not in d: print('\t'.join([str(i), r['ko'].replace('\n', '\\n'), r.get('zh', '').replace('\n', '\\n')]))
     elif cmd == 'merge':
         code, c, f = sys.argv[2:5]
         rs = rows(c); p = out(code, c); p.parent.mkdir(parents=True, exist_ok=True)
