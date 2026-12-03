@@ -1,5 +1,6 @@
 {
  "id": "l2_new_12",
+ "written_by": "c",
  "level": "L2",
  "part": "친구·문화",
  "title": "약속을 까먹어 싸운 친구에게 먼저 사과 톡 보내기",
@@ -38,8 +39,8 @@
   {
    "num": 4,
    "speaker": "B",
-   "zh": "你知道我一个人等了多久吗？像个白痴。",
-   "pinyin": "Nǐ zhīdào wǒ yí ge rén děng le duō jiǔ ma? Xiàng ge báichī.",
+   "zh": "你知道我一个人等了多久吗？像个傻瓜。",
+   "pinyin": "Nǐ zhīdào wǒ yí ge rén děng le duō jiǔ ma? Xiàng ge shǎguā.",
    "ko": "내가 혼자 얼마나 기다렸는지 알아? 바보같이.",
    "emotion": "annoyed"
   },

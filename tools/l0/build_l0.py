@@ -11,7 +11,7 @@ rows = [l.strip().split('|') for l in open('tools/l0/l0_src.txt', encoding='utf-
 assert all(len(r) == 3 for r in rows), [r for r in rows if len(r) != 3]
 dup = [k for k, v in collections.Counter(r[0] for r in rows).items() if v > 1]
 assert not dup, dup
-out = {'_meta': 'L0 자주 쓰는 문장 — 하루 20문장. 원고 tools/l0/l0_src.txt(자체 작성 2026-12-02), 만들기 tools/l0/build_l0.py. id 는 다시 매기지 않는다(음성 파일 이름).',
+out = {'written_by': 'c', '_meta': 'L0 자주 쓰는 문장 — 하루 20문장. 원고 tools/l0/l0_src.txt(자체 작성 2026-12-02), 만들기 tools/l0/build_l0.py. id 는 다시 매기지 않는다(음성 파일 이름).',
        'sets': [{'id': 'l0', 'title': '자주 쓰는 문장', 'sentences': [{'id': f's{i + 1:03d}', 'zh': z, 'pinyin': p, 'ko': k} for i, (z, p, k) in enumerate(rows)]}]}
 os.makedirs('assets/data/sentences', exist_ok=True)
 with open('assets/data/sentences/zh_l0_sentences.json', 'w', encoding='utf-8') as f:

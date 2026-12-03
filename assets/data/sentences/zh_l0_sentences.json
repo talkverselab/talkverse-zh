@@ -1,4 +1,5 @@
 {
+ "written_by": "c",
  "_meta": "L0 자주 쓰는 문장 — 하루 20문장. 원고 tools/l0/l0_src.txt(자체 작성 2026-12-02), 만들기 tools/l0/build_l0.py. id 는 다시 매기지 않는다(음성 파일 이름).",
  "sets": [
   {

@@ -1,5 +1,6 @@
 {
  "id": "l3_new_04",
+ "written_by": "c",
  "level": "L3",
  "part": "인사·만남",
  "title": "산꼭대기에서 사진 찍어 달라던 사람",
@@ -22,9 +23,9 @@
   {
    "num": 2,
    "speaker": "A",
-   "zh": "没问题，你再靠近那边一点，后面的森林特别好看。",
-   "pinyin": "Méi wèntí, nǐ zài kàojìn nàbiān yìdiǎn, hòumiàn de sēnlín tèbié hǎokàn.",
-   "ko": "그럼요. 저쪽으로 조금만 더 가 보세요. 뒤에 숲이 진짜 예뻐요.",
+   "zh": "没问题，你再往那边站一点，后面的森林特别好看。",
+   "pinyin": "Méi wèntí, nǐ zài wǎng nàbiān zhàn yìdiǎn, hòumiàn de sēnlín tèbié hǎokàn.",
+   "ko": "그럼요. 저쪽으로 조금만 더 서 보세요. 뒤에 숲이 진짜 예뻐요.",
    "emotion": "cheerful"
   },
   {
@@ -32,7 +33,7 @@
    "speaker": "B",
    "zh": "谢谢！我看看。怎么把我拍得这么矮啊？",
    "pinyin": "Xièxie! Wǒ kànkan. Zěnme bǎ wǒ pāi de zhème ǎi a?",
-   "ko": "감사합니다! 어디 봐요. 근데 저를 왜 이렇게 짧게 찍으셨어요?",
+   "ko": "감사합니다! 어디 봐요. 근데 저를 왜 이렇게 키 작게 찍으셨어요?",
    "emotion": "cheerful:谢谢！我看看。|tsukkomi:怎么把我拍得这么矮啊？"
   },
   {
@@ -104,7 +105,7 @@
    "speaker": "A",
    "zh": "那麻烦你了，距离远一点，把我拍得高一点啊。",
    "pinyin": "Nà máfan nǐ le, jùlí yuǎn yìdiǎn, bǎ wǒ pāi de gāo yìdiǎn a.",
-   "ko": "그럼 부탁할게요. 좀 멀리서, 저는 길게 찍어 줘요.",
+   "ko": "그럼 부탁할게요. 좀 멀리서, 저는 키 크게 찍어 줘요.",
    "emotion": "teasing"
   },
   {

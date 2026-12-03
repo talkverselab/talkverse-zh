@@ -1,5 +1,6 @@
 {
  "id": "l3_new_15",
+ "written_by": "c",
  "level": "L3",
  "part": "친구",
  "title": "심심해서 불렀더니 둘이서 휴대폰만",
@@ -94,9 +95,9 @@
   {
    "num": 11,
    "speaker": "B",
-   "zh": "我坐四十分钟地铁，就为了跟你一起玩手机？滚吧你！",
-   "pinyin": "Wǒ zuò sìshí fēnzhōng dìtiě, jiù wèile gēn nǐ yìqǐ wán shǒujī? Gǔn ba nǐ!",
-   "ko": "내가 지하철을 사십 분 타고 온 게 너랑 같이 휴대폰 하려고야? 꺼져, 좀!",
+   "zh": "我坐四十分钟地铁，就为了跟你一起玩手机？太过分了！",
+   "pinyin": "Wǒ zuò sìshí fēnzhōng dìtiě, jiù wèile gēn nǐ yìqǐ wán shǒujī? Tài guòfèn le!",
+   "ko": "내가 지하철을 사십 분 타고 온 게 너랑 같이 휴대폰 하려고야? 너무하네!",
    "emotion": "shout"
   },
   {

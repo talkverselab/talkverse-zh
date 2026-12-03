@@ -16,26 +16,26 @@
   {
    "section": "L1",
    "words": 407,
-   "seen": 370,
-   "pct": 90.9,
-   "seen_strict": 343,
-   "pct_strict": 84.3
+   "seen": 365,
+   "pct": 89.7,
+   "seen_strict": 338,
+   "pct_strict": 83.0
   },
   {
    "section": "L2",
    "words": 888,
-   "seen": 686,
-   "pct": 77.3,
-   "seen_strict": 568,
-   "pct_strict": 64.0
+   "seen": 681,
+   "pct": 76.7,
+   "seen_strict": 562,
+   "pct_strict": 63.3
   },
   {
    "section": "L3",
    "words": 281,
-   "seen": 187,
-   "pct": 66.5,
-   "seen_strict": 151,
-   "pct_strict": 53.7
+   "seen": 186,
+   "pct": 66.2,
+   "seen_strict": 150,
+   "pct_strict": 53.4
   },
   {
    "section": "L4",

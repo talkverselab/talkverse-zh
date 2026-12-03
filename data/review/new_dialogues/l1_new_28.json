@@ -1,5 +1,6 @@
 {
  "id": "l1_new_28",
+ "written_by": "c",
  "level": "L1",
  "part": "생활",
  "title": "금방 온다던 친구",
@@ -14,9 +15,9 @@
   {
    "num": 1,
    "speaker": "A",
-   "zh": "你什么时候出现？我等半天了。",
-   "pinyin": "Nǐ shénme shíhou chūxiàn? Wǒ děng bàntiān le.",
-   "ko": "너 언제 나타날 거야? 나 한참 기다렸어.",
+   "zh": "你什么时候到？我等半天了。",
+   "pinyin": "Nǐ shénme shíhou dào? Wǒ děng bàntiān le.",
+   "ko": "너 언제 도착해? 나 한참 기다렸어.",
    "emotion": "annoyed"
   },
   {

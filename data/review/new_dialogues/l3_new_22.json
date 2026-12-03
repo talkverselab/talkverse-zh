@@ -1,5 +1,6 @@
 {
  "id": "l3_new_22",
+ "written_by": "c",
  "level": "L3",
  "part": "취미·관심",
  "title": "공포 영화 보자는 친구와 표 끊기 직전",
@@ -38,9 +39,9 @@
   {
    "num": 4,
    "speaker": "A",
-   "zh": "上次你也这么说，结果魔鬼一出来，你叫得比我还大声。",
-   "pinyin": "Shàngcì nǐ yě zhème shuō, jiéguǒ móguǐ yì chūlái, nǐ jiào de bǐ wǒ hái dàshēng.",
-   "ko": "저번에도 그렇게 말해 놓고, 악마가 나오자마자 네가 나보다 더 크게 소리 질렀잖아.",
+   "zh": "上次你也这么说，结果鬼一出来，你叫得比我还大声。",
+   "pinyin": "Shàngcì nǐ yě zhème shuō, jiéguǒ guǐ yì chūlái, nǐ jiào de bǐ wǒ hái dàshēng.",
+   "ko": "저번에도 그렇게 말해 놓고, 귀신이 나오자마자 네가 나보다 더 크게 소리 질렀잖아.",
    "emotion": "tsukkomi"
   },
   {

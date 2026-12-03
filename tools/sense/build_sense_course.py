@@ -131,6 +131,7 @@ def main():
             for s in ss:
                 s['pinyin'] = pinyin(s['zh']); n += 1
                 if ls['kind'] == 'memorize': check_marks(s)
+    d['written_by'] = 'c'   # 외울 대화·예문 = 세션 밑글 그대로(f263ed9 뒤 바뀐 적 없음)
     d['_meta'] = '언어감각 과정 — tools/sense/build_sense_course.py 가 만든다(원고는 tools/sense/sense_course_src.json)'
     OUT.write_text(json.dumps(d, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
     print('문장', n, '→', OUT.relative_to(ROOT))

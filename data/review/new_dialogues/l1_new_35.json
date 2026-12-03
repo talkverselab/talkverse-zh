@@ -1,5 +1,6 @@
 {
  "id": "l1_new_35",
+ "written_by": "c",
  "level": "L1",
  "part": "여행",
  "title": "공항 출구에서 서로 찾기",
@@ -22,16 +23,16 @@
   {
    "num": 2,
    "speaker": "B",
-   "zh": "我在出口，手里有花。",
-   "pinyin": "Wǒ zài chūkǒu, shǒu li yǒu huā.",
+   "zh": "我在出口，手里拿着花。",
+   "pinyin": "Wǒ zài chūkǒu, shǒu li názhe huā.",
    "ko": "나 출구에 있어, 손에 꽃 들고.",
    "emotion": "cheerful"
   },
   {
    "num": 3,
    "speaker": "A",
-   "zh": "这里有好多人有花。",
-   "pinyin": "Zhèli yǒu hǎo duō rén yǒu huā.",
+   "zh": "这里好多人都拿着花。",
+   "pinyin": "Zhèli hǎo duō rén dōu názhe huā.",
    "ko": "여기 꽃 든 사람 엄청 많은데.",
    "emotion": "flustered"
   },

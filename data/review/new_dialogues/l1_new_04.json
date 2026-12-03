@@ -1,5 +1,6 @@
 {
  "id": "l1_new_04",
+ "written_by": "c",
  "level": "L1",
  "part": "친구·문화",
  "title": "웃긴 사진으로 주고받는 복수",
@@ -54,8 +55,8 @@
   {
    "num": 6,
    "speaker": "A",
-   "zh": "我也有一些，发给你。",
-   "pinyin": "Wǒ yě yǒu yìxiē, fā gěi nǐ.",
+   "zh": "我也有几张，发给你。",
+   "pinyin": "Wǒ yě yǒu jǐ zhāng, fā gěi nǐ.",
    "ko": "나도 몇 장 있어, 보내 줄게.",
    "emotion": "teasing"
   },

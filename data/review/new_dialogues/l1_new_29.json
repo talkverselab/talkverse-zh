@@ -1,5 +1,6 @@
 {
  "id": "l1_new_29",
+ "written_by": "c",
  "level": "L1",
  "part": "생활",
  "title": "배터리가 얼마 안 남았어",
@@ -48,7 +49,7 @@
    "speaker": "B",
    "zh": "原来如此，那你几点到？",
    "pinyin": "Yuánlái rúcǐ, nà nǐ jǐ diǎn dào?",
-   "ko": "아 그러셔, 그럼 몇 시에 도착해?",
+   "ko": "아, 그렇구나, 그럼 몇 시에 도착해?",
    "emotion": "neutral"
   },
   {

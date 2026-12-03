@@ -1,5 +1,6 @@
 {
  "id": "l2_new_11",
+ "written_by": "c",
  "level": "L2",
  "part": "연애",
  "title": "생일도 아닌데 그녀가 장갑을 첫 선물로 건넴",
@@ -70,9 +71,9 @@
   {
    "num": 8,
    "speaker": "A",
-   "zh": "哇，是手套。你是从哪知道我想要的？",
-   "pinyin": "Wā, shì shǒutào. Nǐ shì cóng nǎ zhīdào wǒ xiǎng yào de?",
-   "ko": "와, 장갑이네. 내가 갖고 싶어 한 건 어디서 알았어?",
+   "zh": "哇，是手套。你怎么知道我想要这个？",
+   "pinyin": "Wā, shì shǒutào. Nǐ zěnme zhīdào wǒ xiǎng yào zhège?",
+   "ko": "와, 장갑이네. 내가 이거 갖고 싶어 한 건 어떻게 알았어?",
    "emotion": "excited"
   },
   {

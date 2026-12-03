@@ -1,5 +1,6 @@
 {
  "id": "l3_new_35",
+ "written_by": "c",
  "level": "L3",
  "part": "쇼핑·맛집",
  "title": "노트북 사러 갔다가 예산보다 비싼 것에 꽂힐 때",
@@ -78,8 +79,8 @@
   {
    "num": 9,
    "speaker": "A",
-   "zh": "六千有点贵。可是摸过这台，其它的我都看不上了。",
-   "pinyin": "Liù qiān yǒudiǎn guì. Kěshì mō guò zhè tái, qítā de wǒ dōu kàn bu shàng le.",
+   "zh": "六千有点贵。可是我摸过这台以后，别的我都看不上了。",
+   "pinyin": "Liù qiān yǒudiǎn guì. Kěshì wǒ mō guò zhè tái yǐhòu, biéde wǒ dōu kàn bu shàng le.",
    "ko": "육천은 좀 비싸네. 근데 이걸 만져 보고 나니까 다른 건 눈에 안 들어와.",
    "emotion": "sad"
   },

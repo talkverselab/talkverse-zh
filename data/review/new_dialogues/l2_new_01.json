@@ -1,5 +1,6 @@
 {
  "id": "l2_new_01",
+ "written_by": "c",
  "level": "L2",
  "part": "연애",
  "title": "동아리 친구가 영화표가 한 장 남았다며 내일 보자고 톡함",
@@ -38,8 +39,8 @@
   {
    "num": 4,
    "speaker": "A",
-   "zh": "什么电影？爱情的吗？",
-   "pinyin": "Shénme diànyǐng? Àiqíng de ma?",
+   "zh": "什么电影？爱情片吗？",
+   "pinyin": "Shénme diànyǐng? Àiqíngpiàn ma?",
    "ko": "무슨 영화? 로맨스야?",
    "emotion": "teasing"
   },

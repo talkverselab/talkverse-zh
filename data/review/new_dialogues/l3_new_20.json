@@ -1,5 +1,6 @@
 {
  "id": "l3_new_20",
+ "written_by": "c",
  "level": "L3",
  "part": "친구",
  "title": "사흘 놀러 온다더니 큰 가방 두 개 끌고 온 친구",
@@ -126,8 +127,8 @@
   {
    "num": 15,
    "speaker": "A",
-   "zh": "没问题，全中国最好吃的烤鸭店我都订好了。",
-   "pinyin": "Méi wèntí, quán Zhōngguó zuì hǎochī de kǎoyā diàn wǒ dōu dìng hǎo le.",
+   "zh": "没问题，全中国最好吃的烤鸭店我已经订好了。",
+   "pinyin": "Méi wèntí, quán Zhōngguó zuì hǎochī de kǎoyā diàn wǒ yǐjīng dìng hǎo le.",
    "ko": "걱정 마. 전국에서 제일 맛있는 오리구이 집으로 예약해 놨어.",
    "emotion": "cheerful"
   },

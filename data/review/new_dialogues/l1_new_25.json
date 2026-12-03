@@ -1,5 +1,6 @@
 {
  "id": "l1_new_25",
+ "written_by": "c",
  "level": "L1",
  "part": "생활",
  "title": "감기 걸린 날의 따뜻한 물",
@@ -22,9 +23,9 @@
   {
    "num": 2,
    "speaker": "A",
-   "zh": "还好，就是感冒了头疼。",
-   "pinyin": "Hái hǎo, jiùshì gǎnmào le tóu téng.",
-   "ko": "괜찮아, 그냥 감기 걸려서 머리가 아파.",
+   "zh": "我感冒了，头好疼。",
+   "pinyin": "Wǒ gǎnmào le, tóu hǎo téng.",
+   "ko": "나 감기 걸렸어, 머리가 너무 아파.",
    "emotion": "sad"
   },
   {

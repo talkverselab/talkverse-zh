@@ -1,5 +1,6 @@
 {
  "id": "l1_new_10",
+ "written_by": "c",
  "level": "L1",
  "part": "친구·문화",
  "title": "프로필 사진이 바뀌었네",
@@ -38,9 +39,9 @@
   {
    "num": 4,
    "speaker": "A",
-   "zh": "哪里不同了？这是真正的我！",
-   "pinyin": "Nǎli bùtóng le? Zhè shì zhēnzhèng de wǒ!",
-   "ko": "어디가 다른데? 이게 진짜 나야!",
+   "zh": "哪里不像了？这就是真正的我！",
+   "pinyin": "Nǎli bú xiàng le? Zhè jiùshì zhēnzhèng de wǒ!",
+   "ko": "어디가 안 닮았다는 거야? 이게 진짜 나야!",
    "emotion": "tsukkomi"
   },
   {
