@@ -245,10 +245,10 @@
 "i18n/id.json": "e36fea389216",
 "i18n/it.json": "bc548a0059b2",
 "i18n/ja.json": "8363c4308e1d",
-"i18n/kk.json": "f86ce010b82c",
+"i18n/kk.json": "cabc11f90e66",
 "i18n/km.json": "a88d62d199f6",
 "i18n/lo.json": "b95d06681580",
-"i18n/mn.json": "a801caff08d9",
+"i18n/mn.json": "95610588d57b",
 "i18n/ms.json": "bb15f55940fa",
 "i18n/my.json": "c5810de49b62",
 "i18n/nl.json": "d807b02c6cf9",
@@ -260,5 +260,5 @@
 "sentences/zh_l0_sentences.json": "0280ced900e9",
 "topics/topics_zh.json": "6ad5866ec92d"
 },
-"rev": 13
+"rev": 14
 }
