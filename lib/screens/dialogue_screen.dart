@@ -1,4 +1,6 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide Text;
+
+import '../core/tr_text.dart';
 import '../widgets/episode_grammar_intro.dart';
 import '../widgets/episode_word_intro.dart';
 

@@ -1,13 +1,17 @@
 import 'dart:convert';
+import 'dart:io';
 
 import 'package:flutter/foundation.dart';
+import 'package:http/http.dart' as http;
 
 import '../services/script_sync.dart';
+import 'embed_env.dart';
 import 'l10n_dict.dart';
 import 'prefs.dart';
 
 /// 화면 언어(설명 언어) — 한국어(원문) + 출시국에서 쓰는 말 21개(사용자 지시 2026-12-03, 베트남어앱과 같게).
-/// 화면 문구(메뉴·버튼·안내)만 바뀐다. 회화·단어 콘텐츠는 그대로.
+/// 화면 문구(메뉴·버튼·안내)는 번역 묶음으로, 학습 자료의 한국어 뜻풀이(회화 뜻·낱말 뜻·설명)는 고른 언어의
+/// 뜻풀이 묶음(서버 `i18n_content/<코드>.json`, 기기에 받아 둠)으로 바뀐다 — 뜻풀이 묶음이 없으면 한국어 그대로.
 /// English·日本語·中文 은 앱 안 사전(`l10n_dict.dart`)이 바탕이고, 나머지는 번역 묶음 `assets/data/i18n/<코드>.json`
 /// (`{"s": {한국어: 번역}}`, 서버 원고로도 받아 빌드 없이 고침 — `tools/i18n/pack_ui.py`)에서 읽는다.
 /// 가르치는 말이 중국어라 번체 중국어 화면은 두지 않는다.
@@ -56,11 +60,17 @@ class AppLangPrefs {
 
   static Map<String, String> _bundle = const {};
 
+  /// 학습 자료 뜻풀이(한국어 → 고른 언어). 화면 문구 묶음에 없는 것만 여기서 찾는다.
+  static Map<String, String> _content = const {};
+
   static Future<void> load() async {
     final p = await Prefs.getInstance();
     final v = p.getString(_key);
     chosenN.value = v != null;
-    final l = AppLang.values.firstWhere((l) => l.code == (v ?? 'ko'), orElse: () => AppLang.ko);
+    final l = AppLang.values.firstWhere(
+      (l) => l.code == (v ?? 'ko'),
+      orElse: () => AppLang.ko,
+    );
     await _loadBundle(l);
     lang.value = l;
   }
@@ -77,39 +87,94 @@ class AppLangPrefs {
   static AppLang guess() {
     final c = PlatformDispatcher.instance.locale.languageCode;
     final code = c == 'tl' ? 'fil' : c;
-    return AppLang.values.firstWhere((l) => l.code == code, orElse: () => AppLang.en);
+    return AppLang.values.firstWhere(
+      (l) => l.code == code,
+      orElse: () => AppLang.en,
+    );
   }
 
   /// 번역 묶음 읽기 — 없거나 깨졌으면 빈 표(앱 안 사전·영어·한국어 차례로 물러난다).
   static Future<void> _loadBundle(AppLang l) async {
     _bundle = const {};
+    _content = const {};
     if (l == AppLang.ko) return;
     try {
-      _bundle = parseBundle(await ScriptSync.instance.load('i18n/${l.code}.json'));
+      _bundle = parseBundle(
+        await ScriptSync.instance.load('i18n/${l.code}.json'),
+      );
+    } catch (_) {}
+    await _readContent(l);
+    _fetchContent(l).ignore();
+  }
+
+  /// 뜻풀이 묶음 — 언어마다 크므로(수만 문장) 앱에 싣지 않고 고른 언어 것만 서버에서 받아 기기에 둔다.
+  /// 서버 파일이 바뀌면(ETag) 다시 받아 다음 화면부터 쓴다. 없거나 끊기면 한국어 뜻풀이 그대로.
+  static const contentRoot =
+      'https://auth.talkverse.uk/art/script/zh/i18n_content';
+
+  static Future<File> _contentFile(AppLang l) async =>
+      File('${await dataDir()}/i18n_content_${l.code}.json');
+
+  static Future<void> _readContent(AppLang l) async {
+    try {
+      final f = await _contentFile(l);
+      if (f.existsSync()) _content = parseBundle(await f.readAsString());
     } catch (_) {}
   }
 
+  static Future<void> _fetchContent(AppLang l) async {
+    try {
+      final p = await Prefs.getInstance();
+      final tagKey = 'i18n_content_etag_${l.code}';
+      final f = await _contentFile(l);
+      final tag = f.existsSync() ? p.getString(tagKey) : null;
+      final r = await http
+          .get(
+            Uri.parse('$contentRoot/${l.code}.json'),
+            headers: {if (tag != null) 'If-None-Match': tag},
+          )
+          .timeout(const Duration(seconds: 40));
+      if (r.statusCode != 200) return;
+      final m = parseBundle(utf8.decode(r.bodyBytes)); // 깨진 것은 쓰지 않는다
+      await f.writeAsBytes(r.bodyBytes, flush: true);
+      final t = r.headers['etag'];
+      if (t != null) await p.setString(tagKey, t);
+      if (lang.value == l) _content = m;
+    } catch (_) {
+      /* 없거나 끊기면 다음에 */
+    }
+  }
+
   static Map<String, String> parseBundle(String raw) {
-    final s = (json.decode(raw) as Map<String, dynamic>)['s'] as Map<String, dynamic>? ?? const {};
+    final s =
+        (json.decode(raw) as Map<String, dynamic>)['s']
+            as Map<String, dynamic>? ??
+        const {};
     return {
       for (final e in s.entries)
-        if (e.value is String && (e.value as String).isNotEmpty) e.key: e.value as String,
+        if (e.value is String && (e.value as String).isNotEmpty)
+          e.key: e.value as String,
     };
   }
 
   @visibleForTesting
-  static void debugSet(AppLang l, Map<String, String> bundle) {
+  static void debugSet(
+    AppLang l,
+    Map<String, String> bundle, [
+    Map<String, String> content = const {},
+  ]) {
     _bundle = bundle;
+    _content = content;
     lang.value = l;
   }
 }
 
 Map<String, String>? _builtin(AppLang l) => switch (l) {
-      AppLang.en => kDictEn,
-      AppLang.ja => kDictJa,
-      AppLang.zh => kDictZh,
-      _ => null,
-    };
+  AppLang.en => kDictEn,
+  AppLang.ja => kDictJa,
+  AppLang.zh => kDictZh,
+  _ => null,
+};
 
 /// 묶음(서버 원고) → 앱 안 사전 → 영어(한국어를 모르는 사용자에게는 영어가 낫다) → 한국어 원문.
 String _lookup(String ko) {
@@ -127,6 +192,26 @@ String trf(String template, List<Object?> args) {
   var s = _lookup(template);
   for (var i = 0; i < args.length; i++) {
     s = s.replaceAll('{$i}', '${args[i]}');
+  }
+  return s;
+}
+
+final _hangul = RegExp('[가-힣]');
+
+/// 학습 자료의 한국어 뜻풀이 — 화면 문구 묶음 → 뜻풀이 묶음 → 앱 안 사전 차례로 찾고, 없으면 한국어 그대로
+/// (뜻풀이는 영어로 물러나지 않는다 — 영어 화면 문구 사전에 우연히 같은 낱말이 있어도 뜻이 다를 수 있다).
+/// 한글이 없는 글(중국어·병음·이미 옮긴 문구)은 그대로 돌려준다. [Text](tr_text.dart)가 부른다.
+String trc(String s) {
+  final l = AppLangPrefs.lang.value;
+  if (l == AppLang.ko || s.isEmpty || !_hangul.hasMatch(s)) return s;
+  final hit =
+      AppLangPrefs._bundle[s] ?? AppLangPrefs._content[s] ?? _builtin(l)?[s];
+  if (hit != null) return hit;
+  final t = s.trim();
+  if (t.length != s.length) {
+    final h2 =
+        AppLangPrefs._bundle[t] ?? AppLangPrefs._content[t] ?? _builtin(l)?[t];
+    if (h2 != null) return s.replaceFirst(t, h2);
   }
   return s;
 }

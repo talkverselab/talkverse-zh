@@ -99,3 +99,4 @@ packages/**/pubspec.lock
 data/review/*_grok_rewrite*.md
 data/review/*_write_prompt.md
 data/review/new_dialogues/_para/run.log
+data/i18n/content_chunks/

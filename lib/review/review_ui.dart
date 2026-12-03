@@ -2,7 +2,9 @@
 // 앱은 카드 내용을 ReviewFaceResolver 로 넘긴다(id → 앞/뒷면). 색은 앱 테마(Theme.of) 를 따른다.
 import 'dart:io';
 
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide Text;
+
+import '../core/tr_text.dart';
 import '../core/embed_env.dart';
 
 import '../services/content_sync.dart';

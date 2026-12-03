@@ -1,7 +1,9 @@
 import 'dart:convert';
 import '../services/script_sync.dart';
 
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide Text;
+
+import '../core/tr_text.dart';
 import 'package:drift/drift.dart' show OrderingTerm;
 
 import '../core/l10n.dart';

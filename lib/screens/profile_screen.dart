@@ -1,5 +1,7 @@
 import 'ui_lang_select_screen.dart';
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide Text;
+
+import '../core/tr_text.dart';
 import '../embed.dart' show switchLanguage;
 import 'package:package_info_plus/package_info_plus.dart';
 
