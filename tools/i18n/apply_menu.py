@@ -6,7 +6,7 @@ import json, os, re
 M = os.path.expanduser('~/talkverse/_shared/menu')
 keys = json.load(open('data/i18n/ui_src.json', encoding='utf-8'))['keys']
 CODES = 'en ja vi th id ms fil my km lo hi uz kk mn es pt de fr it nl'.split()   # 가르치는 말(중국어 간체·번체) 화면은 표에서 가져오지 않음
-KEEP = {'일', '말'}   # 표의 뜻이 이 앱과 다름(일 = 일요일, 말 = 马) — uk 에 알림. 표가 고쳐지면 비운다
+KEEP = set()   # 표의 뜻이 이 앱과 다른 문구가 생기면 여기에 넣고 uk 에 알린다
 ph = lambda s: sorted(re.findall(r'\{\d+\}', s))
 bad = []
 for c in CODES:
