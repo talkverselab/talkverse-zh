@@ -68,7 +68,7 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
   }
 
   Future<void> _practice(Dialogue d) async {
-    UsagePages.view(UsagePages.conv(d.id)); // 열람 기록 — 같은 편은 어디서 열든 하나(uk 11-28)
+    if (!Entitlement.episodeLocked(d)) UsagePages.view(UsagePages.conv(d.id)); // 열람 기록(잠긴 편은 남기지 않는다) — 같은 편은 어디서 열든 하나(uk 11-28)
     await openFull(context, (_) => CurriculumPracticeScreen(dialogue: d));
     if (mounted) setState(() {});
   }
@@ -537,7 +537,9 @@ class _CurriculumPracticeScreenState extends State<CurriculumPracticeScreen> {
           TextButton(onPressed: () => setState(() => _showKo = !_showKo), child: Text(_showKo ? tr('뜻 숨기기') : tr('뜻 보기'))),
         ],
       ),
-      body: ListView(
+      body: Entitlement.episodeLocked(d)
+          ? EpisodeLockedBody(onUnlocked: () => setState(() {}))
+          : ListView(
         padding: const EdgeInsets.fromLTRB(16, 8, 16, 16),
         children: [
           if (d.sceneShown.isNotEmpty) Text(d.sceneShown, style: const TextStyle(fontSize: 12.5, color: AppColors.muted)),

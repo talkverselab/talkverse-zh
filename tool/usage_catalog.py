@@ -5,7 +5,7 @@
 
 화면 ID·tier 규칙은 `lib/data/usage_pages.dart` 의 표와 같다(바꾸면 둘 다):
   conv/<편 id>              회화 한 편        회화 목록·커리큘럼 어디서 열든 하나. tier = 여는 가장 낮은 권한
-                                              (회화 목록 R0·R1 free/그 밖 pro, 커리큘럼 무료 단계 free/HSK4·5 exam/그 밖 pro)
+                                              (회화 목록은 편 파일의 free 가 붙은 편만 free/그 밖 pro, 커리큘럼 무료 단계 free/HSK4·5 exam/그 밖 pro)
   grammar/step<n>           문법 스텝         freeSteps(기본 2)까지 free, 그 밖 pro
   sense/<회차 id>            언어감각 회차      freeSenseLevels(기본 5)급까지 free, 그 밖 pro
   vocab/<묶음 id>            HSK 단어장 묶음    hsk4·hsk5 exam, 그 밖 free
@@ -106,21 +106,19 @@ def main():
         d = sc.load(rel)
         did = d.get('id') or os.path.basename(rel)[:-5]
         dialogues[did] = d
-        tiers[did] = 'free' if rel.split('/')[1] in ('R0', 'R1') else 'pro'
+        tiers[did] = 'free' if rel.split('/')[1] == 'R0' or d.get('free') is True else 'pro'   # 편 파일의 free(12-03: L1 절반 · L2~L4 다섯 편씩)
     for s in plan.get('stages', []):
         n = str(s['n'])
         free = s['free'] if isinstance(s.get('free'), bool) else n == '1'
         for did in s.get('dialogueIds', []):
             t = 'exam' if n in EXAM_KEYS else ('free' if free else 'pro')
-            if did in tiers and rank[t] < rank[tiers[did]]:
-                tiers[did] = t
+            pass  # 12-03: 편 잠금은 편을 여는 화면에서 편 파일의 free 로 본다 — 무료 단계에 들어 있어도 편의 tier 는 내려가지 않는다
     for p in plan.get('prep', []):
         for m in p.get('levels', []):
             key = str(m['id'])
             t = 'exam' if key in EXAM_KEYS else ('free' if m.get('free') is True else 'pro')
             for did in m.get('dialogueIds', []):
-                if did in tiers and rank[t] < rank[tiers[did]]:
-                    tiers[did] = t
+                pass  # 위와 같음
     for did, d in dialogues.items():
         add(f'conv/{did}', tiers[did], d.get('title', did))
 

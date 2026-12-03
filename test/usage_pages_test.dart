@@ -26,7 +26,11 @@ void main() {
       expect(['free', 'pro', 'exam'], contains(p['tier']), reason: id);
       expect(RegExp(r'^(conv/[^/]+|grammar/step\d+|sense/[^/]+|vocab/[^/]+|l0/day\d+)$').hasMatch(id), isTrue, reason: id);
       if (id.startsWith('vocab/')) expect(p['tier'], const {'vocab/hsk4', 'vocab/hsk5'}.contains(id) ? 'exam' : 'free');
-      if (id.startsWith('conv/r1_')) expect(p['tier'], 'free');
     }
+    // 회화: 편 파일의 free 가 붙은 편만 free — L1 절반 · L2~L4 다섯 편씩(12-03)
+    int free(String pre) => pages.where((p) => '${p['page']}'.startsWith('conv/$pre') && p['tier'] == 'free').length;
+    int all(String pre) => pages.where((p) => '${p['page']}'.startsWith('conv/$pre')).length;
+    expect(free('r1_'), inInclusiveRange(all('r1_') ~/ 2, all('r1_') ~/ 2 + 4));
+    expect([free('r2_'), free('r3_'), free('r4_')], [5, 5, 5]);
   });
 }

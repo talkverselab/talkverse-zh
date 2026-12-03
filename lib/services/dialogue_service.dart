@@ -89,6 +89,8 @@ class Dialogue {
   final String id;
   final String region; // R0..R4
   final String island; // survival friends love life travel culture work study
+  /// 이용권 없이 열리는 편(편 파일의 `free`) — L1 절반 · L2~L4 다섯 편씩. 서버 원고로 바꿀 수 있다(2026-12-03).
+  final bool free;
   final String kind; // survival short long chat
   final String title;
   final String emoji;
@@ -104,6 +106,7 @@ class Dialogue {
     required this.id,
     required this.region,
     required this.island,
+    this.free = false,
     required this.kind,
     required this.title,
     required this.emoji,
@@ -120,6 +123,7 @@ class Dialogue {
         id: j['id'] as String,
         region: j['region'] as String? ?? 'R1',
         island: j['island'] as String? ?? '',
+        free: j['free'] == true,
         kind: j['kind'] as String? ?? 'long',
         title: j['title'] as String? ?? '',
         emoji: j['emoji'] as String? ?? '💬',

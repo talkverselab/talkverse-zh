@@ -3,17 +3,17 @@
  "pages": [
   {
    "page": "conv/r1_culture_a10",
-   "tier": "free",
+   "tier": "pro",
    "title": "손가락 두 개"
   },
   {
    "page": "conv/r1_culture_a11",
-   "tier": "free",
+   "tier": "pro",
    "title": "세 번 사양"
   },
   {
    "page": "conv/r1_culture_a12",
-   "tier": "free",
+   "tier": "pro",
    "title": "빨간 속옷"
   },
   {
@@ -38,22 +38,22 @@
   },
   {
    "page": "conv/r1_culture_a6",
-   "tier": "free",
+   "tier": "pro",
    "title": "장수면 한 가닥"
   },
   {
    "page": "conv/r1_culture_a7",
-   "tier": "free",
+   "tier": "pro",
    "title": "시계 선물"
   },
   {
    "page": "conv/r1_culture_a8",
-   "tier": "free",
+   "tier": "pro",
    "title": "젓가락은 눕혀서"
   },
   {
    "page": "conv/r1_culture_a9",
-   "tier": "free",
+   "tier": "pro",
    "title": "흰 봉투"
   },
   {
@@ -83,7 +83,7 @@
   },
   {
    "page": "conv/r1_culture_c6",
-   "tier": "free",
+   "tier": "pro",
    "title": "중국식 칭찬"
   },
   {
@@ -93,17 +93,17 @@
   },
   {
    "page": "conv/r1_friends_a10",
-   "tier": "free",
+   "tier": "pro",
    "title": "밤샘 공부"
   },
   {
    "page": "conv/r1_friends_a11",
-   "tier": "free",
+   "tier": "pro",
    "title": "헬스장 첫날"
   },
   {
    "page": "conv/r1_friends_a12",
-   "tier": "free",
+   "tier": "pro",
    "title": "낯익은 우산"
   },
   {
@@ -128,22 +128,22 @@
   },
   {
    "page": "conv/r1_friends_a6",
-   "tier": "free",
+   "tier": "pro",
    "title": "몰래 공부"
   },
   {
    "page": "conv/r1_friends_a7",
-   "tier": "free",
+   "tier": "pro",
    "title": "농구 잘한다며"
   },
   {
    "page": "conv/r1_friends_a8",
-   "tier": "free",
+   "tier": "pro",
    "title": "다 예쁘다니까"
   },
   {
    "page": "conv/r1_friends_a9",
-   "tier": "free",
+   "tier": "pro",
    "title": "폰 바꿔 쓰기"
   },
   {
@@ -173,12 +173,12 @@
   },
   {
    "page": "conv/r1_friends_c6",
-   "tier": "free",
+   "tier": "pro",
    "title": "열 판 연속"
   },
   {
    "page": "conv/r1_friends_c7",
-   "tier": "free",
+   "tier": "pro",
    "title": "맞춤법 지옥"
   },
   {
@@ -188,22 +188,22 @@
   },
   {
    "page": "conv/r1_life_a10",
-   "tier": "free",
+   "tier": "pro",
    "title": "셀프 계산대"
   },
   {
    "page": "conv/r1_life_a11",
-   "tier": "free",
+   "tier": "pro",
    "title": "6층, 세 번"
   },
   {
    "page": "conv/r1_life_a12",
-   "tier": "free",
+   "tier": "pro",
    "title": "계란 한 판"
   },
   {
    "page": "conv/r1_life_a13",
-   "tier": "free",
+   "tier": "pro",
    "title": "이사 첫날"
   },
   {
@@ -228,22 +228,22 @@
   },
   {
    "page": "conv/r1_life_a6",
-   "tier": "free",
+   "tier": "pro",
    "title": "폰 어디 갔지"
   },
   {
    "page": "conv/r1_life_a7",
-   "tier": "free",
+   "tier": "pro",
    "title": "핑크가 된 원피스"
   },
   {
    "page": "conv/r1_life_a8",
-   "tier": "free",
+   "tier": "pro",
    "title": "다이어트 첫날"
   },
   {
    "page": "conv/r1_life_a9",
-   "tier": "free",
+   "tier": "pro",
    "title": "공동구매"
   },
   {
@@ -268,7 +268,7 @@
   },
   {
    "page": "conv/r1_life_c5",
-   "tier": "free",
+   "tier": "pro",
    "title": "와이파이 비번"
   },
   {
@@ -278,22 +278,22 @@
   },
   {
    "page": "conv/r1_love_a10",
-   "tier": "free",
+   "tier": "pro",
    "title": "팝콘 통"
   },
   {
    "page": "conv/r1_love_a11",
-   "tier": "free",
+   "tier": "pro",
    "title": "커플 티"
   },
   {
    "page": "conv/r1_love_a12",
-   "tier": "free",
+   "tier": "pro",
    "title": "저장된 이름"
   },
   {
    "page": "conv/r1_love_a13",
-   "tier": "free",
+   "tier": "pro",
    "title": "머리 묶어 줘"
   },
   {
@@ -318,22 +318,22 @@
   },
   {
    "page": "conv/r1_love_a6",
-   "tier": "free",
+   "tier": "pro",
    "title": "손바닥 번호"
   },
   {
    "page": "conv/r1_love_a7",
-   "tier": "free",
+   "tier": "pro",
    "title": "첫 요리"
   },
   {
    "page": "conv/r1_love_a8",
-   "tier": "free",
+   "tier": "pro",
    "title": "관람차 꼭대기"
   },
   {
    "page": "conv/r1_love_a9",
-   "tier": "free",
+   "tier": "pro",
    "title": "가짜 남자친구"
   },
   {
@@ -368,7 +368,7 @@
   },
   {
    "page": "conv/r1_survival_s3",
-   "tier": "free",
+   "tier": "pro",
    "title": "지하철 반대 방향"
   },
   {
@@ -378,17 +378,17 @@
   },
   {
    "page": "conv/r1_travel_a10",
-   "tier": "free",
+   "tier": "pro",
    "title": "침대 열차"
   },
   {
    "page": "conv/r1_travel_a11",
-   "tier": "free",
+   "tier": "pro",
    "title": "계단 몇 개?"
   },
   {
    "page": "conv/r1_travel_a12",
-   "tier": "free",
+   "tier": "pro",
    "title": "기차표 두 장"
   },
   {
@@ -413,22 +413,22 @@
   },
   {
    "page": "conv/r1_travel_a6",
-   "tier": "free",
+   "tier": "pro",
    "title": "신혼부부 방"
   },
   {
    "page": "conv/r1_travel_a7",
-   "tier": "free",
+   "tier": "pro",
    "title": "똑같은 캐리어"
   },
   {
    "page": "conv/r1_travel_a8",
-   "tier": "free",
+   "tier": "pro",
    "title": "공유자전거"
   },
   {
    "page": "conv/r1_travel_a9",
-   "tier": "free",
+   "tier": "pro",
    "title": "같은 이름 호텔"
   },
   {
@@ -453,12 +453,12 @@
   },
   {
    "page": "conv/r1_travel_c5",
-   "tier": "free",
+   "tier": "pro",
    "title": "19시? 7시?"
   },
   {
    "page": "conv/r2_culture_a1",
-   "tier": "pro",
+   "tier": "free",
    "title": "계산 전쟁"
   },
   {
@@ -468,7 +468,7 @@
   },
   {
    "page": "conv/r2_friends_a1",
-   "tier": "pro",
+   "tier": "free",
    "title": "당번표"
   },
   {
@@ -478,7 +478,7 @@
   },
   {
    "page": "conv/r2_life_a1",
-   "tier": "pro",
+   "tier": "free",
    "title": "에어컨 수리"
   },
   {
@@ -488,7 +488,7 @@
   },
   {
    "page": "conv/r2_love_a1",
-   "tier": "pro",
+   "tier": "free",
    "title": "잠금 화면"
   },
   {
@@ -503,7 +503,7 @@
   },
   {
    "page": "conv/r2_travel_a1",
-   "tier": "pro",
+   "tier": "free",
    "title": "얼떨결에 가이드"
   },
   {
@@ -513,7 +513,7 @@
   },
   {
    "page": "conv/r3_life_l2_d01_1",
-   "tier": "pro",
+   "tier": "free",
    "title": "지각 ①"
   },
   {
@@ -523,7 +523,7 @@
   },
   {
    "page": "conv/r3_life_l2_d02_1",
-   "tier": "pro",
+   "tier": "free",
    "title": "야근 ①"
   },
   {
@@ -533,7 +533,7 @@
   },
   {
    "page": "conv/r3_life_l2_d09_1",
-   "tier": "pro",
+   "tier": "free",
    "title": "월급날 ①"
   },
   {
@@ -568,7 +568,7 @@
   },
   {
    "page": "conv/r3_love_l1_ep4_1",
-   "tier": "pro",
+   "tier": "free",
    "title": "갈등 ①"
   },
   {
@@ -588,7 +588,7 @@
   },
   {
    "page": "conv/r3_love_l3_d06_1",
-   "tier": "pro",
+   "tier": "free",
    "title": "한국문화 ①"
   },
   {
@@ -653,7 +653,7 @@
   },
   {
    "page": "conv/r4_life_l2_d03_1",
-   "tier": "pro",
+   "tier": "free",
    "title": "배달음식 ①"
   },
   {
@@ -663,7 +663,7 @@
   },
   {
    "page": "conv/r4_life_l2_d04_1",
-   "tier": "pro",
+   "tier": "free",
    "title": "날씨 ①"
   },
   {
@@ -673,7 +673,7 @@
   },
   {
    "page": "conv/r4_life_l2_d05_1",
-   "tier": "pro",
+   "tier": "free",
    "title": "드라마 ①"
   },
   {
@@ -833,7 +833,7 @@
   },
   {
    "page": "conv/r4_love_l1_ep1_1",
-   "tier": "pro",
+   "tier": "free",
    "title": "언어교류앱 ①"
   },
   {
@@ -858,7 +858,7 @@
   },
   {
    "page": "conv/r4_love_l1_ep2_1",
-   "tier": "pro",
+   "tier": "free",
    "title": "식사 ①"
   },
   {

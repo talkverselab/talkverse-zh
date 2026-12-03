@@ -1,3 +1,7 @@
+import 'dart:convert';
+import 'dart:io';
+
+import 'package:chinese_universe/services/dialogue_service.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -17,7 +21,16 @@ void main() {
     final svc = CurriculumService.instance;
     svc.plan = CurriculumPlan.parse(_plan);
     expect([svc.unitFree('1'), svc.unitFree('2'), svc.unitFree('3'), svc.unitFree('HSK1'), svc.unitFree('HSK2')], [true, false, false, false, false]);
-    expect([Entitlement.dialogueFree('R1'), Entitlement.dialogueFree('R2'), Entitlement.dialogueFree('R4')], [true, false, false]);
+    // 회화: 편 파일의 free 가 붙은 편만 열림 — L1 절반 · L2~L4 다섯 편씩
+    final eps = [
+      for (final f in Directory('assets/data/dialogues').listSync(recursive: true).whereType<File>().where((f) => RegExp(r'dialogues/R[1-4]/[^/]+/[^/]+\.json$').hasMatch(f.path)))
+        Dialogue.fromJson(jsonDecode(f.readAsStringSync()) as Map<String, dynamic>)
+    ];
+    int open(String r) => eps.where((d) => d.region == r && Entitlement.dialogueFree(d)).length;
+    int all(String r) => eps.where((d) => d.region == r).length;
+    expect(open('R1'), inInclusiveRange(all('R1') ~/ 2, all('R1') ~/ 2 + 4));
+    expect([open('R2'), open('R3'), open('R4')], [5, 5, 5]);
+    expect(all('R4'), greaterThan(5));
     expect([Entitlement.stepFree(2), Entitlement.stepFree(3)], [true, false]);
     expect([Entitlement.senseLevelFree(5), Entitlement.senseLevelFree(6)], [true, false]);
     await Entitlement.set(false);

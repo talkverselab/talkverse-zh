@@ -174,7 +174,7 @@ class _ContinueReadingCardState extends State<ContinueReadingCard> {
     final done = same.where((e) => AchievementService.instance.isDone(e.id)).length;
     final pos = same.indexWhere((e) => e.id == d.id);
     Future<void> open() async {
-      if (await Entitlement.gate(context, Entitlement.dialogueFree(d.region)) && context.mounted) openPane(context, (_) => DialogueScreen(dialogue: d));
+      if (await Entitlement.gate(context, Entitlement.dialogueFree(d)) && context.mounted) openPane(context, (_) => DialogueScreen(dialogue: d));
     }
     return Container(
       decoration: BoxDecoration(borderRadius: BorderRadius.circular(20), boxShadow: kCardShadow),
@@ -299,7 +299,7 @@ class DialogueListScreen extends StatelessWidget {
             final done = AchievementService.instance.isDone(d.id);
             return InkWell(
               onTap: () async {
-                if (await Entitlement.gate(context, Entitlement.dialogueFree(d.region)) && context.mounted) openPane(context, (_) => DialogueScreen(dialogue: d));
+                if (await Entitlement.gate(context, Entitlement.dialogueFree(d)) && context.mounted) openPane(context, (_) => DialogueScreen(dialogue: d));
               },
               borderRadius: BorderRadius.circular(10),
               child: Padding(
@@ -315,7 +315,7 @@ class DialogueListScreen extends StatelessWidget {
                     ]),
                   ),
                   const SizedBox(width: 8),
-                  if (!Entitlement.dialogueFree(d.region) && !Entitlement.premium)
+                  if (!Entitlement.dialogueFree(d) && !Entitlement.premium)
                     const LockBadge()
                   else
                     done
@@ -347,7 +347,7 @@ class _DialogueScreenState extends State<DialogueScreen> {
   void initState() {
     super.initState();
     DialogueService.instance.setLastOpened(d.id);
-    UsagePages.view(UsagePages.conv(d.id)); // 열람 기록(환불 규정 열람률)
+    if (!Entitlement.episodeLocked(d)) UsagePages.view(UsagePages.conv(d.id)); // 열람 기록(환불 규정 열람률) — 잠긴 편은 남기지 않는다
   }
 
   @override
@@ -380,7 +380,9 @@ class _DialogueScreenState extends State<DialogueScreen> {
       // 폰·아이패드 모두 같은 리더(장면 컷 위 · 지금 대사 크게 · 나머지 접힘). ▶ 를 누르면 순차 재생.
       body: SafeArea(
         top: false,
-        child: switch (_stage) {
+        child: Entitlement.episodeLocked(d)
+            ? EpisodeLockedBody(onUnlocked: () => setState(() {}))
+            : switch (_stage) {
           0 => EpisodeWordIntro(key: ValueKey('wi-${d.id}'), dialogue: d, onDone: () => setState(() => _stage = 1)),
           1 => EpisodeGrammarIntro(key: ValueKey('gi-${d.id}'), dialogue: d, onDone: () => setState(() => _stage = 2)),
           _ => EpisodePlayPane(key: ValueKey(d.id), dialogue: d, autoPlay: false),

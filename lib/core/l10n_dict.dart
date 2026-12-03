@@ -4,6 +4,9 @@
 // ignore_for_file: lines_longer_than_80_chars
 
 const Map<String, String> kDictEn = {
+  '이 편은 이용권으로 열려요': "This episode opens with a pass",
+  '무료 편은 목록에서 자물쇠가 없는 편이에요.': "Free episodes are the ones without a lock in the list.",
+  '이용권 보기': "See passes",
   '새 단어 {0} / {1}': 'New words {0} / {1}',
   '소리 끄기': 'Sound off',
   '소리 켜기': 'Sound on',
@@ -592,7 +595,7 @@ const Map<String, String> kDictEn = {
   '토크버스 커리큘럼 2단계 이상 · HSK 준비': 'Talkverse Curriculum stage 2+ · HSK prep',
   '회화 2단계 이상(L2~) 전 편': 'Every dialogue from level 2 (L2+)',
   '문법 3스텝부터 · 언어감각 S6부터': 'Grammar from step 3 · Language feel from S6',
-  '1단계 회화·커리큘럼, 글자·발음·단어 기본, 문법 1~2스텝, 언어감각 S1~S5는 무료': 'Free: stage 1 dialogues & curriculum, basic characters·pronunciation·words, grammar steps 1–2, language feel S1–S5',
+  '자주 쓰는 문장(L0) 전부, 회화 L1 절반·L2~L4 다섯 편씩, 글자·발음·단어 기본, 문법 1~2스텝, 언어감각 S1~S5는 무료': "Free: all everyday sentences (L0), half of L1 dialogues and five each in L2–L4, basic characters·pronunciation·words, grammar steps 1–2, Language Sense S1–S5",
   '스토어에서 상품을 불러오지 못했어요. 잠시 뒤 다시 시도해 주세요.': 'Couldn\'t load products from the store. Please try again shortly.',
   '다시 시도': 'Try again',
   '잠시 뒤 다시 시도해 주세요': 'Please try again shortly',
@@ -608,6 +611,9 @@ const Map<String, String> kDictEn = {
 };
 
 const Map<String, String> kDictJa = {
+  '이 편은 이용권으로 열려요': "この回は利用券で開きます",
+  '무료 편은 목록에서 자물쇠가 없는 편이에요.': "無料の回は一覧で鍵のない回です。",
+  '이용권 보기': "利用券を見る",
   '새 단어 {0} / {1}': '新しい単語 {0} / {1}',
   '소리 끄기': '音を消す',
   '소리 켜기': '音を出す',
@@ -1183,7 +1189,7 @@ const Map<String, String> kDictJa = {
   '토크버스 커리큘럼 2단계 이상 · HSK 준비': 'トークバース・カリキュラム ステージ2以上 · HSK対策',
   '회화 2단계 이상(L2~) 전 편': '会話レベル2以上(L2~)の全回',
   '문법 3스텝부터 · 언어감각 S6부터': '文法ステップ3から · 言語感覚S6から',
-  '1단계 회화·커리큘럼, 글자·발음·단어 기본, 문법 1~2스텝, 언어감각 S1~S5는 무료': '無料: ステージ1の会話・カリキュラム、文字・発音・単語の基本、文法ステップ1~2、言語感覚S1~S5',
+  '자주 쓰는 문장(L0) 전부, 회화 L1 절반·L2~L4 다섯 편씩, 글자·발음·단어 기본, 문법 1~2스텝, 언어감각 S1~S5는 무료': "無料: よく使う文(L0)すべて、会話はL1の半分とL2〜L4の各5編、文字・発音・単語の基本、文法ステップ1〜2、言語感覚S1〜S5",
   '스토어에서 상품을 불러오지 못했어요. 잠시 뒤 다시 시도해 주세요.': 'ストアから商品を読み込めませんでした。しばらくしてからお試しください。',
   '다시 시도': '再試行',
   '잠시 뒤 다시 시도해 주세요': 'しばらくしてからお試しください',
@@ -1199,6 +1205,9 @@ const Map<String, String> kDictJa = {
 };
 
 const Map<String, String> kDictZh = {
+  '이 편은 이용권으로 열려요': "这一篇需要会员才能打开",
+  '무료 편은 목록에서 자물쇠가 없는 편이에요.': "免费的是列表里没有锁的那些。",
+  '이용권 보기': "查看会员",
   '새 단어 {0} / {1}': '生词 {0} / {1}',
   '소리 끄기': '关闭声音',
   '소리 켜기': '打开声音',
@@ -1774,7 +1783,7 @@ const Map<String, String> kDictZh = {
   '토크버스 커리큘럼 2단계 이상 · HSK 준비': 'Talkverse 课程第2阶段以上 · HSK备考',
   '회화 2단계 이상(L2~) 전 편': '第2级(L2~)以上全部会话',
   '문법 3스텝부터 · 언어감각 S6부터': '语法第3步起 · 语感 S6 起',
-  '1단계 회화·커리큘럼, 글자·발음·단어 기본, 문법 1~2스텝, 언어감각 S1~S5는 무료': '免费：第1阶段会话·课程、汉字·发音·单词基础、语法第1~2步、语感 S1~S5',
+  '자주 쓰는 문장(L0) 전부, 회화 L1 절반·L2~L4 다섯 편씩, 글자·발음·단어 기본, 문법 1~2스텝, 언어감각 S1~S5는 무료': "免费：常用句子(L0)全部、对话 L1 一半和 L2~L4 各五篇、汉字·发音·单词基础、语法第1~2步、语感 S1~S5",
   '스토어에서 상품을 불러오지 못했어요. 잠시 뒤 다시 시도해 주세요.': '无法从商店加载商品。请稍后再试。',
   '다시 시도': '重试',
   '잠시 뒤 다시 시도해 주세요': '请稍后再试',
