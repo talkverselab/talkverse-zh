@@ -1,0 +1,209 @@
+{
+ "id": "l3_new_20",
+ "level": "L3",
+ "part": "친구",
+ "title": "사흘 놀러 온다더니 큰 가방 두 개 끌고 온 친구",
+ "scene": "다른 도시에 사는 친구를 역으로 마중 나갔더니, 사흘 일정에 큰 가방을 두 개나 끌고 나타난다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "雪梅(다른 도시에 사는 친구)"
+ },
+ "learner_gender": "F",
+ "register": "casual",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "雪梅！这里这里！你可算到了。",
+   "pinyin": "Xuěméi! Zhèlǐ zhèlǐ! Nǐ kě suàn dào le.",
+   "ko": "쉐메이! 여기야, 여기! 드디어 왔구나.",
+   "emotion": "excited"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "zh": "{name}！想死我了，快让我抱一下！",
+   "pinyin": "{name}! Xiǎng sǐ wǒ le, kuài ràng wǒ bào yíxià!",
+   "ko": "{name}! 보고 싶어 죽는 줄 알았어. 얼른 한번 안아 보자!",
+   "emotion": "excited"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "等等，你不是只来玩三天吗？怎么带了两个大箱子？",
+   "pinyin": "Děngděng, nǐ bú shì zhǐ lái wán sān tiān ma? Zěnme dài le liǎng gè dà xiāngzi?",
+   "ko": "잠깐, 너 사흘만 놀다 간다며? 왜 큰 가방을 두 개나 들고 왔어?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "zh": "一个是我的衣服，另一个全是我妈让我带给你的吃的。",
+   "pinyin": "Yí gè shì wǒ de yīfu, lìng yí gè quán shì wǒ mā ràng wǒ dài gěi nǐ de chī de.",
+   "ko": "하나는 내 옷이고, 다른 하나는 전부 우리 엄마가 너 갖다주라고 한 먹을 거야.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "一整箱都是吃的？你妈妈也太客气了吧。",
+   "pinyin": "Yì zhěng xiāng dōu shì chī de? Nǐ māma yě tài kèqi le ba.",
+   "ko": "가방 하나가 통째로 먹을 거라고? 어머니도 참, 뭘 이렇게까지.",
+   "emotion": "surprised"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "zh": "她说你一个人在外面肯定吃不好，非让我带上不可。",
+   "pinyin": "Tā shuō nǐ yí gè rén zài wàimiàn kěndìng chī bu hǎo, fēi ràng wǒ dài shàng bùkě.",
+   "ko": "너 혼자 나와 살면 분명 제대로 못 챙겨 먹을 거라고, 꼭 가져가라고 하셨어.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "替我谢谢阿姨。来，箱子给我，我帮你拿。",
+   "pinyin": "Tì wǒ xièxie āyí. Lái, xiāngzi gěi wǒ, wǒ bāng nǐ ná.",
+   "ko": "어머니께 고맙다고 전해 드려. 자, 가방 이리 줘. 내가 들어 줄게.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "zh": "小心，那个特别重，里面还有两瓶我爸做的辣酱。",
+   "pinyin": "Xiǎoxīn, nàge tèbié zhòng, lǐmiàn hái yǒu liǎng píng wǒ bà zuò de làjiàng.",
+   "ko": "조심해. 그거 엄청 무거워. 안에 우리 아빠가 만든 매운 장도 두 병 들었어.",
+   "emotion": "worried"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "zh": "我的天，怎么这么重！你一路是怎么拿过来的？",
+   "pinyin": "Wǒ de tiān, zěnme zhème zhòng! Nǐ yí lù shì zěnme ná guòlái de?",
+   "ko": "세상에, 왜 이렇게 무거워! 이걸 여기까지 어떻게 들고 왔어?",
+   "emotion": "shout"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "zh": "别提了，上车时差点没赶上，多亏一个小哥帮我拿上去。",
+   "pinyin": "Bié tí le, shàng chē shí chàdiǎn méi gǎn shàng, duōkuī yí gè xiǎogē bāng wǒ ná shàngqù.",
+   "ko": "말도 마. 기차 탈 때 놓칠 뻔했는데, 어떤 남자분이 들어서 올려 준 덕에 탔어.",
+   "emotion": "amused"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "zh": "那你留人家联系方式了没有？",
+   "pinyin": "Nà nǐ liú rénjia liánxì fāngshì le méiyǒu?",
+   "ko": "그래서 그분 연락처는 받아 놨어?",
+   "emotion": "teasing"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "zh": "你想到哪里去了！我光顾着说谢谢了。",
+   "pinyin": "Nǐ xiǎng dào nǎlǐ qù le! Wǒ guāng gùzhe shuō xièxie le.",
+   "ko": "무슨 생각을 하는 거야! 고맙다는 말 하느라 정신없었어.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "zh": "太可惜了。走吧，先回我家放东西，然后带你去吃好吃的。",
+   "pinyin": "Tài kěxī le. Zǒu ba, xiān huí wǒ jiā fàng dōngxi, ránhòu dài nǐ qù chī hǎochī de.",
+   "ko": "아깝다. 가자, 우선 우리 집에 짐부터 놓고, 맛있는 거 먹으러 데려갈게.",
+   "emotion": "amused:太可惜了。|cheerful:走吧，先回我家放东西，然后带你去吃好吃的。"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "zh": "我在车上就想好了，第一顿一定要吃烤鸭。",
+   "pinyin": "Wǒ zài chē shang jiù xiǎng hǎo le, dì yī dùn yídìng yào chī kǎoyā.",
+   "ko": "기차에서 벌써 정했어. 첫 끼는 무조건 오리구이야.",
+   "emotion": "excited"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "zh": "没问题，店我都订好了，就等你来了。",
+   "pinyin": "Méi wèntí, diàn wǒ dōu dìng hǎo le, jiù děng nǐ lái le.",
+   "ko": "걱정 마. 식당까지 다 예약해 놨어. 너 오기만 기다렸지.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "zh": "还是你懂我！走，这三天我就交给你了。",
+   "pinyin": "Háishi nǐ dǒng wǒ! Zǒu, zhè sān tiān wǒ jiù jiāo gěi nǐ le.",
+   "ko": "역시 넌 날 안다니까! 가자, 이번 사흘은 너한테 다 맡길게.",
+   "emotion": "excited"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "你可算到了",
+   "pinyin": "nǐ kě suàn dào le",
+   "ko": "드디어 왔구나",
+   "when": "오래 기다리던 사람이 도착했을 때"
+  },
+  {
+   "zh": "想死我了",
+   "pinyin": "xiǎng sǐ wǒ le",
+   "ko": "보고 싶어 죽는 줄 알았어",
+   "when": "오랜만에 만난 친한 사람에게"
+  },
+  {
+   "zh": "非…不可",
+   "pinyin": "fēi … bùkě",
+   "ko": "꼭 ~해야 한다",
+   "when": "누가 고집스럽게 그렇게 하라고 할 때"
+  },
+  {
+   "zh": "别提了",
+   "pinyin": "bié tí le",
+   "ko": "말도 마",
+   "when": "겪은 일이 힘들거나 어이없어서 한숨부터 나올 때"
+  },
+  {
+   "zh": "多亏",
+   "pinyin": "duōkuī",
+   "ko": "~ 덕분에",
+   "when": "누가 도와줘서 나쁜 일을 면했을 때"
+  },
+  {
+   "zh": "你想到哪里去了",
+   "pinyin": "nǐ xiǎng dào nǎlǐ qù le",
+   "ko": "무슨 생각을 하는 거야",
+   "when": "상대가 엉뚱하게 넘겨짚을 때"
+  },
+  {
+   "zh": "还是你懂我",
+   "pinyin": "háishi nǐ dǒng wǒ",
+   "ko": "역시 넌 날 안다",
+   "when": "상대가 내 마음을 딱 맞게 챙겨 줬을 때"
+  }
+ ],
+ "dictation": [
+  6,
+  10
+ ],
+ "outside": [
+  {
+   "zh": "箱子",
+   "ko": "여행 가방, 상자"
+  },
+  {
+   "zh": "辣酱",
+   "ko": "매운 장"
+  },
+  {
+   "zh": "烤鸭",
+   "ko": "오리구이"
+  },
+  {
+   "zh": "订",
+   "ko": "예약하다"
+  }
+ ]
+}

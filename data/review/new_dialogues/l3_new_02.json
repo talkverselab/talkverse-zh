@@ -1,0 +1,183 @@
+{
+ "id": "l3_new_02",
+ "level": "L3",
+ "part": "인사·만남",
+ "title": "아프다고 약속 깬 날 마트에서 마주친 친구",
+ "scene": "열이 난다며 약속을 깬 학습자가 마트에서 그 친구와 딱 마주치는데, 친구도 야근한다고 했던 참이다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "思雨(대학 동기)"
+ },
+ "learner_gender": "M",
+ "register": "casual",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "zh": "{name}？你不是说发烧躺在床上吗？",
+   "pinyin": "{name}? Nǐ bú shì shuō fāshāo tǎng zài chuáng shang ma?",
+   "ko": "{name}? 너 열나서 누워 있다며?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "zh": "思雨？你不是说今天要加班到很晚吗？",
+   "pinyin": "Sīyǔ? Nǐ bú shì shuō jīntiān yào jiābān dào hěn wǎn ma?",
+   "ko": "쓰위? 너야말로 오늘 늦게까지 야근한다며?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "zh": "我先问的，你先说，烧到多少度了？",
+   "pinyin": "Wǒ xiān wèn de, nǐ xiān shuō, shāo dào duōshao dù le?",
+   "ko": "내가 먼저 물었으니까 너부터 말해. 열이 몇 도까지 올랐는데?",
+   "emotion": "teasing"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "zh": "好吧我说实话，我没发烧，就是这周太累了不想出门。",
+   "pinyin": "Hǎo ba wǒ shuō shíhuà, wǒ méi fāshāo, jiùshì zhè zhōu tài lèi le bù xiǎng chūmén.",
+   "ko": "알았어, 솔직히 말할게. 열 안 났어. 그냥 이번 주에 너무 피곤해서 나가기 싫었어.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "zh": "不想出门，那你现在站在超市里干嘛？",
+   "pinyin": "Bù xiǎng chūmén, nà nǐ xiànzài zhàn zài chāoshì lǐ gàn ma?",
+   "ko": "나가기 싫었다는 애가 지금 마트에는 왜 서 있는데?",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "zh": "家里一点吃的都没有了，饿得不行才出来的。",
+   "pinyin": "Jiā lǐ yìdiǎn chī de dōu méiyǒu le, è de bùxíng cái chūlái de.",
+   "ko": "집에 먹을 게 하나도 없어서. 배고파 죽겠어서 겨우 나온 거야.",
+   "emotion": "sad"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "zh": "行吧，算你说得过去。",
+   "pinyin": "Xíng ba, suàn nǐ shuō de guòqù.",
+   "ko": "그래, 그건 말이 된다고 쳐 줄게.",
+   "emotion": "amused"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "zh": "该你了，你的班呢？加到超市来了？",
+   "pinyin": "Gāi nǐ le, nǐ de bān ne? Jiā dào chāoshì lái le?",
+   "ko": "이제 네 차례야. 야근은? 마트에서 야근하냐?",
+   "emotion": "teasing"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "zh": "其实我也不想去，你先说不去了，我就顺着说要加班。",
+   "pinyin": "Qíshí wǒ yě bù xiǎng qù, nǐ xiān shuō bú qù le, wǒ jiù shùnzhe shuō yào jiābān.",
+   "ko": "사실 나도 가기 싫었어. 네가 먼저 못 간다길래 나도 그냥 야근한다고 한 거야.",
+   "emotion": "shy"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "zh": "所以咱们俩都在骗对方，谁也别说谁。",
+   "pinyin": "Suǒyǐ zánmen liǎ dōu zài piàn duìfāng, shéi yě bié shuō shéi.",
+   "ko": "그러니까 우리 둘 다 서로 속인 거네. 누가 누구한테 뭐라 할 처지가 아니다.",
+   "emotion": "amused"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "zh": "说实话，看到你消息的时候我松了一口气。",
+   "pinyin": "Shuō shíhuà, kàn dào nǐ xiāoxi de shíhou wǒ sōng le yì kǒu qì.",
+   "ko": "솔직히 네 메시지 보고 나 한숨 돌렸어.",
+   "emotion": "amused"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "zh": "我也是！发完那条消息我高兴得差点跳起来。",
+   "pinyin": "Wǒ yě shì! Fā wán nà tiáo xiāoxi wǒ gāoxìng de chàdiǎn tiào qǐlái.",
+   "ko": "나도! 그 메시지 보내고 좋아서 펄쩍 뛸 뻔했어.",
+   "emotion": "excited"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "zh": "那既然都出来了，一起吃个饭再回去？",
+   "pinyin": "Nà jìrán dōu chūlái le, yìqǐ chī gè fàn zài huíqù?",
+   "ko": "어차피 둘 다 나온 김에 밥이나 먹고 들어갈까?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "zh": "走吧，谁也别装了，这顿我请你。",
+   "pinyin": "Zǒu ba, shéi yě bié zhuāng le, zhè dùn wǒ qǐng nǐ.",
+   "ko": "가자. 이제 둘 다 연기 그만하고. 이번엔 내가 살게.",
+   "emotion": "cheerful"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "说实话",
+   "pinyin": "shuō shíhuà",
+   "ko": "솔직히 말하면",
+   "when": "숨기던 속마음을 털어놓을 때"
+  },
+  {
+   "zh": "饿得不行",
+   "pinyin": "è de bùxíng",
+   "ko": "배고파 죽겠다",
+   "when": "배가 너무 고파서 못 참겠을 때"
+  },
+  {
+   "zh": "说得过去",
+   "pinyin": "shuō de guòqù",
+   "ko": "말은 된다",
+   "when": "상대의 변명이 그럭저럭 납득될 때"
+  },
+  {
+   "zh": "该你了",
+   "pinyin": "gāi nǐ le",
+   "ko": "이제 네 차례야",
+   "when": "내 얘기는 끝났으니 상대가 말할 차례일 때"
+  },
+  {
+   "zh": "谁也别说谁",
+   "pinyin": "shéi yě bié shuō shéi",
+   "ko": "누가 누구한테 뭐라 할 처지가 아니다",
+   "when": "둘 다 똑같이 잘못했을 때"
+  },
+  {
+   "zh": "松了一口气",
+   "pinyin": "sōng le yì kǒu qì",
+   "ko": "한숨 돌렸다",
+   "when": "걱정하던 일이 풀려 마음이 놓일 때"
+  }
+ ],
+ "dictation": [
+  6,
+  11
+ ],
+ "outside": [
+  {
+   "zh": "发烧",
+   "ko": "열이 나다"
+  },
+  {
+   "zh": "超市",
+   "ko": "마트"
+  },
+  {
+   "zh": "加班",
+   "ko": "야근하다"
+  }
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "id": "l2_new_06",
+ "level": "L2",
+ "part": "연애",
+ "title": "모멘트에 올린 여자 동창 사진을 보고 그녀가 누구냐고 떠봄",
+ "scene": "헬스장에서 알게 된 샤오원이 내가 올린 사진 속 여자가 누구냐고 아닌 척 캐묻는다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "晓雯(헬스장에서 알게 된 여자)"
+ },
+ "learner_gender": "M",
+ "register": "chat",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "zh": "今天朋友圈里那个女孩是谁啊？",
+   "pinyin": "Jīntiān péngyouquān lǐ nàge nǚhái shì shéi a?",
+   "ko": "오늘 모멘트에 올린 그 여자애 누구야?",
+   "emotion": "stiff"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "zh": "哪个？哦，那是我同学。",
+   "pinyin": "Nǎge? O, nà shì wǒ tóngxué.",
+   "ko": "누구? 아, 걔 내 동창이야.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "zh": "同学啊，看起来关系挺好的。",
+   "pinyin": "Tóngxué a, kàn qǐlai guānxi tǐng hǎo de.",
+   "ko": "동창이구나, 사이가 꽤 좋아 보이던데.",
+   "emotion": "stiff"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "zh": "你是不是吃醋了？",
+   "pinyin": "Nǐ shì bu shì chīcù le?",
+   "ko": "너 혹시 질투해?",
+   "emotion": "teasing"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "zh": "谁吃醋了！我就是随便问问。",
+   "pinyin": "Shéi chīcù le! Wǒ jiùshì suíbiàn wènwen.",
+   "ko": "누가 질투를 해! 그냥 물어본 거야.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "zh": "随便问问还问得这么清楚。",
+   "pinyin": "Suíbiàn wènwen hái wèn de zhème qīngchu.",
+   "ko": "그냥 물어본 것치고는 꽤 꼬치꼬치 묻네.",
+   "emotion": "amused"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "zh": "不说算了，我去睡觉了。",
+   "pinyin": "Bù shuō suàn le, wǒ qù shuìjiào le.",
+   "ko": "말하기 싫으면 관둬, 나 자러 간다.",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "zh": "别啊，她有男朋友，我没有女朋友。",
+   "pinyin": "Bié a, tā yǒu nánpéngyou, wǒ méiyǒu nǚpéngyou.",
+   "ko": "가지 마, 걔는 남자친구 있고 나는 여자친구 없어.",
+   "emotion": "worried"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "zh": "你有没有女朋友关我什么事。",
+   "pinyin": "Nǐ yǒu méiyǒu nǚpéngyou guān wǒ shénme shì.",
+   "ko": "너한테 여자친구가 있든 말든 나랑 무슨 상관이야.",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "zh": "那你明天有时间吗？我想见你。",
+   "pinyin": "Nà nǐ míngtiān yǒu shíjiān ma? Wǒ xiǎng jiàn nǐ.",
+   "ko": "그럼 내일 시간 돼? 너 보고 싶어.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "zh": "……几点？在哪见？",
+   "pinyin": "…… Jǐ diǎn? Zài nǎ jiàn?",
+   "ko": "…몇 시? 어디서 봐?",
+   "emotion": "shy"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "看起来",
+   "pinyin": "kàn qǐlai",
+   "ko": "~해 보이다",
+   "when": "본 느낌을 슬쩍 말하며 떠볼 때"
+  },
+  {
+   "zh": "吃醋",
+   "pinyin": "chīcù",
+   "ko": "질투하다",
+   "when": "좋아하는 사람 옆의 이성이 신경 쓰이는 걸 놀릴 때"
+  },
+  {
+   "zh": "随便问问",
+   "pinyin": "suíbiàn wènwen",
+   "ko": "그냥 물어본 거야",
+   "when": "속이 들킬까 봐 별 뜻 없는 척할 때"
+  },
+  {
+   "zh": "不说算了",
+   "pinyin": "bù shuō suàn le",
+   "ko": "말하기 싫으면 관둬",
+   "when": "상대가 뜸 들이거나 놀려서 토라질 때"
+  },
+  {
+   "zh": "关我什么事",
+   "pinyin": "guān wǒ shénme shì",
+   "ko": "나랑 무슨 상관이야",
+   "when": "관심 없는 척 튕길 때"
+  }
+ ],
+ "dictation": [
+  5,
+  9
+ ],
+ "outside": [
+  {
+   "zh": "朋友圈",
+   "ko": "모멘트(메신저의 게시 공간)"
+  },
+  {
+   "zh": "吃醋",
+   "ko": "질투하다"
+  },
+  {
+   "zh": "几点",
+   "ko": "몇 시"
+  }
+ ]
+}

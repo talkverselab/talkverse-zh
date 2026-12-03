@@ -1,0 +1,148 @@
+{
+ "id": "l1_new_16",
+ "level": "L1",
+ "part": "연애",
+ "title": "한 장 더 산 영화표",
+ "scene": "{name}가 영화표를 한 장 더 샀다며 子豪에게 주말 약속을 넌지시 청한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "子豪(호감 가는 친구)"
+ },
+ "learner_gender": [
+  "提前",
+  "미리, 앞당겨"
+ ],
+ "register": "chat",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "这个周末你有空吗？",
+   "pinyin": "Zhège zhōumò nǐ yǒu kòng ma?",
+   "ko": "이번 주말에 시간 있어?",
+   "emotion": "shy"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "zh": "有啊，怎么了？",
+   "pinyin": "Yǒu a, zěnme le?",
+   "ko": "있지, 왜?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "我多买了一张电影票。",
+   "pinyin": "Wǒ duō mǎi le yì zhāng diànyǐng piào.",
+   "ko": "영화표를 한 장 더 샀거든.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "zh": "多买的？这么巧啊。",
+   "pinyin": "Duō mǎi de? Zhème qiǎo a.",
+   "ko": "한 장 더? 그런 우연도 있네.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "好吧，其实是给你买的。",
+   "pinyin": "Hǎo ba, qíshí shì gěi nǐ mǎi de.",
+   "ko": "알았어, 사실 너 주려고 산 거야.",
+   "emotion": "shy"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "zh": "我就知道，那我请你吃饭。",
+   "pinyin": "Wǒ jiù zhīdào, nà wǒ qǐng nǐ chī fàn.",
+   "ko": "그럴 줄 알았어, 그럼 밥은 내가 살게.",
+   "emotion": "amused"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "那说好了，不许迟到。",
+   "pinyin": "Nà shuō hǎo le, bùxǔ chídào.",
+   "ko": "그럼 약속한 거야, 늦으면 안 돼.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "zh": "放心，我提前一个小时到。",
+   "pinyin": "Fàngxīn, wǒ tíqián yí ge xiǎoshí dào.",
+   "ko": "걱정 마, 한 시간 일찍 갈게.",
+   "emotion": "excited"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "有空吗",
+   "pinyin": "yǒu kòng ma",
+   "ko": "시간 있어?",
+   "when": "약속을 잡으려고 상대 일정을 물을 때"
+  },
+  {
+   "zh": "怎么了",
+   "pinyin": "zěnme le",
+   "ko": "왜? 무슨 일이야?",
+   "when": "상대가 뜸을 들일 때 이유를 물으면서"
+  },
+  {
+   "zh": "我就知道",
+   "pinyin": "wǒ jiù zhīdào",
+   "ko": "그럴 줄 알았어",
+   "when": "내 짐작이 맞아떨어졌을 때"
+  }
+ ],
+ "dictation": [
+  1,
+  6
+ ],
+ "outside": [
+  {
+   "zh": "周末",
+   "ko": "주말"
+  },
+  {
+   "zh": "有空",
+   "ko": "시간이 있다"
+  },
+  {
+   "zh": "张",
+   "ko": "장(종이·표를 세는 말)"
+  },
+  {
+   "zh": "票",
+   "ko": "표"
+  },
+  {
+   "zh": "巧",
+   "ko": "공교롭다, 우연이다"
+  },
+  {
+   "zh": "饭",
+   "ko": "밥"
+  },
+  {
+   "zh": "不许",
+   "ko": "~하면 안 된다"
+  },
+  {
+   "zh": "迟到",
+   "ko": "지각하다"
+  },
+  {
+   "zh": "放心",
+   "ko": "안심하다"
+  },
+  {
+   "zh": "提前",
+   "ko": "미리, 앞당겨"
+  }
+ ]
+}

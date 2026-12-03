@@ -1,0 +1,116 @@
+{
+ "id": "l1_new_15",
+ "level": "L1",
+ "part": "연애",
+ "title": "오늘 좀 보고 싶어서",
+ "scene": "하루 종일 연락이 없던 {name}에게 小雨가 먼저 말을 걸고, 보고 싶었다고 털어놓는다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "小雨(썸 타는 사이)"
+ },
+ "learner_gender": [
+  "见面",
+  "만나다"
+ ],
+ "register": "chat",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "zh": "你今天怎么不找我？",
+   "pinyin": "Nǐ jīntiān zěnme bù zhǎo wǒ?",
+   "ko": "너 오늘 왜 나한테 연락 안 해?",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "zh": "我以为你在忙呢。",
+   "pinyin": "Wǒ yǐwéi nǐ zài máng ne.",
+   "ko": "난 네가 바쁜 줄 알았지.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "zh": "再忙也有时间回你啊。",
+   "pinyin": "Zài máng yě yǒu shíjiān huí nǐ a.",
+   "ko": "아무리 바빠도 너한테 답할 시간은 있어.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "zh": "真的吗？那我天天找你。",
+   "pinyin": "Zhēn de ma? Nà wǒ tiāntiān zhǎo nǐ.",
+   "ko": "진짜? 그럼 나 매일 연락할게.",
+   "emotion": "excited"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "zh": "其实我有点想你了。",
+   "pinyin": "Qíshí wǒ yǒudiǎn xiǎng nǐ le.",
+   "ko": "사실 나 네가 좀 보고 싶었어.",
+   "emotion": "shy"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "zh": "我也是，想了一天了。",
+   "pinyin": "Wǒ yě shì, xiǎng le yì tiān le.",
+   "ko": "나도, 하루 종일 생각했어.",
+   "emotion": "shy"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "zh": "那你怎么不早说！",
+   "pinyin": "Nà nǐ zěnme bù zǎo shuō!",
+   "ko": "그럼 왜 진작 말 안 했어!",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "zh": "现在说了，明天见面吧。",
+   "pinyin": "Xiànzài shuō le, míngtiān jiànmiàn ba.",
+   "ko": "지금 말했잖아, 내일 만나자.",
+   "emotion": "gentle"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "我以为",
+   "pinyin": "wǒ yǐwéi",
+   "ko": "난 ~인 줄 알았어",
+   "when": "내 짐작이 틀렸음을 알았을 때"
+  },
+  {
+   "zh": "有点想你了",
+   "pinyin": "yǒudiǎn xiǎng nǐ le",
+   "ko": "네가 좀 보고 싶어",
+   "when": "보고 싶은 마음을 살짝 내비칠 때"
+  },
+  {
+   "zh": "怎么不早说",
+   "pinyin": "zěnme bù zǎo shuō",
+   "ko": "왜 진작 말 안 했어",
+   "when": "뒤늦게 알게 돼서 아쉬워하며 따질 때"
+  }
+ ],
+ "dictation": [
+  5,
+  7
+ ],
+ "outside": [
+  {
+   "zh": "早",
+   "ko": "이르다, 일찍"
+  },
+  {
+   "zh": "见面",
+   "ko": "만나다"
+  }
+ ]
+}

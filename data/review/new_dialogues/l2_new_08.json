@@ -1,0 +1,149 @@
+{
+ "id": "l2_new_08",
+ "level": "L2",
+ "part": "연애",
+ "title": "카페 알바 동료가 잘못 보냈다는 톡에 내 이름이 있음",
+ "scene": "같이 카페 알바를 하는 신란이 친구에게 보내려던 고백 톡을 나에게 보내 버린다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "欣然(카페 알바 동료)"
+ },
+ "learner_gender": "M",
+ "register": "chat",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "zh": "我觉得我好像喜欢上{name}了。",
+   "pinyin": "Wǒ juéde wǒ hǎoxiàng xǐhuan shàng {name} le.",
+   "ko": "나 아무래도 {name} 좋아하게 된 것 같아.",
+   "emotion": "shy"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "zh": "这条是发给我的吗？",
+   "pinyin": "Zhè tiáo shì fā gěi wǒ de ma?",
+   "ko": "이거 나한테 보낸 거야?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "zh": "啊！发错了！你快忘掉！",
+   "pinyin": "A! Fā cuò le! Nǐ kuài wàngdiào!",
+   "ko": "악! 잘못 보냈어! 얼른 잊어!",
+   "emotion": "shout"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "zh": "忘不掉了，我都看到了。",
+   "pinyin": "Wàng bu diào le, wǒ dōu kàndào le.",
+   "ko": "못 잊어, 이미 다 봤는데.",
+   "emotion": "amused"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "zh": "我本来是要发给我朋友的。",
+   "pinyin": "Wǒ běnlái shì yào fā gěi wǒ péngyou de.",
+   "ko": "원래 내 친구한테 보내려던 거였어.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "zh": "那你说的{name}，是我吗？",
+   "pinyin": "Nà nǐ shuō de {name}, shì wǒ ma?",
+   "ko": "그럼 네가 말한 {name}가 나야?",
+   "emotion": "teasing"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "zh": "你明知故问！还能是谁。",
+   "pinyin": "Nǐ míngzhī gùwèn! Hái néng shì shéi.",
+   "ko": "알면서 왜 물어! 너 말고 누가 있어.",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "zh": "我就是想听你再说一次。",
+   "pinyin": "Wǒ jiùshì xiǎng tīng nǐ zài shuō yí cì.",
+   "ko": "네가 한 번 더 말하는 걸 듣고 싶어서.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "zh": "不说，丢死人了。",
+   "pinyin": "Bù shuō, diū sǐ rén le.",
+   "ko": "안 해, 창피해 죽겠어.",
+   "emotion": "shy"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "zh": "那换我说，明天下班别走。",
+   "pinyin": "Nà huàn wǒ shuō, míngtiān xiàbān bié zǒu.",
+   "ko": "그럼 내가 말할게, 내일 끝나고 가지 마.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "zh": "……那你别迟到。",
+   "pinyin": "…… Nà nǐ bié chídào.",
+   "ko": "…그럼 너 늦지 마.",
+   "emotion": "shy"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "发错了",
+   "pinyin": "fā cuò le",
+   "ko": "잘못 보냈어",
+   "when": "다른 사람에게 갈 톡을 엉뚱한 사람에게 보냈을 때"
+  },
+  {
+   "zh": "本来",
+   "pinyin": "běnlái",
+   "ko": "원래는",
+   "when": "일이 뜻대로 안 된 사정을 변명할 때"
+  },
+  {
+   "zh": "明知故问",
+   "pinyin": "míngzhī gùwèn",
+   "ko": "알면서 왜 물어",
+   "when": "상대가 답을 뻔히 알면서 짓궂게 물을 때"
+  },
+  {
+   "zh": "还能是谁",
+   "pinyin": "hái néng shì shéi",
+   "ko": "누구겠어, 너 말고 누가 있어",
+   "when": "당연한 걸 물어서 되받아칠 때"
+  },
+  {
+   "zh": "丢死人了",
+   "pinyin": "diū sǐ rén le",
+   "ko": "창피해 죽겠어",
+   "when": "실수해서 얼굴을 못 들겠을 때"
+  }
+ ],
+ "dictation": [
+  3,
+  7
+ ],
+ "outside": [
+  {
+   "zh": "明知故问",
+   "ko": "알면서 일부러 묻다"
+  },
+  {
+   "zh": "下班",
+   "ko": "퇴근하다"
+  }
+ ]
+}

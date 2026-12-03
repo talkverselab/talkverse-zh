@@ -1,0 +1,233 @@
+{
+ "id": "l3_new_37",
+ "level": "L3",
+ "part": "쇼핑·맛집",
+ "title": "영수증 없이 외투를 한 치수 큰 걸로 바꾸기",
+ "scene": "옷 가게에서 {name}이 어제 산 외투를 한 치수 큰 것으로 바꾸려는데 영수증이 없다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "店员(옷 가게 점원)"
+ },
+ "learner_gender": "F",
+ "register": "polite",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "你好，这件外套我昨天在这里买的，想换个大一号的。",
+   "pinyin": "Nǐ hǎo, zhè jiàn wàitào wǒ zuótiān zài zhèlǐ mǎi de, xiǎng huàn ge dà yí hào de.",
+   "ko": "안녕하세요, 이 외투 어제 여기서 샀는데요, 한 치수 큰 걸로 바꾸고 싶어요.",
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "zh": "好的，麻烦您把小票给我看一下。",
+   "pinyin": "Hǎo de, máfan nín bǎ xiǎopiào gěi wǒ kàn yíxià.",
+   "ko": "네, 영수증 좀 보여 주시겠어요?",
+   "emotion": "polite"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "小票我找不到了，可能跟袋子一起扔了。",
+   "pinyin": "Xiǎopiào wǒ zhǎo bu dào le, kěnéng gēn dàizi yìqǐ rēng le.",
+   "ko": "영수증을 못 찾겠어요. 쇼핑백이랑 같이 버렸나 봐요.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "zh": "这样啊，没有小票的话，我们一般是不能换的。",
+   "pinyin": "Zhèyàng a, méiyǒu xiǎopiào dehuà, wǒmen yìbān shì bùnéng huàn de.",
+   "ko": "그러시군요. 영수증이 없으면 보통은 교환이 안 돼요.",
+   "emotion": "polite"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "可是衣服我一次都没穿过，标签也还在上面。",
+   "pinyin": "Kěshì yīfu wǒ yí cì dōu méi chuān guò, biāoqiān yě hái zài shàngmian.",
+   "ko": "그런데 옷은 한 번도 안 입었고, 태그도 아직 그대로 달려 있어요.",
+   "emotion": "worried"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "zh": "我明白，不过这是店里的规定，我也做不了主。",
+   "pinyin": "Wǒ míngbai, búguò zhè shì diànli de guīdìng, wǒ yě zuò bu liǎo zhǔ.",
+   "ko": "이해해요. 그런데 가게 규정이라 저도 제 마음대로 할 수가 없어요.",
+   "emotion": "polite"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "那我有付款记录，你看，昨天下午三点，就是你们店。",
+   "pinyin": "Nà wǒ yǒu fùkuǎn jìlù, nǐ kàn, zuótiān xiàwǔ sān diǎn, jiùshì nǐmen diàn.",
+   "ko": "그럼 결제 기록이 있어요. 보세요, 어제 오후 세 시, 바로 이 가게예요.",
+   "emotion": "excited"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "zh": "有这个就好办了，您稍等，我帮您查一下。",
+   "pinyin": "Yǒu zhège jiù hǎo bàn le, nín shāo děng, wǒ bāng nín chá yíxià.",
+   "ko": "이게 있으면 쉽죠. 잠시만요, 조회해 드릴게요.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "zh": "太好了，真是麻烦你了。",
+   "pinyin": "Tài hǎo le, zhēnshì máfan nǐ le.",
+   "ko": "다행이다. 정말 번거롭게 해 드리네요.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "zh": "查到了。不过大一号的黑色卖完了，只有灰色的了。",
+   "pinyin": "Chá dào le. Búguò dà yí hào de hēisè màiwán le, zhǐyǒu huīsè de le.",
+   "ko": "찾았어요. 그런데 한 치수 큰 검은색은 다 팔렸고 회색만 남았어요.",
+   "emotion": "polite"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "zh": "怎么会这样？那什么时候能有货？",
+   "pinyin": "Zěnme huì zhèyàng? Nà shénme shíhou néng yǒu huò?",
+   "ko": "어떻게 이럴 수가. 그럼 언제쯤 물건이 들어와요?",
+   "emotion": "sad"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "zh": "大概下个星期三，到了我给您打电话，可以吗？",
+   "pinyin": "Dàgài xià ge xīngqī sān, dào le wǒ gěi nín dǎdiànhuà, kěyǐ ma?",
+   "ko": "다음 주 수요일쯤이요. 들어오면 전화드릴게요. 괜찮으세요?",
+   "emotion": "polite"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "zh": "行，那就等黑色的吧，我留个电话。",
+   "pinyin": "Xíng, nà jiù děng hēisè de ba, wǒ liú ge diànhuà.",
+   "ko": "네, 그럼 검은색 기다릴게요. 전화번호 남길게요.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "zh": "好的。这次的小票，您可要收好了。",
+   "pinyin": "Hǎo de. Zhècì de xiǎopiào, nín kě yào shōu hǎo le.",
+   "ko": "네. 이번 영수증은 꼭 잘 챙겨 두세요.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "zh": "一定一定，我回去就把它贴在墙上。",
+   "pinyin": "Yídìng yídìng, wǒ huíqù jiù bǎ tā tiē zài qiángshang.",
+   "ko": "그럼요 그럼요. 집에 가자마자 벽에 붙여 놓을게요.",
+   "emotion": "amused"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "找不到了",
+   "pinyin": "Zhǎo bu dào le",
+   "ko": "못 찾겠다",
+   "when": "물건이 어디 갔는지 모를 때"
+  },
+  {
+   "zh": "这样啊",
+   "pinyin": "Zhèyàng a",
+   "ko": "그렇군요",
+   "when": "사정을 듣고 알겠다고 받을 때"
+  },
+  {
+   "zh": "一次都没穿过",
+   "pinyin": "Yí cì dōu méi chuān guò",
+   "ko": "한 번도 안 입었다",
+   "when": "전혀 쓰지 않은 새것이라고 강조할 때(一次都没…过)"
+  },
+  {
+   "zh": "做不了主",
+   "pinyin": "Zuò bu liǎo zhǔ",
+   "ko": "내 마음대로 못 한다",
+   "when": "결정할 권한이 없다고 할 때"
+  },
+  {
+   "zh": "就好办了",
+   "pinyin": "Jiù hǎo bàn le",
+   "ko": "그럼 쉽다",
+   "when": "해결할 방법이 생겼을 때"
+  },
+  {
+   "zh": "您稍等",
+   "pinyin": "Nín shāo děng",
+   "ko": "잠시만 기다려 주세요",
+   "when": "손님을 잠깐 기다리게 할 때"
+  },
+  {
+   "zh": "麻烦你了",
+   "pinyin": "Máfan nǐ le",
+   "ko": "번거롭게 해 드리네요",
+   "when": "부탁을 들어준 사람에게 고마워할 때"
+  }
+ ],
+ "dictation": [
+  6,
+  8
+ ],
+ "outside": [
+  {
+   "zh": "付款",
+   "ko": "결제하다"
+  },
+  {
+   "zh": "墙",
+   "ko": "벽"
+  },
+  {
+   "zh": "外套",
+   "ko": "외투"
+  },
+  {
+   "zh": "小票",
+   "ko": "영수증"
+  },
+  {
+   "zh": "标签",
+   "ko": "태그, 상표"
+  },
+  {
+   "zh": "灰色",
+   "ko": "회색"
+  },
+  {
+   "zh": "稍",
+   "ko": "잠시, 조금"
+  },
+  {
+   "zh": "袋子",
+   "ko": "봉지, 쇼핑백"
+  },
+  {
+   "zh": "规定",
+   "ko": "규정"
+  },
+  {
+   "zh": "货",
+   "ko": "물건, 상품"
+  },
+  {
+   "zh": "贴",
+   "ko": "붙이다"
+  },
+  {
+   "zh": "黑色",
+   "ko": "검은색"
+  }
+ ]
+}

@@ -1,0 +1,229 @@
+{
+ "id": "l3_new_27",
+ "level": "L3",
+ "part": "취미·관심",
+ "title": "친구 전기 자전거 뒤에 탔는데 빨간불을 그냥 지날 때",
+ "scene": "영화 시간에 늦을까 봐 샤오카이가 전기 자전거를 마구 몰고, 뒤에 탄 {name}이 말린다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "小凯(동네 친구)"
+ },
+ "learner_gender": "F",
+ "register": "casual",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "小凯，你慢点骑，我快掉下去了！",
+   "pinyin": "Xiǎokǎi, nǐ màndiǎn qí, wǒ kuài diàoxiàqù le!",
+   "ko": "샤오카이, 좀 천천히 몰아. 나 떨어지겠어!",
+   "emotion": "shout"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "zh": "放心，我骑了五年了，从来没出过事。",
+   "pinyin": "Fàngxīn, wǒ qí le wǔ nián le, cónglái méi chū guò shì.",
+   "ko": "걱정 마. 나 5년을 탔는데 사고 한 번 난 적 없어.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "刚才那个红灯，你是不是没看见？",
+   "pinyin": "Gāngcái nàge hóngdēng, nǐ shì bushì méi kànjiàn?",
+   "ko": "방금 그 빨간불, 너 못 본 거 아니야?",
+   "emotion": "worried"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "zh": "看见了啊，可是路上又没车，等着多浪费时间。",
+   "pinyin": "Kànjiàn le a, kěshì lùshang yòu méi chē, děng zhe duō làngfèi shíjiān.",
+   "ko": "봤지. 근데 길에 차도 없는데 기다리면 시간 아깝잖아.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "没车也不能闯啊，被拍到要罚钱的。",
+   "pinyin": "Méi chē yě bùnéng chuǎng a, bèi pāi dào yào fáqián de.",
+   "ko": "차가 없어도 그냥 지나가면 안 되지. 찍히면 벌금 내야 돼.",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "zh": "你怎么跟我妈说的一模一样。",
+   "pinyin": "Nǐ zěnme gēn wǒ mā shuō de yì mú yíyàng.",
+   "ko": "넌 어쩜 우리 엄마랑 하는 말이 똑같냐.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "那是因为你妈说得对！小心，前面有人！",
+   "pinyin": "Nà shì yīnwèi nǐ mā shuō de duì! Xiǎoxīn, qiánmiàn yǒurén!",
+   "ko": "그건 너희 엄마 말이 맞으니까 그렇지! 조심해, 앞에 사람!",
+   "emotion": "annoyed:那是因为你妈说得对！|shout:小心，前面有人！"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "zh": "看到了看到了，别在我耳朵旁边叫。",
+   "pinyin": "Kàndào le kàndào le, bié zài wǒ ěrduo pángbiān jiào.",
+   "ko": "봤어 봤어. 귀 옆에서 소리 좀 지르지 마.",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "zh": "我不叫你就撞上去了。你到底急什么啊？",
+   "pinyin": "Wǒ bú jiào nǐ jiù zhuàng shàngqù le. Nǐ dàodǐ jí shénme a?",
+   "ko": "내가 소리 안 질렀으면 박았을걸. 도대체 뭐가 그렇게 급한데?",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "zh": "电影七点开始，现在都六点五十了，再慢就赶不上了。",
+   "pinyin": "Diànyǐng qī diǎn kāishǐ, xiànzài dōu liù diǎn wǔ shí le, zài màn jiù gǎn bu shàng le.",
+   "ko": "영화가 일곱 시 시작인데 지금 벌써 여섯 시 오십 분이야. 더 느리면 못 맞춰.",
+   "emotion": "worried"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "zh": "赶不上就看下一场，命比电影重要。",
+   "pinyin": "Gǎn bu shàng jiù kàn xiàyìchǎng, mìng bǐ diànyǐng zhòngyào.",
+   "ko": "못 맞추면 다음 회차 보면 되지. 영화보다 목숨이 중요해.",
+   "emotion": "stiff"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "zh": "行行行，听你的，我慢点总行了吧。",
+   "pinyin": "Xíng xíng xíng, tīng nǐ de, wǒ màndiǎn zǒngxíng le ba.",
+   "ko": "알았어 알았어, 네 말대로 할게. 천천히 가면 되잖아.",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "zh": "这还差不多。等一下，电影院不是在后面吗？",
+   "pinyin": "Zhè hái chàbuduō. Děng yíxià, diànyǐngyuàn búshì zài hòumiàn ma?",
+   "ko": "이제야 좀 낫네. 잠깐, 영화관 뒤쪽에 있는 거 아니야?",
+   "emotion": "gentle:这还差不多。|surprised:等一下，电影院不是在后面吗？"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "zh": "完了完了，光顾着跟你吵，骑过头了。",
+   "pinyin": "Wán le wán le, guānggù zhe gēn nǐ chǎo, qí guò tóu le.",
+   "ko": "망했다 망했어. 너랑 싸우느라 지나쳐 버렸네.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "zh": "我就知道。掉头吧，这回老实等红灯。",
+   "pinyin": "Wǒ jiù zhīdao. Diàotóu ba, zhè huí lǎoshí děng hóngdēng.",
+   "ko": "내 그럴 줄 알았어. 돌려. 이번엔 얌전히 빨간불 기다리고.",
+   "emotion": "tsukkomi"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "从来没出过事",
+   "pinyin": "Cónglái méi chū guò shì",
+   "ko": "사고 난 적 한 번도 없다",
+   "when": "지금까지 아무 문제 없었다고 큰소리칠 때"
+  },
+  {
+   "zh": "一模一样",
+   "pinyin": "Yì mú yíyàng",
+   "ko": "똑같다",
+   "when": "말이나 모습이 판박이일 때"
+  },
+  {
+   "zh": "赶不上",
+   "pinyin": "Gǎn bu shàng",
+   "ko": "시간에 못 맞춘다",
+   "when": "늦어서 놓칠 것 같을 때"
+  },
+  {
+   "zh": "听你的",
+   "pinyin": "Tīng nǐ de",
+   "ko": "네 말대로 할게",
+   "when": "상대 뜻에 따르겠다고 할 때"
+  },
+  {
+   "zh": "总行了吧",
+   "pinyin": "Zǒngxíng le ba",
+   "ko": "그럼 되잖아",
+   "when": "마지못해 양보하며 됐냐고 할 때"
+  },
+  {
+   "zh": "这还差不多",
+   "pinyin": "Zhè hái chàbuduō",
+   "ko": "이제야 좀 낫네",
+   "when": "상대가 태도를 고쳤을 때 받아 주는 말"
+  },
+  {
+   "zh": "我就知道",
+   "pinyin": "Wǒ jiù zhīdao",
+   "ko": "내 그럴 줄 알았어",
+   "when": "예상한 대로 일이 벌어졌을 때"
+  }
+ ],
+ "dictation": [
+  6,
+  12
+ ],
+ "outside": [
+  {
+   "zh": "一模一样",
+   "ko": "똑같다"
+  },
+  {
+   "zh": "光顾",
+   "ko": "~하느라 정신이 팔리다(光顾着)"
+  },
+  {
+   "zh": "吵",
+   "ko": "말다툼하다"
+  },
+  {
+   "zh": "急",
+   "ko": "급하다, 서두르다"
+  },
+  {
+   "zh": "慢",
+   "ko": "느리다"
+  },
+  {
+   "zh": "电影院",
+   "ko": "영화관"
+  },
+  {
+   "zh": "红灯",
+   "ko": "빨간불"
+  },
+  {
+   "zh": "罚钱",
+   "ko": "벌금을 물리다"
+  },
+  {
+   "zh": "耳朵",
+   "ko": "귀"
+  },
+  {
+   "zh": "闯",
+   "ko": "(신호를) 무시하고 지나가다"
+  },
+  {
+   "zh": "骑",
+   "ko": "(자전거를) 타다"
+  }
+ ]
+}

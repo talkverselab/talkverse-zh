@@ -1,0 +1,120 @@
+{
+ "id": "l1_new_14",
+ "level": "L1",
+ "part": "친구·문화",
+ "title": "내 중국어 이름 지어 줘",
+ "scene": "{name}가 明明에게 중국어 이름을 지어 달라고 하자, 明明이 처음엔 장난스러운 이름을 내놓는다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "明明(언어교류 앱 친구)"
+ },
+ "learner_gender": [
+  "甜甜",
+  "-"
+ ],
+ "register": "chat",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "你能帮我起个中文名字吗？",
+   "pinyin": "Nǐ néng bāng wǒ qǐ ge Zhōngwén míngzi ma?",
+   "ko": "나 중국어 이름 하나 지어 줄 수 있어?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "zh": "当然可以，你喜欢什么？",
+   "pinyin": "Dāngrán kěyǐ, nǐ xǐhuan shénme?",
+   "ko": "당연하지, 넌 뭘 좋아해?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "我喜欢吃，也喜欢睡。",
+   "pinyin": "Wǒ xǐhuan chī, yě xǐhuan shuì.",
+   "ko": "먹는 거 좋아하고, 자는 것도 좋아해.",
+   "emotion": "amused"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "zh": "那就叫你小猪吧。",
+   "pinyin": "Nà jiù jiào nǐ Xiǎozhū ba.",
+   "ko": "그럼 널 ‘꼬마 돼지’라고 부르자.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "不行，换一个好听的！",
+   "pinyin": "Bù xíng, huàn yí ge hǎotīng de!",
+   "ko": "안 돼, 듣기 좋은 걸로 바꿔 줘!",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "zh": "那叫甜甜，怎么样？",
+   "pinyin": "Nà jiào Tiántian, zěnmeyàng?",
+   "ko": "그럼 ‘톈톈’은 어때?",
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "这个好，我很喜欢！",
+   "pinyin": "Zhège hǎo, wǒ hěn xǐhuan!",
+   "ko": "이거 좋다, 마음에 들어!",
+   "emotion": "excited"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "zh": "好的甜甜，明天见！",
+   "pinyin": "Hǎo de Tiántian, míngtiān jiàn!",
+   "ko": "그래 톈톈, 내일 봐!",
+   "emotion": "cheerful"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "当然可以",
+   "pinyin": "dāngrán kěyǐ",
+   "ko": "당연히 되지",
+   "when": "부탁을 기분 좋게 들어줄 때"
+  },
+  {
+   "zh": "换一个",
+   "pinyin": "huàn yí ge",
+   "ko": "다른 걸로 바꿔",
+   "when": "마음에 안 들어서 다른 걸 달라고 할 때"
+  },
+  {
+   "zh": "怎么样",
+   "pinyin": "zěnmeyàng",
+   "ko": "어때?",
+   "when": "내 제안에 대한 상대 생각을 물을 때"
+  }
+ ],
+ "dictation": [
+  2,
+  6
+ ],
+ "outside": [
+  {
+   "zh": "中文",
+   "ko": "중국어"
+  },
+  {
+   "zh": "猪",
+   "ko": "돼지"
+  },
+  {
+   "zh": "换",
+   "ko": "바꾸다"
+  }
+ ]
+}

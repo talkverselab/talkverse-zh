@@ -1,0 +1,124 @@
+{
+ "id": "l1_new_22",
+ "level": "L1",
+ "part": "연애",
+ "title": "좋아하는 사람 있어?",
+ "scene": "梦梦이 좋아하는 사람이 있냐고 묻자 {name}가 돌려 말하다가 그게 梦梦이라고 고백한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "梦梦(오래 채팅해 온 친구)"
+ },
+ "learner_gender": [
+  "饭",
+  "밥"
+ ],
+ "register": "chat",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "zh": "问你一个问题，行吗？",
+   "pinyin": "Wèn nǐ yí ge wèntí, xíng ma?",
+   "ko": "뭐 하나 물어봐도 돼?",
+   "emotion": "shy"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "zh": "行啊，你问吧。",
+   "pinyin": "Xíng a, nǐ wèn ba.",
+   "ko": "그럼, 물어봐.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "zh": "你有喜欢的人吗？",
+   "pinyin": "Nǐ yǒu xǐhuan de rén ma?",
+   "ko": "너 좋아하는 사람 있어?",
+   "emotion": "shy"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "zh": "有一个，可是她不知道。",
+   "pinyin": "Yǒu yí ge, kěshì tā bù zhīdào.",
+   "ko": "한 명 있는데, 그 사람은 몰라.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "zh": "是谁啊？我认识吗？",
+   "pinyin": "Shì shéi a? Wǒ rènshi ma?",
+   "ko": "누군데? 내가 아는 사람이야?",
+   "emotion": "worried"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "zh": "认识，她正在问我问题。",
+   "pinyin": "Rènshi, tā zhèngzài wèn wǒ wèntí.",
+   "ko": "알지, 지금 나한테 질문하고 있는 사람.",
+   "emotion": "shy"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "zh": "讨厌，我等这话等好久了。",
+   "pinyin": "Tǎoyàn, wǒ děng zhè huà děng hǎojiǔ le.",
+   "ko": "미워, 나 이 말 얼마나 기다렸는데.",
+   "emotion": "shy"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "zh": "那周末一起吃饭吧！",
+   "pinyin": "Nà zhōumò yìqǐ chī fàn ba!",
+   "ko": "그럼 주말에 같이 밥 먹자!",
+   "emotion": "excited"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "问你一个问题",
+   "pinyin": "wèn nǐ yí ge wèntí",
+   "ko": "뭐 하나 물어볼게",
+   "when": "중요한 질문을 꺼내기 전에"
+  },
+  {
+   "zh": "我认识吗",
+   "pinyin": "wǒ rènshi ma",
+   "ko": "내가 아는 사람이야?",
+   "when": "상대가 말한 사람이 누구인지 궁금할 때"
+  },
+  {
+   "zh": "等好久了",
+   "pinyin": "děng hǎojiǔ le",
+   "ko": "오래 기다렸어",
+   "when": "기다리던 일이 드디어 이루어졌을 때"
+  }
+ ],
+ "dictation": [
+  1,
+  7
+ ],
+ "outside": [
+  {
+   "zh": "讨厌",
+   "ko": "밉다, 싫다"
+  },
+  {
+   "zh": "好久",
+   "ko": "오랫동안"
+  },
+  {
+   "zh": "周末",
+   "ko": "주말"
+  },
+  {
+   "zh": "饭",
+   "ko": "밥"
+  }
+ ]
+}

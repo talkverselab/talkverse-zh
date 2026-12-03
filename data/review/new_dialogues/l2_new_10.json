@@ -1,0 +1,145 @@
+{
+ "id": "l2_new_10",
+ "level": "L2",
+ "part": "연애",
+ "title": "러닝 모임 남자에게 훠궈집 이름을 묻는 척 밥 약속 잡기",
+ "scene": "러닝 모임에서 알게 된 쥔제에게 훠궈집 이름을 묻는 척하며 같이 가자고 돌려 말한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "俊杰(러닝 모임에서 알게 된 남자)"
+ },
+ "learner_gender": "F",
+ "register": "chat",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "你上次说的那家火锅店叫什么？",
+   "pinyin": "Nǐ shàng cì shuō de nà jiā huǒguōdiàn jiào shénme?",
+   "ko": "네가 저번에 말한 그 훠궈집 이름이 뭐였지?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "zh": "怎么，你想去吃？",
+   "pinyin": "Zěnme, nǐ xiǎng qù chī?",
+   "ko": "왜, 가서 먹으려고?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "想啊，可是一个人吃火锅太奇怪了。",
+   "pinyin": "Xiǎng a, kěshì yí ge rén chī huǒguō tài qíguài le.",
+   "ko": "응, 근데 훠궈를 혼자 먹긴 너무 이상하잖아.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "zh": "那你找朋友一起去吧。",
+   "pinyin": "Nà nǐ zhǎo péngyou yìqǐ qù ba.",
+   "ko": "그럼 친구랑 같이 가.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "我这不是正在找吗？",
+   "pinyin": "Wǒ zhè bú shì zhèngzài zhǎo ma?",
+   "ko": "내가 지금 찾고 있잖아.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "zh": "哦！你是说我啊？",
+   "pinyin": "O! Nǐ shì shuō wǒ a?",
+   "ko": "아! 나 말하는 거야?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "不然呢？你反应也太慢了吧。",
+   "pinyin": "Bùrán ne? Nǐ fǎnyìng yě tài màn le ba.",
+   "ko": "아니면 누구겠어? 너 눈치 너무 느리다.",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "zh": "我还以为你不想跟我吃饭呢。",
+   "pinyin": "Wǒ hái yǐwéi nǐ bù xiǎng gēn wǒ chīfàn ne.",
+   "ko": "난 네가 나랑 밥 먹기 싫어하는 줄 알았지.",
+   "emotion": "shy"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "zh": "少想那些没用的，明天晚上？",
+   "pinyin": "Shǎo xiǎng nàxiē méi yòng de, míngtiān wǎnshang?",
+   "ko": "쓸데없는 생각 좀 하지 말고, 내일 저녁 어때?",
+   "emotion": "amused"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "zh": "明天可以，我来订，你别迟到。",
+   "pinyin": "Míngtiān kěyǐ, wǒ lái dìng, nǐ bié chídào.",
+   "ko": "내일 좋아, 자리는 내가 예약할게, 늦지 마.",
+   "emotion": "cheerful"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "怎么",
+   "pinyin": "zěnme",
+   "ko": "왜, 뭐야",
+   "when": "상대 질문의 속뜻이 궁금해서 되물을 때"
+  },
+  {
+   "zh": "这不是正在找吗",
+   "pinyin": "zhè bú shì zhèngzài zhǎo ma",
+   "ko": "지금 찾고 있잖아",
+   "when": "눈치 없는 상대에게 돌려서 알려 줄 때"
+  },
+  {
+   "zh": "不然呢",
+   "pinyin": "bùrán ne",
+   "ko": "아니면 뭐겠어",
+   "when": "당연한 걸 되물어 올 때 받아치며"
+  },
+  {
+   "zh": "我还以为",
+   "pinyin": "wǒ hái yǐwéi",
+   "ko": "난 ~인 줄 알았지",
+   "when": "내 짐작이 틀렸다는 걸 알았을 때"
+  },
+  {
+   "zh": "也太慢了吧",
+   "pinyin": "yě tài màn le ba",
+   "ko": "너무 느리다",
+   "when": "상대가 눈치나 행동이 굼뜰 때 놀리며"
+  }
+ ],
+ "dictation": [
+  5,
+  7
+ ],
+ "outside": [
+  {
+   "zh": "火锅",
+   "ko": "훠궈"
+  },
+  {
+   "zh": "订",
+   "ko": "예약하다"
+  },
+  {
+   "zh": "慢",
+   "ko": "느리다"
+  }
+ ]
+}

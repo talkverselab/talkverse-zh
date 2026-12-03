@@ -1,0 +1,193 @@
+{
+ "id": "l3_new_05",
+ "level": "L3",
+ "part": "인사·만남",
+ "title": "길 묻는 할아버지와 같이 헤맨 날",
+ "scene": "길에서 할아버지가 공원 가는 길을 묻는데, 길치인 학습자가 지도를 거꾸로 보고 알려 주고 만다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "老大爷(길 묻는 할아버지)"
+ },
+ "learner_gender": "F",
+ "register": "polite",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "zh": "姑娘，问一下，去人民公园怎么走啊？",
+   "pinyin": "Gūniang, wèn yíxià, qù Rénmín Gōngyuán zěnme zǒu a?",
+   "ko": "아가씨, 말 좀 물읍시다. 인민공원은 어떻게 가나?",
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "zh": "人民公园？大爷，我也刚来这边，我帮您查一下。",
+   "pinyin": "Rénmín Gōngyuán? Dàye, wǒ yě gāng lái zhèbiān, wǒ bāng nín chá yíxià.",
+   "ko": "인민공원이요? 할아버지, 저도 여기 온 지 얼마 안 돼서요. 찾아봐 드릴게요.",
+   "emotion": "polite"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "zh": "那太麻烦你了，我这手机不会用。",
+   "pinyin": "Nà tài máfan nǐ le, wǒ zhè shǒujī bú huì yòng.",
+   "ko": "아이고, 미안해서 어쩌나. 내가 이 휴대폰을 쓸 줄 몰라서.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "zh": "不麻烦。查到了，往前走，过两个路口再往右。",
+   "pinyin": "Bù máfan. Chá dào le, wǎng qián zǒu, guò liǎng gè lùkǒu zài wǎng yòu.",
+   "ko": "아니에요. 찾았어요. 쭉 가시다가 사거리 두 개 지나서 오른쪽이에요.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "zh": "好好好，谢谢你啊，姑娘你真热心。",
+   "pinyin": "Hǎo hǎo hǎo, xièxie nǐ a, gūniang nǐ zhēn rèxīn.",
+   "ko": "그래그래, 고마워요. 아가씨 참 친절하네.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "zh": "等一下大爷，不对，我好像把方向看反了。",
+   "pinyin": "Děng yíxià dàye, bú duì, wǒ hǎoxiàng bǎ fāngxiàng kàn fǎn le.",
+   "ko": "할아버지, 잠깐만요. 아니다, 제가 방향을 거꾸로 본 것 같아요.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "zh": "看反了？那我刚才要是走了，不就越走越远了？",
+   "pinyin": "Kàn fǎn le? Nà wǒ gāngcái yàoshi zǒu le, bú jiù yuè zǒu yuè yuǎn le?",
+   "ko": "거꾸로 봤다고? 그럼 내가 아까 그냥 갔으면 갈수록 멀어질 뻔했네?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "zh": "真对不起！其实我这个人方向感特别差，出门全靠手机。",
+   "pinyin": "Zhēn duìbuqǐ! Qíshí wǒ zhège rén fāngxiànggǎn tèbié chà, chūmén quán kào shǒujī.",
+   "ko": "정말 죄송해요! 사실 제가 심한 길치라서 밖에 나오면 휴대폰만 믿고 다녀요.",
+   "emotion": "shy"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "zh": "没事，我在这里住了几十年，现在也找不着路了。",
+   "pinyin": "Méishì, wǒ zài zhèlǐ zhù le jǐ shí nián, xiànzài yě zhǎo bu zháo lù le.",
+   "ko": "괜찮아. 나는 여기서 몇십 년을 살았는데도 이젠 길을 못 찾겠어.",
+   "emotion": "amused"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "zh": "那这样吧，我正好没事，我陪您一起走过去。",
+   "pinyin": "Nà zhèyàng ba, wǒ zhènghǎo méishì, wǒ péi nín yìqǐ zǒu guòqù.",
+   "ko": "그럼 이렇게 해요. 저 마침 한가하니까 같이 걸어가 드릴게요.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "zh": "那怎么行，耽误你的时间多不好。",
+   "pinyin": "Nà zěnme xíng, dānwu nǐ de shíjiān duō bù hǎo.",
+   "ko": "아이고, 그러면 쓰나. 아가씨 시간 뺏으면 안 되지.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "zh": "没关系，我也想去看看，听说里面的花都开了。",
+   "pinyin": "Méi guānxi, wǒ yě xiǎng qù kànkan, tīngshuō lǐmiàn de huā dōu kāi le.",
+   "ko": "괜찮아요. 저도 가 보고 싶었어요. 안에 꽃이 다 피었대요.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "zh": "行，那咱们走！到了我请你喝茶。",
+   "pinyin": "Xíng, nà zánmen zǒu! Dào le wǒ qǐng nǐ hē chá.",
+   "ko": "좋아, 그럼 갑시다! 도착하면 내가 차 한잔 살게.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "zh": "好，这次我看清楚了再走，您慢点。",
+   "pinyin": "Hǎo, zhè cì wǒ kàn qīngchu le zài zǒu, nín màn diǎn.",
+   "ko": "네, 이번엔 제대로 보고 갈게요. 천천히 오세요.",
+   "emotion": "gentle"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "问一下",
+   "pinyin": "wèn yíxià",
+   "ko": "말 좀 물을게요",
+   "when": "모르는 사람에게 뭔가 물어보려고 말을 걸 때"
+  },
+  {
+   "zh": "太麻烦你了",
+   "pinyin": "tài máfan nǐ le",
+   "ko": "번거롭게 해서 미안해요",
+   "when": "상대가 나를 위해 수고해 줄 때"
+  },
+  {
+   "zh": "越走越远",
+   "pinyin": "yuè zǒu yuè yuǎn",
+   "ko": "갈수록 멀어진다",
+   "when": "길을 잘못 들어 점점 멀어질 때"
+  },
+  {
+   "zh": "全靠",
+   "pinyin": "quán kào",
+   "ko": "전적으로 ~에 기댄다",
+   "when": "그것 없이는 못 한다고 말할 때"
+  },
+  {
+   "zh": "找不着",
+   "pinyin": "zhǎo bu zháo",
+   "ko": "못 찾겠다",
+   "when": "아무리 찾아도 찾아지지 않을 때"
+  },
+  {
+   "zh": "那这样吧",
+   "pinyin": "nà zhèyàng ba",
+   "ko": "그럼 이렇게 해요",
+   "when": "막힌 상황에서 새 방법을 내놓을 때"
+  },
+  {
+   "zh": "那怎么行",
+   "pinyin": "nà zěnme xíng",
+   "ko": "그러면 안 되지",
+   "when": "상대의 호의가 미안해서 사양할 때"
+  }
+ ],
+ "dictation": [
+  8,
+  10
+ ],
+ "outside": [
+  {
+   "zh": "路口",
+   "ko": "사거리, 길목"
+  },
+  {
+   "zh": "方向感",
+   "ko": "방향 감각"
+  },
+  {
+   "zh": "耽误",
+   "ko": "시간을 뺏다"
+  },
+  {
+   "zh": "热心",
+   "ko": "친절하다"
+  }
+ ]
+}

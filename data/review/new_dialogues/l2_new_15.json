@@ -1,0 +1,147 @@
+{
+ "id": "l2_new_15",
+ "level": "L2",
+ "part": "친구·문화",
+ "title": "퇴근 후 데이트가 있는 걸 옆자리 동료에게 들킴",
+ "scene": "평소와 다르게 꾸미고 출근한 날, 옆자리 동료 샤오퉁이 데이트 상대를 캐묻는다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "晓彤(옆자리 직장 동료)"
+ },
+ "learner_gender": "F",
+ "register": "casual",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "zh": "你今天怎么穿得这么漂亮？",
+   "pinyin": "Nǐ jīntiān zěnme chuān de zhème piàoliang?",
+   "ko": "너 오늘 왜 이렇게 예쁘게 입었어?",
+   "emotion": "teasing"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "zh": "没有啊，我一直都这样穿。",
+   "pinyin": "Méiyǒu a, wǒ yìzhí dōu zhèyàng chuān.",
+   "ko": "아닌데, 나 원래 이렇게 입는데.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "zh": "少骗我，你还换了口红。",
+   "pinyin": "Shǎo piàn wǒ, nǐ hái huàn le kǒuhóng.",
+   "ko": "거짓말 마, 립스틱도 바꿨잖아.",
+   "emotion": "amused"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "zh": "好吧，下班以后有个约会。",
+   "pinyin": "Hǎo ba, xiàbān yǐhòu yǒu ge yuēhuì.",
+   "ko": "알았어, 퇴근하고 데이트가 있어.",
+   "emotion": "shy"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "zh": "我就知道！跟谁啊？",
+   "pinyin": "Wǒ jiù zhīdào! Gēn shéi a?",
+   "ko": "그럴 줄 알았어! 누구랑?",
+   "emotion": "excited"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "zh": "就是上次帮我修电脑的那个人。",
+   "pinyin": "Jiùshì shàng cì bāng wǒ xiū diànnǎo de nàge rén.",
+   "ko": "저번에 내 컴퓨터 고쳐 준 그 사람.",
+   "emotion": "shy"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "zh": "他啊！我早就看出来他对你有意思。",
+   "pinyin": "Tā a! Wǒ zǎo jiù kàn chūlai tā duì nǐ yǒu yìsi.",
+   "ko": "그 사람이구나! 너한테 마음 있는 거 난 진작 알아봤어.",
+   "emotion": "excited"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "zh": "真的假的？我怎么没看出来？",
+   "pinyin": "Zhēn de jiǎ de? Wǒ zěnme méi kàn chūlai?",
+   "ko": "진짜야? 난 왜 몰랐지?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "zh": "他每天都来问你电脑好不好用。",
+   "pinyin": "Tā měi tiān dōu lái wèn nǐ diànnǎo hǎo bu hǎo yòng.",
+   "ko": "매일 와서 컴퓨터 잘 되냐고 물어봤잖아.",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "zh": "我还以为他工作认真呢。",
+   "pinyin": "Wǒ hái yǐwéi tā gōngzuò rènzhēn ne.",
+   "ko": "난 일을 꼼꼼히 하는 사람인 줄 알았지.",
+   "emotion": "amused"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "zh": "你快走吧，明天全都告诉我。",
+   "pinyin": "Nǐ kuài zǒu ba, míngtiān quán dōu gàosu wǒ.",
+   "ko": "얼른 가 봐, 내일 하나도 빼지 말고 다 말해 줘.",
+   "emotion": "cheerful"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "少骗我",
+   "pinyin": "shǎo piàn wǒ",
+   "ko": "거짓말 마",
+   "when": "상대의 뻔한 변명을 안 믿을 때"
+  },
+  {
+   "zh": "我就知道",
+   "pinyin": "wǒ jiù zhīdào",
+   "ko": "그럴 줄 알았어",
+   "when": "내 짐작이 맞아떨어졌을 때"
+  },
+  {
+   "zh": "对你有意思",
+   "pinyin": "duì nǐ yǒu yìsi",
+   "ko": "너한테 마음이 있다",
+   "when": "누가 친구를 좋아하는 눈치라고 알려 줄 때"
+  },
+  {
+   "zh": "真的假的",
+   "pinyin": "zhēn de jiǎ de",
+   "ko": "진짜야?",
+   "when": "믿기 어려운 말을 들었을 때"
+  }
+ ],
+ "dictation": [
+  3,
+  7
+ ],
+ "outside": [
+  {
+   "zh": "下班",
+   "ko": "퇴근하다"
+  },
+  {
+   "zh": "修",
+   "ko": "고치다"
+  },
+  {
+   "zh": "口红",
+   "ko": "립스틱"
+  }
+ ]
+}

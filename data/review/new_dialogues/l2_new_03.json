@@ -1,0 +1,149 @@
+{
+ "id": "l2_new_03",
+ "level": "L2",
+ "part": "연애",
+ "title": "내일 데이트를 회사 일 때문에 미루자는 톡이 옴",
+ "scene": "소개로 만난 쓰치가 내일 회사에 일이 생겼다며 약속을 일요일로 미룬다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "思琪(소개로 알게 된 여자)"
+ },
+ "learner_gender": "M",
+ "register": "chat",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "zh": "{name}，明天我可能去不了了。",
+   "pinyin": "{name}, míngtiān wǒ kěnéng qù bu liǎo le.",
+   "ko": "{name}, 나 내일 못 갈 것 같아.",
+   "emotion": "worried"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "zh": "啊？怎么突然去不了了？",
+   "pinyin": "A? Zěnme tūrán qù bu liǎo le?",
+   "ko": "어? 갑자기 왜 못 와?",
+   "emotion": "surprised:啊？|worried:怎么突然去不了了？"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "zh": "公司突然有事，我也没办法。",
+   "pinyin": "Gōngsī tūrán yǒu shì, wǒ yě méi bànfǎ.",
+   "ko": "회사에 갑자기 일이 생겼어, 나도 어쩔 수가 없어.",
+   "emotion": "sad"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "zh": "好吧，工作重要。",
+   "pinyin": "Hǎo ba, gōngzuò zhòngyào.",
+   "ko": "알았어, 일이 먼저지.",
+   "emotion": "stiff"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "zh": "你是不是不高兴了？",
+   "pinyin": "Nǐ shì bu shì bù gāoxìng le?",
+   "ko": "너 기분 상한 거 아니야?",
+   "emotion": "worried"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "zh": "没有，就是有点可惜。",
+   "pinyin": "Méiyǒu, jiùshì yǒudiǎn kěxī.",
+   "ko": "아니야, 그냥 좀 아쉬워서.",
+   "emotion": "sad"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "zh": "那改天吧，周日晚上行不行？",
+   "pinyin": "Nà gǎitiān ba, zhōurì wǎnshang xíng bu xíng?",
+   "ko": "그럼 날을 바꾸자, 일요일 저녁은 어때?",
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "zh": "行！你不会又放我鸽子吧？",
+   "pinyin": "Xíng! Nǐ bú huì yòu fàng wǒ gēzi ba?",
+   "ko": "좋아! 너 또 바람맞히는 거 아니지?",
+   "emotion": "excited:行！|teasing:你不会又放我鸽子吧？"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "zh": "不会，其实我比你更想去。",
+   "pinyin": "Bú huì, qíshí wǒ bǐ nǐ gèng xiǎng qù.",
+   "ko": "아니야, 사실 내가 너보다 더 가고 싶어.",
+   "emotion": "shy"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "zh": "那说好了，周日不见不散。",
+   "pinyin": "Nà shuō hǎo le, zhōurì bú jiàn bú sàn.",
+   "ko": "그럼 약속한 거다, 일요일에 꼭 보는 거야.",
+   "emotion": "cheerful"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "我也没办法",
+   "pinyin": "wǒ yě méi bànfǎ",
+   "ko": "나도 어쩔 수가 없어",
+   "when": "내 뜻이 아닌 사정으로 약속을 못 지킬 때"
+  },
+  {
+   "zh": "改天吧",
+   "pinyin": "gǎitiān ba",
+   "ko": "다른 날로 하자",
+   "when": "약속을 취소하지 않고 미루자고 할 때"
+  },
+  {
+   "zh": "放我鸽子",
+   "pinyin": "fàng wǒ gēzi",
+   "ko": "나를 바람맞히다",
+   "when": "약속을 깨는 상대를 가볍게 놀릴 때"
+  },
+  {
+   "zh": "说好了",
+   "pinyin": "shuō hǎo le",
+   "ko": "약속한 거다",
+   "when": "약속을 확실히 못 박을 때"
+  },
+  {
+   "zh": "不见不散",
+   "pinyin": "bú jiàn bú sàn",
+   "ko": "올 때까지 기다린다, 꼭 보자",
+   "when": "만날 약속을 정하고 마무리할 때"
+  }
+ ],
+ "dictation": [
+  7,
+  10
+ ],
+ "outside": [
+  {
+   "zh": "改天",
+   "ko": "다른 날에"
+  },
+  {
+   "zh": "周日",
+   "ko": "일요일"
+  },
+  {
+   "zh": "放鸽子",
+   "ko": "바람맞히다"
+  },
+  {
+   "zh": "不见不散",
+   "ko": "올 때까지 기다리다, 꼭 만나자"
+  }
+ ]
+}

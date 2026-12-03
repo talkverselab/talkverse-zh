@@ -1,0 +1,136 @@
+{
+ "id": "l1_new_12",
+ "level": "L1",
+ "part": "친구·문화",
+ "title": "밤새 드라마 본 날",
+ "scene": "아침 일찍 접속한 {name}에게 大伟가 이유를 묻자, 드라마를 보느라 밤을 새웠다고 한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "大伟(같은 수업 듣는 친구)"
+ },
+ "learner_gender": [
+  "拜拜",
+  "안녕(헤어질 때)"
+ ],
+ "register": "chat",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "zh": "你怎么这么早就上线了？",
+   "pinyin": "Nǐ zěnme zhème zǎo jiù shàngxiàn le?",
+   "ko": "너 왜 이렇게 일찍 접속했어?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "zh": "我一个晚上没睡。",
+   "pinyin": "Wǒ yí ge wǎnshang méi shuì.",
+   "ko": "나 밤새 한숨도 안 잤어.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "zh": "出什么事了吗？",
+   "pinyin": "Chū shénme shì le ma?",
+   "ko": "무슨 일 있었어?",
+   "emotion": "worried"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "zh": "没事，我在看电视剧。",
+   "pinyin": "Méi shì, wǒ zài kàn diànshìjù.",
+   "ko": "아니, 드라마 보고 있었어.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "zh": "看了一个晚上？你疯了吧。",
+   "pinyin": "Kàn le yí ge wǎnshang? Nǐ fēng le ba.",
+   "ko": "밤새 봤다고? 너 미쳤구나.",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "zh": "太好看了，根本停不下来。",
+   "pinyin": "Tài hǎokàn le, gēnběn tíng bu xiàlai.",
+   "ko": "너무 재밌어서 도저히 멈출 수가 없었어.",
+   "emotion": "excited"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "zh": "那你今天还上课吗？",
+   "pinyin": "Nà nǐ jīntiān hái shàng kè ma?",
+   "ko": "그럼 오늘 수업은 들어와?",
+   "emotion": "worried"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "zh": "上啊，我去课上睡，拜拜！",
+   "pinyin": "Shàng a, wǒ qù kè shang shuì, báibái!",
+   "ko": "가지, 수업 가서 잘 거야, 안녕!",
+   "emotion": "cheerful"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "出什么事了",
+   "pinyin": "chū shénme shì le",
+   "ko": "무슨 일 있어?",
+   "when": "상대가 평소와 달라 걱정될 때"
+  },
+  {
+   "zh": "你疯了吧",
+   "pinyin": "nǐ fēng le ba",
+   "ko": "너 미쳤구나",
+   "when": "상대가 어이없는 짓을 했을 때 친구끼리"
+  },
+  {
+   "zh": "停不下来",
+   "pinyin": "tíng bu xiàlai",
+   "ko": "멈출 수가 없어",
+   "when": "뭔가에 빠져서 그만둘 수 없을 때"
+  }
+ ],
+ "dictation": [
+  3,
+  6
+ ],
+ "outside": [
+  {
+   "zh": "早",
+   "ko": "이르다, 일찍"
+  },
+  {
+   "zh": "上线",
+   "ko": "접속하다"
+  },
+  {
+   "zh": "电视剧",
+   "ko": "드라마"
+  },
+  {
+   "zh": "停",
+   "ko": "멈추다"
+  },
+  {
+   "zh": "上课",
+   "ko": "수업을 듣다"
+  },
+  {
+   "zh": "课",
+   "ko": "수업"
+  },
+  {
+   "zh": "拜拜",
+   "ko": "안녕(헤어질 때)"
+  }
+ ]
+}

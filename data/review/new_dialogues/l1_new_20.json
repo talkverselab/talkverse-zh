@@ -1,0 +1,124 @@
+{
+ "id": "l1_new_20",
+ "level": "L1",
+ "part": "연애",
+ "title": "내일 어디서 볼까",
+ "scene": "可可가 내일 어디 갈지 정하자고 하고, 영화관에서 옆에 앉고 싶다는 말을 {name}가 못 알아듣는다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "可可(사귄 지 얼마 안 된 여자 친구)"
+ },
+ "learner_gender": [
+  "接",
+  "(전화를) 받다, 마중하다"
+ ],
+ "register": "chat",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "zh": "明天我们去哪里玩？",
+   "pinyin": "Míngtiān wǒmen qù nǎli wán?",
+   "ko": "내일 우리 어디 가서 놀까?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "zh": "都行，听你的。",
+   "pinyin": "Dōu xíng, tīng nǐ de.",
+   "ko": "다 좋아, 네 말대로 할게.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "zh": "又是听我的，你想一个。",
+   "pinyin": "Yòu shì tīng wǒ de, nǐ xiǎng yí ge.",
+   "ko": "또 내 말대로야, 네가 하나 생각해 봐.",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "zh": "那去看电影，好不好？",
+   "pinyin": "Nà qù kàn diànyǐng, hǎo bu hǎo?",
+   "ko": "그럼 영화 보러 가자, 어때?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "zh": "好啊，我想坐你旁边。",
+   "pinyin": "Hǎo a, wǒ xiǎng zuò nǐ pángbiān.",
+   "ko": "좋아, 나 네 옆에 앉고 싶어.",
+   "emotion": "shy"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "zh": "看电影本来就坐一起啊。",
+   "pinyin": "Kàn diànyǐng běnlái jiù zuò yìqǐ a.",
+   "ko": "영화 보면 원래 같이 앉잖아.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "zh": "你这个人，真没意思！",
+   "pinyin": "Nǐ zhège rén, zhēn méi yìsi!",
+   "ko": "너 진짜, 재미없어!",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "zh": "开玩笑的，明天我去接你。",
+   "pinyin": "Kāi wánxiào de, míngtiān wǒ qù jiē nǐ.",
+   "ko": "농담이야, 내일 내가 데리러 갈게.",
+   "emotion": "amused"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "听你的",
+   "pinyin": "tīng nǐ de",
+   "ko": "네 말대로 할게",
+   "when": "결정을 상대에게 맡길 때"
+  },
+  {
+   "zh": "好不好",
+   "pinyin": "hǎo bu hǎo",
+   "ko": "어때? 그럴래?",
+   "when": "제안하면서 상대 동의를 구할 때"
+  },
+  {
+   "zh": "真没意思",
+   "pinyin": "zhēn méi yìsi",
+   "ko": "진짜 재미없어",
+   "when": "상대가 눈치 없이 굴어 김이 빠질 때"
+  }
+ ],
+ "dictation": [
+  2,
+  4
+ ],
+ "outside": [
+  {
+   "zh": "旁边",
+   "ko": "옆"
+  },
+  {
+   "zh": "本来",
+   "ko": "원래"
+  },
+  {
+   "zh": "没意思",
+   "ko": "재미없다"
+  },
+  {
+   "zh": "接",
+   "ko": "(전화를) 받다, 마중하다"
+  }
+ ]
+}

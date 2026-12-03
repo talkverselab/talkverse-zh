@@ -1,0 +1,165 @@
+{
+ "id": "l2_new_17",
+ "level": "L2",
+ "part": "연애",
+ "title": "모임에서 다른 여자와 웃던 그에게 괜히 툴툴댐",
+ "scene": "독서 모임 뒤풀이에서 이밍이 다른 여자와 웃으며 얘기하는 걸 보고 혼자 구석에 앉아 있다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "一鸣(독서 모임에서 만난 남자)"
+ },
+ "learner_gender": "F",
+ "register": "casual",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "zh": "你怎么一个人坐在这？",
+   "pinyin": "Nǐ zěnme yí ge rén zuò zài zhè?",
+   "ko": "왜 여기 혼자 앉아 있어?",
+   "emotion": "gentle"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "zh": "你不是聊得很开心吗？不用管我。",
+   "pinyin": "Nǐ bú shì liáo de hěn kāixīn ma? Búyòng guǎn wǒ.",
+   "ko": "재밌게 얘기하고 있었잖아, 난 신경 쓰지 마.",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "zh": "你说刚才那个？那是我姐啊。",
+   "pinyin": "Nǐ shuō gāngcái nàge? Nà shì wǒ jiě a.",
+   "ko": "방금 그 사람 말이야? 우리 누나야.",
+   "emotion": "amused"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "zh": "你姐？你骗谁呢。",
+   "pinyin": "Nǐ jiě? Nǐ piàn shéi ne.",
+   "ko": "누나? 누굴 속이려고.",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "zh": "真的，她还问我你是谁呢。",
+   "pinyin": "Zhēn de, tā hái wèn wǒ nǐ shì shéi ne.",
+   "ko": "진짜야, 누나가 너 누구냐고 묻기까지 했어.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "zh": "……那你怎么跟她说的？",
+   "pinyin": "…… Nà nǐ zěnme gēn tā shuō de?",
+   "ko": "…그래서 뭐라고 했는데?",
+   "emotion": "worried"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "zh": "我说，是我想追的人。",
+   "pinyin": "Wǒ shuō, shì wǒ xiǎng zhuī de rén.",
+   "ko": "내가 잘해 보고 싶은 사람이라고 했지.",
+   "emotion": "shy"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "zh": "你当着你姐的面说这个？",
+   "pinyin": "Nǐ dāngzhe nǐ jiě de miàn shuō zhège?",
+   "ko": "누나 앞에서 그런 말을 했다고?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "zh": "不行吗？她还让我加油呢。",
+   "pinyin": "Bù xíng ma? Tā hái ràng wǒ jiāyóu ne.",
+   "ko": "안 돼? 누나는 잘해 보라던데.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "zh": "那我刚才不是很丢人吗？",
+   "pinyin": "Nà wǒ gāngcái bú shì hěn diūrén ma?",
+   "ko": "그럼 나 방금 엄청 창피했던 거잖아.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "zh": "不丢人，你吃醋的样子挺可爱的。",
+   "pinyin": "Bù diūrén, nǐ chīcù de yàngzi tǐng kě'ài de.",
+   "ko": "안 창피해, 너 질투하는 모습 꽤 귀여웠어.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "zh": "谁吃醋了！走，带我去见你姐。",
+   "pinyin": "Shéi chīcù le! Zǒu, dài wǒ qù jiàn nǐ jiě.",
+   "ko": "누가 질투했대! 가자, 누나한테 나 데려가.",
+   "emotion": "tsukkomi:谁吃醋了！|cheerful:走，带我去见你姐。"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "不用管我",
+   "pinyin": "búyòng guǎn wǒ",
+   "ko": "난 신경 쓰지 마",
+   "when": "서운해서 토라진 티를 낼 때"
+  },
+  {
+   "zh": "你骗谁呢",
+   "pinyin": "nǐ piàn shéi ne",
+   "ko": "누굴 속이려고",
+   "when": "상대 말이 변명처럼 들려 안 믿길 때"
+  },
+  {
+   "zh": "我想追的人",
+   "pinyin": "wǒ xiǎng zhuī de rén",
+   "ko": "내가 잘해 보고 싶은 사람",
+   "when": "좋아해서 다가가는 중인 사람을 가리킬 때"
+  },
+  {
+   "zh": "当着…的面",
+   "pinyin": "dāngzhe … de miàn",
+   "ko": "~가 보는 앞에서",
+   "when": "누가 있는 자리에서 한 말이나 행동에 놀랄 때"
+  },
+  {
+   "zh": "谁吃醋了",
+   "pinyin": "shéi chīcù le",
+   "ko": "누가 질투했대",
+   "when": "질투한 걸 들켰을 때 발끈하며"
+  }
+ ],
+ "dictation": [
+  2,
+  7
+ ],
+ "outside": [
+  {
+   "zh": "聊",
+   "ko": "이야기하다"
+  },
+  {
+   "zh": "姐",
+   "ko": "누나, 언니"
+  },
+  {
+   "zh": "吃醋",
+   "ko": "질투하다"
+  },
+  {
+   "zh": "丢人",
+   "ko": "창피하다"
+  }
+ ]
+}

@@ -1,0 +1,136 @@
+{
+ "id": "l1_new_01",
+ "level": "L1",
+ "part": "친구·문화",
+ "title": "앱에서 처음 건넨 인사",
+ "scene": "언어교류 앱에서 {name}가 처음으로 小丽에게 말을 걸고, 긴장한 나머지 엉뚱한 부탁을 한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "小丽(언어교류 앱에서 처음 만난 친구)"
+ },
+ "learner_gender": [
+  "聊",
+  "이야기하다"
+ ],
+ "register": "chat",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "你好，我叫{name}。",
+   "pinyin": "Nǐ hǎo, wǒ jiào {name}.",
+   "ko": "안녕, 난 {name}!",
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "zh": "嗨，你中文不错啊！",
+   "pinyin": "Hāi, nǐ Zhōngwén búcuò a!",
+   "ko": "안녕, 너 중국어 잘하네!",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "哪里哪里，我才开始学。",
+   "pinyin": "Nǎli nǎli, wǒ cái kāishǐ xué.",
+   "ko": "아니야 아니야, 이제 막 배우기 시작했어.",
+   "emotion": "shy"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "zh": "那你想聊点什么？",
+   "pinyin": "Nà nǐ xiǎng liáo diǎn shénme?",
+   "ko": "그럼 무슨 얘기 하고 싶어?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "都可以，你说慢一点。",
+   "pinyin": "Dōu kěyǐ, nǐ shuō màn yìdiǎn.",
+   "ko": "다 좋아, 좀 천천히 말해 줘.",
+   "emotion": "polite"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "zh": "我在打字，怎么慢啊？",
+   "pinyin": "Wǒ zài dǎ zì, zěnme màn a?",
+   "ko": "나 지금 타자 치는데, 어떻게 천천히 해?",
+   "emotion": "teasing"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "对哦，我太紧张了。",
+   "pinyin": "Duì o, wǒ tài jǐnzhāng le.",
+   "ko": "아 맞다, 내가 너무 긴장했나 봐.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "zh": "哈哈没事，明天再聊！",
+   "pinyin": "Hāhā méi shì, míngtiān zài liáo!",
+   "ko": "하하 괜찮아, 내일 또 얘기하자!",
+   "emotion": "amused"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "哪里哪里",
+   "pinyin": "nǎli nǎli",
+   "ko": "아니에요, 별말씀을",
+   "when": "칭찬을 들었을 때 겸손하게 받아넘길 때"
+  },
+  {
+   "zh": "都可以",
+   "pinyin": "dōu kěyǐ",
+   "ko": "다 괜찮아",
+   "when": "뭘 할지 상대에게 맡길 때"
+  },
+  {
+   "zh": "明天再聊",
+   "pinyin": "míngtiān zài liáo",
+   "ko": "내일 또 얘기하자",
+   "when": "채팅을 마무리하면서 다음을 기약할 때"
+  }
+ ],
+ "dictation": [
+  3,
+  8
+ ],
+ "outside": [
+  {
+   "zh": "中文",
+   "ko": "중국어"
+  },
+  {
+   "zh": "学",
+   "ko": "배우다"
+  },
+  {
+   "zh": "聊",
+   "ko": "이야기하다"
+  },
+  {
+   "zh": "慢",
+   "ko": "느리다"
+  },
+  {
+   "zh": "打字",
+   "ko": "타자를 치다"
+  },
+  {
+   "zh": "紧张",
+   "ko": "긴장하다"
+  },
+  {
+   "zh": "哈哈",
+   "ko": "하하(웃음소리)"
+  }
+ ]
+}

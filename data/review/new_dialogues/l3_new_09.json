@@ -1,0 +1,201 @@
+{
+ "id": "l3_new_09",
+ "level": "L3",
+ "part": "연애",
+ "title": "소개로 만난 사람의 두 번째 약속 거절하기",
+ "scene": "소개로 만나 커피를 마신 날, 상대가 다음 주에 영화를 보자고 하자 학습자가 조심스럽게 거절한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "志远(소개로 만난 사람)"
+ },
+ "learner_gender": "F",
+ "register": "polite",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "zh": "今天聊得挺开心的，下周末要不要一起去看电影？",
+   "pinyin": "Jīntiān liáo de tǐng kāixīn de, xià zhōumò yào bu yào yìqǐ qù kàn diànyǐng?",
+   "ko": "오늘 얘기 즐거웠어요. 다음 주말에 같이 영화 보러 갈래요?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "zh": "志远，有件事我想跟你说清楚。",
+   "pinyin": "Zhìyuǎn, yǒu jiàn shì wǒ xiǎng gēn nǐ shuō qīngchu.",
+   "ko": "즈위안 씨, 분명하게 말씀드리고 싶은 게 있어요.",
+   "emotion": "stiff"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "zh": "你说吧，看你的样子，我大概猜到了。",
+   "pinyin": "Nǐ shuō ba, kàn nǐ de yàngzi, wǒ dàgài cāi dào le.",
+   "ko": "말씀하세요. 표정 보니까 대충 알 것 같네요.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "zh": "你人真的很好，可是我觉得咱们更适合做朋友。",
+   "pinyin": "Nǐ rén zhēn de hěn hǎo, kěshì wǒ juéde zánmen gèng shìhé zuò péngyou.",
+   "ko": "정말 좋은 분인데요, 저희는 친구로 지내는 게 더 맞는 것 같아요.",
+   "emotion": "polite"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "zh": "果然是这句话，这是我今年第三次听到了。",
+   "pinyin": "Guǒrán shì zhè jù huà, zhè shì wǒ jīnnián dì sān cì tīng dào le.",
+   "ko": "역시 그 말이군요. 올해만 세 번째 듣네요.",
+   "emotion": "amused"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "zh": "第三次？对不起，我不是故意让你难过的。",
+   "pinyin": "Dì sān cì? Duìbuqǐ, wǒ bú shì gùyì ràng nǐ nánguò de.",
+   "ko": "세 번째요? 죄송해요. 일부러 속상하게 하려던 건 아니에요.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "zh": "没事，我习惯了。能问一下是哪里不合适吗？",
+   "pinyin": "Méishì, wǒ xíguàn le. Néng wèn yíxià shì nǎlǐ bù héshì ma?",
+   "ko": "괜찮아요, 익숙해요. 어디가 안 맞았는지 물어봐도 돼요?",
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "zh": "说不上来，就是聊得很好，可是没有那种心跳的感觉。",
+   "pinyin": "Shuō bu shànglái, jiùshì liáo de hěn hǎo, kěshì méiyǒu nà zhǒng xīntiào de gǎnjué.",
+   "ko": "딱 집어 말하긴 어려운데요. 얘기는 잘 통하는데, 가슴 뛰는 그런 느낌이 없어요.",
+   "emotion": "shy"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "zh": "明白了，感觉这东西确实没办法。",
+   "pinyin": "Míngbai le, gǎnjué zhè dōngxi quèshí méi bànfǎ.",
+   "ko": "알겠어요. 느낌이란 건 정말 어쩔 수가 없죠.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "zh": "谢谢你理解，我本来特别怕你生气。",
+   "pinyin": "Xièxie nǐ lǐjiě, wǒ běnlái tèbié pà nǐ shēngqì.",
+   "ko": "이해해 주셔서 고마워요. 화내실까 봐 엄청 걱정했거든요.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "zh": "生什么气啊，你当面说清楚，比不回消息好多了。",
+   "pinyin": "Shēng shénme qì a, nǐ dāngmiàn shuō qīngchu, bǐ bù huí xiāoxi hǎo duō le.",
+   "ko": "화는 무슨요. 이렇게 얼굴 보고 말해 주는 게 답장 안 하는 것보다 훨씬 낫죠.",
+   "emotion": "amused"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "zh": "你这么想得开，以后一定能遇到合适的人。",
+   "pinyin": "Nǐ zhème xiǎng de kāi, yǐhòu yídìng néng yùdào héshì de rén.",
+   "ko": "이렇게 마음이 넓으시니까 꼭 잘 맞는 분 만나실 거예요.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "zh": "借你吉言。那今天的咖啡，还是让我请吧。",
+   "pinyin": "Jiè nǐ jíyán. Nà jīntiān de kāfēi, háishi ràng wǒ qǐng ba.",
+   "ko": "말씀대로 되면 좋겠네요. 그럼 오늘 커피는 그래도 제가 살게요.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "zh": "不行不行，各付各的，不然我心里过意不去。",
+   "pinyin": "Bùxíng bùxíng, gè fù gè de, bùrán wǒ xīn lǐ guòyì bú qù.",
+   "ko": "안 돼요. 각자 내요. 안 그러면 제가 마음이 불편해요.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "zh": "好吧，听你的，那我们就各付各的。",
+   "pinyin": "Hǎo ba, tīng nǐ de, nà wǒmen jiù gè fù gè de.",
+   "ko": "알겠어요, 그렇게 해요. 그럼 각자 내는 걸로 하죠.",
+   "emotion": "amused"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "更适合做朋友",
+   "pinyin": "gèng shìhé zuò péngyou",
+   "ko": "친구로 지내는 게 더 맞다",
+   "when": "고백이나 만남 제안을 부드럽게 거절할 때"
+  },
+  {
+   "zh": "不是故意",
+   "pinyin": "bú shì gùyì",
+   "ko": "일부러 그런 게 아니다",
+   "when": "상대 기분을 상하게 한 게 고의가 아니라고 할 때"
+  },
+  {
+   "zh": "说不上来",
+   "pinyin": "shuō bu shànglái",
+   "ko": "딱 집어 말하기 어렵다",
+   "when": "이유를 말로 설명하기 힘들 때"
+  },
+  {
+   "zh": "想得开",
+   "pinyin": "xiǎng de kāi",
+   "ko": "마음을 넓게 먹다",
+   "when": "안 좋은 일을 담아 두지 않고 털어 낼 때"
+  },
+  {
+   "zh": "借你吉言",
+   "pinyin": "jiè nǐ jíyán",
+   "ko": "말씀대로 되면 좋겠네요",
+   "when": "상대가 덕담을 해 줬을 때 받는 말"
+  },
+  {
+   "zh": "各付各的",
+   "pinyin": "gè fù gè de",
+   "ko": "각자 계산하다",
+   "when": "밥값·찻값을 따로 내자고 할 때"
+  },
+  {
+   "zh": "过意不去",
+   "pinyin": "guòyì bú qù",
+   "ko": "미안해서 마음이 불편하다",
+   "when": "신세를 지거나 폐를 끼쳐 마음에 걸릴 때"
+  }
+ ],
+ "dictation": [
+  8,
+  14
+ ],
+ "outside": [
+  {
+   "zh": "心跳",
+   "ko": "가슴이 뛰다"
+  },
+  {
+   "zh": "吉言",
+   "ko": "덕담"
+  },
+  {
+   "zh": "故意",
+   "ko": "일부러"
+  },
+  {
+   "zh": "当面",
+   "ko": "얼굴을 보고"
+  }
+ ]
+}

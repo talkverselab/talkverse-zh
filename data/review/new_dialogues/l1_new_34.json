@@ -1,0 +1,148 @@
+{
+ "id": "l1_new_34",
+ "level": "L1",
+ "part": "여행",
+ "title": "산이냐 바다냐 가위바위보",
+ "scene": "다음 달 여행지를 두고 {name}는 산, 小玉는 바다를 고집하다가 채팅으로 가위바위보를 한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "小玉(친한 친구)"
+ },
+ "learner_gender": [
+  "上山",
+  "산에 오르다"
+ ],
+ "register": "chat",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "下个月放假，一起出去玩吧。",
+   "pinyin": "Xià ge yuè fàngjià, yìqǐ chūqu wán ba.",
+   "ko": "다음 달 쉬는 날에 같이 놀러 가자.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "zh": "好啊，你想去哪里？",
+   "pinyin": "Hǎo a, nǐ xiǎng qù nǎli?",
+   "ko": "좋아, 어디 가고 싶어?",
+   "emotion": "excited"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "我想去看山，你呢？",
+   "pinyin": "Wǒ xiǎng qù kàn shān, nǐ ne?",
+   "ko": "난 산 보러 가고 싶어, 너는?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "zh": "我想去海边，不想走路。",
+   "pinyin": "Wǒ xiǎng qù hǎibiān, bù xiǎng zǒu lù.",
+   "ko": "난 바닷가 갈래, 걷기 싫어.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "那怎么办，听谁的？",
+   "pinyin": "Nà zěnme bàn, tīng shéi de?",
+   "ko": "그럼 어떡해, 누구 말대로 해?",
+   "emotion": "worried"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "zh": "石头剪刀布，我出布。",
+   "pinyin": "Shítou jiǎndāo bù, wǒ chū bù.",
+   "ko": "가위바위보 하자, 난 보 낼게.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "那我出剪刀，你输了！",
+   "pinyin": "Nà wǒ chū jiǎndāo, nǐ shū le!",
+   "ko": "그럼 난 가위, 네가 졌어!",
+   "emotion": "amused"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "zh": "好吧，那你得背我上山。",
+   "pinyin": "Hǎo ba, nà nǐ děi bēi wǒ shàng shān.",
+   "ko": "알았어, 대신 네가 날 업고 올라가야 해.",
+   "emotion": "teasing"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "去哪里",
+   "pinyin": "qù nǎli",
+   "ko": "어디 가?",
+   "when": "갈 곳을 물을 때"
+  },
+  {
+   "zh": "怎么办",
+   "pinyin": "zěnme bàn",
+   "ko": "어떡해",
+   "when": "어찌할지 모르겠을 때"
+  },
+  {
+   "zh": "听谁的",
+   "pinyin": "tīng shéi de",
+   "ko": "누구 말대로 해?",
+   "when": "의견이 갈려서 누가 정할지 물을 때"
+  }
+ ],
+ "dictation": [
+  2,
+  5
+ ],
+ "outside": [
+  {
+   "zh": "放假",
+   "ko": "쉬는 날이 되다, 방학하다"
+  },
+  {
+   "zh": "山",
+   "ko": "산"
+  },
+  {
+   "zh": "海边",
+   "ko": "바닷가"
+  },
+  {
+   "zh": "走路",
+   "ko": "걷다"
+  },
+  {
+   "zh": "石头",
+   "ko": "바위, 돌"
+  },
+  {
+   "zh": "剪刀",
+   "ko": "가위"
+  },
+  {
+   "zh": "布",
+   "ko": "보(가위바위보)"
+  },
+  {
+   "zh": "输",
+   "ko": "지다"
+  },
+  {
+   "zh": "背",
+   "ko": "업다"
+  },
+  {
+   "zh": "上山",
+   "ko": "산에 오르다"
+  }
+ ]
+}

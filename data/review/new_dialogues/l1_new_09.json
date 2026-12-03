@@ -1,0 +1,132 @@
+{
+ "id": "l1_new_09",
+ "level": "L1",
+ "part": "친구·문화",
+ "title": "엄마한테 보낼 문자를 잘못 보냄",
+ "scene": "{name}가 엄마에게 보낼 용돈 문자를 佳佳에게 잘못 보내고, 佳佳는 그걸 단체방에 올려 버린다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "佳佳(같은 반 친구)"
+ },
+ "learner_gender": [
+  "晚",
+  "늦다"
+ ],
+ "register": "chat",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "妈，我没钱了，快打钱！",
+   "pinyin": "Mā, wǒ méi qián le, kuài dǎ qián!",
+   "ko": "엄마, 나 돈 떨어졌어, 빨리 돈 보내 줘!",
+   "emotion": "worried"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "zh": "我不是你妈，我是佳佳。",
+   "pinyin": "Wǒ bú shì nǐ mā, wǒ shì Jiājia.",
+   "ko": "나 네 엄마 아니고, 자자인데.",
+   "emotion": "amused"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "啊，发错了，对不起！",
+   "pinyin": "A, fā cuò le, duìbuqǐ!",
+   "ko": "아, 잘못 보냈다, 미안!",
+   "emotion": "flustered"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "zh": "没事，你要多少钱？",
+   "pinyin": "Méi shì, nǐ yào duōshao qián?",
+   "ko": "괜찮아, 얼마 필요한데?",
+   "emotion": "teasing"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "别闹了，太丢人了。",
+   "pinyin": "Bié nào le, tài diūrén le.",
+   "ko": "장난치지 마, 너무 창피해.",
+   "emotion": "shy"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "zh": "我已经发到群里了。",
+   "pinyin": "Wǒ yǐjīng fā dào qún li le.",
+   "ko": "나 벌써 단체방에 올렸어.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "什么？快给我删了！",
+   "pinyin": "Shénme? Kuài gěi wǒ shān le!",
+   "ko": "뭐? 빨리 지워!",
+   "emotion": "shout"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "zh": "晚了，大家都在笑呢。",
+   "pinyin": "Wǎn le, dàjiā dōu zài xiào ne.",
+   "ko": "늦었어, 다들 웃고 있어.",
+   "emotion": "amused"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "发错了",
+   "pinyin": "fā cuò le",
+   "ko": "잘못 보냈어",
+   "when": "메시지를 엉뚱한 사람에게 보냈을 때"
+  },
+  {
+   "zh": "别闹了",
+   "pinyin": "bié nào le",
+   "ko": "장난치지 마",
+   "when": "상대가 자꾸 놀리거나 장난칠 때"
+  },
+  {
+   "zh": "太丢人了",
+   "pinyin": "tài diūrén le",
+   "ko": "너무 창피해",
+   "when": "망신스러운 일을 겪었을 때"
+  }
+ ],
+ "dictation": [
+  3,
+  5
+ ],
+ "outside": [
+  {
+   "zh": "发",
+   "ko": "보내다, (월급이) 나오다"
+  },
+  {
+   "zh": "闹",
+   "ko": "장난치다, 떠들다"
+  },
+  {
+   "zh": "丢人",
+   "ko": "창피하다"
+  },
+  {
+   "zh": "群",
+   "ko": "단체 채팅방"
+  },
+  {
+   "zh": "删",
+   "ko": "지우다"
+  },
+  {
+   "zh": "晚",
+   "ko": "늦다"
+  }
+ ]
+}

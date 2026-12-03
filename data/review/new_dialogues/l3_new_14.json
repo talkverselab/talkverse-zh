@@ -1,0 +1,209 @@
+{
+ "id": "l3_new_14",
+ "level": "L3",
+ "part": "연애",
+ "title": "싸운 다음 날 회사 앞에서 기다리던 남자 친구",
+ "scene": "어제 크게 싸우고 연락을 끊은 학습자가 퇴근해 나오니, 남자 친구가 큰 보따리를 들고 회사 앞에 서 있다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "俊杰(남자 친구)"
+ },
+ "learner_gender": "F",
+ "register": "casual",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "zh": "{name}，你终于下班了，我在这里等了一个多小时。",
+   "pinyin": "{name}, nǐ zhōngyú xiàbān le, wǒ zài zhèlǐ děng le yí gè duō xiǎoshí.",
+   "ko": "{name}, 드디어 퇴근했구나. 나 여기서 한 시간 넘게 기다렸어.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "zh": "你来干什么？我昨天不是说了不想见你吗？",
+   "pinyin": "Nǐ lái gàn shénme? Wǒ zuótiān bú shì shuō le bù xiǎng jiàn nǐ ma?",
+   "ko": "여긴 왜 왔어? 내가 어제 보기 싫다고 했잖아.",
+   "emotion": "stiff"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "zh": "我知道，可是你一直不回消息，我实在坐不住了。",
+   "pinyin": "Wǒ zhīdào, kěshì nǐ yìzhí bù huí xiāoxi, wǒ shízài zuò bu zhù le.",
+   "ko": "알아. 근데 네가 계속 답장을 안 하니까 도저히 가만히 있을 수가 없었어.",
+   "emotion": "worried"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "zh": "我不回是因为还在生气，你知道自己错在哪里了吗？",
+   "pinyin": "Wǒ bù huí shì yīnwèi hái zài shēngqì, nǐ zhīdào zìjǐ cuò zài nǎlǐ le ma?",
+   "ko": "답장 안 한 건 아직 화가 나서야. 네가 뭘 잘못했는지는 알아?",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "zh": "知道，我不该在你朋友面前说你做的菜难吃。",
+   "pinyin": "Zhīdào, wǒ bù gāi zài nǐ péngyou miànqián shuō nǐ zuò de cài nánchī.",
+   "ko": "알아. 네 친구들 앞에서 네가 한 음식 맛없다고 하면 안 됐어.",
+   "emotion": "sad"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "zh": "还有呢？就这一件吗？",
+   "pinyin": "Hái yǒu ne? Jiù zhè yí jiàn ma?",
+   "ko": "또? 그거 하나뿐이야?",
+   "emotion": "stiff"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "zh": "还有，你生气走了以后，我不该接着把游戏打完。",
+   "pinyin": "Hái yǒu, nǐ shēngqì zǒu le yǐhòu, wǒ bù gāi jiēzhe bǎ yóuxì dǎ wán.",
+   "ko": "또 있어. 네가 화나서 나간 다음에 하던 게임을 끝까지 하면 안 됐어.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "zh": "你还知道啊！我在楼下站了十分钟，你都没追出来。",
+   "pinyin": "Nǐ hái zhīdào a! Wǒ zài lóu xià zhàn le shí fēnzhōng, nǐ dōu méi zhuī chūlái.",
+   "ko": "알긴 아네! 나 건물 앞에 십 분이나 서 있었는데 넌 쫓아 나오지도 않았잖아.",
+   "emotion": "shout"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "zh": "对不起，是我太笨了，我以为你想一个人静一静。",
+   "pinyin": "Duìbuqǐ, shì wǒ tài bèn le, wǒ yǐwéi nǐ xiǎng yí gè rén jìng yi jìng.",
+   "ko": "미안해, 내가 너무 눈치가 없었어. 네가 혼자 있고 싶은 줄 알았어.",
+   "emotion": "sad"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "zh": "谁吵架以后真的想一个人待着啊！",
+   "pinyin": "Shéi chǎojià yǐhòu zhēn de xiǎng yí gè rén dāizhe a!",
+   "ko": "싸우고 나서 진짜 혼자 있고 싶은 사람이 어디 있어!",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "zh": "我记住了，以后你一走，我马上就追，鞋都不换。",
+   "pinyin": "Wǒ jìzhù le, yǐhòu nǐ yì zǒu, wǒ mǎshàng jiù zhuī, xié dōu bú huàn.",
+   "ko": "알았어, 기억할게. 앞으로는 네가 나가면 바로 쫓아갈게. 신발도 안 갈아 신고.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "zh": "说得好听。你手里那一大包是什么？",
+   "pinyin": "Shuō de hǎotīng. Nǐ shǒu lǐ nà yí dà bāo shì shénme?",
+   "ko": "말은 잘하네. 근데 손에 든 그 큰 보따리는 뭐야?",
+   "emotion": "shy:说得好听。|neutral:你手里那一大包是什么？"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "zh": "是我自己做的饭，做了三遍，前两遍太难吃都倒了。",
+   "pinyin": "Shì wǒ zìjǐ zuò de fàn, zuò le sān biàn, qián liǎng biàn tài nánchī dōu dào le.",
+   "ko": "내가 직접 한 밥이야. 세 번 만들었는데, 앞에 두 번은 너무 맛없어서 다 버렸어.",
+   "emotion": "shy"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "zh": "现在知道做饭有多不容易了吧？",
+   "pinyin": "Xiànzài zhīdào zuò fàn yǒu duō bù róngyì le ba?",
+   "ko": "이제 밥하는 게 얼마나 힘든지 알겠지?",
+   "emotion": "teasing"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "zh": "知道了，你做的比我做的好吃一百倍，我说真的。",
+   "pinyin": "Zhīdào le, nǐ zuò de bǐ wǒ zuò de hǎochī yìbǎi bèi, wǒ shuō zhēn de.",
+   "ko": "알았어. 네가 한 게 내가 한 것보다 백 배는 맛있어. 진심이야.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "zh": "这还像句人话。走吧，回家，我饿了。",
+   "pinyin": "Zhè hái xiàng jù rénhuà. Zǒu ba, huí jiā, wǒ è le.",
+   "ko": "이제야 좀 사람 같은 소리를 하네. 가자, 집에. 나 배고파.",
+   "emotion": "amused"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "坐不住",
+   "pinyin": "zuò bu zhù",
+   "ko": "가만히 있을 수가 없다",
+   "when": "걱정되거나 초조해서 그냥 기다리지 못할 때"
+  },
+  {
+   "zh": "错在哪里",
+   "pinyin": "cuò zài nǎlǐ",
+   "ko": "뭘 잘못했는지",
+   "when": "상대가 잘못을 제대로 아는지 따질 때"
+  },
+  {
+   "zh": "你还知道啊",
+   "pinyin": "nǐ hái zhīdào a",
+   "ko": "알긴 아네",
+   "when": "상대가 자기 잘못을 뒤늦게 인정할 때 쏘아붙이며"
+  },
+  {
+   "zh": "静一静",
+   "pinyin": "jìng yi jìng",
+   "ko": "혼자 조용히 있다",
+   "when": "마음을 가라앉힐 시간이 필요할 때"
+  },
+  {
+   "zh": "说得好听",
+   "pinyin": "shuō de hǎotīng",
+   "ko": "말은 잘한다",
+   "when": "말뿐일까 봐 미덥지 않을 때"
+  },
+  {
+   "zh": "我说真的",
+   "pinyin": "wǒ shuō zhēn de",
+   "ko": "진심이야",
+   "when": "빈말이 아니라고 힘주어 말할 때"
+  },
+  {
+   "zh": "像句人话",
+   "pinyin": "xiàng jù rénhuà",
+   "ko": "사람다운 말이다",
+   "when": "상대가 드디어 들을 만한 말을 했을 때"
+  }
+ ],
+ "dictation": [
+  3,
+  9
+ ],
+ "outside": [
+  {
+   "zh": "鞋",
+   "ko": "신발"
+  },
+  {
+   "zh": "笨",
+   "ko": "눈치 없다, 둔하다"
+  },
+  {
+   "zh": "楼下",
+   "ko": "건물 아래"
+  },
+  {
+   "zh": "吵架",
+   "ko": "싸우다"
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "id": "l1_new_21",
+ "level": "L1",
+ "part": "연애",
+ "title": "목소리가 듣고 싶어",
+ "scene": "{name}가 天宇에게 그냥 목소리가 듣고 싶다며 전화해도 되냐고 묻자, 天宇가 당황한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "天宇(썸 타는 사이)"
+ },
+ "learner_gender": [
+  "紧张",
+  "긴장하다"
+ ],
+ "register": "chat",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "你现在方便说话吗？",
+   "pinyin": "Nǐ xiànzài fāngbiàn shuōhuà ma?",
+   "ko": "지금 통화 괜찮아?",
+   "emotion": "gentle"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "zh": "方便，出什么事了？",
+   "pinyin": "Fāngbiàn, chū shénme shì le?",
+   "ko": "괜찮아, 무슨 일 있어?",
+   "emotion": "worried"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "没事，就想听听你的声音。",
+   "pinyin": "Méi shì, jiù xiǎng tīngting nǐ de shēngyīn.",
+   "ko": "아니, 그냥 네 목소리가 듣고 싶어서.",
+   "emotion": "shy"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "zh": "你突然这么说，我脸都红了。",
+   "pinyin": "Nǐ tūrán zhème shuō, wǒ liǎn dōu hóng le.",
+   "ko": "갑자기 그렇게 말하니까 얼굴 빨개졌잖아.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "那我打过去了？",
+   "pinyin": "Nà wǒ dǎ guòqu le?",
+   "ko": "그럼 나 전화 건다?",
+   "emotion": "teasing"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "zh": "等一下，我先喝口水。",
+   "pinyin": "Děng yíxià, wǒ xiān hē kǒu shuǐ.",
+   "ko": "잠깐만, 물 한 모금만 마시고.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "喝水干什么，你紧张了？",
+   "pinyin": "Hē shuǐ gàn shénme, nǐ jǐnzhāng le?",
+   "ko": "물은 왜 마셔, 너 긴장했어?",
+   "emotion": "amused"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "zh": "谁紧张了，你快打吧！",
+   "pinyin": "Shéi jǐnzhāng le, nǐ kuài dǎ ba!",
+   "ko": "누가 긴장했대, 빨리 걸기나 해!",
+   "emotion": "tsukkomi"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "方便说话吗",
+   "pinyin": "fāngbiàn shuōhuà ma",
+   "ko": "지금 통화 괜찮아?",
+   "when": "전화하기 전에 상대 사정을 물을 때"
+  },
+  {
+   "zh": "脸都红了",
+   "pinyin": "liǎn dōu hóng le",
+   "ko": "얼굴이 다 빨개졌어",
+   "when": "설레거나 부끄러운 말을 들었을 때"
+  },
+  {
+   "zh": "等一下",
+   "pinyin": "děng yíxià",
+   "ko": "잠깐만",
+   "when": "상대를 잠깐 멈춰 세울 때"
+  }
+ ],
+ "dictation": [
+  1,
+  6
+ ],
+ "outside": [
+  {
+   "zh": "方便",
+   "ko": "편하다, 괜찮다"
+  },
+  {
+   "zh": "突然",
+   "ko": "갑자기"
+  },
+  {
+   "zh": "脸",
+   "ko": "얼굴"
+  },
+  {
+   "zh": "红",
+   "ko": "빨갛다"
+  },
+  {
+   "zh": "水",
+   "ko": "물"
+  },
+  {
+   "zh": "紧张",
+   "ko": "긴장하다"
+  }
+ ]
+}

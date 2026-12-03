@@ -1,0 +1,211 @@
+{
+ "id": "l3_new_21",
+ "level": "L3",
+ "part": "취미·관심",
+ "title": "룸메이트가 같은 노래만 종일 틀 때",
+ "scene": "기숙사 방에서 룸메이트 하오란이 아침부터 같은 노래만 되풀이해 틀자 {name}이 참다못해 말을 꺼낸다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "浩然(룸메이트)"
+ },
+ "learner_gender": "M",
+ "register": "casual",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "浩然，这首歌你今天放了多少遍了？",
+   "pinyin": "Hàorán, zhè shǒugē nǐ jīntiān fàng le duōshao biàn le?",
+   "ko": "하오란, 이 노래 오늘 몇 번째 트는 거야?",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "zh": "没几遍吧，这歌真的太好听了。",
+   "pinyin": "Méi jǐ biàn ba, zhè gē zhēnde tài hǎotīng le.",
+   "ko": "몇 번 안 틀었는데. 이 노래 진짜 너무 좋단 말이야.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "没几遍？我从早上听到现在，都会唱了。",
+   "pinyin": "Méi jǐ biàn? Wǒ cóng zǎoshang tīng dào xiànzài, dōu huì chàng le.",
+   "ko": "몇 번 안 틀어? 아침부터 지금까지 들어서 나 이제 따라 불러.",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "zh": "那说明它好听啊，你听听这段，绝了！",
+   "pinyin": "Nà shuōmíng tā hǎotīng a, nǐ tīng ting zhè duàn, jué le!",
+   "ko": "그만큼 좋다는 거지. 이 부분 들어 봐, 미쳤어!",
+   "emotion": "excited"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "再好听的歌，也不能一天放二十遍吧。",
+   "pinyin": "Zài hǎo tīng de gē, yě bùnéng yì tiān fàng èr shí biàn ba.",
+   "ko": "아무리 좋은 노래라도 하루에 스무 번은 아니잖아.",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "zh": "我一喜欢上哪首歌，就会一直听到腻为止。",
+   "pinyin": "Wǒ yì xǐhuan shàng nǎ shǒugē, jiù huì yìzhí tīng dào nì wéizhǐ.",
+   "ko": "난 어떤 노래에 꽂히면 질릴 때까지 계속 듣거든.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "那你戴耳机听行不行？我还要写报告呢。",
+   "pinyin": "Nà nǐ dài ěrjī tīng xíng buxíng? Wǒ hái yào xiě bàogào ne.",
+   "ko": "그럼 이어폰 끼고 들으면 안 돼? 나 리포트 써야 한단 말이야.",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "zh": "我耳机昨天坏了，新的还在路上。",
+   "pinyin": "Wǒ ěrjī zuótiān huài le, xīn de hái zài lùshang.",
+   "ko": "내 이어폰 어제 고장 났어. 새 건 아직 배송 중이고.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "zh": "怪不得。那先用我的吧，求你了。",
+   "pinyin": "Guàibude. Nà xiān yòng wǒ de ba, qiú nǐ le.",
+   "ko": "어쩐지. 그럼 일단 내 거 써, 제발 부탁이야.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "zh": "行行行，不过你也太夸张了吧。",
+   "pinyin": "Xíng xíng xíng, búguò nǐ yě tài kuāzhāng le ba.",
+   "ko": "알았어 알았어. 근데 너 좀 오버하는 거 아니야?",
+   "emotion": "teasing"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "zh": "一点都不夸张，我刚才洗澡的时候都在唱这首歌。",
+   "pinyin": "Yìdiǎn dōu bù kuāzhāng, wǒ gāngcái xǐzǎo de shíhou dōu zài chàng zhè shǒugē.",
+   "ko": "오버 아니거든. 나 아까 샤워하면서도 이 노래 부르고 있었어.",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "zh": "哈哈，那你其实也挺喜欢的嘛！",
+   "pinyin": "Hāhā, nà nǐ qíshí yě tǐng xǐhuan de ma!",
+   "ko": "하하, 그럼 너도 사실 꽤 좋아하는 거네!",
+   "emotion": "amused"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "zh": "少来，我是被你洗脑了好吗。",
+   "pinyin": "Shǎo lái, wǒ shì bèi nǐ xǐnǎo le hǎo ma.",
+   "ko": "웃기지 마. 너한테 세뇌당한 거거든.",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "zh": "那明天换一首，保证让你也上头。",
+   "pinyin": "Nà míngtiān huàn yì shǒu, bǎozhèng ràng nǐ yě shàngtou.",
+   "ko": "그럼 내일은 다른 곡으로 바꿀게. 너도 무조건 빠져들걸.",
+   "emotion": "teasing"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "绝了",
+   "pinyin": "Jué le",
+   "ko": "미쳤다, 끝내준다",
+   "when": "뭔가가 기가 막히게 좋아서 감탄할 때"
+  },
+  {
+   "zh": "怪不得",
+   "pinyin": "Guàibude",
+   "ko": "어쩐지",
+   "when": "이유를 듣고 그제야 납득이 갈 때"
+  },
+  {
+   "zh": "求你了",
+   "pinyin": "Qiú nǐ le",
+   "ko": "제발 부탁이야",
+   "when": "가까운 사이에 사정하듯 부탁할 때"
+  },
+  {
+   "zh": "行行行",
+   "pinyin": "Xíng xíng xíng",
+   "ko": "알았어 알았어",
+   "when": "상대 말을 마지못해 들어줄 때"
+  },
+  {
+   "zh": "也太夸张了吧",
+   "pinyin": "Yě tài kuāzhāng le ba",
+   "ko": "너무 오버하는 거 아니야",
+   "when": "상대 반응이 지나치다고 느낄 때"
+  },
+  {
+   "zh": "少来",
+   "pinyin": "Shǎo lái",
+   "ko": "웃기지 마, 그런 소리 마",
+   "when": "상대가 놀리거나 넘겨짚는 말을 받아칠 때"
+  }
+ ],
+ "dictation": [
+  9,
+  10
+ ],
+ "outside": [
+  {
+   "zh": "为止",
+   "ko": "~까지(到…为止)"
+  },
+  {
+   "zh": "夸张",
+   "ko": "과장하다, 오버하다"
+  },
+  {
+   "zh": "段",
+   "ko": "대목, 부분"
+  },
+  {
+   "zh": "洗澡",
+   "ko": "샤워하다"
+  },
+  {
+   "zh": "洗脑",
+   "ko": "세뇌하다"
+  },
+  {
+   "zh": "绝",
+   "ko": "끝내주다(绝了)"
+  },
+  {
+   "zh": "耳机",
+   "ko": "이어폰"
+  },
+  {
+   "zh": "腻",
+   "ko": "질리다"
+  },
+  {
+   "zh": "遍",
+   "ko": "번(처음부터 끝까지 한 차례)"
+  },
+  {
+   "zh": "首歌",
+   "ko": "노래 (한) 곡"
+  }
+ ]
+}

@@ -1,0 +1,209 @@
+{
+ "id": "l3_new_08",
+ "level": "L3",
+ "part": "연애",
+ "title": "표가 두 장 생겼다는 동아리 그 애",
+ "scene": "동아리 친구가 토요일에 시간 있냐며 공연 표 얘기를 꺼내는데, 학습자는 자기한테 같이 가자는 말인 줄을 모른다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "梦瑶(같은 동아리 친구)"
+ },
+ "learner_gender": "M",
+ "register": "casual",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "zh": "{name}，这个周六晚上你有空吗？",
+   "pinyin": "{name}, zhège zhōuliù wǎnshang nǐ yǒu kòng ma?",
+   "ko": "{name}, 이번 주 토요일 저녁에 시간 있어?",
+   "emotion": "shy"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "zh": "周六？应该没什么事，怎么了？",
+   "pinyin": "Zhōuliù? Yīnggāi méi shénme shì, zěnme le?",
+   "ko": "토요일? 별일 없을걸. 왜?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "zh": "我朋友给了我两张演唱会的票，她自己去不了了。",
+   "pinyin": "Wǒ péngyou gěi le wǒ liǎng zhāng yǎnchànghuì de piào, tā zìjǐ qù bu liǎo le.",
+   "ko": "친구가 콘서트 표를 두 장 줬거든. 자기는 못 가게 됐대.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "zh": "哇，那你运气真好，找谁一起去啊？",
+   "pinyin": "Wā, nà nǐ yùnqi zhēn hǎo, zhǎo shéi yìqǐ qù a?",
+   "ko": "와, 운 좋네. 누구랑 같이 갈 건데?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "zh": "我这不是正在找吗。",
+   "pinyin": "Wǒ zhè bú shì zhèngzài zhǎo ma.",
+   "ko": "지금 찾고 있잖아.",
+   "emotion": "stiff"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "zh": "你室友呢？她不是最喜欢看演出了吗？",
+   "pinyin": "Nǐ shìyǒu ne? Tā bú shì zuì xǐhuan kàn yǎnchū le ma?",
+   "ko": "네 룸메이트는? 걔 공연 보는 거 제일 좋아하잖아.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "zh": "你这个人，是真听不懂还是装听不懂啊？",
+   "pinyin": "Nǐ zhège rén, shì zhēn tīng bu dǒng háishi zhuāng tīng bu dǒng a?",
+   "ko": "너 진짜, 못 알아듣는 거야, 못 알아듣는 척하는 거야?",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "zh": "等等，你的意思是，想让我跟你一起去？",
+   "pinyin": "Děngděng, nǐ de yìsi shì, xiǎng ràng wǒ gēn nǐ yìqǐ qù?",
+   "ko": "잠깐, 그러니까 네 말은, 나랑 같이 가자는 거야?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "zh": "不然呢？我站在这里跟你说了半天是为了什么。",
+   "pinyin": "Bùrán ne? Wǒ zhàn zài zhèlǐ gēn nǐ shuō le bàntiān shì wèile shénme.",
+   "ko": "그럼 뭐겠어? 내가 여기 서서 한참을 왜 얘기했겠냐고.",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "zh": "对不起，我反应太慢了，我没想到你会找我。",
+   "pinyin": "Duìbuqǐ, wǒ fǎnyìng tài màn le, wǒ méi xiǎngdào nǐ huì zhǎo wǒ.",
+   "ko": "미안, 내가 눈치가 너무 없었다. 네가 나한테 말할 줄은 몰랐어.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "zh": "那你到底去不去？不去我就问别人了。",
+   "pinyin": "Nà nǐ dàodǐ qù bu qù? Bú qù wǒ jiù wèn biérén le.",
+   "ko": "그래서 갈 거야, 말 거야? 안 가면 다른 사람한테 물어본다.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "zh": "去！当然去！其实我早就想约你了，一直没敢开口。",
+   "pinyin": "Qù! Dāngrán qù! Qíshí wǒ zǎo jiù xiǎng yuē nǐ le, yìzhí méi gǎn kāikǒu.",
+   "ko": "가! 당연히 가지! 사실 나 진작부터 너한테 만나자고 하고 싶었는데, 말을 못 꺼냈어.",
+   "emotion": "excited:去！当然去！|shy:其实我早就想约你了，一直没敢开口。"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "zh": "真的假的？那你怎么不早说，害我紧张了一个星期。",
+   "pinyin": "Zhēn de jiǎ de? Nà nǐ zěnme bù zǎo shuō, hài wǒ jǐnzhāng le yí gè xīngqī.",
+   "ko": "진짜야? 그럼 왜 진작 말 안 했어. 너 때문에 일주일 내내 떨었잖아.",
+   "emotion": "surprised:真的假的？|shy:那你怎么不早说，害我紧张了一个星期。"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "zh": "那看完以后我请你吃饭，算是道歉。",
+   "pinyin": "Nà kàn wán yǐhòu wǒ qǐng nǐ chī fàn, suàn shì dàoqiàn.",
+   "ko": "그럼 보고 나서 내가 밥 살게. 사과하는 셈 치고.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "zh": "这可是你说的，周六六点，别迟到。",
+   "pinyin": "Zhè kě shì nǐ shuō de, zhōuliù liù diǎn, bié chídào.",
+   "ko": "네 입으로 말한 거다. 토요일 여섯 시, 늦지 마.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "zh": "放心，我提前一个小时就去门口等你。",
+   "pinyin": "Fàngxīn, wǒ tíqián yí gè xiǎoshí jiù qù ménkǒu děng nǐ.",
+   "ko": "걱정 마. 한 시간 전에 가서 문 앞에서 기다릴게.",
+   "emotion": "cheerful"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "你有空吗",
+   "pinyin": "nǐ yǒu kòng ma",
+   "ko": "시간 있어?",
+   "when": "약속을 잡으려고 상대 일정을 물을 때"
+  },
+  {
+   "zh": "去不了",
+   "pinyin": "qù bu liǎo",
+   "ko": "갈 수 없다",
+   "when": "사정이 생겨 못 가게 됐을 때"
+  },
+  {
+   "zh": "不然呢",
+   "pinyin": "bùrán ne",
+   "ko": "그럼 뭐겠어?",
+   "when": "뻔한 걸 되묻는 상대에게 당연하다고 받아칠 때"
+  },
+  {
+   "zh": "没敢开口",
+   "pinyin": "méi gǎn kāikǒu",
+   "ko": "말을 못 꺼냈다",
+   "when": "용기가 안 나서 말하지 못했을 때"
+  },
+  {
+   "zh": "真的假的",
+   "pinyin": "zhēn de jiǎ de",
+   "ko": "진짜야?",
+   "when": "믿기 어려운 말을 들었을 때"
+  },
+  {
+   "zh": "怎么不早说",
+   "pinyin": "zěnme bù zǎo shuō",
+   "ko": "왜 진작 말 안 했어",
+   "when": "상대가 이제야 말해서 아쉬울 때"
+  },
+  {
+   "zh": "这可是你说的",
+   "pinyin": "zhè kě shì nǐ shuō de",
+   "ko": "네 입으로 말한 거다",
+   "when": "상대의 약속을 못 박아 둘 때"
+  }
+ ],
+ "dictation": [
+  12,
+  13
+ ],
+ "outside": [
+  {
+   "zh": "演唱会",
+   "ko": "콘서트"
+  },
+  {
+   "zh": "票",
+   "ko": "표"
+  },
+  {
+   "zh": "室友",
+   "ko": "룸메이트"
+  },
+  {
+   "zh": "运气",
+   "ko": "운"
+  }
+ ]
+}

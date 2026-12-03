@@ -1,0 +1,245 @@
+{
+ "id": "l3_new_25",
+ "level": "L3",
+ "part": "취미·관심",
+ "title": "처음 만든 토마토 달걀 볶음이 너무 짠 날",
+ "scene": "같이 사는 샤오퉁에게 {name}이 영상을 보고 처음 만든 요리를 자신 있게 내놓는다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "晓彤(같이 사는 친구)"
+ },
+ "learner_gender": "M",
+ "register": "casual",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "晓彤，尝尝我做的西红柿炒鸡蛋，第一次做。",
+   "pinyin": "Xiǎotóng, chángchang wǒ zuò de xīhóngshì chǎojīdàn, dìyīcì zuò.",
+   "ko": "샤오퉁, 내가 만든 토마토 달걀 볶음 먹어 봐. 처음 해 본 거야.",
+   "emotion": "excited"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "zh": "哇，看起来还挺像回事的嘛。",
+   "pinyin": "Wā, kànqǐlái hái tǐng xiàng huíshì de ma.",
+   "ko": "와, 보기엔 꽤 그럴듯한데?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "那当然，我看了三遍视频才动手的。",
+   "pinyin": "Nà dāngrán, wǒ kàn le sān biàn shìpín cái dòngshǒu de.",
+   "ko": "당연하지. 영상을 세 번이나 보고 시작한 거야.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "zh": "那我不客气了。嗯，这个味道有点特别。",
+   "pinyin": "Nà wǒ bú kèqi le. En, zhège wèidao yǒudiǎn tèbié.",
+   "ko": "그럼 사양 안 하고 먹을게. 음, 맛이 좀 특이하네.",
+   "emotion": "cheerful:那我不客气了。|stiff:嗯，这个味道有点特别。"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "特别好吃，对吧？",
+   "pinyin": "Tèbié hǎochī, duì ba?",
+   "ko": "특별히 맛있다는 거지?",
+   "emotion": "excited"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "zh": "说实话，你是不是把盐当成糖放了？咸得我舌头都麻了。",
+   "pinyin": "Shuōshíhuà, nǐ shì bushì bǎ yán dàngchéng táng fàng le? Xián de wǒ shétou dōu má le.",
+   "ko": "솔직히 말할게. 너 소금을 설탕인 줄 알고 넣었지? 짜서 혀가 다 얼얼해.",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "不可能，我是照着视频一步一步做的。",
+   "pinyin": "Bù kěnéng, wǒ shì zhào zhe shìpín yí bù yí bù zuò de.",
+   "ko": "그럴 리가. 영상 보면서 하나하나 그대로 했는데.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "zh": "那你自己尝一口就知道了。",
+   "pinyin": "Nà nǐ zìjǐ cháng yì kǒu jiù zhīdao le.",
+   "ko": "그럼 네가 직접 한 입 먹어 보면 알 거야.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "zh": "天啊，水，快给我水！",
+   "pinyin": "Tiān a, shuǐ, kuài gěi wǒ shuǐ!",
+   "ko": "으악, 물, 빨리 물 좀 줘!",
+   "emotion": "shout"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "zh": "哈哈哈，我就说吧！",
+   "pinyin": "Hāhāhā, wǒ jiù shuō ba!",
+   "ko": "하하하, 내가 뭐랬어!",
+   "emotion": "amused"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "zh": "视频里说放一勺，我哪知道他的勺子那么小。",
+   "pinyin": "Shìpín li shuō fàng yì sháo, wǒ nǎ zhīdao tā de sháozi nàme xiǎo.",
+   "ko": "영상에선 한 숟갈 넣으랬는데, 그 사람 숟가락이 그렇게 작은 줄 내가 어떻게 알아.",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "zh": "没事没事，第一次都这样，加点水煮成汤就好了。",
+   "pinyin": "Méishì méishì, dìyīcì dōu zhèyàng, jiādiǎn shuǐ zhǔchéng tāng jiù hǎo le.",
+   "ko": "괜찮아 괜찮아, 처음엔 다 그래. 물 좀 부어서 국으로 끓이면 돼.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "zh": "算了，今天还是点外卖吧，我请客。",
+   "pinyin": "Suànle, jīntiān háishi diǎn wàimài ba, wǒ qǐngkè.",
+   "ko": "됐어, 오늘은 그냥 배달시키자. 내가 살게.",
+   "emotion": "sad"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "zh": "别啊，汤我来煮，你去把米饭盛上。",
+   "pinyin": "Bié a, tāng wǒ lái zhǔ, nǐ qù bǎ mǐfàn chéng shàng.",
+   "ko": "에이, 그러지 마. 국은 내가 끓일 테니까 넌 가서 밥이나 퍼.",
+   "emotion": "gentle"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "像回事",
+   "pinyin": "Xiàng huíshì",
+   "ko": "그럴듯하다",
+   "when": "기대보다 제법 모양새가 날 때(挺像回事的)"
+  },
+  {
+   "zh": "那我不客气了",
+   "pinyin": "Nà wǒ bú kèqi le",
+   "ko": "그럼 사양 안 할게",
+   "when": "권하는 음식이나 호의를 받아들일 때"
+  },
+  {
+   "zh": "说实话",
+   "pinyin": "Shuōshíhuà",
+   "ko": "솔직히 말하면",
+   "when": "듣기 좋지 않은 진심을 꺼낼 때"
+  },
+  {
+   "zh": "我就说吧",
+   "pinyin": "Wǒ jiù shuō ba",
+   "ko": "내가 뭐랬어",
+   "when": "내 말이 맞았다는 게 드러났을 때"
+  },
+  {
+   "zh": "我哪知道",
+   "pinyin": "Wǒ nǎ zhīdao",
+   "ko": "내가 어떻게 알아",
+   "when": "몰랐던 게 내 탓이 아니라고 억울해할 때"
+  },
+  {
+   "zh": "算了",
+   "pinyin": "Suànle",
+   "ko": "됐어, 관두자",
+   "when": "하던 걸 포기하고 접을 때"
+  },
+  {
+   "zh": "我请客",
+   "pinyin": "Wǒ qǐngkè",
+   "ko": "내가 살게",
+   "when": "밥값을 내겠다고 나설 때"
+  }
+ ],
+ "dictation": [
+  2,
+  13
+ ],
+ "outside": [
+  {
+   "zh": "勺子",
+   "ko": "숟가락"
+  },
+  {
+   "zh": "咸得",
+   "ko": "짜서 ~할 정도다"
+  },
+  {
+   "zh": "尝",
+   "ko": "맛보다"
+  },
+  {
+   "zh": "尝尝",
+   "ko": "맛 좀 보다"
+  },
+  {
+   "zh": "汤",
+   "ko": "국"
+  },
+  {
+   "zh": "炒鸡蛋",
+   "ko": "달걀 볶음"
+  },
+  {
+   "zh": "煮",
+   "ko": "끓이다"
+  },
+  {
+   "zh": "煮成",
+   "ko": "끓여서 ~로 만들다"
+  },
+  {
+   "zh": "盐",
+   "ko": "소금"
+  },
+  {
+   "zh": "盛上",
+   "ko": "(밥을) 퍼 담다"
+  },
+  {
+   "zh": "糖放",
+   "ko": "설탕(으로 알고) 넣다"
+  },
+  {
+   "zh": "舌头",
+   "ko": "혀"
+  },
+  {
+   "zh": "西红柿",
+   "ko": "토마토"
+  },
+  {
+   "zh": "视频",
+   "ko": "영상"
+  },
+  {
+   "zh": "说实话",
+   "ko": "솔직히 말하면"
+  },
+  {
+   "zh": "请客",
+   "ko": "한턱내다"
+  },
+  {
+   "zh": "麻",
+   "ko": "얼얼하다"
+  }
+ ]
+}

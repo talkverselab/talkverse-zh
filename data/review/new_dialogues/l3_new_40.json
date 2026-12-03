@@ -1,0 +1,249 @@
+{
+ "id": "l3_new_40",
+ "level": "L3",
+ "part": "쇼핑·맛집",
+ "title": "동네 국숫집에서 고수 빼 달라고 했는데 얹혀 나올 때",
+ "scene": "점심도 거른 {name}이 회사 근처 작은 국숫집에 들러 고수 뺀 소고기 국수를 시킨다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "老板娘(국숫집 여사장)"
+ },
+ "learner_gender": "F",
+ "register": "mixed",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "zh": "来了，坐这边吧。今天想吃点什么？",
+   "pinyin": "Lái le, zuò zhè biān ba. Jīntiān xiǎng chī diǎn shénme?",
+   "ko": "왔어요? 이쪽에 앉아요. 오늘은 뭐 먹을래요?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "zh": "老板娘，来一碗牛肉面，不要香菜。",
+   "pinyin": "Lǎobǎnniáng, lái yì wǎn niúròumiàn, búyào xiāngcài.",
+   "ko": "사장님, 소고기 국수 한 그릇 주세요. 고수는 빼고요.",
+   "emotion": "polite"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "zh": "好的。辣椒要不要？我们家的辣椒可香了。",
+   "pinyin": "Hǎo de. Làjiāo yào buyào? Wǒmen jiā de làjiāo kě xiāng le.",
+   "ko": "알았어요. 고추 양념은 넣을까요? 우리 집 고추 양념 엄청 고소해요.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "zh": "那放一点点吧，我不太能吃辣。",
+   "pinyin": "Nà fàng yìdiǎn diǎn ba, wǒ bú tài néng chī là.",
+   "ko": "그럼 아주 조금만 넣어 주세요. 제가 매운 걸 잘 못 먹어서요.",
+   "emotion": "shy"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "zh": "行。面要大碗还是小碗？大碗只多两块钱。",
+   "pinyin": "Xíng. Miàn yào dàwǎn háishi xiǎo wǎn? Dàwǎn zhǐ duō liǎng kuàiqián.",
+   "ko": "그래요. 면은 큰 그릇, 작은 그릇? 큰 건 2위안만 더 내면 돼요.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "zh": "那就大碗，我今天中午没吃饭，快饿死了。",
+   "pinyin": "Nà jiù dàwǎn, wǒ jīntiān zhōngwǔ méi chīfàn, kuài èsǐ le.",
+   "ko": "그럼 큰 걸로요. 오늘 점심을 못 먹어서 배고파 죽겠어요.",
+   "emotion": "sad"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "zh": "怎么不吃午饭啊？年轻人也得注意身体。",
+   "pinyin": "Zěnme bù chī wǔfàn a? Niánqīngrén yě děi zhùyì shēntǐ.",
+   "ko": "점심을 왜 안 먹어요? 젊은 사람도 몸 챙겨야지.",
+   "emotion": "worried"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "zh": "公司太忙了，一直开会，根本走不开。",
+   "pinyin": "Gōngsī tài máng le, yìzhí kāihuì, gēnběn zǒu bu kāi.",
+   "ko": "회사가 너무 바빴어요. 계속 회의라 도저히 자리를 뜰 수가 없었어요.",
+   "emotion": "sad"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "zh": "太辛苦了。那我给你多加几块肉，不收你钱。",
+   "pinyin": "Tài xīnkǔ le. Nà wǒ gěi nǐ duō jiā jǐ kuài ròu, bù shōu nǐ qián.",
+   "ko": "고생이 많네. 그럼 고기 몇 점 더 얹어 줄게요. 돈은 안 받아요.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "zh": "真的吗？老板娘你太好了，谢谢！",
+   "pinyin": "Zhēnde ma? Lǎobǎnniáng nǐ tài hǎo le, xièxie!",
+   "ko": "정말요? 사장님 너무 좋으세요, 감사합니다!",
+   "emotion": "excited"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "zh": "面来了，小心烫，慢慢吃。",
+   "pinyin": "Miàn lái le, xiǎoxīn tàng, mànmàn chī.",
+   "ko": "국수 나왔어요. 뜨거우니까 조심하고 천천히 먹어요.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "zh": "等一下，老板娘，这上面绿绿的不是香菜吗？",
+   "pinyin": "Děng yíxià, lǎobǎnniáng, zhè shàngmian lǜ lǜ de búshì xiāngcài ma?",
+   "ko": "잠깐만요, 사장님. 이 위에 파릇파릇한 거 고수 아니에요?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "zh": "你看我这记性，放习惯了，顺手就放上去了。",
+   "pinyin": "Nǐ kàn wǒ zhè jìxing, fàng xíguàn le, shùnshǒu jiù fàng shàngqù le.",
+   "ko": "내 정신 좀 봐. 늘 넣다 보니 손이 저절로 얹어 버렸네.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "zh": "不用换不用换，太浪费了，我自己挑出来就行。",
+   "pinyin": "Búyòng huàn búyòng huàn, tài làngfèi le, wǒ zìjǐ tiāochūlái jiù xíng.",
+   "ko": "안 바꿔 주셔도 돼요. 너무 아깝잖아요. 제가 골라내면 돼요.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "zh": "真不好意思。那再送你一个鸡蛋，算我的。",
+   "pinyin": "Zhēn bùhǎoyìsi. Nà zài sòng nǐ yí ge jīdàn, suàn wǒ de.",
+   "ko": "정말 미안해요. 그럼 달걀 하나 더 줄게요. 내가 내는 거예요.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "zh": "那我下次还来，您可别又放香菜了。",
+   "pinyin": "Nà wǒ xiàcì hái lái, nín kě bié yòu fàng xiāngcài le.",
+   "ko": "그럼 다음에 또 올게요. 그땐 또 고수 넣으시면 안 돼요.",
+   "emotion": "teasing"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "来一碗",
+   "pinyin": "Lái yì wǎn",
+   "ko": "한 그릇 주세요",
+   "when": "식당에서 음식을 시킬 때(来+수량+음식)"
+  },
+  {
+   "zh": "不太能吃辣",
+   "pinyin": "Bú tài néng chī là",
+   "ko": "매운 걸 잘 못 먹는다",
+   "when": "매운 정도를 조절해 달라고 할 때"
+  },
+  {
+   "zh": "快饿死了",
+   "pinyin": "Kuài èsǐ le",
+   "ko": "배고파 죽겠다",
+   "when": "몹시 배고플 때"
+  },
+  {
+   "zh": "走不开",
+   "pinyin": "Zǒu bu kāi",
+   "ko": "자리를 뜰 수가 없다",
+   "when": "일이 바빠서 빠져나올 수 없을 때"
+  },
+  {
+   "zh": "小心烫",
+   "pinyin": "Xiǎoxīn tàng",
+   "ko": "뜨거우니까 조심해요",
+   "when": "뜨거운 음식을 내주며"
+  },
+  {
+   "zh": "你看我这记性",
+   "pinyin": "Nǐ kàn wǒ zhè jìxing",
+   "ko": "내 정신 좀 봐",
+   "when": "깜빡 실수한 걸 알아차렸을 때"
+  },
+  {
+   "zh": "算我的",
+   "pinyin": "Suàn wǒ de",
+   "ko": "내가 낼게",
+   "when": "값을 자기가 치르겠다고 할 때"
+  }
+ ],
+ "dictation": [
+  8,
+  13
+ ],
+ "outside": [
+  {
+   "zh": "中午",
+   "ko": "점심때"
+  },
+  {
+   "zh": "午饭",
+   "ko": "점심밥"
+  },
+  {
+   "zh": "挑",
+   "ko": "고르다"
+  },
+  {
+   "zh": "烫",
+   "ko": "뜨겁다"
+  },
+  {
+   "zh": "牛肉面",
+   "ko": "소고기 국수"
+  },
+  {
+   "zh": "碗",
+   "ko": "그릇"
+  },
+  {
+   "zh": "绿",
+   "ko": "푸르다, 초록색이다"
+  },
+  {
+   "zh": "记性",
+   "ko": "기억력"
+  },
+  {
+   "zh": "辣",
+   "ko": "맵다"
+  },
+  {
+   "zh": "辣椒",
+   "ko": "고추, 고추 양념"
+  },
+  {
+   "zh": "顺手",
+   "ko": "손 가는 대로, 무심코"
+  },
+  {
+   "zh": "香",
+   "ko": "고소하다, 향긋하다"
+  },
+  {
+   "zh": "香菜",
+   "ko": "고수"
+  },
+  {
+   "zh": "鸡蛋",
+   "ko": "달걀"
+  }
+ ]
+}

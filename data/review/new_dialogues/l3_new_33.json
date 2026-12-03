@@ -1,0 +1,209 @@
+{
+ "id": "l3_new_33",
+ "level": "L3",
+ "part": "학교·직장",
+ "title": "축구 내기에 져서 일주일 점심을 사게 된 날",
+ "scene": "점심시간 사무실에서 즈창이 어젯밤 경기 내기를 들먹이며 {name}에게 점심을 사라고 한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "志强(회사 동료)"
+ },
+ "learner_gender": "M",
+ "register": "casual",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "zh": "{name}，昨天晚上的比赛看了吧？",
+   "pinyin": "{name}, zuótiān wǎnshang de bǐsài kàn le ba?",
+   "ko": "{name}, 어젯밤 경기 봤지?",
+   "emotion": "teasing"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "zh": "别提了，我看到最后五分钟，气得把电视关了。",
+   "pinyin": "Biétí le, wǒ kàndào zuìhòu wǔfēnzhōng, qì de bǎ diànshì guān le.",
+   "ko": "말도 마. 마지막 5분 남기고 열받아서 텔레비전 꺼 버렸어.",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "zh": "哈哈，那你还记得咱俩赌了什么吗？",
+   "pinyin": "Hāhā, nà nǐ hái jìde zánliǎ dǔ le shénme ma?",
+   "ko": "하하, 그럼 우리 둘이 뭐 걸었는지는 기억나?",
+   "emotion": "amused"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "zh": "什么赌？我怎么不记得了。",
+   "pinyin": "Shénme dǔ? Wǒ zěnme bú jìde le.",
+   "ko": "무슨 내기? 난 왜 기억이 안 나지.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "zh": "少装，你说你的队要是输了，就请我吃一个星期的午饭。",
+   "pinyin": "Shǎo zhuāng, nǐ shuō nǐ de duì yàoshì shū le, jiù qǐng wǒ chī yí ge xīngqī de wǔfàn.",
+   "ko": "모르는 척하지 마. 네 팀이 지면 일주일 동안 점심 사겠다고 했잖아.",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "zh": "我那是开玩笑的，你还当真了？",
+   "pinyin": "Wǒ nà shì kāiwánxiào de, nǐ hái dàngzhēn le?",
+   "ko": "그건 농담이었지. 그걸 진짜로 받아들였어?",
+   "emotion": "flustered"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "zh": "愿赌服输啊，我可是有聊天记录的。",
+   "pinyin": "Yuàn dǔ fúshū a, wǒ kěshì yǒu liáotiān jìlù de.",
+   "ko": "내기에 졌으면 깨끗이 인정해야지. 나 대화 기록 다 있거든.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "zh": "好好好，我请。不过昨天那个球，明明不该算。",
+   "pinyin": "Hǎo hǎo hǎo, wǒ qǐng. Búguò zuótiān nàge qiú, míngmíng bù gāi suàn.",
+   "ko": "알았어 알았어, 살게. 근데 어제 그 골은 분명 인정되면 안 되는 거였어.",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "zh": "输了就是输了，别找理由。",
+   "pinyin": "Shū le jiùshì shū le, bié zhǎo lǐyóu.",
+   "ko": "진 건 진 거야. 핑계 대지 마.",
+   "emotion": "stiff"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "zh": "那这样，周末还有一场，咱们再赌一次。",
+   "pinyin": "Nà zhèyàng, zhōumò hái yǒu yì chǎng, zánmen zài dǔ yí cì.",
+   "ko": "그럼 이렇게 하자. 주말에 한 경기 더 있으니까 한 번 더 걸어.",
+   "emotion": "excited"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "zh": "还赌？这回你想赌什么？",
+   "pinyin": "Hái dǔ? Zhè huí nǐ xiǎng dǔ shénme?",
+   "ko": "또 걸어? 이번엔 뭘 걸려고?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "zh": "我赢了，这个星期的饭就算了。我输了，请你两个星期。",
+   "pinyin": "Wǒ yíng le, zhège xīngqī de fàn jiùsuàn le. Wǒ shū le, qǐng nǐ liǎng ge xīngqī.",
+   "ko": "내가 이기면 이번 주 밥은 없던 걸로 해. 내가 지면 2주 동안 살게.",
+   "emotion": "excited"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "zh": "行啊，你可别后悔。我先想想明天吃什么。",
+   "pinyin": "Xíng a, nǐ kě bié hòuhuǐ. Wǒ xiān xiǎng xiang míngtiān chī shénme.",
+   "ko": "좋아, 후회나 하지 마. 난 내일 뭐 먹을지부터 생각해야겠다.",
+   "emotion": "amused"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "zh": "你别高兴得太早，这次我们肯定赢。",
+   "pinyin": "Nǐ bié gāoxìng de tài zǎo, zhècì wǒmen kěndìng yíng.",
+   "ko": "너무 일찍 좋아하지 마. 이번엔 우리가 무조건 이겨.",
+   "emotion": "stiff"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "zh": "上个星期你也是这么说的。走吧，今天吃牛肉面。",
+   "pinyin": "Shàng ge xīngqī nǐ yě shì zhème shuō de. Zǒu ba, jīntiān chī niúròumiàn.",
+   "ko": "지난주에도 너 그렇게 말했어. 가자, 오늘은 소고기 국수다.",
+   "emotion": "teasing"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "别提了",
+   "pinyin": "Biétí le",
+   "ko": "말도 마",
+   "when": "떠올리기도 싫은 일을 누가 물을 때"
+  },
+  {
+   "zh": "少装",
+   "pinyin": "Shǎo zhuāng",
+   "ko": "모르는 척하지 마",
+   "when": "상대가 시치미를 뗄 때"
+  },
+  {
+   "zh": "当真",
+   "pinyin": "Dàngzhēn",
+   "ko": "진짜로 받아들이다",
+   "when": "농담을 진담으로 여길 때(你还当真了？)"
+  },
+  {
+   "zh": "愿赌服输",
+   "pinyin": "Yuàn dǔ fúshū",
+   "ko": "내기에 졌으면 깨끗이 인정하다",
+   "when": "내기에 진 사람에게 약속을 지키라고 할 때"
+  },
+  {
+   "zh": "输了就是输了",
+   "pinyin": "Shū le jiùshì shū le",
+   "ko": "진 건 진 거다",
+   "when": "변명하는 상대의 말을 자를 때"
+  },
+  {
+   "zh": "别找理由",
+   "pinyin": "Bié zhǎo lǐyóu",
+   "ko": "핑계 대지 마",
+   "when": "이런저런 구실을 대는 상대에게"
+  },
+  {
+   "zh": "别高兴得太早",
+   "pinyin": "Bié gāoxìng de tài zǎo",
+   "ko": "너무 일찍 좋아하지 마",
+   "when": "아직 끝난 게 아니라고 받아칠 때"
+  }
+ ],
+ "dictation": [
+  7,
+  9
+ ],
+ "outside": [
+  {
+   "zh": "午饭",
+   "ko": "점심밥"
+  },
+  {
+   "zh": "咱俩",
+   "ko": "우리 둘"
+  },
+  {
+   "zh": "愿赌服输",
+   "ko": "내기에 졌으면 깨끗이 인정하다"
+  },
+  {
+   "zh": "明明",
+   "ko": "분명히"
+  },
+  {
+   "zh": "牛肉面",
+   "ko": "소고기 국수"
+  },
+  {
+   "zh": "聊天记录",
+   "ko": "대화 기록"
+  }
+ ]
+}

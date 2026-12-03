@@ -1,0 +1,225 @@
+{
+ "id": "l3_new_36",
+ "level": "L3",
+ "part": "쇼핑·맛집",
+ "title": "친구 쇼핑을 세 시간째 따라다니다 지친 오후",
+ "scene": "쇼핑몰에서 세 시간째 쓰치를 따라다닌 {name}이 치마 두 벌 앞에서 또 망설이는 쓰치를 재촉한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "思琪(친구)"
+ },
+ "learner_gender": "M",
+ "register": "casual",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "思琪，咱们已经逛了三个小时了，我的腿快断了。",
+   "pinyin": "Sīqí, zánmen yǐjīng guàng le sān ge xiǎoshí le, wǒ de tuǐ kuài duàn le.",
+   "ko": "쓰치, 우리 벌써 세 시간째 돌아다녔어. 나 다리 부러질 것 같아.",
+   "emotion": "sad"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "zh": "再逛最后一家，就一家，我保证。",
+   "pinyin": "Zài guàng zuìhòu yì jiā, jiù yì jiā, wǒ bǎozhèng.",
+   "ko": "마지막으로 한 군데만 더. 딱 한 군데, 약속할게.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "这句话你一个小时以前就说过了。",
+   "pinyin": "Zhè jù huà nǐ yí ge xiǎoshí yǐqián jiù shuō guò le.",
+   "ko": "그 말 한 시간 전에도 했거든.",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "zh": "这次是真的。你看这两条裙子，哪条好看？",
+   "pinyin": "Zhècì shì zhēnde. Nǐ kàn zhè liǎng tiáo qúnzi, nǎ tiáo hǎokàn?",
+   "ko": "이번엔 진짜야. 이 치마 두 벌 봐 봐. 어느 게 예뻐?",
+   "emotion": "excited"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "都好看，你随便买一条吧。",
+   "pinyin": "Dōu hǎokàn, nǐ suíbiàn mǎi yì tiáo ba.",
+   "ko": "다 예뻐. 아무거나 하나 사.",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "zh": "你能不能认真点？左边这条显瘦，右边这条颜色好。",
+   "pinyin": "Nǐ néng bunéng rènzhēn diǎn? Zuǒbiān zhè tiáo xiǎn shòu, yòubiān zhè tiáo yánsè hǎo.",
+   "ko": "좀 진지하게 봐 줄래? 왼쪽 건 날씬해 보이고 오른쪽 건 색이 예쁘단 말이야.",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "那就买左边这条吧。",
+   "pinyin": "Nà jiù mǎi zuǒbiān zhè tiáo ba.",
+   "ko": "그럼 왼쪽 걸로 사.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "zh": "可是左边的有点贵，而且我好像有一条差不多的。",
+   "pinyin": "Kěshì zuǒbiān de yǒudiǎn guì, érqiě wǒ hǎoxiàng yǒu yì tiáo chàbuduō de.",
+   "ko": "근데 왼쪽 건 좀 비싸고, 나 비슷한 게 하나 있는 것 같기도 해.",
+   "emotion": "worried"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "zh": "那就右边的，颜色好看。",
+   "pinyin": "Nà jiù yòubiān de, yánsè hǎokàn.",
+   "ko": "그럼 오른쪽 거. 색 예쁘잖아.",
+   "emotion": "stiff"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "zh": "右边的我又怕穿上显胖。算了，我再想想。",
+   "pinyin": "Yòubiān de wǒ yòu pà chuān shàng xiǎn pàng. Suànle, wǒ zài xiǎng xiang.",
+   "ko": "오른쪽 건 또 입으면 뚱뚱해 보일까 봐. 아니다, 좀 더 생각해 볼게.",
+   "emotion": "worried"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "zh": "再想天都黑了。这样，两条都买，一条我送你。",
+   "pinyin": "Zài xiǎng tiān dōu hēi le. Zhèyàng, liǎng tiáo dōu mǎi, yì tiáo wǒ sòng nǐ.",
+   "ko": "더 생각하다간 해 지겠다. 이렇게 해. 둘 다 사. 하나는 내가 사 줄게.",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "zh": "真的？你怎么突然这么大方？",
+   "pinyin": "Zhēnde? Nǐ zěnme tūrán zhème dàfang?",
+   "ko": "진짜? 너 왜 갑자기 이렇게 통이 커졌어?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "zh": "只要现在能坐下来吃饭，让我干什么都行。",
+   "pinyin": "Zhǐyào xiànzài néng zuòxià lái chīfàn, ràng wǒ gànshénme dōu xíng.",
+   "ko": "지금 당장 앉아서 밥만 먹을 수 있으면 뭐든 다 할 수 있어.",
+   "emotion": "sad"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "zh": "早说啊！那我就不客气了，吃饭我请。",
+   "pinyin": "Zǎo shuō a! Nà wǒ jiù bú kèqi le, chīfàn wǒ qǐng.",
+   "ko": "진작 말하지! 그럼 사양 안 할게. 밥은 내가 살게.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "zh": "快快快，结账去，别再看别的了。",
+   "pinyin": "Kuài kuài kuài, jiézhàng qù, bié zài kàn biéde le.",
+   "ko": "빨리빨리, 계산하러 가. 다른 건 이제 보지 말고.",
+   "emotion": "shout"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "腿快断了",
+   "pinyin": "Tuǐ kuài duàn le",
+   "ko": "다리가 부러질 것 같다",
+   "when": "너무 오래 걸어서 힘들다고 엄살 부릴 때"
+  },
+  {
+   "zh": "我保证",
+   "pinyin": "Wǒ bǎozhèng",
+   "ko": "약속할게",
+   "when": "이번엔 틀림없다고 장담할 때"
+  },
+  {
+   "zh": "你能不能认真点",
+   "pinyin": "Nǐ néng bunéng rènzhēn diǎn",
+   "ko": "좀 진지하게 해 줄래?",
+   "when": "건성으로 대답하는 상대에게"
+  },
+  {
+   "zh": "我再想想",
+   "pinyin": "Wǒ zài xiǎng xiang",
+   "ko": "좀 더 생각해 볼게",
+   "when": "바로 결정을 못 내릴 때"
+  },
+  {
+   "zh": "干什么都行",
+   "pinyin": "Gànshénme dōu xíng",
+   "ko": "뭐든 다 하겠다",
+   "when": "한 가지만 들어주면 다 좋다고 할 때"
+  },
+  {
+   "zh": "早说啊",
+   "pinyin": "Zǎo shuō a",
+   "ko": "진작 말하지",
+   "when": "상대의 속마음을 뒤늦게 알았을 때"
+  },
+  {
+   "zh": "那我就不客气了",
+   "pinyin": "Nà wǒ jiù bú kèqi le",
+   "ko": "그럼 사양 안 할게",
+   "when": "상대의 호의를 받아들일 때"
+  }
+ ],
+ "dictation": [
+  6,
+  14
+ ],
+ "outside": [
+  {
+   "zh": "右边",
+   "ko": "오른쪽"
+  },
+  {
+   "zh": "大方",
+   "ko": "통이 크다, 후하다"
+  },
+  {
+   "zh": "左边",
+   "ko": "왼쪽"
+  },
+  {
+   "zh": "断",
+   "ko": "부러지다"
+  },
+  {
+   "zh": "显瘦",
+   "ko": "날씬해 보이다"
+  },
+  {
+   "zh": "显胖",
+   "ko": "뚱뚱해 보이다"
+  },
+  {
+   "zh": "结账",
+   "ko": "계산하다"
+  },
+  {
+   "zh": "裙子",
+   "ko": "치마"
+  },
+  {
+   "zh": "贵",
+   "ko": "비싸다"
+  },
+  {
+   "zh": "逛",
+   "ko": "돌아다니며 구경하다"
+  }
+ ]
+}

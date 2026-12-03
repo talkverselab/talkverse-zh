@@ -1,0 +1,140 @@
+{
+ "id": "l1_new_04",
+ "level": "L1",
+ "part": "친구·문화",
+ "title": "웃긴 사진으로 주고받는 복수",
+ "scene": "子轩이 웃긴 사진을 보내며 {name}를 놀리자, {name}가 子轩의 사진으로 되갚는다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "子轩(같은 반 친구)"
+ },
+ "learner_gender": [
+  "晚安",
+  "잘 자"
+ ],
+ "register": "chat",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "zh": "你看我发的这个图！",
+   "pinyin": "Nǐ kàn wǒ fā de zhège tú!",
+   "ko": "내가 보낸 이 사진 좀 봐!",
+   "emotion": "excited"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "zh": "哈哈哈，笑死我了！",
+   "pinyin": "Hāhāhā, xiào sǐ wǒ le!",
+   "ko": "하하하, 웃겨 죽겠다!",
+   "emotion": "amused"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "zh": "像不像你早上的样子？",
+   "pinyin": "Xiàng bu xiàng nǐ zǎoshang de yàngzi?",
+   "ko": "너 아침 모습이랑 닮지 않았어?",
+   "emotion": "teasing"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "zh": "你什么意思啊？",
+   "pinyin": "Nǐ shénme yìsi a?",
+   "ko": "그게 무슨 뜻이야?",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "zh": "开玩笑的，别生气。",
+   "pinyin": "Kāi wánxiào de, bié shēngqì.",
+   "ko": "농담이야, 화내지 마.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "zh": "我也有一个，发给你。",
+   "pinyin": "Wǒ yě yǒu yí ge, fā gěi nǐ.",
+   "ko": "나도 하나 있어, 보내 줄게.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "zh": "这不是我的照片吗？",
+   "pinyin": "Zhè bú shì wǒ de zhàopiàn ma?",
+   "ko": "이거 내 사진 아니야?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "zh": "对啊，这下扯平了，晚安！",
+   "pinyin": "Duì a, zhè xià chěpíng le, wǎn'ān!",
+   "ko": "맞아, 이제 비긴 거야, 잘 자!",
+   "emotion": "amused"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "笑死我了",
+   "pinyin": "xiào sǐ wǒ le",
+   "ko": "웃겨 죽겠어",
+   "when": "너무 웃긴 걸 봤을 때"
+  },
+  {
+   "zh": "什么意思",
+   "pinyin": "shénme yìsi",
+   "ko": "무슨 뜻이야?",
+   "when": "상대 말의 속뜻을 따져 물을 때"
+  },
+  {
+   "zh": "开玩笑的",
+   "pinyin": "kāi wánxiào de",
+   "ko": "농담이야",
+   "when": "놀린 뒤 상대가 정색할 때 수습하면서"
+  }
+ ],
+ "dictation": [
+  2,
+  5
+ ],
+ "outside": [
+  {
+   "zh": "发",
+   "ko": "보내다, (월급이) 나오다"
+  },
+  {
+   "zh": "图",
+   "ko": "그림, 사진"
+  },
+  {
+   "zh": "哈哈",
+   "ko": "하하(웃음소리)"
+  },
+  {
+   "zh": "早上",
+   "ko": "아침"
+  },
+  {
+   "zh": "生气",
+   "ko": "화내다"
+  },
+  {
+   "zh": "照片",
+   "ko": "사진"
+  },
+  {
+   "zh": "扯平",
+   "ko": "비기다, 피장파장이 되다"
+  },
+  {
+   "zh": "晚安",
+   "ko": "잘 자"
+  }
+ ]
+}

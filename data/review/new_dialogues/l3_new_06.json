@@ -1,0 +1,203 @@
+{
+ "id": "l3_new_06",
+ "level": "L3",
+ "part": "인사·만남",
+ "title": "생일 파티에 왔는데 주인공만 안 왔다",
+ "scene": "아는 사람 하나 없는 생일 모임에 도착했더니 정작 생일인 친구가 안 와서, 옆자리 낯선 사람과 말을 트게 된다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "晓东(모임에서 처음 본 사람)"
+ },
+ "learner_gender": "M",
+ "register": "mixed",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "你好，请问这里是小雪的生日聚会吗？",
+   "pinyin": "Nǐ hǎo, qǐngwèn zhèlǐ shì Xiǎoxuě de shēngrì jùhuì ma?",
+   "ko": "안녕하세요, 혹시 여기가 샤오쉐 생일 모임 맞나요?",
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "zh": "是这里，可是小雪自己还没到呢。",
+   "pinyin": "Shì zhèlǐ, kěshì Xiǎoxuě zìjǐ hái méi dào ne.",
+   "ko": "여기 맞아요. 근데 정작 샤오쉐가 아직 안 왔어요.",
+   "emotion": "amused"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "过生日的人还没来？那这些人你都认识吗？",
+   "pinyin": "Guò shēngrì de rén hái méi lái? Nà zhèxiē rén nǐ dōu rènshi ma?",
+   "ko": "생일인 사람이 아직 안 왔다고요? 그럼 여기 분들은 다 아세요?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "zh": "一个都不认识，我已经一个人坐了二十分钟了。",
+   "pinyin": "Yí gè dōu bú rènshi, wǒ yǐjīng yí gè rén zuò le èrshí fēnzhōng le.",
+   "ko": "한 명도 몰라요. 벌써 이십 분째 혼자 앉아 있었어요.",
+   "emotion": "sad"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "太好了，我还以为只有我谁都不认识。",
+   "pinyin": "Tài hǎo le, wǒ hái yǐwéi zhǐyǒu wǒ shéi dōu bú rènshi.",
+   "ko": "다행이다. 저만 아무도 모르는 줄 알았어요.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "zh": "我是她以前的同事，叫晓东，你呢？",
+   "pinyin": "Wǒ shì tā yǐqián de tóngshì, jiào Xiǎodōng, nǐ ne?",
+   "ko": "저는 샤오쉐 예전 직장 동료예요. 샤오둥이라고 해요. 그쪽은요?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "我叫{name}，跟她一起上过课。她怎么还不来啊？",
+   "pinyin": "Wǒ jiào {name}, gēn tā yìqǐ shàng guo kè. Tā zěnme hái bù lái a?",
+   "ko": "저는 {name}예요. 샤오쉐랑 수업을 같이 들었어요. 근데 왜 이렇게 안 와요?",
+   "emotion": "neutral:我叫{name}，跟她一起上过课。|worried:她怎么还不来啊？"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "zh": "刚打过电话，她去拿蛋糕，结果店里把蛋糕卖给别人了。",
+   "pinyin": "Gāng dǎ guo diànhuà, tā qù ná dàngāo, jiéguǒ diàn lǐ bǎ dàngāo mài gěi biérén le.",
+   "ko": "방금 통화했는데요, 케이크 찾으러 갔더니 가게에서 그 케이크를 다른 사람한테 팔아 버렸대요.",
+   "emotion": "amused"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "zh": "自己的生日蛋糕被别人拿走了？也太倒霉了吧。",
+   "pinyin": "Zìjǐ de shēngrì dàngāo bèi biérén ná zǒu le? Yě tài dǎoméi le ba.",
+   "ko": "자기 생일 케이크를 남이 가져갔다고요? 진짜 운도 없네요.",
+   "emotion": "surprised"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "zh": "她现在正在店里等新的，说至少还要半个小时。",
+   "pinyin": "Tā xiànzài zhèngzài diàn lǐ děng xīn de, shuō zhìshǎo hái yào bàn gè xiǎoshí.",
+   "ko": "지금 가게에서 새로 만드는 걸 기다리는 중인데, 적어도 삼십 분은 더 걸린대요.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "zh": "那咱们就这么干等着吗？我肚子都饿了。",
+   "pinyin": "Nà zánmen jiù zhème gān děngzhe ma? Wǒ dùzi dōu è le.",
+   "ko": "그럼 우리 이렇게 마냥 기다려야 해요? 저 벌써 배고픈데.",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "zh": "桌上的水果可以先吃，我已经偷偷吃了好几块了。",
+   "pinyin": "Zhuō shang de shuǐguǒ kěyǐ xiān chī, wǒ yǐjīng tōutōu chī le hǎo jǐ kuài le.",
+   "ko": "상에 있는 과일은 먼저 먹어도 돼요. 저는 벌써 몰래 몇 조각 먹었어요.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "zh": "你倒是不客气！那我也来一块。",
+   "pinyin": "Nǐ dàoshì bú kèqi! Nà wǒ yě lái yí kuài.",
+   "ko": "사양을 모르시네요! 그럼 저도 한 조각 먹을게요.",
+   "emotion": "tsukkomi:你倒是不客气！|amused:那我也来一块。"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "zh": "来来来，等她到了，咱们就说是别人吃的。",
+   "pinyin": "Lái lái lái, děng tā dào le, zánmen jiù shuō shì biérén chī de.",
+   "ko": "자자, 드세요. 샤오쉐 오면 다른 사람들이 먹었다고 하죠.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "zh": "行，就这么说定了，今天咱们俩是一伙的。",
+   "pinyin": "Xíng, jiù zhème shuōdìng le, jīntiān zánmen liǎ shì yì huǒ de.",
+   "ko": "좋아요, 그렇게 하기로 한 거예요. 오늘 우리 둘은 한편이에요.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "zh": "没问题，先干一杯，祝还没到的小雪生日快乐！",
+   "pinyin": "Méi wèntí, xiān gān yì bēi, zhù hái méi dào de Xiǎoxuě shēngrì kuàilè!",
+   "ko": "좋죠. 일단 건배해요. 아직 안 온 샤오쉐, 생일 축하해!",
+   "emotion": "excited"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "也太倒霉了吧",
+   "pinyin": "yě tài dǎoméi le ba",
+   "ko": "진짜 운도 없다",
+   "when": "남이 겪은 일이 어이없을 만큼 재수 없을 때"
+  },
+  {
+   "zh": "至少还要",
+   "pinyin": "zhìshǎo hái yào",
+   "ko": "적어도 ~는 더 걸린다",
+   "when": "아무리 빨라도 그만큼은 더 필요하다고 할 때"
+  },
+  {
+   "zh": "干等着",
+   "pinyin": "gān děngzhe",
+   "ko": "하는 일 없이 마냥 기다리다",
+   "when": "아무것도 못 하고 기다리기만 할 때"
+  },
+  {
+   "zh": "你倒是不客气",
+   "pinyin": "nǐ dàoshì bú kèqi",
+   "ko": "넌 사양을 모르는구나",
+   "when": "상대가 뻔뻔하게 구는 걸 장난스럽게 짚을 때"
+  },
+  {
+   "zh": "就这么说定了",
+   "pinyin": "jiù zhème shuōdìng le",
+   "ko": "그렇게 하기로 한 거다",
+   "when": "약속이나 계획을 못 박을 때"
+  },
+  {
+   "zh": "一伙的",
+   "pinyin": "yì huǒ de",
+   "ko": "한패, 한편",
+   "when": "같은 편이라고 말할 때"
+  }
+ ],
+ "dictation": [
+  9,
+  15
+ ],
+ "outside": [
+  {
+   "zh": "聚会",
+   "ko": "모임"
+  },
+  {
+   "zh": "倒霉",
+   "ko": "재수 없다"
+  },
+  {
+   "zh": "水果",
+   "ko": "과일"
+  },
+  {
+   "zh": "同事",
+   "ko": "직장 동료"
+  }
+ ]
+}

@@ -1,0 +1,203 @@
+{
+ "id": "l3_new_10",
+ "level": "L3",
+ "part": "연애",
+ "title": "또 사십 분 늦은 남자 친구",
+ "scene": "영화관 앞에서 사십 분을 기다린 학습자 앞에 남자 친구가 헐레벌떡 나타나, 지각 벌금이 정해진다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "浩宇(남자 친구)"
+ },
+ "learner_gender": "F",
+ "register": "casual",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "zh": "对不起对不起，我来晚了，等很久了吧？",
+   "pinyin": "Duìbuqǐ duìbuqǐ, wǒ lái wǎn le, děng hěn jiǔ le ba?",
+   "ko": "미안, 미안. 내가 늦었지. 오래 기다렸어?",
+   "emotion": "flustered"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "zh": "不久，也就四十分钟，电影都演了一半了。",
+   "pinyin": "Bù jiǔ, yě jiù sìshí fēnzhōng, diànyǐng dōu yǎn le yíbàn le.",
+   "ko": "아니, 얼마 안 기다렸어. 고작 사십 분? 영화는 벌써 반이나 지나갔고.",
+   "emotion": "stiff"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "zh": "路上真的特别堵，我也没办法啊。",
+   "pinyin": "Lù shang zhēn de tèbié dǔ, wǒ yě méi bànfǎ a.",
+   "ko": "길이 진짜 너무 막혔어. 나도 어쩔 수가 없었다니까.",
+   "emotion": "worried"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "zh": "上次是起晚了，上上次是手机没电，这次又是堵车。",
+   "pinyin": "Shàng cì shì qǐ wǎn le, shàng shàng cì shì shǒujī méi diàn, zhè cì yòu shì dǔchē.",
+   "ko": "지난번엔 늦잠, 지지난번엔 휴대폰 배터리, 이번엔 또 차가 막혔다고.",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "zh": "这次是真的！不信你看我的打车记录。",
+   "pinyin": "Zhè cì shì zhēn de! Bú xìn nǐ kàn wǒ de dǎchē jìlù.",
+   "ko": "이번엔 진짜야! 못 믿겠으면 내 택시 기록 봐.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "zh": "我不看，你每次都有理由，我都能背下来了。",
+   "pinyin": "Wǒ bú kàn, nǐ měi cì dōu yǒu lǐyóu, wǒ dōu néng bèi xiàlái le.",
+   "ko": "안 봐. 넌 매번 이유가 있잖아. 이젠 내가 다 외울 지경이야.",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "zh": "我错了，下次我一定提前半个小时出门。",
+   "pinyin": "Wǒ cuò le, xià cì wǒ yídìng tíqián bàn gè xiǎoshí chūmén.",
+   "ko": "내가 잘못했어. 다음엔 꼭 삼십 분 일찍 나올게.",
+   "emotion": "sad"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "zh": "这句话你上个月也说过，一个字都没改。",
+   "pinyin": "Zhè jù huà nǐ shàng gè yuè yě shuō guo, yí gè zì dōu méi gǎi.",
+   "ko": "그 말 지난달에도 했어. 토씨 하나 안 바꾸고.",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "zh": "那你说怎么办，你说什么我都听。",
+   "pinyin": "Nà nǐ shuō zěnme bàn, nǐ shuō shénme wǒ dōu tīng.",
+   "ko": "그럼 어떻게 할지 네가 말해. 시키는 대로 다 할게.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "zh": "好，以后你迟到一分钟，就请我喝一杯奶茶。",
+   "pinyin": "Hǎo, yǐhòu nǐ chídào yì fēnzhōng, jiù qǐng wǒ hē yì bēi nǎichá.",
+   "ko": "좋아. 앞으로 일 분 늦을 때마다 밀크티 한 잔씩 사.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "zh": "一分钟一杯？那今天就是四十杯啊！",
+   "pinyin": "Yì fēnzhōng yì bēi? Nà jīntiān jiùshì sìshí bēi a!",
+   "ko": "일 분에 한 잔? 그럼 오늘만 사십 잔이잖아!",
+   "emotion": "shout"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "zh": "没错，四十杯，一杯都不能少。",
+   "pinyin": "Méi cuò, sìshí bēi, yì bēi dōu bù néng shǎo.",
+   "ko": "맞아, 사십 잔. 한 잔도 못 깎아 줘.",
+   "emotion": "amused"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "zh": "四十杯你要喝到明年了！我分期付行不行？",
+   "pinyin": "Sìshí bēi nǐ yào hē dào míngnián le! Wǒ fēnqī fù xíng bu xíng?",
+   "ko": "사십 잔이면 내년까지 마셔야 돼! 할부로 갚으면 안 될까?",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "zh": "可以，从今天开始，每天一杯送到我公司楼下。",
+   "pinyin": "Kěyǐ, cóng jīntiān kāishǐ, měi tiān yì bēi sòng dào wǒ gōngsī lóu xià.",
+   "ko": "돼. 오늘부터 매일 한 잔씩 우리 회사 앞으로 가져와.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "zh": "那不就是每天都能见到你了？这我愿意啊。",
+   "pinyin": "Nà bú jiùshì měi tiān dōu néng jiàn dào nǐ le? Zhè wǒ yuànyì a.",
+   "ko": "그럼 매일 널 볼 수 있다는 거잖아? 그건 나야 좋지.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "zh": "少来这一套！走吧，先把今天这杯买了。",
+   "pinyin": "Shǎo lái zhè yí tào! Zǒu ba, xiān bǎ jīntiān zhè bēi mǎi le.",
+   "ko": "그런 말로 넘어가려고 하지 마! 가자, 오늘 치부터 사.",
+   "emotion": "shy:少来这一套！|cheerful:走吧，先把今天这杯买了。"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "我来晚了",
+   "pinyin": "wǒ lái wǎn le",
+   "ko": "내가 늦었어",
+   "when": "약속에 늦게 도착해서 사과할 때"
+  },
+  {
+   "zh": "我也没办法",
+   "pinyin": "wǒ yě méi bànfǎ",
+   "ko": "나도 어쩔 수 없었어",
+   "when": "내 힘으로 안 되는 일이었다고 변명할 때"
+  },
+  {
+   "zh": "不信你看",
+   "pinyin": "bú xìn nǐ kàn",
+   "ko": "못 믿겠으면 봐",
+   "when": "내 말이 진짜라고 증거를 내밀 때"
+  },
+  {
+   "zh": "我错了",
+   "pinyin": "wǒ cuò le",
+   "ko": "내가 잘못했어",
+   "when": "변명을 접고 잘못을 인정할 때"
+  },
+  {
+   "zh": "一杯都不能少",
+   "pinyin": "yì bēi dōu bù néng shǎo",
+   "ko": "한 잔도 빠지면 안 된다",
+   "when": "하나도 깎아 줄 수 없다고 못 박을 때"
+  },
+  {
+   "zh": "少来这一套",
+   "pinyin": "shǎo lái zhè yí tào",
+   "ko": "그런 수작 부리지 마",
+   "when": "달콤한 말로 넘어가려는 상대를 막을 때"
+  }
+ ],
+ "dictation": [
+  7,
+  16
+ ],
+ "outside": [
+  {
+   "zh": "堵车",
+   "ko": "길이 막히다"
+  },
+  {
+   "zh": "奶茶",
+   "ko": "밀크티"
+  },
+  {
+   "zh": "分期",
+   "ko": "할부"
+  },
+  {
+   "zh": "打车",
+   "ko": "택시를 타다"
+  }
+ ]
+}

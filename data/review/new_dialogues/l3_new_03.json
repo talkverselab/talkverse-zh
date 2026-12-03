@@ -1,0 +1,193 @@
+{
+ "id": "l3_new_03",
+ "level": "L3",
+ "part": "인사·만남",
+ "title": "이름이 생각 안 나는 중학교 동창",
+ "scene": "길에서 중학교 동창이 반갑게 부르는데, 학습자는 얼굴만 기억나고 이름이 도무지 떠오르지 않는다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "陈晨(중학교 동창)"
+ },
+ "learner_gender": "F",
+ "register": "casual",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "zh": "{name}！真的是你啊，好多年没见了！",
+   "pinyin": "{name}! Zhēn de shì nǐ a, hǎo duō nián méi jiàn le!",
+   "ko": "{name}! 진짜 너구나, 이게 몇 년 만이야!",
+   "emotion": "excited"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "zh": "哇，是你呀！好久不见，你一点都没变。",
+   "pinyin": "Wā, shì nǐ ya! Hǎojiǔ bú jiàn, nǐ yìdiǎn dōu méi biàn.",
+   "ko": "와, 너구나! 오랜만이다. 너 하나도 안 변했네.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "zh": "你也是！你现在还住在学校后面那边吗？",
+   "pinyin": "Nǐ yě shì! Nǐ xiànzài hái zhù zài xuéxiào hòumiàn nàbiān ma?",
+   "ko": "너도 그래! 지금도 학교 뒤쪽 거기 살아?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "zh": "早就搬走了。你呢，最近在忙什么？",
+   "pinyin": "Zǎo jiù bān zǒu le. Nǐ ne, zuìjìn zài máng shénme?",
+   "ko": "이사 간 지 한참 됐지. 너는 요즘 뭐 하고 지내?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "zh": "我去年回来开了一家小花店，就在前面那条街上。",
+   "pinyin": "Wǒ qùnián huílái kāi le yì jiā xiǎo huādiàn, jiù zài qiánmiàn nà tiáo jiē shang.",
+   "ko": "나 작년에 돌아와서 작은 꽃집 하나 차렸어. 바로 저 앞 골목에 있어.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "zh": "这么厉害！那我以后买花就找你了。",
+   "pinyin": "Zhème lìhai! Nà wǒ yǐhòu mǎi huā jiù zhǎo nǐ le.",
+   "ko": "대단하다! 그럼 앞으로 꽃 살 땐 너한테 가야겠네.",
+   "emotion": "excited"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "zh": "等一下，你是不是想不起来我叫什么了？",
+   "pinyin": "Děng yíxià, nǐ shì bu shì xiǎng bu qǐlái wǒ jiào shénme le?",
+   "ko": "잠깐만, 너 혹시 내 이름 생각 안 나는 거 아니야?",
+   "emotion": "teasing"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "zh": "怎么可能！咱们当年坐得那么近。",
+   "pinyin": "Zěnme kěnéng! Zánmen dāngnián zuò de nàme jìn.",
+   "ko": "그럴 리가! 우리 그때 자리도 엄청 가까웠잖아.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "zh": "那你说说，我叫什么名字？",
+   "pinyin": "Nà nǐ shuōshuo, wǒ jiào shénme míngzi?",
+   "ko": "그럼 말해 봐. 내 이름이 뭔데?",
+   "emotion": "teasing"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "zh": "对不起，你的名字就在嘴边，可是我怎么也想不起来。",
+   "pinyin": "Duìbuqǐ, nǐ de míngzi jiù zài zuǐ biān, kěshì wǒ zěnme yě xiǎng bu qǐlái.",
+   "ko": "미안해. 네 이름이 입안에서 맴도는데 아무리 해도 생각이 안 나.",
+   "emotion": "shy"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "zh": "我就知道！从刚才开始你一次都没叫过我的名字。",
+   "pinyin": "Wǒ jiù zhīdào! Cóng gāngcái kāishǐ nǐ yí cì dōu méi jiào guo wǒ de míngzi.",
+   "ko": "내 그럴 줄 알았어! 아까부터 내 이름을 한 번도 안 불렀잖아.",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "zh": "我记得你的脸，还记得你上课总是偷偷吃东西。",
+   "pinyin": "Wǒ jìde nǐ de liǎn, hái jìde nǐ shàngkè zǒngshì tōutōu chī dōngxi.",
+   "ko": "얼굴은 기억나. 수업 시간에 맨날 몰래 뭐 먹던 것도 기억나고.",
+   "emotion": "amused"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "zh": "这种事你倒记得清楚！我叫陈晨，这次记住了。",
+   "pinyin": "Zhè zhǒng shì nǐ dào jìde qīngchu! Wǒ jiào Chén Chén, zhè cì jìzhù le.",
+   "ko": "그런 건 또 잘도 기억하네! 나 천천이야. 이번엔 꼭 외워 둬.",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "zh": "陈晨，记住了！为了道歉，今天我就买一大把花。",
+   "pinyin": "Chén Chén, jìzhù le! Wèile dàoqiàn, jīntiān wǒ jiù mǎi yí dà bǎ huā.",
+   "ko": "천천, 외웠어! 사과하는 뜻으로 오늘 꽃 한 아름 살게.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "zh": "这还差不多，走，给你打个折。",
+   "pinyin": "Zhè hái chàbuduō, zǒu, gěi nǐ dǎ gè zhé.",
+   "ko": "이제야 좀 봐줄 만하네. 가자, 깎아 줄게.",
+   "emotion": "amused"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "好久不见",
+   "pinyin": "hǎojiǔ bú jiàn",
+   "ko": "오랜만이야",
+   "when": "오랫동안 못 본 사람을 만났을 때"
+  },
+  {
+   "zh": "一点都没变",
+   "pinyin": "yìdiǎn dōu méi biàn",
+   "ko": "하나도 안 변했다",
+   "when": "오랜만에 본 사람이 예전 그대로일 때"
+  },
+  {
+   "zh": "怎么可能",
+   "pinyin": "zěnme kěnéng",
+   "ko": "그럴 리가",
+   "when": "상대의 짐작을 강하게 부정할 때"
+  },
+  {
+   "zh": "就在嘴边",
+   "pinyin": "jiù zài zuǐ biān",
+   "ko": "입안에서 맴돈다",
+   "when": "알 듯한데 말이 떠오르지 않을 때"
+  },
+  {
+   "zh": "想不起来",
+   "pinyin": "xiǎng bu qǐlái",
+   "ko": "생각이 안 난다",
+   "when": "기억해 내려 해도 떠오르지 않을 때"
+  },
+  {
+   "zh": "我就知道",
+   "pinyin": "wǒ jiù zhīdào",
+   "ko": "내 그럴 줄 알았어",
+   "when": "짐작한 대로였을 때"
+  },
+  {
+   "zh": "这还差不多",
+   "pinyin": "zhè hái chàbuduō",
+   "ko": "이제야 좀 봐줄 만하네",
+   "when": "상대가 뒤늦게 성의를 보여 마음이 풀릴 때"
+  }
+ ],
+ "dictation": [
+  7,
+  11
+ ],
+ "outside": [
+  {
+   "zh": "花店",
+   "ko": "꽃집"
+  },
+  {
+   "zh": "打折",
+   "ko": "값을 깎아 주다"
+  }
+ ]
+}

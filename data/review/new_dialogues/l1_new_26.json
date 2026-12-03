@@ -1,0 +1,144 @@
+{
+ "id": "l1_new_26",
+ "level": "L1",
+ "part": "생활",
+ "title": "월급날 저녁 메뉴",
+ "scene": "월급날 阿杰와 {name}가 고기를 먹기로 하지만, 낼 돈을 내고 나니 둘 다 남은 게 없다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "阿杰(회사 동기)"
+ },
+ "learner_gender": [
+  "泡面",
+  "라면"
+ ],
+ "register": "chat",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "zh": "今天发工资了，好开心！",
+   "pinyin": "Jīntiān fā gōngzī le, hǎo kāixīn!",
+   "ko": "오늘 월급 들어왔다, 너무 좋아!",
+   "emotion": "excited"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "zh": "我也发了，晚上吃好的？",
+   "pinyin": "Wǒ yě fā le, wǎnshang chī hǎo de?",
+   "ko": "나도 들어왔어, 저녁에 맛있는 거 먹을까?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "zh": "走，我请你吃烤肉。",
+   "pinyin": "Zǒu, wǒ qǐng nǐ chī kǎoròu.",
+   "ko": "가자, 내가 고기 살게.",
+   "emotion": "excited"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "zh": "等等，我先交个房租。",
+   "pinyin": "Děngdeng, wǒ xiān jiāo ge fángzū.",
+   "ko": "잠깐, 월세부터 좀 내고.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "zh": "我也交了，钱一下就没了。",
+   "pinyin": "Wǒ yě jiāo le, qián yíxià jiù méi le.",
+   "ko": "나도 냈는데, 돈이 순식간에 없어졌어.",
+   "emotion": "sad"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "zh": "完了，我只有两百了。",
+   "pinyin": "Wán le, wǒ zhǐ yǒu liǎng bǎi le.",
+   "ko": "망했다, 나 이백밖에 안 남았어.",
+   "emotion": "worried"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "zh": "我更少，那还吃烤肉吗？",
+   "pinyin": "Wǒ gèng shǎo, nà hái chī kǎoròu ma?",
+   "ko": "난 더 적어, 그래도 고기 먹어?",
+   "emotion": "worried"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "zh": "算了，回家吃泡面吧。",
+   "pinyin": "Suàn le, huí jiā chī pàomiàn ba.",
+   "ko": "됐다, 집에 가서 라면이나 먹자.",
+   "emotion": "sad"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "好开心",
+   "pinyin": "hǎo kāixīn",
+   "ko": "너무 좋아, 신난다",
+   "when": "기쁜 일이 생겼을 때"
+  },
+  {
+   "zh": "完了",
+   "pinyin": "wán le",
+   "ko": "망했다",
+   "when": "일이 틀어진 걸 깨달았을 때"
+  },
+  {
+   "zh": "算了",
+   "pinyin": "suàn le",
+   "ko": "됐어, 그만두자",
+   "when": "하려던 걸 포기할 때"
+  }
+ ],
+ "dictation": [
+  1,
+  8
+ ],
+ "outside": [
+  {
+   "zh": "工资",
+   "ko": "월급"
+  },
+  {
+   "zh": "发",
+   "ko": "보내다, (월급이) 나오다"
+  },
+  {
+   "zh": "烤肉",
+   "ko": "구운 고기"
+  },
+  {
+   "zh": "交",
+   "ko": "내다"
+  },
+  {
+   "zh": "房租",
+   "ko": "월세"
+  },
+  {
+   "zh": "百",
+   "ko": "백"
+  },
+  {
+   "zh": "少",
+   "ko": "적다"
+  },
+  {
+   "zh": "算了",
+   "ko": "됐어, 그만두자"
+  },
+  {
+   "zh": "泡面",
+   "ko": "라면"
+  }
+ ]
+}

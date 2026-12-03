@@ -1,0 +1,136 @@
+{
+ "id": "l1_new_18",
+ "level": "L1",
+ "part": "연애",
+ "title": "사진 속 그 여자 누구야",
+ "scene": "{name}의 사진에 함께 찍힌 여자를 본 娜娜가 누구냐고 캐묻다가 질투를 들킨다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "娜娜(썸 타는 사이)"
+ },
+ "learner_gender": [
+  "差不多",
+  "비슷하다, 그럭저럭 괜찮다"
+ ],
+ "register": "chat",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "zh": "你照片里的女生是谁？",
+   "pinyin": "Nǐ zhàopiàn li de nǚshēng shì shéi?",
+   "ko": "네 사진에 있는 여자 누구야?",
+   "emotion": "stiff"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "zh": "哪个？那是我姐姐。",
+   "pinyin": "Nǎge? Nà shì wǒ jiějie.",
+   "ko": "누구? 그거 우리 누나야.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "zh": "哦，你姐姐真漂亮。",
+   "pinyin": "O, nǐ jiějie zhēn piàoliang.",
+   "ko": "아, 너희 누나 진짜 예쁘다.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "zh": "你是不是吃醋了？",
+   "pinyin": "Nǐ shì bu shì chīcù le?",
+   "ko": "너 혹시 질투한 거야?",
+   "emotion": "teasing"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "zh": "谁吃醋了，我就问问。",
+   "pinyin": "Shéi chīcù le, wǒ jiù wènwen.",
+   "ko": "누가 질투했대, 그냥 물어본 거야.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "zh": "放心，我只跟你聊天。",
+   "pinyin": "Fàngxīn, wǒ zhǐ gēn nǐ liáotiān.",
+   "ko": "걱정 마, 나 너하고만 채팅해.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "zh": "这还差不多，那明天见？",
+   "pinyin": "Zhè hái chàbuduō, nà míngtiān jiàn?",
+   "ko": "그럼 봐줄게, 그럼 내일 볼까?",
+   "emotion": "shy"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "zh": "好，明天我去找你！",
+   "pinyin": "Hǎo, míngtiān wǒ qù zhǎo nǐ!",
+   "ko": "좋아, 내일 내가 갈게!",
+   "emotion": "excited"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "是不是",
+   "pinyin": "shì bu shì",
+   "ko": "~인 거 아니야?",
+   "when": "내 짐작이 맞는지 떠볼 때"
+  },
+  {
+   "zh": "吃醋了",
+   "pinyin": "chīcù le",
+   "ko": "질투했어",
+   "when": "연인이나 썸 상대가 질투하는 걸 놀릴 때"
+  },
+  {
+   "zh": "这还差不多",
+   "pinyin": "zhè hái chàbuduō",
+   "ko": "그럼 봐줄게, 이제 좀 낫네",
+   "when": "상대의 대답이 마음에 들어 풀릴 때"
+  }
+ ],
+ "dictation": [
+  4,
+  7
+ ],
+ "outside": [
+  {
+   "zh": "照片",
+   "ko": "사진"
+  },
+  {
+   "zh": "女生",
+   "ko": "여자(젊은 여성)"
+  },
+  {
+   "zh": "姐姐",
+   "ko": "누나, 언니"
+  },
+  {
+   "zh": "吃醋",
+   "ko": "질투하다"
+  },
+  {
+   "zh": "放心",
+   "ko": "안심하다"
+  },
+  {
+   "zh": "聊天",
+   "ko": "채팅하다, 수다 떨다"
+  },
+  {
+   "zh": "差不多",
+   "ko": "비슷하다, 그럭저럭 괜찮다"
+  }
+ ]
+}

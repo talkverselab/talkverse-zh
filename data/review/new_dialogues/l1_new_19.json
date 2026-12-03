@@ -1,0 +1,128 @@
+{
+ "id": "l1_new_19",
+ "level": "L1",
+ "part": "연애",
+ "title": "우산 하나로 같이",
+ "scene": "비가 오자 {name}가 우산 없는 一凡을 데리러 가겠다며 보고 싶었다는 말을 슬쩍 건넨다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "一凡(호감 가는 친구)"
+ },
+ "learner_gender": [
+  "介意",
+  "개의하다, 신경 쓰다"
+ ],
+ "register": "chat",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "外面下雨了，你带伞了吗？",
+   "pinyin": "Wàimiàn xià yǔ le, nǐ dài sǎn le ma?",
+   "ko": "밖에 비 와, 우산 가져왔어?",
+   "emotion": "worried"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "zh": "没带，我正发愁呢。",
+   "pinyin": "Méi dài, wǒ zhèng fāchóu ne.",
+   "ko": "안 가져왔어, 안 그래도 걱정이야.",
+   "emotion": "worried"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "我有一把，过去找你吧。",
+   "pinyin": "Wǒ yǒu yì bǎ, guòqu zhǎo nǐ ba.",
+   "ko": "나 하나 있어, 내가 그리로 갈게.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "zh": "太麻烦你了吧？",
+   "pinyin": "Tài máfan nǐ le ba?",
+   "ko": "너무 폐 끼치는 거 아니야?",
+   "emotion": "polite"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "不麻烦，我正好想见你。",
+   "pinyin": "Bù máfan, wǒ zhènghǎo xiǎng jiàn nǐ.",
+   "ko": "아니야, 마침 너 보고 싶었어.",
+   "emotion": "shy"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "zh": "那我在门口等你。",
+   "pinyin": "Nà wǒ zài ménkǒu děng nǐ.",
+   "ko": "그럼 입구에서 기다릴게.",
+   "emotion": "shy"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "伞有点小，你别介意。",
+   "pinyin": "Sǎn yǒudiǎn xiǎo, nǐ bié jièyì.",
+   "ko": "우산이 좀 작아, 이해해 줘.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "zh": "小一点更好，快来吧！",
+   "pinyin": "Xiǎo yìdiǎn gèng hǎo, kuài lái ba!",
+   "ko": "작을수록 좋지, 얼른 와!",
+   "emotion": "excited"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "太麻烦你了",
+   "pinyin": "tài máfan nǐ le",
+   "ko": "너무 폐를 끼치네",
+   "when": "상대의 호의가 고맙고 미안할 때"
+  },
+  {
+   "zh": "正好",
+   "pinyin": "zhènghǎo",
+   "ko": "마침",
+   "when": "타이밍이 딱 맞을 때"
+  },
+  {
+   "zh": "别介意",
+   "pinyin": "bié jièyì",
+   "ko": "개의치 마, 이해해 줘",
+   "when": "부족한 점을 미리 양해 구할 때"
+  }
+ ],
+ "dictation": [
+  4,
+  5
+ ],
+ "outside": [
+  {
+   "zh": "下雨",
+   "ko": "비가 오다"
+  },
+  {
+   "zh": "伞",
+   "ko": "우산"
+  },
+  {
+   "zh": "发愁",
+   "ko": "걱정하다"
+  },
+  {
+   "zh": "门口",
+   "ko": "문 앞, 입구"
+  },
+  {
+   "zh": "介意",
+   "ko": "개의하다, 신경 쓰다"
+  }
+ ]
+}

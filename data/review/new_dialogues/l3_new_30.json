@@ -1,0 +1,209 @@
+{
+ "id": "l3_new_30",
+ "level": "L3",
+ "part": "학교·직장",
+ "title": "발표 잘한 동기를 칭찬했다가 같이 하자는 말을 들을 때",
+ "scene": "회의가 끝난 뒤 탕비실에서 {name}이 오전 발표를 잘한 입사 동기 이밍을 칭찬한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "一鸣(회사 동기)"
+ },
+ "learner_gender": "M",
+ "register": "casual",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "一鸣，今天上午的报告讲得太好了！",
+   "pinyin": "Yīmíng, jīntiān shàngwǔ de bàogào jiǎng de tài hǎo le!",
+   "ko": "이밍, 오늘 오전 발표 진짜 잘하더라!",
+   "emotion": "excited"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "zh": "真的假的？我紧张得手都在抖。",
+   "pinyin": "Zhēnde jiǎ de? Wǒ jǐnzhāng de shǒu dōu zài dǒu.",
+   "ko": "진짜야? 나 긴장해서 손까지 떨렸는데.",
+   "emotion": "shy"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "完全看不出来，连老板都一直在点头。",
+   "pinyin": "Wánquán kàn bu chūlái, lián lǎobǎn dōu yìzhí zài diǎntóu.",
+   "ko": "전혀 티 안 났어. 사장님까지 계속 고개를 끄덕이시던데.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "zh": "那就好，我昨天晚上准备到两点，就怕讲不清楚。",
+   "pinyin": "Nà jiù hǎo, wǒ zuótiān wǎnshang zhǔnbèi dào liǎng diǎn, jiù pà jiǎng bu qīngchu.",
+   "ko": "그럼 다행이다. 어젯밤 두 시까지 준비했거든. 제대로 설명 못 할까 봐.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "怪不得那么好。尤其是最后那张图，一看就明白。",
+   "pinyin": "Guàibude nàme hǎo. Yóuqí shì zuìhòu nà zhāng tú, yí kàn jiù míngbai.",
+   "ko": "어쩐지 잘하더라. 특히 마지막 그 그림, 딱 보면 바로 이해되더라.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "zh": "那张图我改了五遍，眼睛都快看花了。",
+   "pinyin": "Nà zhāng tú wǒ gǎi le wǔ biàn, yǎnjing dōu kuài kàn huā le.",
+   "ko": "그 그림 다섯 번이나 고쳤어. 눈이 다 침침해질 지경이었다니까.",
+   "emotion": "amused"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "辛苦了辛苦了。说真的，你讲得比我好多了。",
+   "pinyin": "Xīnkǔ le xīnkǔ le. Shuō zhēnde, nǐ jiǎng de bǐ wǒ hǎoduō le.",
+   "ko": "고생했어 고생했어. 진짜로, 너 나보다 훨씬 잘하더라.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "zh": "别这么说，你上次讲的那个，我也学到很多。",
+   "pinyin": "Bié zhème shuō, nǐ shàngcì jiǎng de nàge, wǒ yě xuédào hěnduō.",
+   "ko": "그런 말 마. 저번에 네가 발표한 것도 나 많이 배웠어.",
+   "emotion": "shy"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "zh": "咱俩就别互相夸了，旁边的人都在笑了。",
+   "pinyin": "Zánliǎ jiù bié hùxiāng kuā le, pángbiān de rén dōu zài xiào le.",
+   "ko": "우리 둘이 서로 칭찬은 그만하자. 옆 사람들 다 웃고 있어.",
+   "emotion": "amused"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "zh": "那说点别的。下个月的报告，老板让我找人一起做。",
+   "pinyin": "Nà shuō diǎn biéde. Xià ge yuè de bàogào, lǎobǎn ràng wǒ zhǎo rén yìqǐ zuò.",
+   "ko": "그럼 다른 얘기 하자. 다음 달 발표 있잖아, 사장님이 나보고 같이 할 사람 찾으래.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "zh": "等一下，你不会是想找我吧？",
+   "pinyin": "Děng yíxià, nǐ búhuì shì xiǎng zhǎo wǒ ba?",
+   "ko": "잠깐만, 설마 나를 찾으려는 건 아니지?",
+   "emotion": "worried"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "zh": "你刚才不是说我讲得好吗？跟着我，没错的。",
+   "pinyin": "Nǐ gāngcái búshì shuō wǒ jiǎng de hǎo ma? Gēn zhe wǒ, méicuò de.",
+   "ko": "방금 나 잘한다며? 나만 따라와, 틀림없어.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "zh": "我就不该夸你。行吧，那你得请我吃饭。",
+   "pinyin": "Wǒ jiù bù gāi kuā nǐ. Xíng ba, nà nǐ děi qǐng wǒ chīfàn.",
+   "ko": "괜히 칭찬했네. 그래, 대신 밥은 네가 사.",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "zh": "没问题，今天中午我请，想吃什么随便点。",
+   "pinyin": "Méi wèntí, jīntiān zhōngwǔ wǒ qǐng, xiǎng chī shénme suíbiàn diǎn.",
+   "ko": "문제없지. 오늘 점심 내가 쏠게. 먹고 싶은 거 마음껏 시켜.",
+   "emotion": "cheerful"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "真的假的",
+   "pinyin": "Zhēnde jiǎ de",
+   "ko": "진짜야?",
+   "when": "칭찬이나 놀라운 말을 듣고 반신반의할 때"
+  },
+  {
+   "zh": "看不出来",
+   "pinyin": "Kàn bu chūlái",
+   "ko": "티가 안 난다",
+   "when": "겉으로는 전혀 그래 보이지 않을 때"
+  },
+  {
+   "zh": "那就好",
+   "pinyin": "Nà jiù hǎo",
+   "ko": "그럼 다행이다",
+   "when": "걱정하던 일이 괜찮다는 말을 들었을 때"
+  },
+  {
+   "zh": "一看就明白",
+   "pinyin": "Yí kàn jiù míngbai",
+   "ko": "딱 보면 안다",
+   "when": "설명이 필요 없을 만큼 알기 쉬울 때(一…就…)"
+  },
+  {
+   "zh": "辛苦了",
+   "pinyin": "Xīnkǔ le",
+   "ko": "고생했어",
+   "when": "수고한 사람을 다독일 때"
+  },
+  {
+   "zh": "说真的",
+   "pinyin": "Shuō zhēnde",
+   "ko": "진짜로, 솔직히",
+   "when": "빈말이 아니라 진심임을 강조할 때"
+  },
+  {
+   "zh": "别这么说",
+   "pinyin": "Bié zhème shuō",
+   "ko": "그런 말 마",
+   "when": "칭찬을 겸손하게 받을 때"
+  }
+ ],
+ "dictation": [
+  5,
+  7
+ ],
+ "outside": [
+  {
+   "zh": "上午",
+   "ko": "오전"
+  },
+  {
+   "zh": "中午",
+   "ko": "점심때"
+  },
+  {
+   "zh": "互相",
+   "ko": "서로"
+  },
+  {
+   "zh": "咱俩",
+   "ko": "우리 둘"
+  },
+  {
+   "zh": "图",
+   "ko": "그림, 도표"
+  },
+  {
+   "zh": "夸",
+   "ko": "칭찬하다"
+  },
+  {
+   "zh": "抖",
+   "ko": "떨다"
+  },
+  {
+   "zh": "改",
+   "ko": "고치다"
+  }
+ ]
+}

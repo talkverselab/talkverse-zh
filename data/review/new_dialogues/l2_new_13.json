@@ -1,0 +1,135 @@
+{
+ "id": "l2_new_13",
+ "level": "L2",
+ "part": "연애",
+ "title": "약속이 내일인데 오늘인 줄 알고 혼자 식당에 가 있음",
+ "scene": "징이의 톡을 잘못 읽고 하루 먼저 식당에 가서 음식까지 시킨 뒤 어디냐고 톡을 보낸다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "静怡(친구 소개로 만난 여자)"
+ },
+ "learner_gender": "M",
+ "register": "chat",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "我到了，你在哪？",
+   "pinyin": "Wǒ dào le, nǐ zài nǎ?",
+   "ko": "나 도착했어, 너 어디야?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "zh": "到哪了？我在家啊。",
+   "pinyin": "Dào nǎ le? Wǒ zài jiā a.",
+   "ko": "어디에 도착해? 나 집인데.",
+   "emotion": "surprised"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "不是说晚上一起吃饭吗？",
+   "pinyin": "Bú shì shuō wǎnshang yìqǐ chīfàn ma?",
+   "ko": "저녁에 같이 밥 먹기로 한 거 아니었어?",
+   "emotion": "flustered"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "zh": "我说的是明天晚上啊！",
+   "pinyin": "Wǒ shuō de shì míngtiān wǎnshang a!",
+   "ko": "내가 말한 건 내일 저녁이야!",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "啊？我都已经点好菜了。",
+   "pinyin": "A? Wǒ dōu yǐjīng diǎn hǎo cài le.",
+   "ko": "어? 나 벌써 음식 다 시켰는데.",
+   "emotion": "surprised:啊？|sad:我都已经点好菜了。"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "zh": "你怎么不看清楚再出门？",
+   "pinyin": "Nǐ zěnme bú kàn qīngchu zài chūmén?",
+   "ko": "왜 제대로 안 보고 나갔어?",
+   "emotion": "amused"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "太想见你了，没看清楚。",
+   "pinyin": "Tài xiǎng jiàn nǐ le, méi kàn qīngchu.",
+   "ko": "너무 보고 싶어서 제대로 못 봤어.",
+   "emotion": "shy"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "zh": "……你等着，我二十分钟到。",
+   "pinyin": "…… Nǐ děngzhe, wǒ èrshí fēnzhōng dào.",
+   "ko": "…기다려, 이십 분이면 가.",
+   "emotion": "shy"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "zh": "真的？那明天的饭呢？",
+   "pinyin": "Zhēn de? Nà míngtiān de fàn ne?",
+   "ko": "진짜? 그럼 내일 밥은?",
+   "emotion": "excited"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "zh": "明天也吃，今天这顿算你的。",
+   "pinyin": "Míngtiān yě chī, jīntiān zhè dùn suàn nǐ de.",
+   "ko": "내일도 먹어야지, 오늘 건 네가 사는 거고.",
+   "emotion": "teasing"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "不是说…吗",
+   "pinyin": "bú shì shuō … ma",
+   "ko": "~라고 하지 않았어?",
+   "when": "들은 말과 상황이 달라서 확인할 때"
+  },
+  {
+   "zh": "看清楚",
+   "pinyin": "kàn qīngchu",
+   "ko": "똑바로 보다",
+   "when": "글이나 시간을 잘못 읽은 걸 탓하거나 변명할 때"
+  },
+  {
+   "zh": "你等着",
+   "pinyin": "nǐ děngzhe",
+   "ko": "기다리고 있어",
+   "when": "곧 가겠다고 할 때"
+  },
+  {
+   "zh": "算你的",
+   "pinyin": "suàn nǐ de",
+   "ko": "네가 내는 걸로 해",
+   "when": "계산을 상대 몫으로 정해 버릴 때"
+  }
+ ],
+ "dictation": [
+  3,
+  10
+ ],
+ "outside": [
+  {
+   "zh": "点菜",
+   "ko": "음식을 주문하다"
+  },
+  {
+   "zh": "顿",
+   "ko": "끼(식사를 세는 말)"
+  }
+ ]
+}

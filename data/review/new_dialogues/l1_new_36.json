@@ -1,0 +1,148 @@
+{
+ "id": "l1_new_36",
+ "level": "L1",
+ "part": "여행",
+ "title": "물 사러 갔다가 도시 밖으로",
+ "scene": "여행 중 물을 사러 나간 {name}가 버스를 잘못 타서 강가까지 가 버리고, 青青이 데리러 간다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "青青(현지를 안내해 주는 친구)"
+ },
+ "learner_gender": [
+  "接",
+  "(전화를) 받다, 마중하다"
+ ],
+ "register": "chat",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "青青，我好像走错路了。",
+   "pinyin": "Qīngqing, wǒ hǎoxiàng zǒu cuò lù le.",
+   "ko": "칭칭, 나 길을 잘못 든 것 같아.",
+   "emotion": "worried"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "zh": "别急，你旁边有什么？",
+   "pinyin": "Bié jí, nǐ pángbiān yǒu shénme?",
+   "ko": "진정해, 주변에 뭐가 있어?",
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "有很多树，还有一条河。",
+   "pinyin": "Yǒu hěn duō shù, hái yǒu yì tiáo hé.",
+   "ko": "나무가 많고, 강도 하나 있어.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "zh": "城里哪有河？你出城了？",
+   "pinyin": "Chéng li nǎ yǒu hé? Nǐ chū chéng le?",
+   "ko": "시내에 강이 어디 있어? 너 시외로 나갔어?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "我坐了两个小时的车。",
+   "pinyin": "Wǒ zuò le liǎng ge xiǎoshí de chē.",
+   "ko": "나 버스를 두 시간 탔어.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "zh": "你不是去买水吗？",
+   "pinyin": "Nǐ bú shì qù mǎi shuǐ ma?",
+   "ko": "너 물 사러 간 거 아니었어?",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "是啊，我也不知道为什么。",
+   "pinyin": "Shì a, wǒ yě bù zhīdào wèi shénme.",
+   "ko": "그러게, 나도 왜 이런지 모르겠어.",
+   "emotion": "sad"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "zh": "站着别动，我去接你！",
+   "pinyin": "Zhàn zhe bié dòng, wǒ qù jiē nǐ!",
+   "ko": "거기 가만히 서 있어, 내가 데리러 갈게!",
+   "emotion": "shout"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "走错路了",
+   "pinyin": "zǒu cuò lù le",
+   "ko": "길을 잘못 들었어",
+   "when": "길을 잃었을 때"
+  },
+  {
+   "zh": "别急",
+   "pinyin": "bié jí",
+   "ko": "서두르지 마, 진정해",
+   "when": "당황한 상대를 진정시킬 때"
+  },
+  {
+   "zh": "我也不知道",
+   "pinyin": "wǒ yě bù zhīdào",
+   "ko": "나도 몰라",
+   "when": "나도 이유나 답을 모를 때"
+  }
+ ],
+ "dictation": [
+  1,
+  2
+ ],
+ "outside": [
+  {
+   "zh": "路",
+   "ko": "길"
+  },
+  {
+   "zh": "急",
+   "ko": "조급하다"
+  },
+  {
+   "zh": "旁边",
+   "ko": "옆"
+  },
+  {
+   "zh": "树",
+   "ko": "나무"
+  },
+  {
+   "zh": "条",
+   "ko": "줄기(긴 것을 세는 말)"
+  },
+  {
+   "zh": "河",
+   "ko": "강"
+  },
+  {
+   "zh": "城",
+   "ko": "도시, 시내"
+  },
+  {
+   "zh": "水",
+   "ko": "물"
+  },
+  {
+   "zh": "动",
+   "ko": "움직이다"
+  },
+  {
+   "zh": "接",
+   "ko": "(전화를) 받다, 마중하다"
+  }
+ ]
+}

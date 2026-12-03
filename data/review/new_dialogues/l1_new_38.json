@@ -1,0 +1,132 @@
+{
+ "id": "l1_new_38",
+ "level": "L1",
+ "part": "일·공부",
+ "title": "오늘도 야근하는 친구",
+ "scene": "늦게까지 일하는 小晴이 걱정돼 {name}가 배달을 시켜 주려 하지만 이미 사장이 저녁을 산다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "小晴(회사 다니는 친구)"
+ },
+ "learner_gender": [
+  "老板",
+  "사장"
+ ],
+ "register": "chat",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "你下班了吗？",
+   "pinyin": "Nǐ xià bān le ma?",
+   "ko": "퇴근했어?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "zh": "还没呢，今天又要加班。",
+   "pinyin": "Hái méi ne, jīntiān yòu yào jiābān.",
+   "ko": "아직, 오늘 또 야근이야.",
+   "emotion": "sad"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "这么晚了，吃饭了没有？",
+   "pinyin": "Zhème wǎn le, chī fàn le méiyǒu?",
+   "ko": "이렇게 늦었는데, 밥은 먹었어?",
+   "emotion": "worried"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "zh": "没时间吃，事情太多了。",
+   "pinyin": "Méi shíjiān chī, shìqing tài duō le.",
+   "ko": "먹을 시간 없어, 일이 너무 많아.",
+   "emotion": "sad"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "那怎么行，我给你点个外卖。",
+   "pinyin": "Nà zěnme xíng, wǒ gěi nǐ diǎn ge wàimài.",
+   "ko": "그러면 안 되지, 내가 배달시켜 줄게.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "zh": "不用了，老板请我们吃。",
+   "pinyin": "Búyòng le, lǎobǎn qǐng wǒmen chī.",
+   "ko": "괜찮아, 사장님이 사 주신대.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "那你老板还不错嘛。",
+   "pinyin": "Nà nǐ lǎobǎn hái búcuò ma.",
+   "ko": "너희 사장님 꽤 괜찮네.",
+   "emotion": "amused"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "zh": "吃完还得干，我先忙了。",
+   "pinyin": "Chī wán hái děi gàn, wǒ xiān máng le.",
+   "ko": "먹고 또 일해야 해, 나 먼저 일하러 갈게.",
+   "emotion": "tsukkomi"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "下班了吗",
+   "pinyin": "xià bān le ma",
+   "ko": "퇴근했어?",
+   "when": "저녁에 직장인 친구에게 안부를 물을 때"
+  },
+  {
+   "zh": "不用了",
+   "pinyin": "búyòng le",
+   "ko": "괜찮아, 안 해도 돼",
+   "when": "상대의 호의를 사양할 때"
+  },
+  {
+   "zh": "我先忙了",
+   "pinyin": "wǒ xiān máng le",
+   "ko": "나 먼저 일하러 갈게",
+   "when": "바빠서 채팅을 끊을 때"
+  }
+ ],
+ "dictation": [
+  1,
+  6
+ ],
+ "outside": [
+  {
+   "zh": "下班",
+   "ko": "퇴근하다"
+  },
+  {
+   "zh": "加班",
+   "ko": "야근하다"
+  },
+  {
+   "zh": "晚",
+   "ko": "늦다"
+  },
+  {
+   "zh": "饭",
+   "ko": "밥"
+  },
+  {
+   "zh": "外卖",
+   "ko": "배달 음식"
+  },
+  {
+   "zh": "老板",
+   "ko": "사장"
+  }
+ ]
+}

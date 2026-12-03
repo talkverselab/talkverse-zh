@@ -1,0 +1,135 @@
+{
+ "id": "l2_new_01",
+ "level": "L2",
+ "part": "연애",
+ "title": "동아리 친구가 영화표가 한 장 남았다며 내일 보자고 톡함",
+ "scene": "같은 동아리 친구 위퉁이 영화표가 한 장 남았다는 핑계로 먼저 내일 약속을 잡는다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "雨桐(같은 동아리 친구)"
+ },
+ "learner_gender": "M",
+ "register": "chat",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "zh": "你明天有时间吗？",
+   "pinyin": "Nǐ míngtiān yǒu shíjiān ma?",
+   "ko": "너 내일 시간 돼?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "zh": "有啊，怎么了？",
+   "pinyin": "Yǒu a, zěnme le?",
+   "ko": "되지, 왜?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "zh": "我多了一张电影票，不想浪费。",
+   "pinyin": "Wǒ duō le yì zhāng diànyǐng piào, bù xiǎng làngfèi.",
+   "ko": "영화표가 한 장 남았는데 버리기 아까워서.",
+   "emotion": "stiff"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "zh": "所以我就是个凑数的？",
+   "pinyin": "Suǒyǐ wǒ jiùshì ge còushù de?",
+   "ko": "그러니까 난 그냥 머릿수 채우는 거네?",
+   "emotion": "teasing"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "zh": "你想多了，爱来不来。",
+   "pinyin": "Nǐ xiǎng duō le, ài lái bù lái.",
+   "ko": "오버하지 마, 오든지 말든지.",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "zh": "来来来，我请你喝咖啡。",
+   "pinyin": "Lái lái lái, wǒ qǐng nǐ hē kāfēi.",
+   "ko": "갈게 갈게, 커피는 내가 살게.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "zh": "这还差不多。",
+   "pinyin": "Zhè hái chàbuduō.",
+   "ko": "그래야 말이 되지.",
+   "emotion": "amused"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "zh": "不过你为什么第一个问我？",
+   "pinyin": "Búguò nǐ wèi shénme dì yī gè wèn wǒ?",
+   "ko": "근데 왜 나한테 제일 먼저 물어봤어?",
+   "emotion": "teasing"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "zh": "因为……别人我也不想问。",
+   "pinyin": "Yīnwèi…… biéren wǒ yě bù xiǎng wèn.",
+   "ko": "그게… 다른 사람한테는 묻고 싶지도 않았어.",
+   "emotion": "shy"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "zh": "那明天见，我去接你。",
+   "pinyin": "Nà míngtiān jiàn, wǒ qù jiē nǐ.",
+   "ko": "그럼 내일 봐, 내가 데리러 갈게.",
+   "emotion": "gentle"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "怎么了",
+   "pinyin": "zěnme le",
+   "ko": "왜? 무슨 일이야?",
+   "when": "상대가 갑자기 뭘 물어 와서 이유가 궁금할 때"
+  },
+  {
+   "zh": "你想多了",
+   "pinyin": "nǐ xiǎng duō le",
+   "ko": "오버하지 마, 넘겨짚지 마",
+   "when": "상대가 내 속마음을 넘겨짚을 때 시치미 떼며"
+  },
+  {
+   "zh": "爱来不来",
+   "pinyin": "ài lái bù lái",
+   "ko": "오든지 말든지",
+   "when": "아쉬운 티 안 내고 튕길 때"
+  },
+  {
+   "zh": "这还差不多",
+   "pinyin": "zhè hái chàbuduō",
+   "ko": "그래야 말이 되지",
+   "when": "상대가 태도를 고쳐서 그제야 마음에 들 때"
+  }
+ ],
+ "dictation": [
+  5,
+  7
+ ],
+ "outside": [
+  {
+   "zh": "凑数",
+   "ko": "머릿수만 채우다"
+  },
+  {
+   "zh": "电影票",
+   "ko": "영화표"
+  }
+ ]
+}

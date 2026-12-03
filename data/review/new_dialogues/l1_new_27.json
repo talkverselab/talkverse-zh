@@ -1,0 +1,140 @@
+{
+ "id": "l1_new_27",
+ "level": "L1",
+ "part": "생활",
+ "title": "비 오는 날 오지 않는 배달",
+ "scene": "비 오는 날 {name}가 시킨 배달이 한 시간째 오지 않자, 安安이 자기 집에 와서 먹으라고 한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "安安(동네 친구)"
+ },
+ "learner_gender": [
+  "拜拜",
+  "안녕(헤어질 때)"
+ ],
+ "register": "chat",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "雨这么大，我不想出门了。",
+   "pinyin": "Yǔ zhème dà, wǒ bù xiǎng chū mén le.",
+   "ko": "비가 이렇게 오니까 나가기 싫다.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "zh": "我也是，点外卖吧。",
+   "pinyin": "Wǒ yě shì, diǎn wàimài ba.",
+   "ko": "나도, 배달시켜.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "点了，一个小时了还没到。",
+   "pinyin": "Diǎn le, yí ge xiǎoshí le hái méi dào.",
+   "ko": "시켰지, 한 시간 됐는데 아직 안 왔어.",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "zh": "下雨天都这样，再等等。",
+   "pinyin": "Xià yǔ tiān dōu zhèyàng, zài děngdeng.",
+   "ko": "비 오는 날은 다 그래, 좀 더 기다려 봐.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "我快饿死了，怎么办？",
+   "pinyin": "Wǒ kuài è sǐ le, zěnme bàn?",
+   "ko": "나 배고파 죽을 것 같아, 어떡해?",
+   "emotion": "sad"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "zh": "我家有面，你过来吃？",
+   "pinyin": "Wǒ jiā yǒu miàn, nǐ guòlai chī?",
+   "ko": "우리 집에 면 있는데, 와서 먹을래?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "你家比外卖还远呢。",
+   "pinyin": "Nǐ jiā bǐ wàimài hái yuǎn ne.",
+   "ko": "너희 집이 배달보다 더 멀거든.",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "zh": "那你就饿着吧，拜拜！",
+   "pinyin": "Nà nǐ jiù è zhe ba, báibái!",
+   "ko": "그럼 그냥 굶어, 안녕!",
+   "emotion": "amused"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "点外卖",
+   "pinyin": "diǎn wàimài",
+   "ko": "배달시키다",
+   "when": "나가기 싫어서 음식을 시켜 먹을 때"
+  },
+  {
+   "zh": "再等等",
+   "pinyin": "zài děngdeng",
+   "ko": "좀 더 기다려 봐",
+   "when": "조급해하는 상대를 달랠 때"
+  },
+  {
+   "zh": "快饿死了",
+   "pinyin": "kuài è sǐ le",
+   "ko": "배고파 죽겠어",
+   "when": "배가 몹시 고플 때"
+  }
+ ],
+ "dictation": [
+  2,
+  5
+ ],
+ "outside": [
+  {
+   "zh": "雨",
+   "ko": "비"
+  },
+  {
+   "zh": "出门",
+   "ko": "집을 나서다"
+  },
+  {
+   "zh": "外卖",
+   "ko": "배달 음식"
+  },
+  {
+   "zh": "下雨",
+   "ko": "비가 오다"
+  },
+  {
+   "zh": "饿",
+   "ko": "배고프다"
+  },
+  {
+   "zh": "面",
+   "ko": "면, 국수"
+  },
+  {
+   "zh": "远",
+   "ko": "멀다"
+  },
+  {
+   "zh": "拜拜",
+   "ko": "안녕(헤어질 때)"
+  }
+ ]
+}

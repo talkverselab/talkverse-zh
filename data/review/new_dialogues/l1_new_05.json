@@ -1,0 +1,140 @@
+{
+ "id": "l1_new_05",
+ "level": "L1",
+ "part": "친구·문화",
+ "title": "처음 해 보는 음성 통화",
+ "scene": "타자가 귀찮아진 雨桐이 전화하자고 하자 {name}가 긴장해서 시간을 끈다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "雨桐(언어교류 앱에서 만난 친구)"
+ },
+ "learner_gender": [
+  "分钟",
+  "분(시간)"
+ ],
+ "register": "chat",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "zh": "打字好累，能打电话吗？",
+   "pinyin": "Dǎ zì hǎo lèi, néng dǎ diànhuà ma?",
+   "ko": "타자 치기 힘들다, 전화해도 돼?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "zh": "现在吗？我有点紧张。",
+   "pinyin": "Xiànzài ma? Wǒ yǒudiǎn jǐnzhāng.",
+   "ko": "지금? 나 좀 긴장되는데.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "zh": "怕什么，我又不吃人。",
+   "pinyin": "Pà shénme, wǒ yòu bù chī rén.",
+   "ko": "뭐가 무서워, 내가 잡아먹는 것도 아닌데.",
+   "emotion": "amused"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "zh": "我中文说得很慢。",
+   "pinyin": "Wǒ Zhōngwén shuō de hěn màn.",
+   "ko": "나 중국어 말하는 거 엄청 느려.",
+   "emotion": "shy"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "zh": "没关系，我慢慢听。",
+   "pinyin": "Méi guānxi, wǒ mànmàn tīng.",
+   "ko": "괜찮아, 내가 천천히 들을게.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "zh": "那等我一下，我找耳机。",
+   "pinyin": "Nà děng wǒ yíxià, wǒ zhǎo ěrjī.",
+   "ko": "그럼 잠깐만, 이어폰 좀 찾고.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "zh": "快点，我给你三分钟。",
+   "pinyin": "Kuài diǎn, wǒ gěi nǐ sān fēnzhōng.",
+   "ko": "빨리 해, 삼 분 준다.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "zh": "好了好了，你打过来吧！",
+   "pinyin": "Hǎo le hǎo le, nǐ dǎ guòlai ba!",
+   "ko": "됐어 됐어, 전화 걸어!",
+   "emotion": "excited"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "怕什么",
+   "pinyin": "pà shénme",
+   "ko": "뭐가 무서워",
+   "when": "겁내는 상대에게 괜찮다고 등 떠밀 때"
+  },
+  {
+   "zh": "没关系",
+   "pinyin": "méi guānxi",
+   "ko": "괜찮아",
+   "when": "상대가 미안해하거나 걱정할 때 안심시키면서"
+  },
+  {
+   "zh": "等我一下",
+   "pinyin": "děng wǒ yíxià",
+   "ko": "잠깐만 기다려",
+   "when": "잠깐 자리를 비우거나 준비가 필요할 때"
+  }
+ ],
+ "dictation": [
+  3,
+  6
+ ],
+ "outside": [
+  {
+   "zh": "打字",
+   "ko": "타자를 치다"
+  },
+  {
+   "zh": "累",
+   "ko": "피곤하다"
+  },
+  {
+   "zh": "紧张",
+   "ko": "긴장하다"
+  },
+  {
+   "zh": "怕",
+   "ko": "무서워하다"
+  },
+  {
+   "zh": "中文",
+   "ko": "중국어"
+  },
+  {
+   "zh": "慢",
+   "ko": "느리다"
+  },
+  {
+   "zh": "耳机",
+   "ko": "이어폰"
+  },
+  {
+   "zh": "分钟",
+   "ko": "분(시간)"
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "id": "l1_new_24",
+ "level": "L1",
+ "part": "생활",
+ "title": "오늘 내가 만든 점심",
+ "scene": "{name}가 직접 만든 요리 사진을 보내는데 小美는 그게 뭔지 알아보지 못한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "小美(친한 친구)"
+ },
+ "learner_gender": [
+  "发",
+  "보내다, (월급이) 나오다"
+ ],
+ "register": "chat",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "你看，我今天做的饭。",
+   "pinyin": "Nǐ kàn, wǒ jīntiān zuò de fàn.",
+   "ko": "봐 봐, 내가 오늘 만든 밥이야.",
+   "emotion": "excited"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "zh": "这黑黑的是什么东西？",
+   "pinyin": "Zhè hēihēi de shì shénme dōngxi?",
+   "ko": "이 시커먼 건 뭐야?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "是鸡蛋啊，看不出来吗？",
+   "pinyin": "Shì jīdàn a, kàn bu chūlái ma?",
+   "ko": "계란이잖아, 안 보여?",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "zh": "看不出来，你吃了没事吧？",
+   "pinyin": "Kàn bu chūlái, nǐ chī le méi shì ba?",
+   "ko": "안 보여, 너 먹고 괜찮은 거지?",
+   "emotion": "worried"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "味道还可以，就是有点苦。",
+   "pinyin": "Wèidào hái kěyǐ, jiùshì yǒudiǎn kǔ.",
+   "ko": "맛은 괜찮아, 좀 쓸 뿐이야.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "zh": "下次还是点外卖吧。",
+   "pinyin": "Xià cì háishi diǎn wàimài ba.",
+   "ko": "다음엔 그냥 배달시켜.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "不，明天我再做一次！",
+   "pinyin": "Bù, míngtiān wǒ zài zuò yí cì!",
+   "ko": "아니, 내일 한 번 더 만들 거야!",
+   "emotion": "excited"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "zh": "那你加油，别发给我看了。",
+   "pinyin": "Nà nǐ jiāyóu, bié fā gěi wǒ kàn le.",
+   "ko": "그럼 힘내, 나한텐 보내지 말고.",
+   "emotion": "amused"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "看不出来",
+   "pinyin": "kàn bu chūlái",
+   "ko": "알아볼 수가 없어",
+   "when": "봐도 뭔지 모르겠을 때"
+  },
+  {
+   "zh": "还可以",
+   "pinyin": "hái kěyǐ",
+   "ko": "그럭저럭 괜찮아",
+   "when": "아주 좋진 않지만 나쁘지 않을 때"
+  },
+  {
+   "zh": "加油",
+   "pinyin": "jiāyóu",
+   "ko": "힘내, 파이팅",
+   "when": "상대를 응원할 때"
+  }
+ ],
+ "dictation": [
+  3,
+  5
+ ],
+ "outside": [
+  {
+   "zh": "饭",
+   "ko": "밥"
+  },
+  {
+   "zh": "黑",
+   "ko": "검다"
+  },
+  {
+   "zh": "鸡蛋",
+   "ko": "계란"
+  },
+  {
+   "zh": "味道",
+   "ko": "맛"
+  },
+  {
+   "zh": "苦",
+   "ko": "쓰다(맛)"
+  },
+  {
+   "zh": "下次",
+   "ko": "다음번"
+  },
+  {
+   "zh": "外卖",
+   "ko": "배달 음식"
+  },
+  {
+   "zh": "加油",
+   "ko": "힘내다"
+  },
+  {
+   "zh": "发",
+   "ko": "보내다, (월급이) 나오다"
+  }
+ ]
+}

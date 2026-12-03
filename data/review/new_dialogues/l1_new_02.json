@@ -1,0 +1,136 @@
+{
+ "id": "l1_new_02",
+ "level": "L1",
+ "part": "친구·문화",
+ "title": "답장이 늦은 이유",
+ "scene": "어젯밤 답장을 못 받은 浩然이 따지자 {name}가 휴대폰을 쥔 채 잠들었다고 털어놓는다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "浩然(자주 채팅하는 친구)"
+ },
+ "learner_gender": [
+  "杯",
+  "잔, 컵"
+ ],
+ "register": "chat",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "zh": "你昨晚怎么不回我？",
+   "pinyin": "Nǐ zuówǎn zěnme bù huí wǒ?",
+   "ko": "너 어젯밤에 왜 답장 안 했어?",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "zh": "对不起，我睡着了。",
+   "pinyin": "Duìbuqǐ, wǒ shuìzháo le.",
+   "ko": "미안, 잠들어 버렸어.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "zh": "才九点你就睡了？",
+   "pinyin": "Cái jiǔ diǎn nǐ jiù shuì le?",
+   "ko": "겨우 아홉 시에 잤다고?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "zh": "我太累了，手机还在手里。",
+   "pinyin": "Wǒ tài lèi le, shǒujī hái zài shǒu li.",
+   "ko": "너무 피곤했어, 휴대폰도 손에 쥔 채였어.",
+   "emotion": "sad"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "zh": "我等了你一个晚上。",
+   "pinyin": "Wǒ děng le nǐ yí ge wǎnshang.",
+   "ko": "나 밤새 너 기다렸단 말이야.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "zh": "真的假的？我请你喝奶茶。",
+   "pinyin": "Zhēn de jiǎ de? Wǒ qǐng nǐ hē nǎichá.",
+   "ko": "진짜야? 내가 밀크티 살게.",
+   "emotion": "surprised"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "zh": "好吧，那我要大杯的。",
+   "pinyin": "Hǎo ba, nà wǒ yào dà bēi de.",
+   "ko": "좋아, 그럼 난 큰 걸로.",
+   "emotion": "amused"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "zh": "没问题，明天见！",
+   "pinyin": "Méi wèntí, míngtiān jiàn!",
+   "ko": "문제없지, 내일 봐!",
+   "emotion": "cheerful"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "真的假的",
+   "pinyin": "zhēn de jiǎ de",
+   "ko": "진짜야? 정말?",
+   "when": "믿기 어려운 말을 듣고 되물을 때"
+  },
+  {
+   "zh": "没问题",
+   "pinyin": "méi wèntí",
+   "ko": "문제없어",
+   "when": "부탁이나 조건을 흔쾌히 받아들일 때"
+  },
+  {
+   "zh": "明天见",
+   "pinyin": "míngtiān jiàn",
+   "ko": "내일 봐",
+   "when": "내일 만날 사람과 헤어질 때"
+  }
+ ],
+ "dictation": [
+  6,
+  8
+ ],
+ "outside": [
+  {
+   "zh": "昨晚",
+   "ko": "어젯밤"
+  },
+  {
+   "zh": "九",
+   "ko": "아홉"
+  },
+  {
+   "zh": "累",
+   "ko": "피곤하다"
+  },
+  {
+   "zh": "手机",
+   "ko": "휴대폰"
+  },
+  {
+   "zh": "假",
+   "ko": "거짓"
+  },
+  {
+   "zh": "奶茶",
+   "ko": "밀크티"
+  },
+  {
+   "zh": "杯",
+   "ko": "잔, 컵"
+  }
+ ]
+}

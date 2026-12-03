@@ -1,0 +1,237 @@
+{
+ "id": "l3_new_34",
+ "level": "L3",
+ "part": "학교·직장",
+ "title": "학교 앞 카페에 알바 자리를 물어보러 간 날",
+ "scene": "학교 앞 작은 카페에 {name}이 주말 아르바이트를 구하는지 물어보러 들어간다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "店长(카페 점장)"
+ },
+ "learner_gender": "F",
+ "register": "polite",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "你好，请问你们这里还招兼职吗？",
+   "pinyin": "Nǐ hǎo, qǐngwèn nǐmen zhèlǐ hái zhāo jiānzhí ma?",
+   "ko": "안녕하세요, 혹시 여기 아직 아르바이트 구하시나요?",
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "zh": "招啊，你是学生吧？以前做过吗？",
+   "pinyin": "Zhāo a, nǐ shì xuésheng ba? Yǐqián zuò guò ma?",
+   "ko": "구하죠. 학생이죠? 전에 해 본 적 있어요?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "没做过，不过我学东西很快的。",
+   "pinyin": "Méi zuò guò, búguò wǒ xué dōngxi hěn kuài de.",
+   "ko": "해 본 적은 없는데, 저 뭐든 빨리 배워요.",
+   "emotion": "shy"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "zh": "那你一个星期能来几天？周末可以吗？",
+   "pinyin": "Nà nǐ yí ge xīngqī néng lái jǐ tiān? Zhōumò kěyǐ ma?",
+   "ko": "그럼 일주일에 며칠 나올 수 있어요? 주말도 돼요?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "周末都可以，平时星期二和星期四下午没课。",
+   "pinyin": "Zhōumò dōu kěyǐ, píngshí xīngqī'èr hé xīngqīsì xiàwǔ méi kè.",
+   "ko": "주말은 다 돼요. 평일엔 화요일이랑 목요일 오후에 수업이 없고요.",
+   "emotion": "polite"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "zh": "周末正好缺人。我们这里一个小时二十块，可以接受吗？",
+   "pinyin": "Zhōumò zhènghǎo quē rén. Wǒmen zhèlǐ yí ge xiǎoshí èr shí kuài, kěyǐ jiēshòu ma?",
+   "ko": "주말에 마침 사람이 모자랐어요. 우리는 시간당 20위안인데 괜찮아요?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "可以可以。那我主要做什么呢？",
+   "pinyin": "Kěyǐ kěyǐ. Nà wǒ zhǔyào zuò shénme ne?",
+   "ko": "네, 괜찮아요. 그럼 저는 주로 뭘 하면 되나요?",
+   "emotion": "excited"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "zh": "刚开始就是点单、收拾桌子，咖啡以后慢慢教你。",
+   "pinyin": "Gāng kāishǐ jiùshì diǎn dān, shōushi zhuōzi, kāfēi yǐhòu mànmàn jiāo nǐ.",
+   "ko": "처음엔 주문받고 테이블 치우는 거예요. 커피는 나중에 천천히 가르쳐 줄게요.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "zh": "好的。对了，我有个小问题，不知道该不该问。",
+   "pinyin": "Hǎo de. Duì le, wǒ yǒu ge xiǎo wèntí, bù zhīdao gāi bu gāi wèn.",
+   "ko": "네. 참, 작은 질문이 하나 있는데 여쭤봐도 될지 모르겠어요.",
+   "emotion": "shy"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "zh": "没事，你说吧，别不好意思。",
+   "pinyin": "Méishì, nǐ shuō ba, bié bùhǎoyìsi.",
+   "ko": "괜찮아요, 말해 봐요. 어려워하지 말고.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "zh": "上班的时候，可以免费喝咖啡吗？",
+   "pinyin": "Shàngbān de shíhou, kěyǐ miǎnfèi hē kāfēi ma?",
+   "ko": "일할 때 커피를 공짜로 마셔도 되나요?",
+   "emotion": "shy"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "zh": "你到底是来上班的，还是来喝咖啡的？",
+   "pinyin": "Nǐ dàodǐ shì lái shàngbān de, háishi lái hē kāfēi de?",
+   "ko": "대체 일하러 오는 거예요, 커피 마시러 오는 거예요?",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "zh": "不好意思，我就是随便问问。",
+   "pinyin": "Bùhǎoyìsi, wǒ jiùshì suíbiàn wènwen.",
+   "ko": "죄송해요, 그냥 한번 여쭤본 거예요.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "zh": "逗你的，一天可以喝一杯。星期六早上九点，别迟到。",
+   "pinyin": "Dòu nǐ de, yì tiān kěyǐ hē yì bēi. Xīngqīliù zǎoshang jiǔ diǎn, bié chídào.",
+   "ko": "농담이에요. 하루에 한 잔은 마셔도 돼요. 토요일 아침 아홉 시, 늦지 말고요.",
+   "emotion": "amused"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "zh": "太好了，谢谢店长，我一定准时到！",
+   "pinyin": "Tài hǎo le, xièxie diànzhǎng, wǒ yídìng zhǔnshí dào!",
+   "ko": "잘됐다! 감사합니다, 점장님. 꼭 시간 맞춰 올게요!",
+   "emotion": "excited"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "学东西很快",
+   "pinyin": "Xué dōngxi hěn kuài",
+   "ko": "뭐든 빨리 배운다",
+   "when": "경험은 없지만 잘할 수 있다고 내세울 때"
+  },
+  {
+   "zh": "正好缺人",
+   "pinyin": "Zhènghǎo quē rén",
+   "ko": "마침 사람이 모자라다",
+   "when": "때가 딱 맞아떨어졌다고 할 때(正好)"
+  },
+  {
+   "zh": "可以接受吗",
+   "pinyin": "Kěyǐ jiēshòu ma",
+   "ko": "괜찮으세요?",
+   "when": "조건을 내놓고 받아들일 수 있는지 물을 때"
+  },
+  {
+   "zh": "不知道该不该问",
+   "pinyin": "Bù zhīdao gāi bu gāi wèn",
+   "ko": "물어봐도 될지 모르겠다",
+   "when": "조심스러운 질문을 꺼내기 전에"
+  },
+  {
+   "zh": "你说吧",
+   "pinyin": "Nǐ shuō ba",
+   "ko": "말해 봐",
+   "when": "상대가 머뭇거릴 때 편하게 말하라고 할 때"
+  },
+  {
+   "zh": "随便问问",
+   "pinyin": "Suíbiàn wènwen",
+   "ko": "그냥 한번 물어본 거다",
+   "when": "질문이 민망해져서 얼버무릴 때"
+  },
+  {
+   "zh": "逗你的",
+   "pinyin": "Dòu nǐ de",
+   "ko": "농담이야",
+   "when": "놀린 뒤에 장난이었다고 밝힐 때"
+  }
+ ],
+ "dictation": [
+  9,
+  14
+ ],
+ "outside": [
+  {
+   "zh": "免费",
+   "ko": "공짜"
+  },
+  {
+   "zh": "兼职",
+   "ko": "아르바이트"
+  },
+  {
+   "zh": "准时",
+   "ko": "제시간에"
+  },
+  {
+   "zh": "平时",
+   "ko": "평소"
+  },
+  {
+   "zh": "招",
+   "ko": "(사람을) 뽑다"
+  },
+  {
+   "zh": "星期二",
+   "ko": "화요일"
+  },
+  {
+   "zh": "星期六",
+   "ko": "토요일"
+  },
+  {
+   "zh": "星期四",
+   "ko": "목요일"
+  },
+  {
+   "zh": "桌子",
+   "ko": "테이블, 탁자"
+  },
+  {
+   "zh": "点单",
+   "ko": "주문을 받다, 주문하다"
+  },
+  {
+   "zh": "缺",
+   "ko": "모자라다"
+  },
+  {
+   "zh": "课",
+   "ko": "수업"
+  },
+  {
+   "zh": "逗",
+   "ko": "놀리다"
+  }
+ ]
+}

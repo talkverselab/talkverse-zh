@@ -1,0 +1,136 @@
+{
+ "id": "l1_new_37",
+ "level": "L1",
+ "part": "일·공부",
+ "title": "내일이 시험인데",
+ "scene": "시험 전날 밤, 둘 다 공부를 시작도 안 한 걸 알고 같이 밤새기로 내기를 한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "子涵(같은 과 친구)"
+ },
+ "learner_gender": [
+  "迟到",
+  "지각하다"
+ ],
+ "register": "chat",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "zh": "明天考试，你准备好了吗？",
+   "pinyin": "Míngtiān kǎoshì, nǐ zhǔnbèi hǎo le ma?",
+   "ko": "내일 시험인데, 준비 다 했어?",
+   "emotion": "worried"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "zh": "别提了，我还没开始看。",
+   "pinyin": "Bié tí le, wǒ hái méi kāishǐ kàn.",
+   "ko": "말도 마, 아직 시작도 안 했어.",
+   "emotion": "sad"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "zh": "那太好了，我也是。",
+   "pinyin": "Nà tài hǎo le, wǒ yě shì.",
+   "ko": "그럼 잘됐네, 나도야.",
+   "emotion": "amused"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "zh": "那我们今晚一起看书吧。",
+   "pinyin": "Nà wǒmen jīnwǎn yìqǐ kàn shū ba.",
+   "ko": "그럼 우리 오늘 밤에 같이 공부하자.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "zh": "行，谁先睡谁请吃饭。",
+   "pinyin": "Xíng, shéi xiān shuì shéi qǐng chī fàn.",
+   "ko": "좋아, 먼저 자는 사람이 밥 사기.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "zh": "来就来，我今晚不睡了。",
+   "pinyin": "Lái jiù lái, wǒ jīnwǎn bú shuì le.",
+   "ko": "해 보자, 나 오늘 밤 안 잔다.",
+   "emotion": "excited"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "zh": "话别说太早，九点见。",
+   "pinyin": "Huà bié shuō tài zǎo, jiǔ diǎn jiàn.",
+   "ko": "큰소리는 아직 일러, 아홉 시에 봐.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "zh": "九点见，你别迟到！",
+   "pinyin": "Jiǔ diǎn jiàn, nǐ bié chídào!",
+   "ko": "아홉 시에 봐, 늦지 마!",
+   "emotion": "cheerful"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "准备好了吗",
+   "pinyin": "zhǔnbèi hǎo le ma",
+   "ko": "준비 다 됐어?",
+   "when": "시험이나 일을 앞두고 준비 상태를 물을 때"
+  },
+  {
+   "zh": "别提了",
+   "pinyin": "bié tí le",
+   "ko": "말도 마",
+   "when": "생각하기도 싫은 일을 물어 왔을 때"
+  },
+  {
+   "zh": "来就来",
+   "pinyin": "lái jiù lái",
+   "ko": "해 보자, 덤벼",
+   "when": "내기나 도전을 받아들일 때"
+  }
+ ],
+ "dictation": [
+  1,
+  2
+ ],
+ "outside": [
+  {
+   "zh": "考试",
+   "ko": "시험"
+  },
+  {
+   "zh": "提",
+   "ko": "말을 꺼내다"
+  },
+  {
+   "zh": "书",
+   "ko": "책"
+  },
+  {
+   "zh": "饭",
+   "ko": "밥"
+  },
+  {
+   "zh": "早",
+   "ko": "이르다, 일찍"
+  },
+  {
+   "zh": "九",
+   "ko": "아홉"
+  },
+  {
+   "zh": "迟到",
+   "ko": "지각하다"
+  }
+ ]
+}

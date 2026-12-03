@@ -1,0 +1,217 @@
+{
+ "id": "l3_new_28",
+ "level": "L3",
+ "part": "학교·직장",
+ "title": "시험 전날 밤 도서관에서 벼락치기",
+ "scene": "시험 전날 밤 도서관, 책을 3장까지밖에 못 본 {name}에게 쯔한이 정리 노트를 빌려준다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "梓涵(같은 과 친구)"
+ },
+ "learner_gender": "M",
+ "register": "casual",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "zh": "{name}，明天就考试了，你复习得怎么样了？",
+   "pinyin": "{name}, míngtiān jiù kǎoshì le, nǐ fùxí de zěnmeyàng le?",
+   "ko": "{name}, 내일이 시험인데 공부 얼마나 했어?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "zh": "别问了，书我才看到第三章。",
+   "pinyin": "Bié wèn le, shū wǒ cái kàndào dì sān zhāng.",
+   "ko": "묻지 마. 책 이제 겨우 3장까지 봤어.",
+   "emotion": "sad"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "zh": "第三章？一共有十二章啊！",
+   "pinyin": "Dì sān zhāng? Yígòng yǒu shí èr zhāng a!",
+   "ko": "3장? 전부 열두 장이잖아!",
+   "emotion": "surprised"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "zh": "我知道，所以今天晚上我不打算睡了。",
+   "pinyin": "Wǒ zhīdao, suǒyǐ jīntiān wǎnshang wǒ bù dǎsuan shuì le.",
+   "ko": "알아. 그래서 오늘 밤은 안 자려고.",
+   "emotion": "stiff"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "zh": "你平时都干嘛去了？",
+   "pinyin": "Nǐ píngshí dōu gàn má qù le?",
+   "ko": "너 평소엔 뭐 하고 다닌 거야?",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "zh": "我每天都想着明天再看，结果一拖就拖到了今天。",
+   "pinyin": "Wǒ měitiān dōu xiǎng zhe míngtiān zài kàn, jiéguǒ yì tuō jiù tuō dào le jīntiān.",
+   "ko": "매일 내일 봐야지 했는데, 미루고 미루다 보니 오늘이 됐어.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "zh": "真拿你没办法。给，这是我划的重点，先借你。",
+   "pinyin": "Zhēn ná nǐ méi bànfǎ. Gěi, zhè shì wǒ huà de zhòngdiǎn, xiānjiè nǐ.",
+   "ko": "너 진짜 못 말린다. 자, 이거 내가 정리한 요점이야. 일단 빌려줄게.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "zh": "你真是我的救命恩人！等等，怎么这么厚？",
+   "pinyin": "Nǐ zhēnshì wǒ de jiùmìng ēnrén! Děngdeng, zěnme zhème hòu?",
+   "ko": "넌 진짜 내 생명의 은인이야! 잠깐, 근데 왜 이렇게 두꺼워?",
+   "emotion": "excited:你真是我的救命恩人！|surprised:等等，怎么这么厚？"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "zh": "老师上课说了，这些都有可能考。",
+   "pinyin": "Lǎoshī shàngkè shuō le, zhèxiē dōu yǒu kěnéng kǎo.",
+   "ko": "교수님이 수업 때 이거 다 나올 수 있다고 하셨어.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "zh": "这哪是重点，这不就是整本书吗？",
+   "pinyin": "Zhè nǎ shì zhòngdiǎn, zhè bú jiùshì zhěngběnshū ma?",
+   "ko": "이게 어디 요점이야. 그냥 책 한 권 전체잖아?",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "zh": "那你看不看？不看还给我。",
+   "pinyin": "Nà nǐ kàn bu kàn? Bú kàn huán gěi wǒ.",
+   "ko": "그래서 볼 거야 말 거야? 안 볼 거면 돌려줘.",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "zh": "看看看！考完我请你喝一个星期的咖啡。",
+   "pinyin": "Kàn kàn kàn! Kǎo wán wǒ qǐng nǐ hē yí ge xīngqī de kāfēi.",
+   "ko": "볼게 볼게! 시험 끝나면 일주일 동안 커피 살게.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "zh": "这可是你说的。来，从第四章开始，我陪你看。",
+   "pinyin": "Zhè kěshì nǐ shuō de. Lái, cóng dì sì zhāng kāishǐ, wǒ péi nǐ kàn.",
+   "ko": "그 말 네가 한 거다. 자, 4장부터 시작해. 내가 같이 봐 줄게.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "zh": "有你在，我觉得我还能抢救一下。",
+   "pinyin": "Yǒu nǐ zài, wǒ juéde wǒ hái néng qiǎngjiù yíxià.",
+   "ko": "네가 있으니까 나 아직 살아날 가망이 있는 것 같아.",
+   "emotion": "amused"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "别问了",
+   "pinyin": "Bié wèn le",
+   "ko": "묻지 마",
+   "when": "대답하기 창피하거나 괴로울 때"
+  },
+  {
+   "zh": "干嘛去了",
+   "pinyin": "Gàn má qù le",
+   "ko": "뭐 하고 다녔어",
+   "when": "할 일을 안 해 둔 상대를 타박할 때"
+  },
+  {
+   "zh": "一拖就拖到了今天",
+   "pinyin": "Yì tuō jiù tuō dào le jīntiān",
+   "ko": "미루다 보니 오늘이 됐다",
+   "when": "일을 계속 미뤘다고 털어놓을 때(一…就…)"
+  },
+  {
+   "zh": "真拿你没办法",
+   "pinyin": "Zhēn ná nǐ méi bànfǎ",
+   "ko": "너 진짜 못 말린다",
+   "when": "한심해하면서도 결국 도와줄 때"
+  },
+  {
+   "zh": "救命恩人",
+   "pinyin": "Jiùmìng ēnrén",
+   "ko": "생명의 은인",
+   "when": "크게 도움받고 과장해서 고마워할 때"
+  },
+  {
+   "zh": "这可是你说的",
+   "pinyin": "Zhè kěshì nǐ shuō de",
+   "ko": "그 말 네가 한 거다",
+   "when": "상대의 약속을 못 박아 둘 때"
+  },
+  {
+   "zh": "抢救一下",
+   "pinyin": "Qiǎngjiù yíxià",
+   "ko": "(아직) 살려 볼 만하다",
+   "when": "망한 줄 알았던 일에 가망이 보일 때 농담으로"
+  }
+ ],
+ "dictation": [
+  7,
+  13
+ ],
+ "outside": [
+  {
+   "zh": "上课",
+   "ko": "수업하다"
+  },
+  {
+   "zh": "划",
+   "ko": "(줄을 그어) 표시하다"
+  },
+  {
+   "zh": "厚",
+   "ko": "두껍다"
+  },
+  {
+   "zh": "复习",
+   "ko": "복습하다, 시험공부하다"
+  },
+  {
+   "zh": "平时",
+   "ko": "평소"
+  },
+  {
+   "zh": "拖",
+   "ko": "미루다"
+  },
+  {
+   "zh": "救命恩人",
+   "ko": "생명의 은인"
+  },
+  {
+   "zh": "整",
+   "ko": "통째, 전체"
+  },
+  {
+   "zh": "考",
+   "ko": "시험 보다"
+  },
+  {
+   "zh": "考试",
+   "ko": "시험"
+  }
+ ]
+}

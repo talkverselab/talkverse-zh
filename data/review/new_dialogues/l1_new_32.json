@@ -1,0 +1,124 @@
+{
+ "id": "l1_new_32",
+ "level": "L1",
+ "part": "여행",
+ "title": "기차 출발 오 분 전",
+ "scene": "기차가 곧 떠나는데 {name}는 아직 역에서 뛰고 있고, 먼저 탄 丽丽가 재촉한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "丽丽(같이 여행 가는 친구)"
+ },
+ "learner_gender": [
+  "车厢",
+  "(기차) 객차"
+ ],
+ "register": "chat",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "zh": "你上车了吗？快开了。",
+   "pinyin": "Nǐ shàng chē le ma? Kuài kāi le.",
+   "ko": "너 탔어? 곧 출발해.",
+   "emotion": "worried"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "zh": "还没，我还在跑！",
+   "pinyin": "Hái méi, wǒ hái zài pǎo!",
+   "ko": "아직, 나 아직 뛰는 중이야!",
+   "emotion": "shout"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "zh": "只有五分钟了，快点！",
+   "pinyin": "Zhǐ yǒu wǔ fēnzhōng le, kuài diǎn!",
+   "ko": "오 분밖에 안 남았어, 빨리!",
+   "emotion": "shout"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "zh": "我看到车了，等等我！",
+   "pinyin": "Wǒ kàndào chē le, děngdeng wǒ!",
+   "ko": "기차 보인다, 나 좀 기다려 줘!",
+   "emotion": "excited"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "zh": "我说了不算，车不等人啊。",
+   "pinyin": "Wǒ shuō le bú suàn, chē bù děng rén a.",
+   "ko": "내 맘대로 되나, 기차는 사람 안 기다려.",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "zh": "上来了，累死我了。",
+   "pinyin": "Shànglai le, lèi sǐ wǒ le.",
+   "ko": "탔다, 힘들어 죽겠네.",
+   "emotion": "sad"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "zh": "太好了，你在几号车厢？",
+   "pinyin": "Tài hǎo le, nǐ zài jǐ hào chēxiāng?",
+   "ko": "다행이다, 너 몇 호차야?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "zh": "不知道，我先坐下再说。",
+   "pinyin": "Bù zhīdào, wǒ xiān zuò xià zài shuō.",
+   "ko": "몰라, 일단 앉고 나서 얘기해.",
+   "emotion": "neutral"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "快点",
+   "pinyin": "kuài diǎn",
+   "ko": "빨리",
+   "when": "상대를 재촉할 때"
+  },
+  {
+   "zh": "累死我了",
+   "pinyin": "lèi sǐ wǒ le",
+   "ko": "힘들어 죽겠어",
+   "when": "몹시 지쳤을 때"
+  },
+  {
+   "zh": "再说",
+   "pinyin": "zài shuō",
+   "ko": "~하고 나서 얘기하자",
+   "when": "급한 것부터 하고 나머지는 미룰 때"
+  }
+ ],
+ "dictation": [
+  3,
+  6
+ ],
+ "outside": [
+  {
+   "zh": "分钟",
+   "ko": "분(시간)"
+  },
+  {
+   "zh": "不算",
+   "ko": "셈에 넣지 않다, 소용없다"
+  },
+  {
+   "zh": "累",
+   "ko": "피곤하다"
+  },
+  {
+   "zh": "车厢",
+   "ko": "(기차) 객차"
+  }
+ ]
+}

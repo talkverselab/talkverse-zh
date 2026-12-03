@@ -1,0 +1,209 @@
+{
+ "id": "l3_new_16",
+ "level": "L3",
+ "part": "친구",
+ "title": "한 달째 연락 없던 친구를 길에서 붙잡은 날",
+ "scene": "한 달 동안 답장도 전화도 없던 친구가 길에서 학습자를 보고 슬쩍 피하려다 붙잡힌다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "婷婷(오랜 친구)"
+ },
+ "learner_gender": "F",
+ "register": "casual",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "婷婷！站住，你看见我跑什么啊？",
+   "pinyin": "Tíngting! Zhànzhù, nǐ kànjiàn wǒ pǎo shénme a?",
+   "ko": "팅팅! 거기 서. 나 보고 왜 도망가?",
+   "emotion": "shout"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "zh": "我没跑啊，我就是突然想起来有点急事。",
+   "pinyin": "Wǒ méi pǎo a, wǒ jiùshì tūrán xiǎng qǐlái yǒudiǎn jíshì.",
+   "ko": "도망 안 갔어. 그냥 갑자기 급한 일이 생각나서.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "少来，一个月不回我消息，电话也不接，你到底怎么了？",
+   "pinyin": "Shǎo lái, yí gè yuè bù huí wǒ xiāoxi, diànhuà yě bù jiē, nǐ dàodǐ zěnme le?",
+   "ko": "웃기지 마. 한 달 동안 답장도 없고 전화도 안 받고, 너 대체 왜 그래?",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "zh": "没怎么，就是最近比较忙。",
+   "pinyin": "Méi zěnme, jiùshì zuìjìn bǐjiào máng.",
+   "ko": "아무 일 없어. 그냥 요즘 좀 바빴어.",
+   "emotion": "stiff"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "忙到回一个字都没空？我还以为我哪里得罪你了。",
+   "pinyin": "Máng dào huí yí gè zì dōu méi kòng? Wǒ hái yǐwéi wǒ nǎlǐ dézuì nǐ le.",
+   "ko": "한 글자 답할 틈도 없이 바빴어? 난 내가 너한테 뭘 잘못한 줄 알았잖아.",
+   "emotion": "sad"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "zh": "不是你的问题，是我自己不想见人。",
+   "pinyin": "Bú shì nǐ de wèntí, shì wǒ zìjǐ bù xiǎng jiàn rén.",
+   "ko": "네 탓 아니야. 내가 그냥 사람을 만나기 싫었어.",
+   "emotion": "sad"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "出什么事了？你不说我今天就不让你走。",
+   "pinyin": "Chū shénme shì le? Nǐ bù shuō wǒ jīntiān jiù bú ràng nǐ zǒu.",
+   "ko": "무슨 일 있었어? 말 안 하면 오늘 너 안 보내 준다.",
+   "emotion": "worried"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "zh": "我上个月被公司开了，到现在还没找到新工作。",
+   "pinyin": "Wǒ shàng gè yuè bèi gōngsī kāi le, dào xiànzài hái méi zhǎodào xīn gōngzuò.",
+   "ko": "나 지난달에 회사에서 잘렸어. 아직도 새 일자리를 못 구했고.",
+   "emotion": "sad"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "zh": "就因为这个？这有什么不能跟我说的！",
+   "pinyin": "Jiù yīnwèi zhège? Zhè yǒu shénme bù néng gēn wǒ shuō de!",
+   "ko": "고작 그것 때문에? 그게 나한테 말 못 할 일이야!",
+   "emotion": "surprised"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "zh": "你们都过得那么好，我觉得说出来特别丢人。",
+   "pinyin": "Nǐmen dōu guò de nàme hǎo, wǒ juéde shuō chūlái tèbié diūrén.",
+   "ko": "너희는 다 그렇게 잘 지내는데, 말하려니 너무 창피했어.",
+   "emotion": "shy"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "zh": "丢什么人啊，我去年不也在家躺了三个月吗？",
+   "pinyin": "Diū shénme rén a, wǒ qùnián bù yě zài jiā tǎng le sān gè yuè ma?",
+   "ko": "창피하긴 뭐가 창피해. 나도 작년에 집에서 석 달을 누워만 있었잖아.",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "zh": "那不一样，你那时候至少还有心情出来吃饭。",
+   "pinyin": "Nà bù yíyàng, nǐ nà shíhou zhìshǎo hái yǒu xīnqíng chūlái chī fàn.",
+   "ko": "그거랑은 다르지. 넌 그때 적어도 나와서 밥 먹을 기분은 있었잖아.",
+   "emotion": "sad"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "zh": "那是因为你每个星期都把我拉出去，现在该我拉你了。",
+   "pinyin": "Nà shì yīnwèi nǐ měi gè xīngqī dōu bǎ wǒ lā chūqù, xiànzài gāi wǒ lā nǐ le.",
+   "ko": "그건 네가 매주 날 끌고 나가 줘서 그런 거야. 이젠 내가 널 끌고 나갈 차례고.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "zh": "你别对我这么好，我本来没想哭的。",
+   "pinyin": "Nǐ bié duì wǒ zhème hǎo, wǒ běnlái méi xiǎng kū de.",
+   "ko": "나한테 이렇게 잘해 주지 마. 울 생각 없었단 말이야.",
+   "emotion": "sad"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "zh": "想哭就哭，哭完我带你去吃火锅，我请。",
+   "pinyin": "Xiǎng kū jiù kū, kū wán wǒ dài nǐ qù chī huǒguō, wǒ qǐng.",
+   "ko": "울고 싶으면 울어. 다 울면 훠궈 먹으러 가자. 내가 살게.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "zh": "那我要吃好多肉，把这个月的份都吃回来。",
+   "pinyin": "Nà wǒ yào chī hǎo duō ròu, bǎ zhège yuè de fèn dōu chī huílái.",
+   "ko": "그럼 나 고기 엄청 먹을 거야. 이번 달에 못 먹은 것까지 다 먹을 거야.",
+   "emotion": "cheerful"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "少来",
+   "pinyin": "shǎo lái",
+   "ko": "웃기지 마, 그런 소리 마",
+   "when": "뻔한 핑계나 둘러대는 말을 받아칠 때"
+  },
+  {
+   "zh": "得罪你",
+   "pinyin": "dézuì nǐ",
+   "ko": "네 기분을 상하게 하다",
+   "when": "내가 뭘 잘못해서 상대가 토라졌나 싶을 때"
+  },
+  {
+   "zh": "出什么事了",
+   "pinyin": "chū shénme shì le",
+   "ko": "무슨 일 있었어?",
+   "when": "상대에게 안 좋은 일이 생긴 것 같을 때"
+  },
+  {
+   "zh": "这有什么不能跟我说的",
+   "pinyin": "zhè yǒu shénme bù néng gēn wǒ shuō de",
+   "ko": "그게 나한테 말 못 할 일이야",
+   "when": "혼자 끙끙 앓은 친구를 나무라며 감쌀 때"
+  },
+  {
+   "zh": "丢人",
+   "pinyin": "diūrén",
+   "ko": "창피하다",
+   "when": "남 보기 부끄러울 때"
+  },
+  {
+   "zh": "那不一样",
+   "pinyin": "nà bù yíyàng",
+   "ko": "그거랑은 다르지",
+   "when": "상대가 든 예가 내 경우와 다르다고 할 때"
+  },
+  {
+   "zh": "想哭就哭",
+   "pinyin": "xiǎng kū jiù kū",
+   "ko": "울고 싶으면 울어",
+   "when": "참지 말고 마음대로 하라고 할 때"
+  }
+ ],
+ "dictation": [
+  5,
+  9
+ ],
+ "outside": [
+  {
+   "zh": "得罪",
+   "ko": "기분을 상하게 하다"
+  },
+  {
+   "zh": "丢人",
+   "ko": "창피하다"
+  },
+  {
+   "zh": "火锅",
+   "ko": "훠궈"
+  },
+  {
+   "zh": "急事",
+   "ko": "급한 일"
+  }
+ ]
+}

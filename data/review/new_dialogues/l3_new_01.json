@@ -1,0 +1,187 @@
+{
+ "id": "l3_new_01",
+ "level": "L3",
+ "part": "인사·만남",
+ "title": "옆집으로 잘못 간 내 택배",
+ "scene": "막 이사 온 학습자가 옆집에 인사하러 갔다가, 이틀째 안 오던 택배가 그 집에 있었다는 걸 알게 된다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "周阿姨(옆집 아주머니)"
+ },
+ "learner_gender": "F",
+ "register": "polite",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "周阿姨您好，我是刚搬来的{name}，住您隔壁。",
+   "pinyin": "Zhōu āyí nín hǎo, wǒ shì gāng bān lái de {name}, zhù nín gébì.",
+   "ko": "아주머니 안녕하세요, 저 얼마 전에 이사 온 {name}예요. 바로 옆집 살아요.",
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "zh": "哎呀，原来是你啊！我正想找你呢。",
+   "pinyin": "Āiyā, yuánlái shì nǐ a! Wǒ zhèng xiǎng zhǎo nǐ ne.",
+   "ko": "어머, 그게 아가씨였구나! 안 그래도 찾아가려던 참이었어.",
+   "emotion": "surprised"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "找我？是不是我昨天晚上太吵了？",
+   "pinyin": "Zhǎo wǒ? Shì bu shì wǒ zuótiān wǎnshang tài chǎo le?",
+   "ko": "저를요? 혹시 어젯밤에 제가 너무 시끄러웠나요?",
+   "emotion": "worried"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "zh": "不是不是，你的快递送到我家来了，放了两天了。",
+   "pinyin": "Bú shì bú shì, nǐ de kuàidì sòng dào wǒ jiā lái le, fàng le liǎng tiān le.",
+   "ko": "아니 아니, 아가씨 택배가 우리 집으로 왔어. 벌써 이틀째야.",
+   "emotion": "amused"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "怪不得！我还以为丢了，差点去找快递员吵架。",
+   "pinyin": "Guàibude! Wǒ hái yǐwéi diū le, chàdiǎn qù zhǎo kuàidìyuán chǎojià.",
+   "ko": "어쩐지! 잃어버린 줄 알고 택배 기사님한테 따지러 갈 뻔했어요.",
+   "emotion": "surprised"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "zh": "箱子挺重的，里面是什么好东西啊？",
+   "pinyin": "Xiāngzi tǐng zhòng de, lǐmiàn shì shénme hǎo dōngxi a?",
+   "ko": "상자가 꽤 묵직하던데, 안에 뭐 좋은 게 들었어?",
+   "emotion": "teasing"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "说出来不好意思，是一箱方便面。",
+   "pinyin": "Shuō chūlái bù hǎoyìsi, shì yì xiāng fāngbiànmiàn.",
+   "ko": "말씀드리기 좀 민망한데요, 라면 한 박스예요.",
+   "emotion": "shy"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "zh": "一个人住也不能天天吃这个呀！等一下。",
+   "pinyin": "Yí gè rén zhù yě bù néng tiāntiān chī zhège ya! Děng yíxià.",
+   "ko": "혼자 살아도 그렇지, 맨날 그런 걸 먹으면 어떡해! 잠깐만 있어 봐.",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "zh": "您别忙了阿姨，我拿了快递就走。",
+   "pinyin": "Nín bié máng le āyí, wǒ ná le kuàidì jiù zǒu.",
+   "ko": "아주머니, 그러지 마세요. 택배만 가지고 바로 갈게요.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "zh": "拿着，刚包的饺子，回去煮一下就能吃。",
+   "pinyin": "Názhe, gāng bāo de jiǎozi, huíqù zhǔ yíxià jiù néng chī.",
+   "ko": "자, 받아. 방금 빚은 만두야. 가서 삶기만 하면 돼.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "zh": "这怎么好意思，第一次见面就拿您的东西。",
+   "pinyin": "Zhè zěnme hǎoyìsi, dì yī cì jiànmiàn jiù ná nín de dōngxi.",
+   "ko": "아유, 죄송해서 어떡해요. 처음 뵙는데 받기만 하고.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "zh": "客气什么，远亲不如近邻嘛。",
+   "pinyin": "Kèqi shénme, yuǎnqīn bùrú jìnlín ma.",
+   "ko": "뭘 그런 걸 가지고. 먼 친척보다 가까운 이웃이 낫다잖아.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "zh": "那我就不客气了，下次我请您喝茶。",
+   "pinyin": "Nà wǒ jiù bú kèqi le, xià cì wǒ qǐng nín hē chá.",
+   "ko": "그럼 감사히 받을게요. 다음엔 제가 차 한잔 대접할게요.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "zh": "行，快回去吧，饺子凉了就不好吃了。",
+   "pinyin": "Xíng, kuài huíqù ba, jiǎozi liáng le jiù bù hǎochī le.",
+   "ko": "그래, 얼른 들어가. 만두 식으면 맛없어.",
+   "emotion": "gentle"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "怪不得",
+   "pinyin": "guàibude",
+   "ko": "어쩐지",
+   "when": "이유를 알고 나서 이제야 이해가 될 때"
+  },
+  {
+   "zh": "我还以为",
+   "pinyin": "wǒ hái yǐwéi",
+   "ko": "~인 줄 알았어요",
+   "when": "내 짐작이 틀렸다는 걸 알았을 때"
+  },
+  {
+   "zh": "这怎么好意思",
+   "pinyin": "zhè zěnme hǎoyìsi",
+   "ko": "죄송해서 어떡해요",
+   "when": "상대가 뭘 주거나 도와줘서 미안하고 고마울 때"
+  },
+  {
+   "zh": "客气什么",
+   "pinyin": "kèqi shénme",
+   "ko": "뭘 그런 걸 가지고",
+   "when": "상대가 미안해하거나 사양할 때 편하게 받으라고"
+  },
+  {
+   "zh": "远亲不如近邻",
+   "pinyin": "yuǎnqīn bùrú jìnlín",
+   "ko": "먼 친척보다 가까운 이웃이 낫다",
+   "when": "이웃끼리 서로 돕자고 할 때"
+  },
+  {
+   "zh": "那我就不客气了",
+   "pinyin": "nà wǒ jiù bú kèqi le",
+   "ko": "그럼 사양 않고 받을게요",
+   "when": "권하는 걸 결국 받기로 할 때"
+  }
+ ],
+ "dictation": [
+  5,
+  11
+ ],
+ "outside": [
+  {
+   "zh": "快递",
+   "ko": "택배"
+  },
+  {
+   "zh": "隔壁",
+   "ko": "옆집"
+  },
+  {
+   "zh": "方便面",
+   "ko": "라면"
+  },
+  {
+   "zh": "饺子",
+   "ko": "만두"
+  }
+ ]
+}

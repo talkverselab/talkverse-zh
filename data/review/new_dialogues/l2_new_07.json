@@ -1,0 +1,145 @@
+{
+ "id": "l2_new_07",
+ "level": "L2",
+ "part": "연애",
+ "title": "스터디 끝나고 집 방향이 같다고 우기며 같이 걷기",
+ "scene": "스터디가 끝난 뒤 집이 반대 방향인데도 밍저와 같이 걸으려고 방향이 같다고 한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "明哲(같은 스터디 멤버)"
+ },
+ "learner_gender": "F",
+ "register": "casual",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "你往哪走？",
+   "pinyin": "Nǐ wǎng nǎ zǒu?",
+   "ko": "너 어느 쪽으로 가?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "zh": "我往地铁站那边，你呢？",
+   "pinyin": "Wǒ wǎng dìtiězhàn nàbiān, nǐ ne?",
+   "ko": "난 지하철역 쪽, 너는?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "这么巧，我也是，一起走吧。",
+   "pinyin": "Zhème qiǎo, wǒ yě shì, yìqǐ zǒu ba.",
+   "ko": "어머 나도 그쪽인데, 같이 가자.",
+   "emotion": "excited"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "zh": "你家不是在学校后面吗？",
+   "pinyin": "Nǐ jiā bú shì zài xuéxiào hòumiàn ma?",
+   "ko": "너희 집 학교 뒤쪽 아니야?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "我……今天想多走走，不行吗？",
+   "pinyin": "Wǒ…… jīntiān xiǎng duō zǒuzou, bù xíng ma?",
+   "ko": "나… 오늘은 좀 더 걷고 싶어서, 안 돼?",
+   "emotion": "flustered"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "zh": "行行行，那我走慢一点。",
+   "pinyin": "Xíng xíng xíng, nà wǒ zǒu màn yìdiǎn.",
+   "ko": "돼 돼, 그럼 내가 천천히 걸을게.",
+   "emotion": "amused"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "你一直都走这么快吗？",
+   "pinyin": "Nǐ yìzhí dōu zǒu zhème kuài ma?",
+   "ko": "너 원래 이렇게 빨리 걸어?",
+   "emotion": "teasing"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "zh": "一个人走当然快，两个人就不想快了。",
+   "pinyin": "Yí ge rén zǒu dāngrán kuài, liǎng ge rén jiù bù xiǎng kuài le.",
+   "ko": "혼자 걸으면 당연히 빠르지, 둘이면 빨리 걷기 싫어져.",
+   "emotion": "shy"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "zh": "地铁站到了，怎么这么快啊。",
+   "pinyin": "Dìtiězhàn dào le, zěnme zhème kuài a.",
+   "ko": "역에 다 왔네, 왜 이렇게 금방이야.",
+   "emotion": "sad"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "zh": "我送你回去吧，反正我也想多走走。",
+   "pinyin": "Wǒ sòng nǐ huíqu ba, fǎnzhèng wǒ yě xiǎng duō zǒuzou.",
+   "ko": "내가 데려다줄게, 어차피 나도 좀 더 걷고 싶어.",
+   "emotion": "gentle"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "这么巧",
+   "pinyin": "zhème qiǎo",
+   "ko": "어머 이런 우연이",
+   "when": "상대와 뭔가 겹쳤을 때(일부러 맞춘 것이어도)"
+  },
+  {
+   "zh": "不行吗",
+   "pinyin": "bù xíng ma",
+   "ko": "안 돼?",
+   "when": "속이 들켜서 괜히 되받아칠 때"
+  },
+  {
+   "zh": "行行行",
+   "pinyin": "xíng xíng xíng",
+   "ko": "알았어 알았어, 돼 돼",
+   "when": "웃으며 상대 고집을 받아 줄 때"
+  },
+  {
+   "zh": "我送你回去吧",
+   "pinyin": "wǒ sòng nǐ huíqu ba",
+   "ko": "내가 데려다줄게",
+   "when": "헤어지기 아쉬워 집까지 바래다주겠다고 할 때"
+  },
+  {
+   "zh": "反正",
+   "pinyin": "fǎnzhèng",
+   "ko": "어차피",
+   "when": "핑계를 대며 부담을 덜어 줄 때"
+  }
+ ],
+ "dictation": [
+  3,
+  10
+ ],
+ "outside": [
+  {
+   "zh": "地铁站",
+   "ko": "지하철역"
+  },
+  {
+   "zh": "巧",
+   "ko": "공교롭다"
+  },
+  {
+   "zh": "慢",
+   "ko": "느리다"
+  }
+ ]
+}

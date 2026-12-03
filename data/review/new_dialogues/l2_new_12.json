@@ -1,0 +1,141 @@
+{
+ "id": "l2_new_12",
+ "level": "L2",
+ "part": "친구·문화",
+ "title": "약속을 까먹어 싸운 친구에게 먼저 사과 톡 보내기",
+ "scene": "약속을 까먹고 친구 팅팅을 한참 기다리게 한 뒤, 며칠 만에 먼저 톡을 보내 화해한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "婷婷(대학 때부터 친구)"
+ },
+ "learner_gender": "F",
+ "register": "chat",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "还在生我的气吗？",
+   "pinyin": "Hái zài shēng wǒ de qì ma?",
+   "ko": "아직도 나한테 화났어?",
+   "emotion": "worried"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "zh": "没有，我哪敢生你的气。",
+   "pinyin": "Méiyǒu, wǒ nǎ gǎn shēng nǐ de qì.",
+   "ko": "아니, 내가 감히 너한테 어떻게 화를 내.",
+   "emotion": "stiff"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "你这么说就是还在生气。",
+   "pinyin": "Nǐ zhème shuō jiùshì hái zài shēngqì.",
+   "ko": "그렇게 말하는 거 보니 아직 화났네.",
+   "emotion": "worried"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "zh": "你知道我等了你多久吗？",
+   "pinyin": "Nǐ zhīdào wǒ děng le nǐ duō jiǔ ma?",
+   "ko": "내가 널 얼마나 기다렸는지 알아?",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "对不起，那天是我不对。",
+   "pinyin": "Duìbuqǐ, nà tiān shì wǒ bú duì.",
+   "ko": "미안해, 그날은 내가 잘못했어.",
+   "emotion": "sad"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "zh": "一句对不起就完了？",
+   "pinyin": "Yí jù duìbuqǐ jiù wán le?",
+   "ko": "미안하다 한마디면 끝이야?",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "那我请你吃饭，你想吃什么都行。",
+   "pinyin": "Nà wǒ qǐng nǐ chīfàn, nǐ xiǎng chī shénme dōu xíng.",
+   "ko": "그럼 내가 밥 살게, 먹고 싶은 거 뭐든 좋아.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "zh": "我要吃最贵的那家。",
+   "pinyin": "Wǒ yào chī zuì guì de nà jiā.",
+   "ko": "제일 비싼 그 집 갈 거야.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "zh": "行，只要你不生气，吃十次都行。",
+   "pinyin": "Xíng, zhǐyào nǐ bù shēngqì, chī shí cì dōu xíng.",
+   "ko": "좋아, 네 화만 풀리면 열 번이라도 살게.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "zh": "这可是你说的，我截图了。",
+   "pinyin": "Zhè kě shì nǐ shuō de, wǒ jiétú le.",
+   "ko": "네 입으로 말한 거다, 나 캡처했어.",
+   "emotion": "amused"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "我哪敢",
+   "pinyin": "wǒ nǎ gǎn",
+   "ko": "내가 감히 어떻게",
+   "when": "화났으면서 아닌 척 비꼴 때"
+  },
+  {
+   "zh": "是我不对",
+   "pinyin": "shì wǒ bú duì",
+   "ko": "내가 잘못했어",
+   "when": "변명 없이 내 잘못을 인정할 때"
+  },
+  {
+   "zh": "就完了",
+   "pinyin": "jiù wán le",
+   "ko": "그걸로 끝이야?",
+   "when": "사과가 성에 안 차서 더 받아 내려 할 때"
+  },
+  {
+   "zh": "什么都行",
+   "pinyin": "shénme dōu xíng",
+   "ko": "뭐든 좋아",
+   "when": "상대 마음을 풀어 주려고 다 맞춰 주겠다고 할 때"
+  },
+  {
+   "zh": "这可是你说的",
+   "pinyin": "zhè kě shì nǐ shuō de",
+   "ko": "네 입으로 말한 거다",
+   "when": "상대의 약속을 물리지 못하게 못 박을 때"
+  }
+ ],
+ "dictation": [
+  5,
+  10
+ ],
+ "outside": [
+  {
+   "zh": "贵",
+   "ko": "비싸다"
+  },
+  {
+   "zh": "截图",
+   "ko": "화면을 캡처하다"
+  }
+ ]
+}

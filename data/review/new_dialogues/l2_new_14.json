@@ -1,0 +1,157 @@
+{
+ "id": "l2_new_14",
+ "level": "L2",
+ "part": "연애",
+ "title": "고백하려는데 말이 꼬여서 날씨와 밥 얘기만 함",
+ "scene": "같은 과 톈위를 불러내 고백하려 하지만 긴장해서 엉뚱한 말만 나온다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "天宇(같은 과 남자)"
+ },
+ "learner_gender": "F",
+ "register": "casual",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "我有话想跟你说。",
+   "pinyin": "Wǒ yǒu huà xiǎng gēn nǐ shuō.",
+   "ko": "나 너한테 할 말 있어.",
+   "emotion": "stiff"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "zh": "什么事？你怎么这么紧张？",
+   "pinyin": "Shénme shì? Nǐ zěnme zhème jǐnzhāng?",
+   "ko": "무슨 일인데? 왜 이렇게 긴장했어?",
+   "emotion": "worried"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "就是……你觉得今天天气怎么样？",
+   "pinyin": "Jiùshì…… nǐ juéde jīntiān tiānqì zěnmeyàng?",
+   "ko": "그게… 오늘 날씨 어떤 것 같아?",
+   "emotion": "flustered"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "zh": "天气？挺好的啊。就这个？",
+   "pinyin": "Tiānqì? Tǐng hǎo de a. Jiù zhège?",
+   "ko": "날씨? 좋은데. 그게 다야?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "不是！我是想说，你吃饭了吗？",
+   "pinyin": "Bú shì! Wǒ shì xiǎng shuō, nǐ chīfàn le ma?",
+   "ko": "아니! 내 말은, 너 밥 먹었어?",
+   "emotion": "flustered"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "zh": "我们刚才不是一起吃的吗？",
+   "pinyin": "Wǒmen gāngcái bú shì yìqǐ chī de ma?",
+   "ko": "우리 방금 같이 먹었잖아.",
+   "emotion": "amused"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "对哦。我今天怎么回事啊。",
+   "pinyin": "Duì o. Wǒ jīntiān zěnme huí shì a.",
+   "ko": "아 맞다. 나 오늘 왜 이러지.",
+   "emotion": "sad"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "zh": "你是不是想说你喜欢我？",
+   "pinyin": "Nǐ shì bu shì xiǎng shuō nǐ xǐhuan wǒ?",
+   "ko": "너 혹시 나 좋아한다고 말하려는 거야?",
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "zh": "你怎么知道的！",
+   "pinyin": "Nǐ zěnme zhīdào de!",
+   "ko": "어떻게 알았어!",
+   "emotion": "shout"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "zh": "因为我也紧张了一个晚上。",
+   "pinyin": "Yīnwèi wǒ yě jǐnzhāng le yí ge wǎnshang.",
+   "ko": "나도 저녁 내내 긴장했으니까.",
+   "emotion": "shy"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "zh": "那你怎么不早说，害我说了这么多！",
+   "pinyin": "Nà nǐ zěnme bù zǎo shuō, hài wǒ shuō le zhème duō!",
+   "ko": "그럼 진작 말하지, 너 때문에 헛소리만 잔뜩 했잖아!",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "zh": "我想看你能说到什么时候。",
+   "pinyin": "Wǒ xiǎng kàn nǐ néng shuō dào shénme shíhou.",
+   "ko": "네가 언제까지 말하나 보고 싶었어.",
+   "emotion": "teasing"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "我有话想跟你说",
+   "pinyin": "wǒ yǒu huà xiǎng gēn nǐ shuō",
+   "ko": "나 너한테 할 말 있어",
+   "when": "중요한 얘기를 꺼내기 전에 운을 뗄 때"
+  },
+  {
+   "zh": "就这个",
+   "pinyin": "jiù zhège",
+   "ko": "그게 다야?",
+   "when": "뜸 들인 것치고 얘기가 싱거울 때"
+  },
+  {
+   "zh": "怎么回事",
+   "pinyin": "zěnme huí shì",
+   "ko": "왜 이러지, 어떻게 된 거야",
+   "when": "내 상태나 상황이 이상할 때"
+  },
+  {
+   "zh": "怎么不早说",
+   "pinyin": "zěnme bù zǎo shuō",
+   "ko": "왜 진작 말 안 했어",
+   "when": "알았으면 헛수고 안 했을 걸 뒤늦게 들었을 때"
+  },
+  {
+   "zh": "害我",
+   "pinyin": "hài wǒ",
+   "ko": "너 때문에 내가 ~했잖아",
+   "when": "상대 탓에 손해 보거나 민망해졌다고 투덜댈 때"
+  }
+ ],
+ "dictation": [
+  1,
+  11
+ ],
+ "outside": [
+  {
+   "zh": "天气",
+   "ko": "날씨"
+  },
+  {
+   "zh": "害",
+   "ko": "(탓으로) ~하게 만들다"
+  }
+ ]
+}

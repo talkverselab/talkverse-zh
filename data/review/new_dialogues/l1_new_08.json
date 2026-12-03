@@ -1,0 +1,128 @@
+{
+ "id": "l1_new_08",
+ "level": "L1",
+ "part": "친구·문화",
+ "title": "주말에 공원 갈 사람",
+ "scene": "{name}가 주말에 공원에 가자고 하자, 늦잠꾸러기 小北가 시간을 오후로 미룬다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "小北(동네 친구)"
+ },
+ "learner_gender": [
+  "定",
+  "정하다"
+ ],
+ "register": "chat",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "周末你有什么打算？",
+   "pinyin": "Zhōumò nǐ yǒu shénme dǎsuàn?",
+   "ko": "주말에 뭐 할 계획이야?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "zh": "还没想好，你呢？",
+   "pinyin": "Hái méi xiǎng hǎo, nǐ ne?",
+   "ko": "아직 생각 안 했어, 너는?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "我想去公园走走。",
+   "pinyin": "Wǒ xiǎng qù gōngyuán zǒuzou.",
+   "ko": "난 공원에 가서 좀 걸으려고.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "zh": "就你一个人去吗？",
+   "pinyin": "Jiù nǐ yí ge rén qù ma?",
+   "ko": "너 혼자 가?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "对啊，要不要一起？",
+   "pinyin": "Duì a, yào bu yào yìqǐ?",
+   "ko": "응, 같이 갈래?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "zh": "好啊，不过我起不来。",
+   "pinyin": "Hǎo a, búguò wǒ qǐ bu lái.",
+   "ko": "좋아, 근데 나 못 일어나.",
+   "emotion": "amused"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "那下午两点，可以吧？",
+   "pinyin": "Nà xiàwǔ liǎng diǎn, kěyǐ ba?",
+   "ko": "그럼 오후 두 시, 그건 되지?",
+   "emotion": "teasing"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "zh": "可以，就这么说定了！",
+   "pinyin": "Kěyǐ, jiù zhème shuō dìng le!",
+   "ko": "돼, 그럼 그렇게 정한 거다!",
+   "emotion": "cheerful"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "还没想好",
+   "pinyin": "hái méi xiǎng hǎo",
+   "ko": "아직 못 정했어",
+   "when": "계획을 물었는데 아직 정한 게 없을 때"
+  },
+  {
+   "zh": "要不要一起",
+   "pinyin": "yào bu yào yìqǐ",
+   "ko": "같이 할래?",
+   "when": "상대를 가볍게 끼워 줄 때"
+  },
+  {
+   "zh": "说定了",
+   "pinyin": "shuō dìng le",
+   "ko": "약속한 거야",
+   "when": "약속을 확정 지을 때"
+  }
+ ],
+ "dictation": [
+  2,
+  5
+ ],
+ "outside": [
+  {
+   "zh": "周末",
+   "ko": "주말"
+  },
+  {
+   "zh": "公园",
+   "ko": "공원"
+  },
+  {
+   "zh": "下午",
+   "ko": "오후"
+  },
+  {
+   "zh": "两",
+   "ko": "둘"
+  },
+  {
+   "zh": "定",
+   "ko": "정하다"
+  }
+ ]
+}

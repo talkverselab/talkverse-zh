@@ -1,0 +1,209 @@
+{
+ "id": "l3_new_15",
+ "level": "L3",
+ "part": "친구",
+ "title": "심심해서 불렀더니 둘이서 휴대폰만",
+ "scene": "심심하다는 학습자의 연락에 친구가 지하철을 타고 집까지 왔는데, 막상 같이 할 게 하나도 없다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "大鹏(대학 친구)"
+ },
+ "learner_gender": "M",
+ "register": "casual",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "zh": "我来了，你说无聊让我过来，咱们玩什么？",
+   "pinyin": "Wǒ lái le, nǐ shuō wúliáo ràng wǒ guòlái, zánmen wán shénme?",
+   "ko": "나 왔다. 심심하다고 오라며. 우리 뭐 하고 놀아?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "zh": "不知道啊，我就是一个人待着没意思。",
+   "pinyin": "Bù zhīdào a, wǒ jiùshì yí gè rén dāizhe méi yìsi.",
+   "ko": "몰라. 그냥 혼자 있으니까 재미없어서.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "zh": "那你把我叫过来，就是为了两个人一起没意思？",
+   "pinyin": "Nà nǐ bǎ wǒ jiào guòlái, jiùshì wèile liǎng gè rén yìqǐ méi yìsi?",
+   "ko": "그럼 둘이 같이 재미없으려고 날 부른 거야?",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "zh": "两个人无聊总比一个人无聊好吧。",
+   "pinyin": "Liǎng gè rén wúliáo zǒng bǐ yí gè rén wúliáo hǎo ba.",
+   "ko": "둘이 심심한 게 혼자 심심한 것보다는 낫잖아.",
+   "emotion": "amused"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "zh": "行吧。那看个电影？你不是说有部新片特别好看吗？",
+   "pinyin": "Xíng ba. Nà kàn gè diànyǐng? Nǐ bú shì shuō yǒu bù xīn piàn tèbié hǎokàn ma?",
+   "ko": "그래, 뭐. 영화나 볼까? 새로 나온 거 진짜 재밌다고 했잖아.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "zh": "那部我昨天晚上自己看完了，没忍住。",
+   "pinyin": "Nà bù wǒ zuótiān wǎnshang zìjǐ kàn wán le, méi rěnzhù.",
+   "ko": "그거 어젯밤에 혼자 다 봤어. 못 참겠더라.",
+   "emotion": "shy"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "zh": "你这人！那打游戏呢？",
+   "pinyin": "Nǐ zhè rén! Nà dǎ yóuxì ne?",
+   "ko": "야, 너는 진짜! 그럼 게임은?",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "zh": "手柄只剩一个好的，另一个上次被你弄坏了。",
+   "pinyin": "Shǒubǐng zhǐ shèng yí gè hǎo de, lìng yí gè shàng cì bèi nǐ nòng huài le.",
+   "ko": "패드가 멀쩡한 게 하나밖에 없어. 다른 하나는 지난번에 네가 망가뜨렸잖아.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "zh": "那明明是你自己输了以后扔的，别赖我啊！",
+   "pinyin": "Nà míngmíng shì nǐ zìjǐ shū le yǐhòu rēng de, bié lài wǒ a!",
+   "ko": "그건 분명히 네가 지고 나서 던진 거잖아. 나한테 뒤집어씌우지 마!",
+   "emotion": "shout"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "zh": "好好好，算我的。那咱们出去走走？",
+   "pinyin": "Hǎo hǎo hǎo, suàn wǒ de. Nà zánmen chūqù zǒuzou?",
+   "ko": "알았어, 알았어. 내 잘못인 걸로 해. 그럼 나가서 좀 걸을까?",
+   "emotion": "amused"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "zh": "外面三十八度，出去走一圈咱们俩都得热死。",
+   "pinyin": "Wàimiàn sānshíbā dù, chūqù zǒu yì quān zánmen liǎ dōu děi rè sǐ.",
+   "ko": "밖이 삼십팔 도야. 한 바퀴 돌았다간 우리 둘 다 더워 죽어.",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "zh": "那就没办法了，咱们各玩各的手机吧。",
+   "pinyin": "Nà jiù méi bànfǎ le, zánmen gè wán gè de shǒujī ba.",
+   "ko": "그럼 어쩔 수 없네. 각자 휴대폰이나 하자.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "zh": "我坐了四十分钟地铁过来，就是为了跟你一起玩手机？",
+   "pinyin": "Wǒ zuò le sìshí fēnzhōng dìtiě guòlái, jiùshì wèile gēn nǐ yìqǐ wán shǒujī?",
+   "ko": "내가 지하철을 사십 분이나 타고 온 게 너랑 같이 휴대폰 하려고야?",
+   "emotion": "shout"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "zh": "别生气，我点外卖，你想吃什么随便点。",
+   "pinyin": "Bié shēngqì, wǒ diǎn wàimài, nǐ xiǎng chī shénme suíbiàn diǎn.",
+   "ko": "화내지 마. 내가 배달시킬게. 먹고 싶은 거 마음대로 골라.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "zh": "早说嘛！那我可要多点几个菜了，你别心疼。",
+   "pinyin": "Zǎo shuō ma! Nà wǒ kě yào duō diǎn jǐ gè cài le, nǐ bié xīnténg.",
+   "ko": "진작 그렇게 말하지! 그럼 나 여러 개 시킨다. 돈 아까워하지 마.",
+   "emotion": "excited"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "zh": "点吧点吧，吃完你得陪我待到晚上。",
+   "pinyin": "Diǎn ba diǎn ba, chī wán nǐ děi péi wǒ dāi dào wǎnshang.",
+   "ko": "시켜, 시켜. 대신 다 먹고 저녁까지 나랑 있어 줘야 돼.",
+   "emotion": "cheerful"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "没意思",
+   "pinyin": "méi yìsi",
+   "ko": "재미없다, 심심하다",
+   "when": "할 게 없거나 흥이 안 날 때"
+  },
+  {
+   "zh": "没忍住",
+   "pinyin": "méi rěnzhù",
+   "ko": "못 참았다",
+   "when": "하지 않으려다 결국 해 버렸을 때"
+  },
+  {
+   "zh": "别赖我",
+   "pinyin": "bié lài wǒ",
+   "ko": "나한테 뒤집어씌우지 마",
+   "when": "내 잘못이 아닌데 내 탓을 할 때"
+  },
+  {
+   "zh": "算我的",
+   "pinyin": "suàn wǒ de",
+   "ko": "내 잘못인 걸로 해",
+   "when": "다투기 싫어서 내가 떠안겠다고 할 때"
+  },
+  {
+   "zh": "各玩各的",
+   "pinyin": "gè wán gè de",
+   "ko": "각자 따로 놀다",
+   "when": "같이 있지만 저마다 자기 것을 할 때"
+  },
+  {
+   "zh": "随便点",
+   "pinyin": "suíbiàn diǎn",
+   "ko": "마음대로 시켜",
+   "when": "내가 살 테니 먹고 싶은 걸 고르라고 할 때"
+  },
+  {
+   "zh": "早说嘛",
+   "pinyin": "zǎo shuō ma",
+   "ko": "진작 그렇게 말하지",
+   "when": "반가운 말을 상대가 이제야 꺼냈을 때"
+  }
+ ],
+ "dictation": [
+  6,
+  12
+ ],
+ "outside": [
+  {
+   "zh": "手柄",
+   "ko": "게임 패드"
+  },
+  {
+   "zh": "外卖",
+   "ko": "배달 음식"
+  },
+  {
+   "zh": "地铁",
+   "ko": "지하철"
+  },
+  {
+   "zh": "新片",
+   "ko": "새로 나온 영화"
+  }
+ ]
+}

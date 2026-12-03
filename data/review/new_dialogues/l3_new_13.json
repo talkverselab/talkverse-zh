@@ -1,0 +1,203 @@
+{
+ "id": "l3_new_13",
+ "level": "L3",
+ "part": "연애",
+ "title": "여자 친구 부모님 뵙기 오 분 전",
+ "scene": "여자 친구 집 문 앞에서 학습자가 떨려서 초인종을 못 누르게 하고 인사말만 되풀이해 연습한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "诗涵(여자 친구)"
+ },
+ "learner_gender": "M",
+ "register": "casual",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "等一下，先别按门铃，让我再练一遍。",
+   "pinyin": "Děng yíxià, xiān bié àn ménlíng, ràng wǒ zài liàn yí biàn.",
+   "ko": "잠깐만, 아직 초인종 누르지 마. 한 번만 더 연습할게.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "zh": "都练了一路了，你到底在紧张什么啊？",
+   "pinyin": "Dōu liàn le yí lù le, nǐ dàodǐ zài jǐnzhāng shénme a?",
+   "ko": "오는 내내 연습했잖아. 대체 뭐가 그렇게 떨려?",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "我手心全是汗，连你爸爸姓什么都快忘了。",
+   "pinyin": "Wǒ shǒuxīn quán shì hàn, lián nǐ bàba xìng shénme dōu kuài wàng le.",
+   "ko": "손바닥이 땀으로 흥건해. 너희 아버지 성이 뭔지도 까먹을 것 같아.",
+   "emotion": "worried"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "zh": "跟我一个姓啊！你放松一点，他们又不会吃了你。",
+   "pinyin": "Gēn wǒ yí gè xìng a! Nǐ fàngsōng yìdiǎn, tāmen yòu bú huì chī le nǐ.",
+   "ko": "나랑 같은 성이지! 긴장 좀 풀어. 널 잡아먹기라도 하겠어?",
+   "emotion": "tsukkomi:跟我一个姓啊！|gentle:你放松一点，他们又不会吃了你。"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "你说，我见了面是先叫叔叔，还是先叫阿姨？",
+   "pinyin": "Nǐ shuō, wǒ jiàn le miàn shì xiān jiào shūshu, háishi xiān jiào āyí?",
+   "ko": "있잖아, 뵈면 아버님부터 불러야 돼, 어머님부터 불러야 돼?",
+   "emotion": "worried"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "zh": "谁开门就先叫谁，这有什么好想的。",
+   "pinyin": "Shéi kāimén jiù xiān jiào shéi, zhè yǒu shénme hǎo xiǎng de.",
+   "ko": "문 열어 주는 분부터 부르면 되지. 그게 뭐 고민할 일이야.",
+   "emotion": "amused"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "那要是他们一起开门呢？",
+   "pinyin": "Nà yàoshi tāmen yìqǐ kāimén ne?",
+   "ko": "두 분이 같이 문을 여시면?",
+   "emotion": "worried"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "zh": "那你就两个一起叫！你再问下去菜都凉了。",
+   "pinyin": "Nà nǐ jiù liǎng gè yìqǐ jiào! Nǐ zài wèn xiàqù cài dōu liáng le.",
+   "ko": "그럼 두 분을 같이 불러! 너 계속 물어보다간 음식 다 식어.",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "zh": "还有，我买的这个茶，你爸爸真的会喜欢吗？",
+   "pinyin": "Hái yǒu, wǒ mǎi de zhège chá, nǐ bàba zhēn de huì xǐhuan ma?",
+   "ko": "그리고 내가 산 이 차, 아버님이 정말 좋아하실까?",
+   "emotion": "worried"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "zh": "会的。其实我妈昨天就开始收拾房间了，她比你还紧张。",
+   "pinyin": "Huì de. Qíshí wǒ mā zuótiān jiù kāishǐ shōushi fángjiān le, tā bǐ nǐ hái jǐnzhāng.",
+   "ko": "좋아하셔. 사실 우리 엄마는 어제부터 집 치우기 시작했어. 너보다 더 떨고 계셔.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "zh": "真的吗？听你这么一说，我好像没那么怕了。",
+   "pinyin": "Zhēn de ma? Tīng nǐ zhème yì shuō, wǒ hǎoxiàng méi nàme pà le.",
+   "ko": "정말? 그 말 들으니까 좀 덜 무서운 것 같다.",
+   "emotion": "surprised"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "zh": "再说了，我喜欢的人，他们怎么会不喜欢呢。",
+   "pinyin": "Zàishuō le, wǒ xǐhuan de rén, tāmen zěnme huì bù xǐhuan ne.",
+   "ko": "그리고 내가 좋아하는 사람인데, 우리 부모님이 싫어하실 리가 없잖아.",
+   "emotion": "shy"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "zh": "你这句话比什么都管用，好，我准备好了。",
+   "pinyin": "Nǐ zhè jù huà bǐ shénme dōu guǎnyòng, hǎo, wǒ zhǔnbèi hǎo le.",
+   "ko": "그 말이 무엇보다 힘이 된다. 좋아, 나 준비됐어.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "zh": "那我按了啊，记得笑一笑，别一脸紧张。",
+   "pinyin": "Nà wǒ àn le a, jìde xiào yi xiào, bié yì liǎn jǐnzhāng.",
+   "ko": "그럼 누른다. 웃는 거 잊지 말고, 얼굴에 긴장한 티 내지 마.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "zh": "等等，门怎么自己开了？叔叔阿姨好，我是{name}！",
+   "pinyin": "Děngděng, mén zěnme zìjǐ kāi le? Shūshu āyí hǎo, wǒ shì {name}!",
+   "ko": "잠깐, 문이 왜 저절로 열려? 아버님, 어머님, 안녕하세요. {name}입니다!",
+   "emotion": "surprised:等等，门怎么自己开了？|flustered:叔叔阿姨好，我是{name}！"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "zh": "爸，妈，你们不会一直站在门后面听吧？",
+   "pinyin": "Bà, mā, nǐmen bú huì yìzhí zhàn zài mén hòumiàn tīng ba?",
+   "ko": "아빠, 엄마, 설마 계속 문 뒤에 서서 듣고 있었던 거야?",
+   "emotion": "tsukkomi"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "紧张什么",
+   "pinyin": "jǐnzhāng shénme",
+   "ko": "뭐가 그렇게 떨려",
+   "when": "상대가 지나치게 긴장할 때 풀어 주려고"
+  },
+  {
+   "zh": "又不会吃了你",
+   "pinyin": "yòu bú huì chī le nǐ",
+   "ko": "잡아먹기라도 하겠어",
+   "when": "누군가를 무서워하는 상대를 안심시킬 때"
+  },
+  {
+   "zh": "这有什么好想的",
+   "pinyin": "zhè yǒu shénme hǎo xiǎng de",
+   "ko": "그게 뭐 고민할 일이야",
+   "when": "별것 아닌 걸로 고민하는 상대에게"
+  },
+  {
+   "zh": "听你这么一说",
+   "pinyin": "tīng nǐ zhème yì shuō",
+   "ko": "네 말을 듣고 보니",
+   "when": "상대 말을 듣고 생각이나 기분이 달라졌을 때"
+  },
+  {
+   "zh": "再说了",
+   "pinyin": "zàishuō le",
+   "ko": "그리고 말이야, 게다가",
+   "when": "앞의 말에 이유를 하나 더 보탤 때"
+  },
+  {
+   "zh": "比什么都管用",
+   "pinyin": "bǐ shénme dōu guǎnyòng",
+   "ko": "무엇보다 효과가 있다",
+   "when": "그 한마디나 방법이 제일 도움이 됐을 때"
+  }
+ ],
+ "dictation": [
+  4,
+  13
+ ],
+ "outside": [
+  {
+   "zh": "门铃",
+   "ko": "초인종"
+  },
+  {
+   "zh": "手心",
+   "ko": "손바닥"
+  },
+  {
+   "zh": "汗",
+   "ko": "땀"
+  },
+  {
+   "zh": "姓",
+   "ko": "성(이 ~이다)"
+  }
+ ]
+}

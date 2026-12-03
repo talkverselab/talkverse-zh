@@ -1,0 +1,205 @@
+{
+ "id": "l3_new_17",
+ "level": "L3",
+ "part": "친구",
+ "title": "눈 안 높다더니 조건이 열 가지인 친구",
+ "scene": "맞는 사람이 없다고 늘 투덜대는 친구에게 어떤 사람이 좋으냐고 물었더니 조건이 끝없이 나온다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "佳琪(오랜 친구)"
+ },
+ "learner_gender": "M",
+ "register": "casual",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "佳琪，你老说没遇到合适的，你到底喜欢什么样的？",
+   "pinyin": "Jiāqí, nǐ lǎo shuō méi yùdào héshì de, nǐ dàodǐ xǐhuan shénmeyàng de?",
+   "ko": "자치, 너 맨날 맞는 사람이 없다고 하잖아. 대체 어떤 사람이 좋은데?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "zh": "我要求不高，人好，聊得来就行。",
+   "pinyin": "Wǒ yāoqiú bù gāo, rén hǎo, liáo de lái jiù xíng.",
+   "ko": "나 눈 안 높아. 사람 좋고 말만 잘 통하면 돼.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "就这么简单？那上次那个男生为什么不行？",
+   "pinyin": "Jiù zhème jiǎndān? Nà shàng cì nàge nánshēng wèi shénme bùxíng?",
+   "ko": "그렇게 간단해? 그럼 지난번 그 남자는 왜 안 됐는데?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "zh": "他吃饭的时候一直看手机，一看就不会照顾人。",
+   "pinyin": "Tā chī fàn de shíhou yìzhí kàn shǒujī, yí kàn jiù bú huì zhàogù rén.",
+   "ko": "밥 먹는 내내 휴대폰만 보더라. 딱 봐도 사람 챙길 줄 모르는 타입이야.",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "那再上次那个呢？人家可是又高又帅。",
+   "pinyin": "Nà zài shàng cì nàge ne? Rénjia kě shì yòu gāo yòu shuài.",
+   "ko": "그럼 그 전 사람은? 그 사람은 키도 크고 잘생겼잖아.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "zh": "太帅了也不行，走在一起别人都看他，我没安全感。",
+   "pinyin": "Tài shuài le yě bùxíng, zǒu zài yìqǐ biérén dōu kàn tā, wǒ méi ānquángǎn.",
+   "ko": "너무 잘생겨도 안 돼. 같이 다니면 다들 그 사람만 쳐다봐서 내가 불안해.",
+   "emotion": "stiff"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "你这还叫要求不高？我帮你数数都有几条了。",
+   "pinyin": "Nǐ zhè hái jiào yāoqiú bù gāo? Wǒ bāng nǐ shǔshu dōu yǒu jǐ tiáo le.",
+   "ko": "이게 눈이 안 높은 거야? 조건이 벌써 몇 개인지 내가 세어 줄게.",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "zh": "还有，要会做饭，喜欢小动物，笑起来要好看。",
+   "pinyin": "Hái yǒu, yào huì zuò fàn, xǐhuan xiǎo dòngwù, xiào qǐlái yào hǎokàn.",
+   "ko": "더 있어. 요리할 줄 알아야 하고, 동물 좋아하고, 웃는 게 예뻐야 돼.",
+   "emotion": "excited"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "zh": "等一下，我拿手机记下来，这样的人世界上真的有吗？",
+   "pinyin": "Děng yíxià, wǒ ná shǒujī jì xiàlái, zhèyàng de rén shìjiè shang zhēn de yǒu ma?",
+   "ko": "잠깐만, 휴대폰에 좀 적자. 그런 사람이 세상에 진짜 있긴 해?",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "zh": "当然有，只是我还没遇到嘛。那你呢，你喜欢什么样的？",
+   "pinyin": "Dāngrán yǒu, zhǐshì wǒ hái méi yùdào ma. Nà nǐ ne, nǐ xǐhuan shénmeyàng de?",
+   "ko": "당연히 있지. 내가 아직 못 만났을 뿐이야. 그러는 너는? 넌 어떤 사람이 좋아?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "zh": "我啊，我喜欢话多的，跟她在一起永远不会无聊。",
+   "pinyin": "Wǒ a, wǒ xǐhuan huà duō de, gēn tā zài yìqǐ yǒngyuǎn bú huì wúliáo.",
+   "ko": "나? 난 말 많은 사람이 좋아. 같이 있으면 절대 심심할 일이 없잖아.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "zh": "话多的？那不就是我这样的吗？",
+   "pinyin": "Huà duō de? Nà bú jiùshì wǒ zhèyàng de ma?",
+   "ko": "말 많은 사람? 그거 딱 나 같은 사람 아니야?",
+   "emotion": "teasing"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "zh": "你想多了！你的要求那么多，我一条都不合适。",
+   "pinyin": "Nǐ xiǎng duō le! Nǐ de yāoqiú nàme duō, wǒ yì tiáo dōu bù héshì.",
+   "ko": "착각하지 마! 네 조건이 그렇게 많은데, 난 하나도 안 맞아.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "zh": "谁说的，你不是会做饭吗？至少对上一条了。",
+   "pinyin": "Shéi shuō de, nǐ bú shì huì zuò fàn ma? Zhìshǎo duì shàng yì tiáo le.",
+   "ko": "누가 그래? 너 요리할 줄 알잖아. 적어도 하나는 맞네.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "zh": "那我是不是该高兴一下？",
+   "pinyin": "Nà wǒ shì bu shì gāi gāoxìng yíxià?",
+   "ko": "그럼 나 지금 좋아해야 되는 거야?",
+   "emotion": "amused"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "zh": "高兴什么，还差九条呢，慢慢努力吧。",
+   "pinyin": "Gāoxìng shénme, hái chà jiǔ tiáo ne, mànmàn nǔlì ba.",
+   "ko": "좋아하긴 뭘. 아직 아홉 개 남았어. 천천히 노력해 봐.",
+   "emotion": "teasing"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "要求不高",
+   "pinyin": "yāoqiú bù gāo",
+   "ko": "눈이 높지 않다, 바라는 게 많지 않다",
+   "when": "내가 까다롭지 않다고 말할 때"
+  },
+  {
+   "zh": "聊得来",
+   "pinyin": "liáo de lái",
+   "ko": "말이 잘 통한다",
+   "when": "누구와 얘기가 잘 맞는다고 할 때"
+  },
+  {
+   "zh": "一看就",
+   "pinyin": "yí kàn jiù",
+   "ko": "딱 보면 ~이다",
+   "when": "겉만 봐도 뻔히 알겠다고 할 때"
+  },
+  {
+   "zh": "没安全感",
+   "pinyin": "méi ānquángǎn",
+   "ko": "마음이 불안하다",
+   "when": "상대를 믿고 마음 놓기 어려울 때"
+  },
+  {
+   "zh": "你想多了",
+   "pinyin": "nǐ xiǎng duō le",
+   "ko": "착각하지 마, 넘겨짚지 마",
+   "when": "상대가 지나치게 넘겨짚을 때"
+  },
+  {
+   "zh": "谁说的",
+   "pinyin": "shéi shuō de",
+   "ko": "누가 그래?",
+   "when": "상대의 말이 틀렸다고 가볍게 받아칠 때"
+  },
+  {
+   "zh": "慢慢努力吧",
+   "pinyin": "mànmàn nǔlì ba",
+   "ko": "천천히 노력해 봐",
+   "when": "아직 멀었다고 장난스럽게 격려할 때"
+  }
+ ],
+ "dictation": [
+  6,
+  13
+ ],
+ "outside": [
+  {
+   "zh": "帅",
+   "ko": "잘생기다"
+  },
+  {
+   "zh": "男生",
+   "ko": "남자(애)"
+  },
+  {
+   "zh": "安全感",
+   "ko": "마음이 놓이는 느낌"
+  }
+ ]
+}

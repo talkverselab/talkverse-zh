@@ -1,0 +1,153 @@
+{
+ "id": "l2_new_16",
+ "level": "L2",
+ "part": "연애",
+ "title": "밤늦게 '자?' 하고 온 톡이 전화 통화로 넘어감",
+ "scene": "요즘 자주 연락하는 커신이 밤늦게 잠이 안 온다며 먼저 톡을 보낸다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "可欣(친구 모임에서 알게 된 여자)"
+ },
+ "learner_gender": "M",
+ "register": "chat",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "zh": "睡了吗？",
+   "pinyin": "Shuì le ma?",
+   "ko": "자?",
+   "emotion": "gentle"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "zh": "还没，你怎么也不睡？",
+   "pinyin": "Hái méi, nǐ zěnme yě bú shuì?",
+   "ko": "아직, 너는 왜 안 자?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "zh": "睡不着，想找个人说说话。",
+   "pinyin": "Shuì bu zháo, xiǎng zhǎo ge rén shuōshuo huà.",
+   "ko": "잠이 안 와서, 누구랑 얘기 좀 하고 싶었어.",
+   "emotion": "sad"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "zh": "所以第一个想到我了？",
+   "pinyin": "Suǒyǐ dì yī gè xiǎngdào wǒ le?",
+   "ko": "그래서 내가 제일 먼저 생각났어?",
+   "emotion": "teasing"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "zh": "少来，别人都睡了。",
+   "pinyin": "Shǎo lái, biéren dōu shuì le.",
+   "ko": "웃기지 마, 다른 사람은 다 자서 그래.",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "zh": "好吧，那我陪你说到你想睡。",
+   "pinyin": "Hǎo ba, nà wǒ péi nǐ shuō dào nǐ xiǎng shuì.",
+   "ko": "알았어, 그럼 너 졸릴 때까지 같이 얘기해 줄게.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "zh": "你明天不是要早起吗？",
+   "pinyin": "Nǐ míngtiān bú shì yào zǎoqǐ ma?",
+   "ko": "너 내일 일찍 일어나야 하잖아.",
+   "emotion": "worried"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "zh": "没关系，跟你说话我不累。",
+   "pinyin": "Méi guānxi, gēn nǐ shuōhuà wǒ bú lèi.",
+   "ko": "괜찮아, 너랑 얘기하는 건 안 피곤해.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "zh": "……你这样说，我更睡不着了。",
+   "pinyin": "…… Nǐ zhèyàng shuō, wǒ gèng shuì bu zháo le.",
+   "ko": "…네가 그렇게 말하면 나 더 못 자잖아.",
+   "emotion": "shy"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "zh": "那打电话吧，打字太慢了。",
+   "pinyin": "Nà dǎ diànhuà ba, dǎzì tài màn le.",
+   "ko": "그럼 전화하자, 타자 치기 너무 느려.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "zh": "好，你打过来，我等着。",
+   "pinyin": "Hǎo, nǐ dǎ guòlai, wǒ děngzhe.",
+   "ko": "좋아, 네가 걸어, 기다릴게.",
+   "emotion": "shy"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "睡了吗",
+   "pinyin": "shuì le ma",
+   "ko": "자?",
+   "when": "밤늦게 말 걸고 싶을 때 여는 첫마디"
+  },
+  {
+   "zh": "睡不着",
+   "pinyin": "shuì bu zháo",
+   "ko": "잠이 안 와",
+   "when": "늦게까지 깨어 있는 이유를 댈 때"
+  },
+  {
+   "zh": "说说话",
+   "pinyin": "shuōshuo huà",
+   "ko": "얘기 좀 하다",
+   "when": "딱히 용건 없이 누군가와 떠들고 싶을 때"
+  },
+  {
+   "zh": "没关系",
+   "pinyin": "méi guānxi",
+   "ko": "괜찮아",
+   "when": "상대가 미안해하거나 걱정할 때 안심시키며"
+  },
+  {
+   "zh": "打过来",
+   "pinyin": "dǎ guòlai",
+   "ko": "(네가) 전화 걸어",
+   "when": "톡 하다가 통화로 바꾸자고 할 때"
+  }
+ ],
+ "dictation": [
+  3,
+  9
+ ],
+ "outside": [
+  {
+   "zh": "累",
+   "ko": "피곤하다"
+  },
+  {
+   "zh": "慢",
+   "ko": "느리다"
+  },
+  {
+   "zh": "打字",
+   "ko": "타자를 치다"
+  }
+ ]
+}

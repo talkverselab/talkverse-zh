@@ -1,0 +1,209 @@
+{
+ "id": "l3_new_29",
+ "level": "L3",
+ "part": "학교·직장",
+ "title": "시험 끝나자마자 답 맞춰 보자는 친구",
+ "scene": "시험이 끝난 강의실 앞, 밥 먹으러 가자는 {name}을 신이가 붙잡고 답부터 맞춰 보자고 한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "欣怡(같은 반 친구)"
+ },
+ "learner_gender": "F",
+ "register": "casual",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "终于考完了！欣怡，咱们去吃顿好的吧。",
+   "pinyin": "Zhōngyú kǎo wán le! Xīnyí, zánmen qù chī dùn hǎo de ba.",
+   "ko": "드디어 끝났다! 신이, 우리 맛있는 거 먹으러 가자.",
+   "emotion": "excited"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "zh": "等一下，我先问你，最后一道选择题你选的什么？",
+   "pinyin": "Děng yíxià, wǒ xiān wèn nǐ, zuìhòu yí dào xuǎnzétí nǐ xuǎn de shénme?",
+   "ko": "잠깐만, 먼저 물어볼게. 마지막 객관식 문제 뭐 골랐어?",
+   "emotion": "worried"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "好像是第三个吧，怎么了？",
+   "pinyin": "Hǎoxiàng shì dì sān ge ba, zěnme le?",
+   "ko": "세 번째였던 것 같은데, 왜?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "zh": "第三个？我选的是第二个，完了完了。",
+   "pinyin": "Dì sān ge? Wǒ xuǎn de shì dì èr ge, wán le wán le.",
+   "ko": "세 번째? 난 두 번째 골랐는데. 망했다 망했어.",
+   "emotion": "surprised:第三个？|sad:我选的是第二个，完了完了。"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "考都考完了，别对答案了，越对越难受。",
+   "pinyin": "Kǎo dōu kǎo wán le, bié duì dá'àn le, yuè duì yuè nánshòu.",
+   "ko": "시험은 이미 끝났잖아. 답 맞춰 보지 마. 맞춰 볼수록 괴롭기만 해.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "zh": "不行，我不问清楚，今天晚上肯定睡不着。",
+   "pinyin": "Bùxíng, wǒ bú wèn qīngchu, jīntiān wǎnshang kěndìng shuì bu zháo.",
+   "ko": "안 돼. 확실히 안 물어보면 오늘 밤에 분명 잠 못 자.",
+   "emotion": "worried"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "那我告诉你，那道题我其实是猜的。",
+   "pinyin": "Nà wǒ gàosu nǐ, nà dào tí wǒ qíshí shì cāi de.",
+   "ko": "그럼 말해 줄게. 그 문제 나 사실 찍은 거야.",
+   "emotion": "shy"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "zh": "猜的？那我可能是对的！",
+   "pinyin": "Cāi de? Nà wǒ kěnéng shì duì de!",
+   "ko": "찍은 거라고? 그럼 내가 맞았을 수도 있겠네!",
+   "emotion": "excited"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "zh": "你看你，刚才还要死要活的，现在又高兴了。",
+   "pinyin": "Nǐ kàn nǐ, gāngcái hái yào sǐ yào huó de, xiànzài yòu gāoxìng le.",
+   "ko": "너 좀 봐라. 방금까진 죽네 사네 하더니 이제 또 신났네.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "zh": "那前面那道大题呢？你写了多少？",
+   "pinyin": "Nà qiánmiàn nà dào dà tí ne? Nǐ xiě le duōshao?",
+   "ko": "그럼 앞에 있던 서술형 문제는? 넌 얼마나 썼어?",
+   "emotion": "worried"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "zh": "写满了啊，虽然我也不知道自己写了什么。",
+   "pinyin": "Xiě mǎn le a, suīrán wǒ yě bù zhīdao zìjǐ xiě le shénme.",
+   "ko": "꽉 채워 썼지. 뭘 썼는지는 나도 모르겠지만.",
+   "emotion": "amused"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "zh": "我只写了一半，时间根本不够用。",
+   "pinyin": "Wǒ zhǐ xiě le yíbàn, shíjiān gēnběn bú gòu yòng.",
+   "ko": "난 반밖에 못 썼어. 시간이 아예 모자랐단 말이야.",
+   "emotion": "sad"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "zh": "好了好了，再对下去饭都吃不下了。走，吃火锅去！",
+   "pinyin": "Hǎo le hǎo le, zài duì xiàqù fàn dōu chī bu xià le. Zǒu, chī huǒguō qù!",
+   "ko": "됐어 됐어. 더 맞춰 보다간 밥도 안 넘어가겠다. 가자, 훠궈 먹으러!",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "zh": "走走走！说好了，吃饭的时候谁也不许提考试。",
+   "pinyin": "Zǒu zǒu zǒu! Shuō hǎo le, chīfàn de shíhou shéi yě bù xǔ tí kǎoshì.",
+   "ko": "가자 가자! 약속이야, 밥 먹을 때 아무도 시험 얘기 꺼내기 없기.",
+   "emotion": "cheerful"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "完了完了",
+   "pinyin": "Wán le wán le",
+   "ko": "망했다 망했어",
+   "when": "일을 그르친 걸 알아차렸을 때"
+  },
+  {
+   "zh": "考都考完了",
+   "pinyin": "Kǎo dōu kǎo wán le",
+   "ko": "시험은 이미 다 끝났는데",
+   "when": "이미 끝난 일이라 소용없다고 할 때(동사+都+동사+完了)"
+  },
+  {
+   "zh": "越对越难受",
+   "pinyin": "Yuè duì yuè nánshòu",
+   "ko": "맞춰 볼수록 괴롭다",
+   "when": "할수록 더 나빠진다고 말릴 때(越…越…)"
+  },
+  {
+   "zh": "睡不着",
+   "pinyin": "Shuì bu zháo",
+   "ko": "잠이 안 온다",
+   "when": "걱정되거나 신경 쓰여 잠을 못 이룰 때"
+  },
+  {
+   "zh": "要死要活",
+   "pinyin": "Yào sǐ yào huó",
+   "ko": "죽네 사네 하다",
+   "when": "별일 아닌데 호들갑 떠는 모습을 놀릴 때"
+  },
+  {
+   "zh": "吃不下",
+   "pinyin": "Chī bu xià",
+   "ko": "밥이 안 넘어간다",
+   "when": "속상하거나 배불러서 못 먹겠을 때"
+  },
+  {
+   "zh": "说好了",
+   "pinyin": "Shuō hǎo le",
+   "ko": "약속한 거다",
+   "when": "서로 정한 것을 다짐받을 때"
+  }
+ ],
+ "dictation": [
+  5,
+  13
+ ],
+ "outside": [
+  {
+   "zh": "写满",
+   "ko": "꽉 채워 쓰다"
+  },
+  {
+   "zh": "大题",
+   "ko": "서술형 큰 문제"
+  },
+  {
+   "zh": "火锅",
+   "ko": "훠궈"
+  },
+  {
+   "zh": "考",
+   "ko": "시험 보다"
+  },
+  {
+   "zh": "考试",
+   "ko": "시험"
+  },
+  {
+   "zh": "选择题",
+   "ko": "객관식 문제"
+  },
+  {
+   "zh": "顿",
+   "ko": "끼(식사를 세는 말)"
+  },
+  {
+   "zh": "题",
+   "ko": "문제"
+  }
+ ]
+}

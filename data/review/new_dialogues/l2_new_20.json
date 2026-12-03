@@ -1,0 +1,149 @@
+{
+ "id": "l2_new_20",
+ "level": "L2",
+ "part": "연애",
+ "title": "영화 시간에 늦어 토라진 그녀와 영화관 앞에서 화해하기",
+ "scene": "영화가 시작하고 이십 분이 지나서야 뛰어온 나를 스한이 영화관 앞에서 기다리고 있다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "诗涵(만난 지 얼마 안 된 여자친구)"
+ },
+ "learner_gender": "M",
+ "register": "casual",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "对不起，我来晚了。",
+   "pinyin": "Duìbuqǐ, wǒ lái wǎn le.",
+   "ko": "미안해, 내가 늦었어.",
+   "emotion": "worried"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "zh": "电影都开始二十分钟了。",
+   "pinyin": "Diànyǐng dōu kāishǐ èrshí fēnzhōng le.",
+   "ko": "영화 시작한 지 벌써 이십 분 지났어.",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "路上车太多了，我是跑过来的。",
+   "pinyin": "Lùshang chē tài duō le, wǒ shì pǎo guòlai de.",
+   "ko": "길에 차가 너무 많아서, 나 뛰어왔어.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "zh": "你每次都有理由。",
+   "pinyin": "Nǐ měi cì dōu yǒu lǐyóu.",
+   "ko": "너는 매번 핑계가 있더라.",
+   "emotion": "stiff"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "这次是真的，你看我这一头汗。",
+   "pinyin": "Zhè cì shì zhēn de, nǐ kàn wǒ zhè yì tóu hàn.",
+   "ko": "이번엔 진짜야, 나 땀범벅인 거 봐.",
+   "emotion": "worried"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "zh": "……先擦一擦吧，别感冒了。",
+   "pinyin": "…… Xiān cā yi cā ba, bié gǎnmào le.",
+   "ko": "…일단 좀 닦아, 감기 걸리겠다.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "你不生气了？",
+   "pinyin": "Nǐ bù shēngqì le?",
+   "ko": "화 풀렸어?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "zh": "生气，可是看你这样又气不起来。",
+   "pinyin": "Shēngqì, kěshì kàn nǐ zhèyàng yòu qì bu qǐlai.",
+   "ko": "화나, 근데 너 이러고 있는 거 보니까 화를 못 내겠어.",
+   "emotion": "shy"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "zh": "那电影不看了，我请你吃好吃的。",
+   "pinyin": "Nà diànyǐng bú kàn le, wǒ qǐng nǐ chī hǎochī de.",
+   "ko": "그럼 영화는 관두고, 내가 맛있는 거 살게.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "zh": "下不为例啊，下次迟到你就别来了。",
+   "pinyin": "Xià bù wéi lì a, xià cì chídào nǐ jiù bié lái le.",
+   "ko": "이번 한 번만이야, 다음에 또 늦으면 아예 오지 마.",
+   "emotion": "teasing"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "我来晚了",
+   "pinyin": "wǒ lái wǎn le",
+   "ko": "내가 늦었어",
+   "when": "약속에 늦게 도착해서 사과할 때"
+  },
+  {
+   "zh": "这次是真的",
+   "pinyin": "zhè cì shì zhēn de",
+   "ko": "이번엔 진짜야",
+   "when": "핑계라고 의심받을 때 억울해하며"
+  },
+  {
+   "zh": "别感冒了",
+   "pinyin": "bié gǎnmào le",
+   "ko": "감기 걸리지 마",
+   "when": "화난 중에도 상대 몸을 챙길 때"
+  },
+  {
+   "zh": "气不起来",
+   "pinyin": "qì bu qǐlai",
+   "ko": "화를 못 내겠어",
+   "when": "화내야 하는데 상대를 보면 마음이 풀릴 때"
+  },
+  {
+   "zh": "下不为例",
+   "pinyin": "xià bù wéi lì",
+   "ko": "이번 한 번만 봐준다",
+   "when": "용서하되 다음은 없다고 못 박을 때"
+  }
+ ],
+ "dictation": [
+  1,
+  10
+ ],
+ "outside": [
+  {
+   "zh": "擦",
+   "ko": "닦다"
+  },
+  {
+   "zh": "汗",
+   "ko": "땀"
+  },
+  {
+   "zh": "感冒",
+   "ko": "감기에 걸리다"
+  },
+  {
+   "zh": "下不为例",
+   "ko": "이번 한 번만 봐준다"
+  }
+ ]
+}

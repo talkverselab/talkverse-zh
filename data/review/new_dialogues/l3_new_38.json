@@ -1,0 +1,233 @@
+{
+ "id": "l3_new_38",
+ "level": "L3",
+ "part": "쇼핑·맛집",
+ "title": "야시장에서 백팔십 위안짜리 가방 값 깎기",
+ "scene": "야시장 가방 노점에서 {name}이 백팔십 위안을 부르는 사장과 값을 두고 밀고 당긴다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "老板(야시장 가방 가게 사장)"
+ },
+ "learner_gender": "M",
+ "register": "mixed",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "老板，这个黑色的包怎么卖？",
+   "pinyin": "Lǎobǎn, zhège hēisè de bāo zěnme mài?",
+   "ko": "사장님, 이 검은색 가방 얼마예요?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "zh": "帅哥好眼光，这个卖得最好，一百八。",
+   "pinyin": "Shuàigē hǎo yǎnguāng, zhège mài de zuìhǎo, yì bǎi bā.",
+   "ko": "총각 눈썰미 좋네. 이게 제일 잘 나가는 거야. 백팔십.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "一百八？太贵了，便宜点吧。",
+   "pinyin": "Yì bǎi bā? Tài guì le, piányi diǎn ba.",
+   "ko": "백팔십이요? 너무 비싸요. 좀 깎아 주세요.",
+   "emotion": "surprised"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "zh": "这已经是最低价了，你摸摸这质量，背十年都不会坏。",
+   "pinyin": "Zhè yǐjīng shì zuì dījià le, nǐ mōmo zhè zhìliàng, bēi shí nián dōu búhuì huài.",
+   "ko": "이게 이미 제일 싼 값이야. 이 품질 좀 만져 봐. 10년을 메도 안 망가져.",
+   "emotion": "stiff"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "八十，行的话我现在就拿走。",
+   "pinyin": "Bā shí, xíng dehuà wǒ xiànzài jiù názǒu.",
+   "ko": "팔십이요. 되면 지금 바로 가져갈게요.",
+   "emotion": "stiff"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "zh": "八十？小兄弟，我进货都不止这个价，你这是要我的命啊。",
+   "pinyin": "Bā shí? Xiǎoxiōngdi, wǒ jìnhuò dōu bù zhǐ zhège jià, nǐ zhè shì yào wǒ de mìng a.",
+   "ko": "팔십? 이 사람아, 떼 오는 값만 해도 그것보다 비싸. 나 죽으라는 소리네.",
+   "emotion": "shout"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "那一百，不能再多了，不行我就去别家看看。",
+   "pinyin": "Nà yì bǎi, bùnéng zài duō le, bùxíng wǒ jiù qù bié jiā kàn kan.",
+   "ko": "그럼 백이요. 더는 못 드려요. 안 되면 다른 집 가 볼게요.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "zh": "别走别走！一百二，再送你一个小钱包。",
+   "pinyin": "Bié zǒu bié zǒu! Yì bǎi'èr, zài sòng nǐ yí ge xiǎo qiánbāo.",
+   "ko": "가지 마, 가지 마! 백이십. 작은 지갑도 하나 얹어 줄게.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "zh": "钱包我用不上，就一百，行不行？",
+   "pinyin": "Qiánbāo wǒ yòng bu shàng, jiù yì bǎi, xíng buxíng?",
+   "ko": "지갑은 쓸 일이 없어요. 딱 백이요, 안 될까요?",
+   "emotion": "stiff"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "zh": "你这孩子真会讲价。一百一，交个朋友。",
+   "pinyin": "Nǐ zhè háizi zhēn huì jiǎngjià. Yì bǎi yī, jiāoge péngyou.",
+   "ko": "이 친구 흥정 참 잘하네. 백십. 친구 삼는 셈 치자고.",
+   "emotion": "amused"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "zh": "一百零五，我身上真的就这么多了。",
+   "pinyin": "Yì bǎi líng wǔ, wǒ shēnshang zhēnde jiù zhème duō le.",
+   "ko": "백오요. 저 지금 가진 게 진짜 이게 전부예요.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "zh": "行行行，算我怕了你了，拿去吧。",
+   "pinyin": "Xíng xíng xíng, suàn wǒ pà le nǐ le, ná qù ba.",
+   "ko": "그래그래, 내가 졌다. 가져가.",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "zh": "谢谢老板！那个小钱包还送吗？",
+   "pinyin": "Xièxie lǎobǎn! Nàge xiǎo qiánbāo hái sòng ma?",
+   "ko": "감사합니다, 사장님! 그 작은 지갑은 아직 주시는 거예요?",
+   "emotion": "teasing"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "zh": "你刚才不是说用不上吗？算了，送你，下次带朋友来啊。",
+   "pinyin": "Nǐ gāngcái búshì shuō yòng bu shàng ma? Suànle, sòng nǐ, xiàcì dài péngyou lái a.",
+   "ko": "아까 쓸 일 없다며? 됐다, 줄게. 다음엔 친구 데리고 와.",
+   "emotion": "tsukkomi:你刚才不是说用不上吗？|gentle:算了，送你，下次带朋友来啊。"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "怎么卖",
+   "pinyin": "Zěnme mài",
+   "ko": "얼마예요?",
+   "when": "시장이나 노점에서 값을 물을 때"
+  },
+  {
+   "zh": "好眼光",
+   "pinyin": "Hǎo yǎnguāng",
+   "ko": "눈썰미가 좋다",
+   "when": "상대가 고른 물건을 치켜세울 때"
+  },
+  {
+   "zh": "便宜点吧",
+   "pinyin": "Piányi diǎn ba",
+   "ko": "좀 깎아 주세요",
+   "when": "값을 깎아 달라고 할 때"
+  },
+  {
+   "zh": "要我的命",
+   "pinyin": "Yào wǒ de mìng",
+   "ko": "나 죽으라는 소리다",
+   "when": "너무 심한 요구라고 엄살 부릴 때"
+  },
+  {
+   "zh": "不能再多了",
+   "pinyin": "Bùnéng zài duō le",
+   "ko": "더는 안 된다",
+   "when": "이 이상은 양보 못 한다고 선을 그을 때"
+  },
+  {
+   "zh": "交个朋友",
+   "pinyin": "Jiāoge péngyou",
+   "ko": "친구 삼는 셈 치자",
+   "when": "손해 보는 척 인심 쓰며 값을 맞춰 줄 때"
+  },
+  {
+   "zh": "算我怕了你了",
+   "pinyin": "Suàn wǒ pà le nǐ le",
+   "ko": "내가 졌다",
+   "when": "상대의 끈질김에 두 손 들 때"
+  }
+ ],
+ "dictation": [
+  3,
+  12
+ ],
+ "outside": [
+  {
+   "zh": "不止",
+   "ko": "~에 그치지 않다, ~보다 더 되다"
+  },
+  {
+   "zh": "价",
+   "ko": "값"
+  },
+  {
+   "zh": "便宜",
+   "ko": "싸다"
+  },
+  {
+   "zh": "小兄弟",
+   "ko": "젊은이, 이 사람아(손아래 남자를 부르는 말)"
+  },
+  {
+   "zh": "帅哥",
+   "ko": "총각, 잘생긴 청년(젊은 남자 손님을 부르는 말)"
+  },
+  {
+   "zh": "摸",
+   "ko": "만지다"
+  },
+  {
+   "zh": "最低价",
+   "ko": "최저가"
+  },
+  {
+   "zh": "眼光",
+   "ko": "눈썰미, 안목"
+  },
+  {
+   "zh": "背",
+   "ko": "메다"
+  },
+  {
+   "zh": "讲价",
+   "ko": "값을 흥정하다"
+  },
+  {
+   "zh": "质量",
+   "ko": "품질"
+  },
+  {
+   "zh": "贵",
+   "ko": "비싸다"
+  },
+  {
+   "zh": "进货",
+   "ko": "물건을 떼 오다"
+  },
+  {
+   "zh": "黑色",
+   "ko": "검은색"
+  }
+ ]
+}

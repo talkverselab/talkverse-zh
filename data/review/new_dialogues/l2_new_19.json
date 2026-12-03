@@ -1,0 +1,145 @@
+{
+ "id": "l2_new_19",
+ "level": "L2",
+ "part": "연애",
+ "title": "배달 음식을 너무 많이 시켰다며 같은 건물 남자를 부름",
+ "scene": "같은 건물에 사는 자하오에게 배달 음식이 남는다는 핑계로 저녁을 같이 먹자고 톡을 보낸다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "家豪(같은 건물에 사는 남자)"
+ },
+ "learner_gender": "F",
+ "register": "chat",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "你吃晚饭了吗？",
+   "pinyin": "Nǐ chī wǎnfàn le ma?",
+   "ko": "너 저녁 먹었어?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "zh": "还没，正想着吃什么呢。",
+   "pinyin": "Hái méi, zhèng xiǎngzhe chī shénme ne.",
+   "ko": "아직, 뭐 먹을지 생각하던 중이야.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "我外卖点多了，一个人吃不完。",
+   "pinyin": "Wǒ wàimài diǎn duō le, yí ge rén chī bu wán.",
+   "ko": "배달을 너무 많이 시켜서 혼자 다 못 먹겠어.",
+   "emotion": "stiff"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "zh": "点多了？你点了几个人的？",
+   "pinyin": "Diǎn duō le? Nǐ diǎn le jǐ ge rén de?",
+   "ko": "많이 시켰다고? 몇 인분을 시켰는데?",
+   "emotion": "amused"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "也不多，就两个人的。",
+   "pinyin": "Yě bù duō, jiù liǎng ge rén de.",
+   "ko": "많지는 않고, 딱 이 인분.",
+   "emotion": "shy"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "zh": "你一个人怎么会点两个人的？",
+   "pinyin": "Nǐ yí ge rén zěnme huì diǎn liǎng ge rén de?",
+   "ko": "혼자인데 어쩌다 이 인분을 시켰어?",
+   "emotion": "teasing"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "你到底来不来？话这么多。",
+   "pinyin": "Nǐ dàodǐ lái bu lái? Huà zhème duō.",
+   "ko": "그래서 올 거야 말 거야? 말이 많네.",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "zh": "来！我带喝的，你喜欢喝什么？",
+   "pinyin": "Lái! Wǒ dài hē de, nǐ xǐhuan hē shénme?",
+   "ko": "가야지! 마실 건 내가 가져갈게, 뭐 좋아해?",
+   "emotion": "excited"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "zh": "都行。其实……我是特地给你点的。",
+   "pinyin": "Dōu xíng. Qíshí…… wǒ shì tèdì gěi nǐ diǎn de.",
+   "ko": "아무거나. 사실… 일부러 네 것까지 시킨 거야.",
+   "emotion": "shy"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "zh": "早说啊，我两分钟就到。",
+   "pinyin": "Zǎo shuō a, wǒ liǎng fēnzhōng jiù dào.",
+   "ko": "진작 말하지, 이 분이면 가.",
+   "emotion": "cheerful"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "吃不完",
+   "pinyin": "chī bu wán",
+   "ko": "다 못 먹다",
+   "when": "음식이 남는다는 핑계로 누군가를 부를 때"
+  },
+  {
+   "zh": "到底来不来",
+   "pinyin": "dàodǐ lái bu lái",
+   "ko": "그래서 올 거야 말 거야",
+   "when": "상대가 자꾸 딴소리해서 답을 재촉할 때"
+  },
+  {
+   "zh": "都行",
+   "pinyin": "dōu xíng",
+   "ko": "아무거나 좋아",
+   "when": "고르라는데 딱히 가리는 게 없을 때"
+  },
+  {
+   "zh": "特地",
+   "pinyin": "tèdì",
+   "ko": "일부러",
+   "when": "우연이 아니라 상대를 위해 한 일임을 밝힐 때"
+  },
+  {
+   "zh": "早说啊",
+   "pinyin": "zǎo shuō a",
+   "ko": "진작 말하지",
+   "when": "반가운 속사정을 뒤늦게 들었을 때"
+  }
+ ],
+ "dictation": [
+  3,
+  7
+ ],
+ "outside": [
+  {
+   "zh": "外卖",
+   "ko": "배달 음식"
+  },
+  {
+   "zh": "晚饭",
+   "ko": "저녁밥"
+  },
+  {
+   "zh": "特地",
+   "ko": "일부러"
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "id": "l1_new_06",
+ "level": "L1",
+ "part": "친구·문화",
+ "title": "컴퓨터를 차지한 고양이",
+ "scene": "{name}가 一鸣에게 고양이 사진을 보내며 자랑하는데, 고양이는 컴퓨터 위에 앉아 비켜 주지 않는다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "一鸣(SNS 친구)"
+ },
+ "learner_gender": [
+  "摸",
+  "쓰다듬다"
+ ],
+ "register": "chat",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "给你看看我家的猫。",
+   "pinyin": "Gěi nǐ kànkan wǒ jiā de māo.",
+   "ko": "우리 집 고양이 보여 줄게.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "zh": "哇，好可爱，它叫什么？",
+   "pinyin": "Wā, hǎo kě'ài, tā jiào shénme?",
+   "ko": "와, 진짜 귀엽다, 이름이 뭐야?",
+   "emotion": "excited"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "叫包子，因为它很胖。",
+   "pinyin": "Jiào Bāozi, yīnwèi tā hěn pàng.",
+   "ko": "만두야, 뚱뚱해서.",
+   "emotion": "amused"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "zh": "哈哈，它现在在干嘛？",
+   "pinyin": "Hāhā, tā xiànzài zài gàn má?",
+   "ko": "하하, 지금 뭐 하고 있어?",
+   "emotion": "amused"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "坐在我的电脑上。",
+   "pinyin": "Zuò zài wǒ de diànnǎo shang.",
+   "ko": "내 컴퓨터 위에 앉아 있어.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "zh": "那你怎么跟我聊天？",
+   "pinyin": "Nà nǐ zěnme gēn wǒ liáotiān?",
+   "ko": "그럼 넌 나랑 어떻게 채팅해?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "用手机啊，电脑是它的。",
+   "pinyin": "Yòng shǒujī a, diànnǎo shì tā de.",
+   "ko": "휴대폰으로 하지, 컴퓨터는 쟤 거야.",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "zh": "笑死，替我摸摸它！",
+   "pinyin": "Xiào sǐ, tì wǒ mōmo tā!",
+   "ko": "웃겨, 나 대신 좀 쓰다듬어 줘!",
+   "emotion": "cheerful"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "给你看看",
+   "pinyin": "gěi nǐ kànkan",
+   "ko": "너한테 보여 줄게",
+   "when": "사진이나 물건을 자랑하며 보여 줄 때"
+  },
+  {
+   "zh": "好可爱",
+   "pinyin": "hǎo kě'ài",
+   "ko": "진짜 귀엽다",
+   "when": "귀여운 걸 보고 감탄할 때"
+  },
+  {
+   "zh": "笑死",
+   "pinyin": "xiào sǐ",
+   "ko": "웃겨 죽겠네",
+   "when": "채팅에서 웃기다고 짧게 반응할 때"
+  }
+ ],
+ "dictation": [
+  1,
+  2
+ ],
+ "outside": [
+  {
+   "zh": "猫",
+   "ko": "고양이"
+  },
+  {
+   "zh": "包子",
+   "ko": "만두(찐빵)"
+  },
+  {
+   "zh": "胖",
+   "ko": "뚱뚱하다"
+  },
+  {
+   "zh": "哈哈",
+   "ko": "하하(웃음소리)"
+  },
+  {
+   "zh": "电脑",
+   "ko": "컴퓨터"
+  },
+  {
+   "zh": "聊天",
+   "ko": "채팅하다, 수다 떨다"
+  },
+  {
+   "zh": "手机",
+   "ko": "휴대폰"
+  },
+  {
+   "zh": "替",
+   "ko": "대신하다"
+  },
+  {
+   "zh": "摸",
+   "ko": "쓰다듬다"
+  }
+ ]
+}

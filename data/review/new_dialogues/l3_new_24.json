@@ -1,0 +1,245 @@
+{
+ "id": "l3_new_24",
+ "level": "L3",
+ "part": "취미·관심",
+ "title": "한 달 내내 운동했는데 살이 더 찐 친구",
+ "scene": "공원에서 만난 위퉁이 한 달 동안 헬스장을 다녔는데 오히려 살이 쪘다고 {name}에게 하소연한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "雨桐(동네 친구)"
+ },
+ "learner_gender": "F",
+ "register": "casual",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "zh": "{name}，我跟你说，我快气死了。",
+   "pinyin": "{name}, wǒ gēn nǐ shuō, wǒ kuài qìsǐ le.",
+   "ko": "{name}, 내 말 좀 들어 봐. 나 진짜 화나 죽겠어.",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "zh": "怎么了？谁惹你了？",
+   "pinyin": "Zěnme le? Shéi rě nǐ le?",
+   "ko": "왜 그래? 누가 건드렸어?",
+   "emotion": "worried"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "zh": "我这个月天天去健身房，结果反而胖了两斤！",
+   "pinyin": "Wǒ zhège yuè tiāntiān qù jiànshēnfáng, jiéguǒ fǎn'ér pàng le liǎng jīn!",
+   "ko": "이번 달에 매일 헬스장 갔는데 오히려 1킬로가 쪘어!",
+   "emotion": "shout"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "zh": "不会吧，是不是长肌肉了？",
+   "pinyin": "Búhuì ba, shì bushì zhǎng jīròu le?",
+   "ko": "설마. 근육이 붙은 거 아니야?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "zh": "我也想这么安慰自己，可是裤子都紧了。",
+   "pinyin": "Wǒ yě xiǎng zhème ānwèi zìjǐ, kěshì kùzi dōu jǐn le.",
+   "ko": "나도 그렇게 위로하고 싶은데, 바지가 다 낀단 말이야.",
+   "emotion": "sad"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "zh": "那你练完以后都吃什么？",
+   "pinyin": "Nà nǐ liàn wán yǐhòu dōu chī shénme?",
+   "ko": "그럼 운동 끝나고 뭐 먹는데?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "zh": "也没吃什么，就是练完太饿了，喝杯奶茶，再吃点烧烤。",
+   "pinyin": "Yě méi chī shénme, jiùshì liàn wán tài è le, hē bēi nǎichá, zài chī diǎn shāokǎo.",
+   "ko": "별거 안 먹어. 그냥 운동하고 나면 너무 배고파서 밀크티 한 잔 마시고 꼬치 좀 먹는 정도?",
+   "emotion": "flustered"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "zh": "等等，你每次练完都这么吃？",
+   "pinyin": "Děngdeng, nǐ měi cì liàn wán dōu zhème chī?",
+   "ko": "잠깐만, 운동할 때마다 그렇게 먹는다고?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "zh": "差不多吧，不吃我没力气走回家啊。",
+   "pinyin": "Chàbuduō ba, bù chī wǒ méi lìqi zǒu huíjiā a.",
+   "ko": "거의 그렇지. 안 먹으면 집까지 걸어갈 힘이 없는걸.",
+   "emotion": "shy"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "zh": "姐，你这哪是健身，分明是去开胃的。",
+   "pinyin": "Jiě, nǐ zhè nǎ shì jiànshēn, fēnmíng shì qù kāiwèi de.",
+   "ko": "언니, 그게 어디 운동이야. 딱 봐도 입맛 돋우러 가는 거지.",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "zh": "别说，还真是这么回事。",
+   "pinyin": "Biéshuō, hái zhēnshì zhème huíshì.",
+   "ko": "어머, 듣고 보니 진짜 그러네.",
+   "emotion": "amused"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "zh": "这样吧，以后练完我陪你走回去，路上不许买吃的。",
+   "pinyin": "Zhèyàng ba, yǐhòu liàn wán wǒ péi nǐ zǒu huíqù, lùshang bù xǔ mǎi chī de.",
+   "ko": "이렇게 하자. 앞으로 운동 끝나면 내가 같이 걸어가 줄게. 가는 길에 먹을 거 사기 없기야.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "zh": "那路过烧烤店的时候，你可得拉住我。",
+   "pinyin": "Nà lù guò shāokǎodiàn de shíhou, nǐ kě děi lā zhù wǒ.",
+   "ko": "그럼 꼬치집 앞 지나갈 때 네가 나 꼭 붙잡아야 돼.",
+   "emotion": "worried"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "zh": "放心，拉不住我就跟你一起吃。",
+   "pinyin": "Fàngxīn, lā bu zhù wǒ jiù gēn nǐ yìqǐ chī.",
+   "ko": "걱정 마. 못 붙잡으면 나도 그냥 같이 먹을게.",
+   "emotion": "teasing"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "我跟你说",
+   "pinyin": "Wǒ gēn nǐ shuō",
+   "ko": "내 말 좀 들어 봐",
+   "when": "하소연이나 새 소식을 꺼내며 말문을 열 때"
+  },
+  {
+   "zh": "气死了",
+   "pinyin": "Qìsǐ le",
+   "ko": "화나 죽겠다",
+   "when": "몹시 화나거나 억울할 때"
+  },
+  {
+   "zh": "不会吧",
+   "pinyin": "Búhuì ba",
+   "ko": "설마, 그럴 리가",
+   "when": "믿기 어려운 말을 들었을 때"
+  },
+  {
+   "zh": "也没吃什么",
+   "pinyin": "Yě méi chī shénme",
+   "ko": "별거 안 먹었어",
+   "when": "대수롭지 않다고 둘러댈 때(也没+동사+什么)"
+  },
+  {
+   "zh": "别说，还真是",
+   "pinyin": "Biéshuō, hái zhēnshì",
+   "ko": "듣고 보니 진짜 그러네",
+   "when": "상대 말이 뜻밖에 맞다고 인정할 때"
+  },
+  {
+   "zh": "这么回事",
+   "pinyin": "Zhème huíshì",
+   "ko": "그런 일, 그런 사정",
+   "when": "상황이 딱 그렇다고 짚을 때"
+  },
+  {
+   "zh": "这样吧",
+   "pinyin": "Zhèyàng ba",
+   "ko": "이렇게 하자",
+   "when": "해결책을 제안하며 정리할 때"
+  }
+ ],
+ "dictation": [
+  3,
+  11
+ ],
+ "outside": [
+  {
+   "zh": "健身",
+   "ko": "운동하다, 헬스하다"
+  },
+  {
+   "zh": "健身房",
+   "ko": "헬스장"
+  },
+  {
+   "zh": "分明",
+   "ko": "분명히, 딱 봐도"
+  },
+  {
+   "zh": "力气",
+   "ko": "힘"
+  },
+  {
+   "zh": "反而",
+   "ko": "오히려"
+  },
+  {
+   "zh": "喝杯",
+   "ko": "한 잔 마시다"
+  },
+  {
+   "zh": "奶茶",
+   "ko": "밀크티"
+  },
+  {
+   "zh": "姐",
+   "ko": "언니, 누나(친근하게 부르는 말)"
+  },
+  {
+   "zh": "安慰",
+   "ko": "위로하다"
+  },
+  {
+   "zh": "开胃",
+   "ko": "입맛을 돋우다"
+  },
+  {
+   "zh": "烧烤",
+   "ko": "꼬치구이"
+  },
+  {
+   "zh": "烧烤店",
+   "ko": "꼬치구이집"
+  },
+  {
+   "zh": "紧",
+   "ko": "끼다, 조이다"
+  },
+  {
+   "zh": "练",
+   "ko": "운동하다, 연습하다"
+  },
+  {
+   "zh": "肌肉",
+   "ko": "근육"
+  },
+  {
+   "zh": "胖",
+   "ko": "살찌다"
+  },
+  {
+   "zh": "裤子",
+   "ko": "바지"
+  }
+ ]
+}

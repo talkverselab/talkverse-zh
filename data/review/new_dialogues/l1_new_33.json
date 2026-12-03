@@ -1,0 +1,144 @@
+{
+ "id": "l1_new_33",
+ "level": "L1",
+ "part": "여행",
+ "title": "바다는 어디 가고 음식 사진만",
+ "scene": "바닷가에 간 {name}가 사진을 보내는데, 일하고 있는 志强이 보니 전부 음식 사진이다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "志强(회사 다니는 친구)"
+ },
+ "learner_gender": [
+  "拍",
+  "(사진을) 찍다"
+ ],
+ "register": "chat",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "zh": "你到海边了吗？",
+   "pinyin": "Nǐ dào hǎibiān le ma?",
+   "ko": "바닷가에 도착했어?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "zh": "到了，这里太美了！",
+   "pinyin": "Dào le, zhèli tài měi le!",
+   "ko": "도착했어, 여기 너무 예뻐!",
+   "emotion": "excited"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "zh": "真羡慕你，我还在上班。",
+   "pinyin": "Zhēn xiànmù nǐ, wǒ hái zài shàng bān.",
+   "ko": "진짜 부럽다, 난 아직 일하는 중인데.",
+   "emotion": "sad"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "zh": "我发几张照片给你看。",
+   "pinyin": "Wǒ fā jǐ zhāng zhàopiàn gěi nǐ kàn.",
+   "ko": "사진 몇 장 보내 줄게.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "zh": "怎么都是吃的，海呢？",
+   "pinyin": "Zěnme dōu shì chī de, hǎi ne?",
+   "ko": "왜 전부 먹는 거야, 바다는?",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "zh": "海在后面，你看不到吗？",
+   "pinyin": "Hǎi zài hòumiàn, nǐ kàn bu dào ma?",
+   "ko": "바다는 뒤에 있잖아, 안 보여?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "zh": "看到了，就一点点。",
+   "pinyin": "Kàndào le, jiù yì diǎndiǎn.",
+   "ko": "보이네, 아주 쬐끔.",
+   "emotion": "amused"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "zh": "好吧，我再去拍，等着！",
+   "pinyin": "Hǎo ba, wǒ zài qù pāi, děng zhe!",
+   "ko": "알았어, 다시 찍어 올게, 기다려!",
+   "emotion": "cheerful"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "太美了",
+   "pinyin": "tài měi le",
+   "ko": "너무 예쁘다",
+   "when": "경치나 사진을 보고 감탄할 때"
+  },
+  {
+   "zh": "真羡慕你",
+   "pinyin": "zhēn xiànmù nǐ",
+   "ko": "진짜 부럽다",
+   "when": "상대의 상황이 부러울 때"
+  },
+  {
+   "zh": "一点点",
+   "pinyin": "yì diǎndiǎn",
+   "ko": "아주 조금",
+   "when": "양이 아주 적다고 할 때"
+  }
+ ],
+ "dictation": [
+  2,
+  3
+ ],
+ "outside": [
+  {
+   "zh": "海边",
+   "ko": "바닷가"
+  },
+  {
+   "zh": "美",
+   "ko": "아름답다"
+  },
+  {
+   "zh": "羡慕",
+   "ko": "부러워하다"
+  },
+  {
+   "zh": "上班",
+   "ko": "출근하다, 일하다"
+  },
+  {
+   "zh": "发",
+   "ko": "보내다, (월급이) 나오다"
+  },
+  {
+   "zh": "照片",
+   "ko": "사진"
+  },
+  {
+   "zh": "海",
+   "ko": "바다"
+  },
+  {
+   "zh": "后面",
+   "ko": "뒤쪽"
+  },
+  {
+   "zh": "拍",
+   "ko": "(사진을) 찍다"
+  }
+ ]
+}

@@ -1,0 +1,203 @@
+{
+ "id": "l3_new_11",
+ "level": "L3",
+ "part": "연애",
+ "title": "밤 열두 시에 다른 여자 사진에 좋아요 누른 날",
+ "scene": "여자 친구가 어젯밤 학습자가 누군가의 사진에 좋아요를 누른 걸 보고 얼굴을 보자마자 따져 묻는다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "欣怡(여자 친구)"
+ },
+ "learner_gender": "M",
+ "register": "casual",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "zh": "{name}，我问你个事，你老实回答我。",
+   "pinyin": "{name}, wǒ wèn nǐ gè shì, nǐ lǎoshi huídá wǒ.",
+   "ko": "{name}, 뭐 하나만 물어볼게. 솔직하게 대답해.",
+   "emotion": "stiff"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "zh": "怎么了？你这个表情，我有点害怕。",
+   "pinyin": "Zěnme le? Nǐ zhège biǎoqíng, wǒ yǒudiǎn hàipà.",
+   "ko": "왜 그래? 네 표정 보니까 좀 무서운데.",
+   "emotion": "worried"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "zh": "昨天晚上十二点，你给谁的照片点赞了？",
+   "pinyin": "Zuótiān wǎnshang shí'èr diǎn, nǐ gěi shéi de zhàopiàn diǎnzàn le?",
+   "ko": "어젯밤 열두 시에 누구 사진에 좋아요 눌렀어?",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "zh": "点赞？我想想，哦，你说的是我表妹吧。",
+   "pinyin": "Diǎnzàn? Wǒ xiǎngxiang, ò, nǐ shuō de shì wǒ biǎomèi ba.",
+   "ko": "좋아요? 가만있자, 아, 내 사촌 동생 말하는 거구나.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "zh": "表妹？你上次说你家只有你一个孩子。",
+   "pinyin": "Biǎomèi? Nǐ shàng cì shuō nǐ jiā zhǐyǒu nǐ yí gè háizi.",
+   "ko": "사촌 동생? 지난번엔 너희 집에 애가 너 하나라며.",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "zh": "是我舅舅的女儿，刚上大学，在学校门口拍了张照片。",
+   "pinyin": "Shì wǒ jiùjiu de nǚ'ér, gāng shàng dàxué, zài xuéxiào ménkǒu pāi le zhāng zhàopiàn.",
+   "ko": "외삼촌 딸이야. 이번에 대학 들어가서 학교 정문에서 사진 한 장 찍은 거야.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "zh": "真的吗？那她为什么回你一个爱心？",
+   "pinyin": "Zhēn de ma? Nà tā wèi shénme huí nǐ yí gè àixīn?",
+   "ko": "진짜야? 그럼 걔는 왜 너한테 하트를 보냈는데?",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "zh": "她给谁都发爱心，连我妈都收到过。",
+   "pinyin": "Tā gěi shéi dōu fā àixīn, lián wǒ mā dōu shōu dào guo.",
+   "ko": "걔는 아무한테나 하트 보내. 우리 엄마도 받은 적 있어.",
+   "emotion": "amused"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "zh": "好吧。那你为什么十二点还不睡，在看别人的照片？",
+   "pinyin": "Hǎo ba. Nà nǐ wèi shénme shí'èr diǎn hái bú shuì, zài kàn biérén de zhàopiàn?",
+   "ko": "알았어. 근데 넌 왜 열두 시까지 안 자고 남의 사진을 보고 있었어?",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "zh": "因为你说晚安以后，我睡不着，一直在看咱们俩的照片。",
+   "pinyin": "Yīnwèi nǐ shuō wǎn'ān yǐhòu, wǒ shuì bu zháo, yìzhí zài kàn zánmen liǎ de zhàopiàn.",
+   "ko": "네가 잘 자라고 하고 나서 잠이 안 와서, 계속 우리 둘 사진 보고 있었어.",
+   "emotion": "shy"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "zh": "少骗人了，你哪有那么想我。",
+   "pinyin": "Shǎo piàn rén le, nǐ nǎ yǒu nàme xiǎng wǒ.",
+   "ko": "거짓말하지 마. 네가 언제 나를 그렇게까지 생각했다고.",
+   "emotion": "shy"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "zh": "不信你看，这张你吃面的照片，我都存了三个月了。",
+   "pinyin": "Bú xìn nǐ kàn, zhè zhāng nǐ chī miàn de zhàopiàn, wǒ dōu cún le sān gè yuè le.",
+   "ko": "못 믿겠으면 봐. 너 국수 먹는 이 사진, 저장해 둔 지 석 달 됐어.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "zh": "这张太难看了，快删掉！你怎么存这种照片啊！",
+   "pinyin": "Zhè zhāng tài nánkàn le, kuài shān diào! Nǐ zěnme cún zhè zhǒng zhàopiàn a!",
+   "ko": "이거 너무 못 나왔잖아. 빨리 지워! 이런 사진을 왜 갖고 있어!",
+   "emotion": "shout"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "zh": "不删，我觉得这张最可爱。",
+   "pinyin": "Bù shān, wǒ juéde zhè zhāng zuì kě'ài.",
+   "ko": "안 지워. 난 이 사진이 제일 귀여운데.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "zh": "算了，这次就放过你，下次点赞之前先告诉我。",
+   "pinyin": "Suàn le, zhè cì jiù fàngguò nǐ, xià cì diǎnzàn zhīqián xiān gàosu wǒ.",
+   "ko": "됐어, 이번엔 봐줄게. 다음엔 좋아요 누르기 전에 나한테 먼저 말해.",
+   "emotion": "amused"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "zh": "行，以后我只给你一个人点赞。",
+   "pinyin": "Xíng, yǐhòu wǒ zhǐ gěi nǐ yí gè rén diǎnzàn.",
+   "ko": "알았어. 앞으로는 너한테만 좋아요 누를게.",
+   "emotion": "cheerful"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "我问你个事",
+   "pinyin": "wǒ wèn nǐ gè shì",
+   "ko": "뭐 하나 물어볼게",
+   "when": "따져 묻거나 진지한 얘기를 꺼내기 전에"
+  },
+  {
+   "zh": "老实回答我",
+   "pinyin": "lǎoshi huídá wǒ",
+   "ko": "솔직하게 대답해",
+   "when": "둘러대지 말라고 미리 못 박을 때"
+  },
+  {
+   "zh": "睡不着",
+   "pinyin": "shuì bu zháo",
+   "ko": "잠이 안 온다",
+   "when": "누워도 잠들지 못할 때"
+  },
+  {
+   "zh": "少骗人了",
+   "pinyin": "shǎo piàn rén le",
+   "ko": "거짓말하지 마",
+   "when": "상대 말이 듣기 좋으라고 하는 소리 같을 때"
+  },
+  {
+   "zh": "哪有那么",
+   "pinyin": "nǎ yǒu nàme",
+   "ko": "그렇게까지 ~할 리가",
+   "when": "상대 말이 과장이라고 받아칠 때"
+  },
+  {
+   "zh": "这次就放过你",
+   "pinyin": "zhè cì jiù fàngguò nǐ",
+   "ko": "이번엔 봐줄게",
+   "when": "화를 풀고 넘어가 주기로 할 때"
+  }
+ ],
+ "dictation": [
+  10,
+  15
+ ],
+ "outside": [
+  {
+   "zh": "点赞",
+   "ko": "좋아요를 누르다"
+  },
+  {
+   "zh": "表妹",
+   "ko": "사촌 여동생"
+  },
+  {
+   "zh": "舅舅",
+   "ko": "외삼촌"
+  },
+  {
+   "zh": "删",
+   "ko": "지우다"
+  }
+ ]
+}

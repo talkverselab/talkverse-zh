@@ -1,0 +1,209 @@
+{
+ "id": "l3_new_18",
+ "level": "L3",
+ "part": "친구",
+ "title": "남자 친구 생기더니 얼굴 보기 힘든 친구",
+ "scene": "연애를 시작한 뒤로 두 달 만에 겨우 만난 단짝이 마주 앉아서도 휴대폰만 들여다본다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "晓雯(단짝 친구)"
+ },
+ "learner_gender": "F",
+ "register": "casual",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "晓雯，咱们上次见面是什么时候，你还记得吗？",
+   "pinyin": "Xiǎowén, zánmen shàng cì jiànmiàn shì shénme shíhou, nǐ hái jìde ma?",
+   "ko": "샤오원, 우리 마지막으로 본 게 언제인지 기억은 나?",
+   "emotion": "stiff"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "zh": "上个月吧？没多久啊，怎么突然问这个？",
+   "pinyin": "Shàng gè yuè ba? Méi duō jiǔ a, zěnme tūrán wèn zhège?",
+   "ko": "지난달이지? 얼마 안 됐잖아. 갑자기 그건 왜 물어?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "是两个月以前！自从你谈了恋爱，人就消失了。",
+   "pinyin": "Shì liǎng gè yuè yǐqián! Zìcóng nǐ tán le liàn'ài, rén jiù xiāoshī le.",
+   "ko": "두 달 전이거든! 너 연애 시작하고부터 사람이 아예 사라졌어.",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "zh": "哪有那么夸张，我不是每天都回你消息吗？",
+   "pinyin": "Nǎ yǒu nàme kuāzhāng, wǒ bú shì měi tiān dōu huí nǐ xiāoxi ma?",
+   "ko": "에이, 그 정도는 아니지. 내가 매일 답장은 하잖아.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "你回的全是，哈哈，好的，改天约，这也算回消息？",
+   "pinyin": "Nǐ huí de quán shì, hāhā, hǎo de, gǎitiān yuē, zhè yě suàn huí xiāoxi?",
+   "ko": "네 답장은 전부 '하하', '응', '다음에 보자'잖아. 그것도 답장이라고 쳐?",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "zh": "对不起嘛，他最近天天来找我，我实在走不开。",
+   "pinyin": "Duìbuqǐ ma, tā zuìjìn tiāntiān lái zhǎo wǒ, wǒ shízài zǒu bu kāi.",
+   "ko": "미안해. 걔가 요즘 매일 찾아와서 도저히 빠져나올 수가 없었어.",
+   "emotion": "shy"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "上周我过生日，你说来，结果吃到一半你就被他接走了。",
+   "pinyin": "Shàng zhōu wǒ guò shēngrì, nǐ shuō lái, jiéguǒ chī dào yíbàn nǐ jiù bèi tā jiē zǒu le.",
+   "ko": "지난주 내 생일에도 온다더니, 밥 먹다 말고 걔가 데리러 와서 가 버렸잖아.",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "zh": "那天是他突然肚子疼，我总不能不管吧。",
+   "pinyin": "Nà tiān shì tā tūrán dùzi téng, wǒ zǒng bù néng bù guǎn ba.",
+   "ko": "그날은 걔가 갑자기 배가 아프대서. 그렇다고 모른 척할 순 없잖아.",
+   "emotion": "worried"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "zh": "他肚子疼得可真是时候。",
+   "pinyin": "Tā dùzi téng de kě zhēn shì shíhou.",
+   "ko": "걔 배는 참 때맞춰서도 아프다.",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "zh": "好了好了，别生气了，我今天不是来了吗？",
+   "pinyin": "Hǎo le hǎo le, bié shēngqì le, wǒ jīntiān bú shì lái le ma?",
+   "ko": "알았어, 알았어. 화 풀어. 오늘은 내가 왔잖아.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "zh": "来是来了，可是你从坐下到现在，已经看了八次手机。",
+   "pinyin": "Lái shì lái le, kěshì nǐ cóng zuòxià dào xiànzài, yǐjīng kàn le bā cì shǒujī.",
+   "ko": "오긴 왔지. 근데 너 앉고 나서 지금까지 휴대폰을 여덟 번 봤어.",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "zh": "被你发现了。行，我关机，今天一整天都是你的。",
+   "pinyin": "Bèi nǐ fāxiàn le. Xíng, wǒ guānjī, jīntiān yì zhěng tiān dōu shì nǐ de.",
+   "ko": "들켰네. 알았어, 전원 끌게. 오늘 하루는 통째로 네 거야.",
+   "emotion": "amused"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "zh": "真的？他要是找不到你，急了怎么办？",
+   "pinyin": "Zhēn de? Tā yàoshi zhǎo bu dào nǐ, jí le zěnme bàn?",
+   "ko": "진짜? 걔가 너 연락 안 된다고 애타면 어쩌려고?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "zh": "让他急去吧，男朋友可以再找，你这样的朋友只有一个。",
+   "pinyin": "Ràng tā jí qù ba, nánpéngyou kěyǐ zài zhǎo, nǐ zhèyàng de péngyou zhǐyǒu yí gè.",
+   "ko": "애타라고 해. 남자 친구는 또 만나면 되지만, 너 같은 친구는 하나뿐이야.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "zh": "这话我爱听，你再说一遍，我要录下来。",
+   "pinyin": "Zhè huà wǒ ài tīng, nǐ zài shuō yí biàn, wǒ yào lù xiàlái.",
+   "ko": "그 말 듣기 좋다. 한 번만 더 해 봐. 녹음해 두게.",
+   "emotion": "excited"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "zh": "想得美，只说一次！走，看电影去。",
+   "pinyin": "Xiǎng de měi, zhǐ shuō yí cì! Zǒu, kàn diànyǐng qù.",
+   "ko": "꿈도 크다. 딱 한 번만 하는 말이야! 가자, 영화 보러.",
+   "emotion": "teasing"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "走不开",
+   "pinyin": "zǒu bu kāi",
+   "ko": "자리를 뜰 수 없다",
+   "when": "일이나 사람에 붙들려 빠져나오지 못할 때"
+  },
+  {
+   "zh": "总不能",
+   "pinyin": "zǒng bù néng",
+   "ko": "그렇다고 ~할 순 없잖아",
+   "when": "달리 방법이 없었다고 변명할 때"
+  },
+  {
+   "zh": "真是时候",
+   "pinyin": "zhēn shì shíhou",
+   "ko": "참 때맞춰서다",
+   "when": "일이 하필 그때 일어난 걸 비꼴 때"
+  },
+  {
+   "zh": "来是来了",
+   "pinyin": "lái shì lái le",
+   "ko": "오긴 왔지",
+   "when": "일단 인정하고 나서 불만을 덧붙일 때"
+  },
+  {
+   "zh": "被你发现了",
+   "pinyin": "bèi nǐ fāxiàn le",
+   "ko": "들켰네",
+   "when": "숨기던 걸 상대가 알아챘을 때"
+  },
+  {
+   "zh": "这话我爱听",
+   "pinyin": "zhè huà wǒ ài tīng",
+   "ko": "그 말 듣기 좋다",
+   "when": "상대가 기분 좋은 말을 해 줬을 때"
+  },
+  {
+   "zh": "想得美",
+   "pinyin": "xiǎng de měi",
+   "ko": "꿈도 크다",
+   "when": "상대가 바라는 걸 장난스럽게 잘라 낼 때"
+  }
+ ],
+ "dictation": [
+  6,
+  11
+ ],
+ "outside": [
+  {
+   "zh": "恋爱",
+   "ko": "연애"
+  },
+  {
+   "zh": "夸张",
+   "ko": "과장하다"
+  },
+  {
+   "zh": "关机",
+   "ko": "전원을 끄다"
+  },
+  {
+   "zh": "录",
+   "ko": "녹음하다"
+  }
+ ]
+}

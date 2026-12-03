@@ -1,0 +1,225 @@
+{
+ "id": "l3_new_32",
+ "level": "L3",
+ "part": "학교·직장",
+ "title": "이사한 동료가 빈손으로 오라는 집들이",
+ "scene": "회사 휴게실에서 막 이사한 동료 쉐메이가 {name}을 토요일 집들이에 부른다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "雪梅(회사 동료)"
+ },
+ "learner_gender": "F",
+ "register": "casual",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "zh": "{name}，这个星期六有空吗？来我新家吃饭吧。",
+   "pinyin": "{name}, zhège xīngqīliù yǒukòng ma? Lái wǒ xīn jiā chīfàn ba.",
+   "ko": "{name}, 이번 주 토요일에 시간 돼? 우리 새집에 밥 먹으러 와.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "zh": "你已经搬好了？这么快，我还以为要下个月呢。",
+   "pinyin": "Nǐ yǐjīng bān hǎo le? Zhème kuài, wǒ hái yǐwéi yào xià ge yuè ne.",
+   "ko": "벌써 이사 다 했어? 엄청 빠르네. 난 다음 달에나 하는 줄 알았어.",
+   "emotion": "surprised"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "zh": "上个周末刚搬完，东西还没收拾好，不过饭还是能做的。",
+   "pinyin": "Shàng ge zhōumò gāng bān wán, dōngxi hái méi shōushi hǎo, búguò fàn háishi néng zuò de.",
+   "ko": "지난 주말에 막 옮겼어. 짐 정리는 아직인데 밥은 해 줄 수 있어.",
+   "emotion": "amused"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "zh": "那我一定去。需要我带点什么吗？",
+   "pinyin": "Nà wǒ yídìng qù. Xūyào wǒ dài diǎn shénme ma?",
+   "ko": "그럼 꼭 갈게. 내가 뭐 좀 가져갈까?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "zh": "什么都不用带，人来就行了。",
+   "pinyin": "Shénme dōu búyòng dài, rén lái jiù xíng le.",
+   "ko": "아무것도 안 가져와도 돼. 몸만 오면 돼.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "zh": "那怎么行，第一次去哪能空着手啊。",
+   "pinyin": "Nà zěnme xíng, dìyīcì qù nǎ néng kōng zhe shǒu a.",
+   "ko": "그게 말이 돼? 처음 가는데 어떻게 빈손으로 가.",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "zh": "真的不用，你要是买东西，我可要生气了。",
+   "pinyin": "Zhēnde búyòng, nǐ yàoshì mǎi dōngxi, wǒ kě yào shēngqì le.",
+   "ko": "진짜 필요 없어. 뭐 사 오면 나 화낼 거야.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "zh": "那我带瓶酒总可以吧？",
+   "pinyin": "Nà wǒ dài píng jiǔ zǒng kěyǐ ba?",
+   "ko": "그럼 술 한 병은 가져가도 되지?",
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "zh": "酒可以，别的就别买了，家里真的放不下了。",
+   "pinyin": "Jiǔ kěyǐ, biéde jiù bié mǎi le, jiāli zhēnde fàng bu xià le.",
+   "ko": "술은 괜찮아. 다른 건 사지 마. 집에 진짜 둘 데가 없어.",
+   "emotion": "amused"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "zh": "好，听你的。对了，都有谁去啊？",
+   "pinyin": "Hǎo, tīng nǐ de. Duì le, dōu yǒu shéi qù a?",
+   "ko": "알았어, 네 말대로 할게. 참, 누구누구 와?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "zh": "就咱们部门的几个人，还有我男朋友，他负责做饭。",
+   "pinyin": "Jiù zánmen bùmén de jǐge rén, hái yǒu wǒ nánpéngyou, tā fùzé zuòfàn.",
+   "ko": "우리 부서 몇 명이랑 내 남자 친구. 요리는 그 사람 담당이야.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "zh": "他会做饭？那我可得多吃点。",
+   "pinyin": "Tā huì zuòfàn? Nà wǒ kě děi duō chī diǎn.",
+   "ko": "남자 친구가 요리를 해? 그럼 나 많이 먹어야겠다.",
+   "emotion": "excited"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "zh": "你别抱太大希望，上次他差点把厨房烧了。",
+   "pinyin": "Nǐ bié bào tài dà xīwàng, shàngcì tā chàdiǎn bǎ chúfáng shāo le.",
+   "ko": "너무 기대는 하지 마. 저번에 부엌 태워 먹을 뻔했거든.",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "zh": "那我还是再带点吃的吧，以防万一。",
+   "pinyin": "Nà wǒ háishi zài dài diǎn chī de ba, yǐfáng wànyī.",
+   "ko": "그럼 아무래도 먹을 것도 좀 가져가야겠다. 혹시 모르니까.",
+   "emotion": "amused"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "zh": "你这么说也对。那星期六晚上六点，地址我发你。",
+   "pinyin": "Nǐ zhème shuō yě duì. Nà xīngqīliù wǎnshang liù diǎn, dìzhǐ wǒ fā nǐ.",
+   "ko": "그 말도 맞네. 그럼 토요일 저녁 여섯 시야. 주소는 보내 줄게.",
+   "emotion": "amused"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "zh": "好，我一定准时到，那到时候见！",
+   "pinyin": "Hǎo, wǒ yídìng zhǔnshí dào, nà dàoshíhou jiàn!",
+   "ko": "응, 꼭 시간 맞춰 갈게. 그럼 그때 봐!",
+   "emotion": "cheerful"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "有空吗",
+   "pinyin": "Yǒukòng ma",
+   "ko": "시간 돼?",
+   "when": "약속을 잡으려고 형편을 물을 때"
+  },
+  {
+   "zh": "人来就行了",
+   "pinyin": "Rén lái jiù xíng le",
+   "ko": "몸만 오면 돼",
+   "when": "선물 같은 건 필요 없다고 할 때"
+  },
+  {
+   "zh": "那怎么行",
+   "pinyin": "Nà zěnme xíng",
+   "ko": "그게 말이 돼?",
+   "when": "상대의 사양을 그럴 수 없다며 물리칠 때"
+  },
+  {
+   "zh": "空着手",
+   "pinyin": "Kōng zhe shǒu",
+   "ko": "빈손으로",
+   "when": "아무것도 안 들고 가는 걸 말할 때"
+  },
+  {
+   "zh": "总可以吧",
+   "pinyin": "Zǒng kěyǐ ba",
+   "ko": "그 정도는 되지?",
+   "when": "한발 물러선 조건을 내밀 때"
+  },
+  {
+   "zh": "以防万一",
+   "pinyin": "Yǐfáng wànyī",
+   "ko": "혹시 모르니까",
+   "when": "만약을 대비해 뭔가 챙길 때"
+  },
+  {
+   "zh": "到时候见",
+   "pinyin": "Dàoshíhou jiàn",
+   "ko": "그때 봐",
+   "when": "약속을 정하고 헤어질 때"
+  }
+ ],
+ "dictation": [
+  5,
+  14
+ ],
+ "outside": [
+  {
+   "zh": "以防万一",
+   "ko": "혹시 모르니까, 만일에 대비해"
+  },
+  {
+   "zh": "准时",
+   "ko": "제시간에"
+  },
+  {
+   "zh": "到时候",
+   "ko": "그때 가서"
+  },
+  {
+   "zh": "星期六",
+   "ko": "토요일"
+  },
+  {
+   "zh": "有空",
+   "ko": "시간이 있다"
+  },
+  {
+   "zh": "瓶",
+   "ko": "병"
+  },
+  {
+   "zh": "空",
+   "ko": "비다"
+  },
+  {
+   "zh": "部门",
+   "ko": "부서"
+  }
+ ]
+}

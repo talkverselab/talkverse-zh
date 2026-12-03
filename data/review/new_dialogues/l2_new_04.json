@@ -1,0 +1,149 @@
+{
+ "id": "l2_new_04",
+ "level": "L2",
+ "part": "연애",
+ "title": "비 오는 퇴근길에 우산 없는 동기를 지하철역까지 씌워 주기",
+ "scene": "퇴근길에 비가 오자 우산 없이 서 있는 입사 동기 하오란에게 같이 쓰고 가자고 한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "浩然(같은 회사 입사 동기)"
+ },
+ "learner_gender": "F",
+ "register": "casual",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "你没带伞吗？",
+   "pinyin": "Nǐ méi dài sǎn ma?",
+   "ko": "너 우산 안 가져왔어?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "zh": "没带，我打算等雨小一点再走。",
+   "pinyin": "Méi dài, wǒ dǎsuàn děng yǔ xiǎo yìdiǎn zài zǒu.",
+   "ko": "응, 비가 좀 그치면 가려고.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "别等了，一起走吧，我送你到地铁站。",
+   "pinyin": "Bié děng le, yìqǐ zǒu ba, wǒ sòng nǐ dào dìtiězhàn.",
+   "ko": "기다리지 말고 같이 가자, 지하철역까지 씌워 줄게.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "zh": "那多不好意思啊。",
+   "pinyin": "Nà duō bù hǎoyìsi a.",
+   "ko": "그럼 너무 미안한데.",
+   "emotion": "shy"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "少来，你再不走我走了。",
+   "pinyin": "Shǎo lái, nǐ zài bù zǒu wǒ zǒu le.",
+   "ko": "됐거든, 안 가면 나 혼자 간다.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "zh": "走走走！伞我来拿吧，我比你高。",
+   "pinyin": "Zǒu zǒu zǒu! Sǎn wǒ lái ná ba, wǒ bǐ nǐ gāo.",
+   "ko": "가자 가자! 우산은 내가 들게, 내가 더 크잖아.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "你往这边一点，你都湿了。",
+   "pinyin": "Nǐ wǎng zhèbiān yìdiǎn, nǐ dōu shī le.",
+   "ko": "이쪽으로 좀 와, 너 다 젖었어.",
+   "emotion": "worried"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "zh": "没事，你没湿就行。",
+   "pinyin": "Méi shì, nǐ méi shī jiù xíng.",
+   "ko": "괜찮아, 너만 안 젖으면 돼.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "zh": "……你对谁都这么好吗？",
+   "pinyin": "…… Nǐ duì shéi dōu zhème hǎo ma?",
+   "ko": "…너 누구한테나 이렇게 잘해 줘?",
+   "emotion": "shy"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "zh": "当然不是。明天我请你吃饭吧。",
+   "pinyin": "Dāngrán bú shì. Míngtiān wǒ qǐng nǐ chīfàn ba.",
+   "ko": "당연히 아니지. 내일 내가 밥 살게.",
+   "emotion": "flustered"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "一起走吧",
+   "pinyin": "yìqǐ zǒu ba",
+   "ko": "같이 가자",
+   "when": "가는 길이 같거나 같이 가고 싶을 때 먼저 권하며"
+  },
+  {
+   "zh": "多不好意思",
+   "pinyin": "duō bù hǎoyìsi",
+   "ko": "얼마나 미안한데",
+   "when": "호의를 받기 미안해서 한 번 사양할 때"
+  },
+  {
+   "zh": "少来",
+   "pinyin": "shǎo lái",
+   "ko": "됐거든, 그런 소리 마",
+   "when": "상대가 괜히 빼거나 능청 떨 때 끊으며"
+  },
+  {
+   "zh": "我来拿吧",
+   "pinyin": "wǒ lái ná ba",
+   "ko": "내가 들게",
+   "when": "짐이나 우산을 대신 들어 주겠다고 할 때"
+  },
+  {
+   "zh": "我请你吃饭",
+   "pinyin": "wǒ qǐng nǐ chīfàn",
+   "ko": "내가 밥 살게",
+   "when": "고마움을 갚거나 다음 만남을 만들 때"
+  }
+ ],
+ "dictation": [
+  3,
+  5
+ ],
+ "outside": [
+  {
+   "zh": "伞",
+   "ko": "우산"
+  },
+  {
+   "zh": "雨",
+   "ko": "비"
+  },
+  {
+   "zh": "地铁站",
+   "ko": "지하철역"
+  },
+  {
+   "zh": "湿",
+   "ko": "젖다"
+  }
+ ]
+}

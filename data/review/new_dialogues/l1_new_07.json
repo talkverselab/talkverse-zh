@@ -1,0 +1,136 @@
+{
+ "id": "l1_new_07",
+ "level": "L1",
+ "part": "친구·문화",
+ "title": "요즘 듣는 노래",
+ "scene": "思思가 요즘 뭘 듣냐고 묻자 {name}는 중국 노래로 공부 중이라는데, 알아들은 건 한마디뿐이다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "思思(언어교류 앱 친구)"
+ },
+ "learner_gender": [
+  "首",
+  "곡(노래를 세는 말)"
+ ],
+ "register": "chat",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "zh": "你最近在听什么歌？",
+   "pinyin": "Nǐ zuìjìn zài tīng shénme gē?",
+   "ko": "너 요즘 무슨 노래 들어?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "zh": "我在听中文歌，学中文。",
+   "pinyin": "Wǒ zài tīng Zhōngwén gē, xué Zhōngwén.",
+   "ko": "중국 노래 들어, 중국어 공부하려고.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "zh": "真的吗？能听懂多少？",
+   "pinyin": "Zhēn de ma? Néng tīng dǒng duōshao?",
+   "ko": "진짜? 얼마나 알아들어?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "zh": "只听懂了我爱你。",
+   "pinyin": "Zhǐ tīng dǒng le wǒ ài nǐ.",
+   "ko": "‘사랑해’만 알아들었어.",
+   "emotion": "shy"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "zh": "哈哈，那也不错了。",
+   "pinyin": "Hāhā, nà yě búcuò le.",
+   "ko": "하하, 그것만 해도 괜찮네.",
+   "emotion": "amused"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "zh": "你有没有好听的歌？",
+   "pinyin": "Nǐ yǒu méiyǒu hǎotīng de gē?",
+   "ko": "너 좋은 노래 아는 거 없어?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "zh": "有啊，我发你几首。",
+   "pinyin": "Yǒu a, wǒ fā nǐ jǐ shǒu.",
+   "ko": "있지, 몇 곡 보내 줄게.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "zh": "太好了，我今晚就听！",
+   "pinyin": "Tài hǎo le, wǒ jīnwǎn jiù tīng!",
+   "ko": "잘됐다, 오늘 밤에 바로 들을게!",
+   "emotion": "excited"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "真的吗",
+   "pinyin": "zhēn de ma",
+   "ko": "진짜?",
+   "when": "상대 말이 놀랍거나 반가워서 되물을 때"
+  },
+  {
+   "zh": "有没有",
+   "pinyin": "yǒu méiyǒu",
+   "ko": "~ 있어 없어?",
+   "when": "뭔가 있는지 편하게 물을 때"
+  },
+  {
+   "zh": "太好了",
+   "pinyin": "tài hǎo le",
+   "ko": "잘됐다",
+   "when": "반가운 소식이나 제안에 기뻐할 때"
+  }
+ ],
+ "dictation": [
+  3,
+  8
+ ],
+ "outside": [
+  {
+   "zh": "最近",
+   "ko": "요즘"
+  },
+  {
+   "zh": "歌",
+   "ko": "노래"
+  },
+  {
+   "zh": "中文",
+   "ko": "중국어"
+  },
+  {
+   "zh": "学",
+   "ko": "배우다"
+  },
+  {
+   "zh": "哈哈",
+   "ko": "하하(웃음소리)"
+  },
+  {
+   "zh": "发",
+   "ko": "보내다, (월급이) 나오다"
+  },
+  {
+   "zh": "首",
+   "ko": "곡(노래를 세는 말)"
+  }
+ ]
+}

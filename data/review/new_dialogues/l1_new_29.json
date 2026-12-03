@@ -1,0 +1,148 @@
+{
+ "id": "l1_new_29",
+ "level": "L1",
+ "part": "생활",
+ "title": "배터리가 얼마 안 남았어",
+ "scene": "전화를 안 받는 {name}에게 文文이 따지는데, {name}는 배터리도 없고 길까지 잃었다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "文文(만나기로 한 친구)"
+ },
+ "learner_gender": [
+  "百分之",
+  "퍼센트"
+ ],
+ "register": "chat",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "zh": "你怎么不接我电话？",
+   "pinyin": "Nǐ zěnme bù jiē wǒ diànhuà?",
+   "ko": "너 왜 내 전화 안 받아?",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "zh": "我手机快没电了。",
+   "pinyin": "Wǒ shǒujī kuài méi diàn le.",
+   "ko": "나 휴대폰 배터리 거의 없어.",
+   "emotion": "worried"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "zh": "那你还在这里打字？",
+   "pinyin": "Nà nǐ hái zài zhèli dǎ zì?",
+   "ko": "그런데 여기서 타자는 치고 있어?",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "zh": "打字不费电啊。",
+   "pinyin": "Dǎ zì bú fèi diàn a.",
+   "ko": "타자는 배터리 안 닳잖아.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "zh": "好吧，那你几点到？",
+   "pinyin": "Hǎo ba, nà nǐ jǐ diǎn dào?",
+   "ko": "알았어, 그럼 몇 시에 도착해?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "zh": "我也不知道，我好像迷路了。",
+   "pinyin": "Wǒ yě bù zhīdào, wǒ hǎoxiàng mílù le.",
+   "ko": "나도 몰라, 나 길 잃은 것 같아.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "zh": "什么？快把位置发给我！",
+   "pinyin": "Shénme? Kuài bǎ wèizhi fā gěi wǒ!",
+   "ko": "뭐? 빨리 위치 보내 줘!",
+   "emotion": "shout"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "zh": "来不及了，只有百分之一了！",
+   "pinyin": "Láibují le, zhǐ yǒu bǎi fēn zhī yī le!",
+   "ko": "늦었어, 일 퍼센트밖에 안 남았어!",
+   "emotion": "shout"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "没电了",
+   "pinyin": "méi diàn le",
+   "ko": "배터리가 없어",
+   "when": "휴대폰 배터리가 떨어졌을 때"
+  },
+  {
+   "zh": "几点到",
+   "pinyin": "jǐ diǎn dào",
+   "ko": "몇 시에 도착해?",
+   "when": "상대가 언제 오는지 물을 때"
+  },
+  {
+   "zh": "来不及了",
+   "pinyin": "láibují le",
+   "ko": "이미 늦었어, 시간이 없어",
+   "when": "뭔가 하기엔 시간이 모자랄 때"
+  }
+ ],
+ "dictation": [
+  2,
+  5
+ ],
+ "outside": [
+  {
+   "zh": "接",
+   "ko": "(전화를) 받다, 마중하다"
+  },
+  {
+   "zh": "手机",
+   "ko": "휴대폰"
+  },
+  {
+   "zh": "电",
+   "ko": "전기, 배터리"
+  },
+  {
+   "zh": "打字",
+   "ko": "타자를 치다"
+  },
+  {
+   "zh": "费",
+   "ko": "(전기·돈이) 들다"
+  },
+  {
+   "zh": "迷路",
+   "ko": "길을 잃다"
+  },
+  {
+   "zh": "位置",
+   "ko": "위치"
+  },
+  {
+   "zh": "发",
+   "ko": "보내다, (월급이) 나오다"
+  },
+  {
+   "zh": "来不及",
+   "ko": "시간이 모자라다, 늦다"
+  },
+  {
+   "zh": "百分之",
+   "ko": "퍼센트"
+  }
+ ]
+}

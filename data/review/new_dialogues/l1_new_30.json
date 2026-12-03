@@ -1,0 +1,140 @@
+{
+ "id": "l1_new_30",
+ "level": "L1",
+ "part": "생활",
+ "title": "한밤중에 배고픈 두 사람",
+ "scene": "밤늦게 배고픈 {name}와 甜甜이 참자고 다짐하지만 치킨 얘기에 무너진다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "甜甜(다이어트 같이 하는 친구)"
+ },
+ "learner_gender": [
+  "减肥",
+  "살을 빼다"
+ ],
+ "register": "chat",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "睡了吗？我好饿啊。",
+   "pinyin": "Shuì le ma? Wǒ hǎo è a.",
+   "ko": "자? 나 너무 배고파.",
+   "emotion": "sad"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "zh": "没睡，我也饿了。",
+   "pinyin": "Méi shuì, wǒ yě è le.",
+   "ko": "안 자, 나도 배고파.",
+   "emotion": "sad"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "这么晚吃东西会胖的。",
+   "pinyin": "Zhème wǎn chī dōngxi huì pàng de.",
+   "ko": "이 시간에 먹으면 살쪄.",
+   "emotion": "worried"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "zh": "对，我们要忍住。",
+   "pinyin": "Duì, wǒmen yào rěn zhù.",
+   "ko": "맞아, 우리 참아야 해.",
+   "emotion": "stiff"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "可是我家有炸鸡。",
+   "pinyin": "Kěshì wǒ jiā yǒu zhájī.",
+   "ko": "근데 우리 집에 치킨 있어.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "zh": "你别说了，我受不了了！",
+   "pinyin": "Nǐ bié shuō le, wǒ shòu bu liǎo le!",
+   "ko": "그만 말해, 못 참겠어!",
+   "emotion": "shout"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "就吃一口，应该没事吧？",
+   "pinyin": "Jiù chī yì kǒu, yīnggāi méi shì ba?",
+   "ko": "딱 한 입만 먹으면 괜찮겠지?",
+   "emotion": "flustered"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "zh": "吃吧吃吧，明天再减肥！",
+   "pinyin": "Chī ba chī ba, míngtiān zài jiǎnféi!",
+   "ko": "먹어 먹어, 다이어트는 내일부터!",
+   "emotion": "excited"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "好饿",
+   "pinyin": "hǎo è",
+   "ko": "너무 배고파",
+   "when": "배고프다고 투덜댈 때"
+  },
+  {
+   "zh": "别说了",
+   "pinyin": "bié shuō le",
+   "ko": "그만 말해",
+   "when": "더 듣고 싶지 않거나 유혹을 못 견딜 때"
+  },
+  {
+   "zh": "受不了了",
+   "pinyin": "shòu bu liǎo le",
+   "ko": "못 참겠어",
+   "when": "더는 버틸 수 없을 때"
+  }
+ ],
+ "dictation": [
+  1,
+  6
+ ],
+ "outside": [
+  {
+   "zh": "饿",
+   "ko": "배고프다"
+  },
+  {
+   "zh": "晚",
+   "ko": "늦다"
+  },
+  {
+   "zh": "胖",
+   "ko": "뚱뚱하다"
+  },
+  {
+   "zh": "忍",
+   "ko": "참다"
+  },
+  {
+   "zh": "炸鸡",
+   "ko": "치킨"
+  },
+  {
+   "zh": "受不了",
+   "ko": "못 참다"
+  },
+  {
+   "zh": "口",
+   "ko": "입, 모금"
+  },
+  {
+   "zh": "减肥",
+   "ko": "살을 빼다"
+  }
+ ]
+}

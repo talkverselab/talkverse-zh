@@ -1,0 +1,209 @@
+{
+ "id": "l3_new_12",
+ "level": "L3",
+ "part": "연애",
+ "title": "다이어트 첫날 치킨 사 온 남자 친구",
+ "scene": "오늘부터 살을 빼겠다고 선언한 학습자 앞에 남자 친구가 치킨과 케이크를 사 들고 들어온다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "明轩(남자 친구)"
+ },
+ "learner_gender": "F",
+ "register": "casual",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "zh": "我回来了！看我给你买了什么好吃的。",
+   "pinyin": "Wǒ huílái le! Kàn wǒ gěi nǐ mǎi le shénme hǎochī de.",
+   "ko": "나 왔어! 내가 맛있는 거 뭐 사 왔나 봐 봐.",
+   "emotion": "excited"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "zh": "你手里拿的是什么？不会是炸鸡吧？",
+   "pinyin": "Nǐ shǒu lǐ ná de shì shénme? Bú huì shì zhájī ba?",
+   "ko": "손에 든 거 뭐야? 설마 치킨은 아니지?",
+   "emotion": "worried"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "zh": "答对了！还买了你最爱吃的蛋糕，快趁热吃吧。",
+   "pinyin": "Dá duì le! Hái mǎi le nǐ zuì ài chī de dàngāo, kuài chèn rè chī ba.",
+   "ko": "정답! 네가 제일 좋아하는 케이크도 샀어. 식기 전에 얼른 먹자.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "zh": "我昨天不是跟你说了吗，从今天开始我要减肥！",
+   "pinyin": "Wǒ zuótiān bú shì gēn nǐ shuō le ma, cóng jīntiān kāishǐ wǒ yào jiǎnféi!",
+   "ko": "내가 어제 말했잖아. 오늘부터 다이어트한다고!",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "zh": "我以为你就是说说，你每个月都要说一次。",
+   "pinyin": "Wǒ yǐwéi nǐ jiùshì shuōshuo, nǐ měi gè yuè dōu yào shuō yí cì.",
+   "ko": "그냥 하는 말인 줄 알았지. 너 그 말 달마다 한 번씩 하잖아.",
+   "emotion": "amused"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "zh": "这次是认真的！我今天中午只喝了一杯水。",
+   "pinyin": "Zhè cì shì rènzhēn de! Wǒ jīntiān zhōngwǔ zhǐ hē le yì bēi shuǐ.",
+   "ko": "이번엔 진심이야! 오늘 점심에 물 한 잔만 마셨다고.",
+   "emotion": "shout"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "zh": "只喝一杯水？怪不得你刚才说话声音那么小。",
+   "pinyin": "Zhǐ hē yì bēi shuǐ? Guàibude nǐ gāngcái shuōhuà shēngyīn nàme xiǎo.",
+   "ko": "물 한 잔만? 어쩐지 아까 목소리에 힘이 하나도 없더라.",
+   "emotion": "surprised"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "zh": "我饿了一整天，你却把炸鸡拿到我面前，这不是害我吗？",
+   "pinyin": "Wǒ è le yì zhěng tiān, nǐ què bǎ zhájī ná dào wǒ miànqián, zhè bú shì hài wǒ ma?",
+   "ko": "난 하루 종일 굶었는데 넌 내 코앞에 치킨을 들이밀어? 이게 나 망치자는 거지 뭐야?",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "zh": "我哪里害你了，我是怕你饿着，心疼你啊。",
+   "pinyin": "Wǒ nǎlǐ hài nǐ le, wǒ shì pà nǐ èzhe, xīnténg nǐ a.",
+   "ko": "내가 뭘 망쳐. 네가 굶을까 봐, 안쓰러워서 그런 거지.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "zh": "那你老实说，我最近是不是胖了？",
+   "pinyin": "Nà nǐ lǎoshi shuō, wǒ zuìjìn shì bu shì pàng le?",
+   "ko": "그럼 솔직히 말해 봐. 나 요즘 살쪘지?",
+   "emotion": "worried"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "zh": "一点都不胖，你现在这样我就特别喜欢。",
+   "pinyin": "Yìdiǎn dōu bú pàng, nǐ xiànzài zhèyàng wǒ jiù tèbié xǐhuan.",
+   "ko": "하나도 안 쪘어. 난 지금 그대로의 네가 제일 좋아.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "zh": "就会说好听的。算了，我只吃一块，就一块。",
+   "pinyin": "Jiù huì shuō hǎotīng de. Suàn le, wǒ zhǐ chī yí kuài, jiù yí kuài.",
+   "ko": "말만 번지르르해 가지고. 됐어, 딱 한 조각만 먹을게. 딱 한 조각.",
+   "emotion": "shy:就会说好听的。|stiff:算了，我只吃一块，就一块。"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "zh": "好好好，就一块。那剩下的我一个人全吃了啊。",
+   "pinyin": "Hǎo hǎo hǎo, jiù yí kuài. Nà shèngxià de wǒ yí gè rén quán chī le a.",
+   "ko": "그래그래, 한 조각만. 그럼 남은 건 나 혼자 다 먹는다.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "zh": "等等，你一个人吃得完吗？再给我留两块。",
+   "pinyin": "Děngděng, nǐ yí gè rén chī de wán ma? Zài gěi wǒ liú liǎng kuài.",
+   "ko": "잠깐, 너 혼자 그걸 다 먹을 수 있어? 내 거 두 조각만 더 남겨 놔.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "zh": "没问题，都是你的，减肥的事明天再说。",
+   "pinyin": "Méi wèntí, dōu shì nǐ de, jiǎnféi de shì míngtiān zài shuō.",
+   "ko": "그럼, 다 네 거야. 다이어트는 내일 가서 생각하자.",
+   "emotion": "amused"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "zh": "明天一定开始，你可别再买了！",
+   "pinyin": "Míngtiān yídìng kāishǐ, nǐ kě bié zài mǎi le!",
+   "ko": "내일은 꼭 시작할 거야. 너 진짜 다시는 사 오지 마!",
+   "emotion": "tsukkomi"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "答对了",
+   "pinyin": "dá duì le",
+   "ko": "정답이야",
+   "when": "상대가 짐작한 게 맞았을 때"
+  },
+  {
+   "zh": "趁热吃",
+   "pinyin": "chèn rè chī",
+   "ko": "식기 전에 먹어",
+   "when": "따뜻한 음식을 얼른 먹으라고 권할 때"
+  },
+  {
+   "zh": "就是说说",
+   "pinyin": "jiùshì shuōshuo",
+   "ko": "그냥 해 보는 말이다",
+   "when": "진심이 아니라 말뿐일 때"
+  },
+  {
+   "zh": "这不是害我吗",
+   "pinyin": "zhè bú shì hài wǒ ma",
+   "ko": "이게 나 망치자는 거지 뭐야",
+   "when": "상대의 행동 때문에 내 일이 틀어지게 생겼을 때"
+  },
+  {
+   "zh": "心疼你",
+   "pinyin": "xīnténg nǐ",
+   "ko": "네가 안쓰럽다",
+   "when": "아끼는 사람이 고생하는 게 마음 아플 때"
+  },
+  {
+   "zh": "就会说好听的",
+   "pinyin": "jiù huì shuō hǎotīng de",
+   "ko": "말만 번지르르하다",
+   "when": "듣기 좋은 말만 하는 상대에게 눈을 흘길 때"
+  },
+  {
+   "zh": "明天再说",
+   "pinyin": "míngtiān zài shuō",
+   "ko": "내일 가서 생각하자",
+   "when": "지금 정하지 않고 미룰 때"
+  }
+ ],
+ "dictation": [
+  8,
+  12
+ ],
+ "outside": [
+  {
+   "zh": "炸鸡",
+   "ko": "치킨"
+  },
+  {
+   "zh": "减肥",
+   "ko": "다이어트하다"
+  },
+  {
+   "zh": "胖",
+   "ko": "살찌다"
+  },
+  {
+   "zh": "趁热",
+   "ko": "식기 전에"
+  }
+ ]
+}

@@ -1,0 +1,140 @@
+{
+ "id": "l1_new_28",
+ "level": "L1",
+ "part": "생활",
+ "title": "금방 온다던 친구",
+ "scene": "약속 장소에서 기다리는 {name}에게 小东이 계속 다 왔다고 하지만, 사실은 방금 일어났다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "小东(친한 친구)"
+ },
+ "learner_gender": [
+  "饭",
+  "밥"
+ ],
+ "register": "chat",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "你到哪里了？我等半天了。",
+   "pinyin": "Nǐ dào nǎli le? Wǒ děng bàntiān le.",
+   "ko": "너 어디쯤이야? 나 한참 기다렸어.",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "zh": "马上到，已经在路上了。",
+   "pinyin": "Mǎshàng dào, yǐjīng zài lùshang le.",
+   "ko": "금방 가, 벌써 가는 중이야.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "你十分钟前也这么说。",
+   "pinyin": "Nǐ shí fēnzhōng qián yě zhème shuō.",
+   "ko": "너 십 분 전에도 그렇게 말했어.",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "zh": "这次是真的，我看见你了。",
+   "pinyin": "Zhè cì shì zhēn de, wǒ kànjiàn nǐ le.",
+   "ko": "이번엔 진짜야, 너 보여.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "是吗？那我穿什么衣服？",
+   "pinyin": "Shì ma? Nà wǒ chuān shénme yīfu?",
+   "ko": "그래? 그럼 나 무슨 옷 입었는데?",
+   "emotion": "teasing"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "zh": "好吧，其实我刚起床。",
+   "pinyin": "Hǎo ba, qíshí wǒ gāng qǐchuáng.",
+   "ko": "알았어, 사실 나 방금 일어났어.",
+   "emotion": "shy"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "我就知道！你太过分了！",
+   "pinyin": "Wǒ jiù zhīdào! Nǐ tài guòfèn le!",
+   "ko": "그럴 줄 알았어! 너 진짜 너무해!",
+   "emotion": "shout"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "zh": "别生气，今天的饭我请！",
+   "pinyin": "Bié shēngqì, jīntiān de fàn wǒ qǐng!",
+   "ko": "화내지 마, 오늘 밥은 내가 살게!",
+   "emotion": "flustered"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "等半天了",
+   "pinyin": "děng bàntiān le",
+   "ko": "한참 기다렸어",
+   "when": "오래 기다려서 짜증 날 때"
+  },
+  {
+   "zh": "在路上了",
+   "pinyin": "zài lùshang le",
+   "ko": "가는 중이야",
+   "when": "늦을 때 곧 도착한다고 둘러댈 때"
+  },
+  {
+   "zh": "太过分了",
+   "pinyin": "tài guòfèn le",
+   "ko": "너무하네",
+   "when": "상대가 선을 넘었을 때"
+  }
+ ],
+ "dictation": [
+  1,
+  7
+ ],
+ "outside": [
+  {
+   "zh": "半天",
+   "ko": "한참"
+  },
+  {
+   "zh": "路上",
+   "ko": "가는 길, 도중"
+  },
+  {
+   "zh": "分钟",
+   "ko": "분(시간)"
+  },
+  {
+   "zh": "刚",
+   "ko": "방금"
+  },
+  {
+   "zh": "起床",
+   "ko": "일어나다(잠자리에서)"
+  },
+  {
+   "zh": "过分",
+   "ko": "너무하다"
+  },
+  {
+   "zh": "生气",
+   "ko": "화내다"
+  },
+  {
+   "zh": "饭",
+   "ko": "밥"
+  }
+ ]
+}

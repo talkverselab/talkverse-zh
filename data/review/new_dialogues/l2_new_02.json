@@ -1,0 +1,161 @@
+{
+ "id": "l2_new_02",
+ "level": "L2",
+ "part": "연애",
+ "title": "도서관에서 같은 수업 듣는 남자 옆자리에 앉으며 말 걸기",
+ "scene": "도서관에서 수업 때 눈여겨본 남자 옆에 앉으며 처음으로 말을 건다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "子轩(같은 수업 듣는 남자)"
+ },
+ "learner_gender": "F",
+ "register": "casual",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "你好，这里有人坐吗？",
+   "pinyin": "Nǐ hǎo, zhèlǐ yǒu rén zuò ma?",
+   "ko": "저기요, 여기 자리 있어요?",
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "zh": "没有，你坐吧。",
+   "pinyin": "Méiyǒu, nǐ zuò ba.",
+   "ko": "아뇨, 앉으세요.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "谢谢。你也是周三那个课的吧？",
+   "pinyin": "Xièxie. Nǐ yě shì zhōusān nàge kè de ba?",
+   "ko": "고마워요. 수요일 그 수업 같이 듣죠?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "zh": "对，你就是总坐最前面的那个。",
+   "pinyin": "Duì, nǐ jiùshì zǒng zuò zuì qiánmiàn de nàge.",
+   "ko": "맞아요, 맨날 맨 앞에 앉는 그분이네.",
+   "emotion": "amused"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "你还记得我啊？",
+   "pinyin": "Nǐ hái jìde wǒ a?",
+   "ko": "저를 기억해요?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "zh": "当然记得，你每次都迟到。",
+   "pinyin": "Dāngrán jìde, nǐ měi cì dōu chídào.",
+   "ko": "당연히 기억하죠, 매번 지각하잖아요.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "哪有每次，就两三次！",
+   "pinyin": "Nǎ yǒu měi cì, jiù liǎng sān cì!",
+   "ko": "매번은 무슨, 두세 번밖에 안 돼요!",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "zh": "开玩笑的。你叫什么名字？",
+   "pinyin": "Kāi wánxiào de. Nǐ jiào shénme míngzi?",
+   "ko": "농담이에요. 이름이 뭐예요?",
+   "emotion": "amused"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "zh": "我叫{name}。你呢？",
+   "pinyin": "Wǒ jiào {name}. Nǐ ne?",
+   "ko": "{name}예요. 그쪽은요?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "zh": "子轩。其实我早就想问你了。",
+   "pinyin": "Zǐxuān. Qíshí wǒ zǎo jiù xiǎng wèn nǐ le.",
+   "ko": "쯔쉬안이에요. 사실 진작부터 물어보고 싶었어요.",
+   "emotion": "shy"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "zh": "那你怎么不早点问？",
+   "pinyin": "Nà nǐ zěnme bù zǎodiǎn wèn?",
+   "ko": "그럼 왜 진작 안 물어봤어요?",
+   "emotion": "teasing"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "zh": "现在问也不晚吧，加个好友？",
+   "pinyin": "Xiànzài wèn yě bù wǎn ba, jiā ge hǎoyǒu?",
+   "ko": "지금 물어도 안 늦었잖아요, 친구 추가할래요?",
+   "emotion": "gentle"
+  }
+ ],
+ "keys": [
+  {
+   "zh": "这里有人坐吗",
+   "pinyin": "zhèlǐ yǒu rén zuò ma",
+   "ko": "여기 자리 있어요?",
+   "when": "빈자리에 앉기 전에 옆 사람에게 물을 때"
+  },
+  {
+   "zh": "哪有",
+   "pinyin": "nǎ yǒu",
+   "ko": "무슨, 아니거든",
+   "when": "상대 말이 과장이라고 바로 받아칠 때"
+  },
+  {
+   "zh": "开玩笑的",
+   "pinyin": "kāi wánxiào de",
+   "ko": "농담이야",
+   "when": "놀려 놓고 상대가 발끈하면 수습할 때"
+  },
+  {
+   "zh": "早就想问你了",
+   "pinyin": "zǎo jiù xiǎng wèn nǐ le",
+   "ko": "진작부터 묻고 싶었어",
+   "when": "오래 마음에 두고 있었다는 걸 슬쩍 흘릴 때"
+  },
+  {
+   "zh": "加个好友",
+   "pinyin": "jiā ge hǎoyǒu",
+   "ko": "친구 추가하자",
+   "when": "처음 말 튼 사람과 연락처를 주고받을 때"
+  }
+ ],
+ "dictation": [
+  7,
+  12
+ ],
+ "outside": [
+  {
+   "zh": "周三",
+   "ko": "수요일"
+  },
+  {
+   "zh": "课",
+   "ko": "수업"
+  },
+  {
+   "zh": "好友",
+   "ko": "(메신저) 친구"
+  }
+ ]
+}
