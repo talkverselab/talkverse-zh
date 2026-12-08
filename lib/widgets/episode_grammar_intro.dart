@@ -109,7 +109,7 @@ class _EpisodeGrammarIntroState extends State<EpisodeGrammarIntro> {
             Container(
               padding: const EdgeInsets.all(12),
               decoration: BoxDecoration(color: AppColors.jinBright.withValues(alpha: 0.28), borderRadius: BorderRadius.circular(10)),
-              child: Text(tr(EpisodeGrammarIntro.note.isEmpty ? '외우지 마세요. 한 번 읽고 넘어가면 됩니다.' : EpisodeGrammarIntro.note),
+              child: Text((EpisodeGrammarIntro.note.isEmpty ? tr('외우지 마세요. 한 번 읽고 넘어가면 됩니다.') : tr(EpisodeGrammarIntro.note)),
                   style: AppFonts.uiText(size: 13.5, color: AppColors.mo, height: 1.5)),
             ),
             const SizedBox(height: 12),

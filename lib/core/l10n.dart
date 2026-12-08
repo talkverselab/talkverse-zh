@@ -227,5 +227,15 @@ String trc(String s) {
         AppLangPrefs._bundle[t] ?? AppLangPrefs._content[t] ?? _builtin(l)?[t] ?? AppLangPrefs._contentEn[t];
     if (h2 != null) return s.replaceFirst(t, h2);
   }
+  // 「🥟 만두 빚기」처럼 이모지 뒤에 제목을 붙인 글 — 뒤쪽만 찾아 옮긴다(2026-12-08)
+  final sp = s.indexOf(' ');
+  if (sp > 0 && sp <= 8 && !_hangul.hasMatch(s.substring(0, sp))) {
+    final rest = s.substring(sp + 1);
+    final h3 = AppLangPrefs._bundle[rest] ??
+        AppLangPrefs._content[rest] ??
+        _builtin(l)?[rest] ??
+        AppLangPrefs._contentEn[rest];
+    if (h3 != null) return s.substring(0, sp + 1) + h3;
+  }
   return s;
 }

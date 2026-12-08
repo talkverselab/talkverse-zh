@@ -209,7 +209,7 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
       if (prep.isNotEmpty) ...[
         Padding(
           padding: const EdgeInsets.fromLTRB(2, 14, 2, 8),
-          child: Text(tr(_svc.prepTitle.isEmpty ? 'HSK 준비' : _svc.prepTitle), key: const ValueKey('cur-prep'), style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppColors.mo)),
+          child: Text((_svc.prepTitle.isEmpty ? tr('HSK 준비') : tr(_svc.prepTitle)), key: const ValueKey('cur-prep'), style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppColors.mo)),
         ),
         for (final lv in prep) row(lv, prep: true),
       ],

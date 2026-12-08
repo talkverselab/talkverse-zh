@@ -46,7 +46,14 @@ class LexiconService {
         for (final s in (t as Map)['sections'] as List) {
           for (final w in (s as Map)['words'] as List) {
             final zh = w['zh'] as String;
-            _bySimp.putIfAbsent(zh, () => LexEntry(simp: zh, pinyin: (w['rd'] as String?) ?? '', meanings: [if (w['ko'] != null) w['ko'] as String]));
+            final ko = w['ko'] as String?;
+            final had = _bySimp[zh];
+            if (had != null && ko != null && ko.isNotEmpty && !had.meanings.contains(ko)) {
+              // 한 글자 낱말(的·是·与…) — 글자 자료의 훈음(「더불 여」)보다 낱말 뜻을 앞에 둔다. 병음은 글자 자료 것 그대로(2026-12-08)
+              _bySimp[zh] = LexEntry(simp: zh, pinyin: had.pinyin, meanings: [ko, ...had.meanings]);
+            } else {
+              _bySimp.putIfAbsent(zh, () => LexEntry(simp: zh, pinyin: (w['rd'] as String?) ?? '', meanings: [if (ko != null) ko]));
+            }
           }
         }
       }

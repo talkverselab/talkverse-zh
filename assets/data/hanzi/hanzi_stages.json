@@ -798,28 +798,28 @@
         },
         {
           "char": "拿",
-          "meaning": "old variant o…",
+          "meaning": "잡을 나",
           "pinyin_raw": "na2"
         },
         {
           "char": "吃",
-          "meaning": "to eat; to co…",
+          "meaning": "먹을 끽",
           "pinyin_raw": "chi1"
         },
         {
           "char": "作",
-          "meaning": "(bound form) …",
-          "pinyin_raw": "zuo1"
+          "meaning": "지을 작",
+          "pinyin_raw": "zuo4"
         },
         {
           "char": "中",
-          "meaning": "(bound form) …",
-          "pinyin_raw": "Zhong1"
+          "meaning": "가운데 중",
+          "pinyin_raw": "zhong1"
         },
         {
           "char": "直",
-          "meaning": "surname Zhi",
-          "pinyin_raw": "Zhi2"
+          "meaning": "곧을 직",
+          "pinyin_raw": "zhi2"
         },
         {
           "char": "哦",
@@ -828,12 +828,12 @@
         },
         {
           "char": "始",
-          "meaning": "to begin",
+          "meaning": "비로소 시",
           "pinyin_raw": "shi3"
         },
         {
           "char": "面",
-          "meaning": "face",
+          "meaning": "낯 면",
           "pinyin_raw": "mian4"
         },
         {
@@ -848,67 +848,67 @@
       "chars": [
         {
           "char": "信",
-          "meaning": "letter",
+          "meaning": "믿을 신",
           "pinyin_raw": "xin4"
         },
         {
           "char": "何",
-          "meaning": "surname He",
-          "pinyin_raw": "He2"
+          "meaning": "어찌 하",
+          "pinyin_raw": "he2"
         },
         {
           "char": "友",
-          "meaning": "friend",
+          "meaning": "벗 우",
           "pinyin_raw": "you3"
         },
         {
           "char": "种",
-          "meaning": "seed",
+          "meaning": "씨 종",
           "pinyin_raw": "zhong3"
         },
         {
           "char": "离",
-          "meaning": "mythical beas…",
-          "pinyin_raw": "chi1"
+          "meaning": "떠날 리",
+          "pinyin_raw": "li2"
         },
         {
           "char": "正",
-          "meaning": "first month o…",
-          "pinyin_raw": "zheng1"
+          "meaning": "바를 정",
+          "pinyin_raw": "zheng4"
         },
         {
           "char": "带",
-          "meaning": "band",
+          "meaning": "띠 대",
           "pinyin_raw": "dai4"
         },
         {
           "char": "朋",
-          "meaning": "friend",
+          "meaning": "벗 붕",
           "pinyin_raw": "peng2"
         },
         {
           "char": "望",
-          "meaning": "full moon",
+          "meaning": "바랄 망",
           "pinyin_raw": "wang4"
         },
         {
           "char": "相",
-          "meaning": "surname Xiang",
-          "pinyin_raw": "Xiang1"
+          "meaning": "서로 상",
+          "pinyin_raw": "xiang1"
         },
         {
           "char": "工",
-          "meaning": "work",
+          "meaning": "장인 공",
           "pinyin_raw": "gong1"
         },
         {
           "char": "将",
-          "meaning": "will",
+          "meaning": "장수 장/장차 장",
           "pinyin_raw": "jiang1"
         },
         {
           "char": "进",
-          "meaning": "to go forward",
+          "meaning": "나아갈 진",
           "pinyin_raw": "jin4"
         },
         {
@@ -928,23 +928,23 @@
         },
         {
           "char": "希",
-          "meaning": "to hope",
+          "meaning": "바랄 희",
           "pinyin_raw": "xi1"
         },
         {
           "char": "感",
-          "meaning": "to feel",
+          "meaning": "느낄 감",
           "pinyin_raw": "gan3"
         },
         {
           "char": "晚",
-          "meaning": "evening",
+          "meaning": "늦을 만",
           "pinyin_raw": "wan3"
         },
         {
           "char": "钱",
-          "meaning": "surname Qian",
-          "pinyin_raw": "Qian2"
+          "meaning": "돈 전",
+          "pinyin_raw": "qian2"
         }
       ]
     },
@@ -953,27 +953,27 @@
       "chars": [
         {
           "char": "亲",
-          "meaning": "parent",
+          "meaning": "친할 친",
           "pinyin_raw": "qin1"
         },
         {
           "char": "许",
-          "meaning": "surname Xu",
-          "pinyin_raw": "Xu3"
+          "meaning": "허락할 허",
+          "pinyin_raw": "xu3"
         },
         {
           "char": "法",
-          "meaning": "variant of 法[…",
+          "meaning": "법 법",
           "pinyin_raw": "fa3"
         },
         {
           "char": "杀",
-          "meaning": "to kill; to s…",
+          "meaning": "죽일 살",
           "pinyin_raw": "sha1"
         },
         {
           "char": "准",
-          "meaning": "to allow",
+          "meaning": "준할 준",
           "pinyin_raw": "zhun3"
         },
         {
@@ -983,27 +983,27 @@
         },
         {
           "char": "思",
-          "meaning": "to think",
+          "meaning": "생각 사",
           "pinyin_raw": "si1"
         },
         {
           "char": "放",
-          "meaning": "to put",
+          "meaning": "놓을 방",
           "pinyin_raw": "fang4"
         },
         {
           "char": "必",
-          "meaning": "certainly",
+          "meaning": "반드시 필",
           "pinyin_raw": "bi4"
         },
         {
           "char": "比",
-          "meaning": "Belgium",
-          "pinyin_raw": "Bi3"
+          "meaning": "견줄 비",
+          "pinyin_raw": "bi3"
         },
         {
           "char": "备",
-          "meaning": "variant of 備|…",
+          "meaning": "갖출 비",
           "pinyin_raw": "bei4"
         },
         {
@@ -1013,33 +1013,33 @@
         },
         {
           "char": "记",
-          "meaning": "to record",
+          "meaning": "기록할 기",
           "pinyin_raw": "ji4"
         },
         {
           "char": "关",
-          "meaning": "surname Guan",
-          "pinyin_raw": "Guan1"
+          "meaning": "관계할 관/빗장 관",
+          "pinyin_raw": "guan1"
         },
         {
           "char": "全",
-          "meaning": "surname Quan",
-          "pinyin_raw": "Quan2"
+          "meaning": "온전할 전",
+          "pinyin_raw": "quan2"
         },
         {
           "char": "电",
-          "meaning": "lightning",
+          "meaning": "번개 전",
           "pinyin_raw": "dian4"
         },
         {
           "char": "住",
-          "meaning": "to live; to r…",
+          "meaning": "살 주",
           "pinyin_raw": "zhu4"
         },
         {
           "char": "切",
-          "meaning": "to cut; to sl…",
-          "pinyin_raw": "qie1"
+          "meaning": "끊을 절/온통 체",
+          "pinyin_raw": "qie4"
         },
         {
           "char": "呀",
@@ -1053,32 +1053,32 @@
         },
         {
           "char": "其",
-          "meaning": "his",
+          "meaning": "그 기",
           "pinyin_raw": "qi2"
         },
         {
           "char": "非",
-          "meaning": "abbr. for 非洲[…",
-          "pinyin_raw": "Fei1"
+          "meaning": "아닐 비",
+          "pinyin_raw": "fei1"
         },
         {
           "char": "或",
-          "meaning": "maybe",
+          "meaning": "혹 혹",
           "pinyin_raw": "huo4"
         },
         {
           "char": "任",
-          "meaning": "surname Ren",
-          "pinyin_raw": "Ren2"
+          "meaning": "맡길 임",
+          "pinyin_raw": "ren4"
         },
         {
           "char": "完",
-          "meaning": "to finish",
+          "meaning": "완전할 완",
           "pinyin_raw": "wan2"
         },
         {
           "char": "须",
-          "meaning": "must",
+          "meaning": "모름지기 수",
           "pinyin_raw": "xu1"
         },
         {
@@ -1088,13 +1088,13 @@
         },
         {
           "char": "嘛",
-          "meaning": "used in 唵嘛呢叭咪…",
-          "pinyin_raw": "ma2"
+          "meaning": "어조사 마 (당연하잖아)",
+          "pinyin_raw": "ma5"
         },
         {
           "char": "嗯",
-          "meaning": "(a groaning s…",
-          "pinyin_raw": "en1"
+          "meaning": "응 (대답하는 소리)",
+          "pinyin_raw": "en4"
         }
       ]
     }

@@ -139,7 +139,14 @@ class Dialogue {
   bool get isChat => kind == 'chat';
   /// 화자 표시 이름: `{name}`(학습자 자리) → 「나」, 그 밖의 중괄호는 뗀다.
   /// 화면에 보일 장면 설명 — 원고의 「학습자」를 이름(없으면 「나」)으로(일본어앱 빌드 111과 같음, 사용자 지시 2026-11-18 「일본어 앱만큼」).
-  String get sceneShown => scene.contains('학습자') ? scene.replaceAllMapped(RegExp(r'학습자(이|가|은|는|을|를|와|과|의|에게|도|만)?'), (m) => _me(m.group(1))) : scene;
+  String get sceneShown {
+    // 다른 화면 언어에서는 옮겨 둔 장면 설명을 먼저 쓴다(이름을 끼우면 원문과 달라져 번역을 못 찾는다 — 2026-12-08)
+    final t = trc(scene);
+    if (t != scene) return t;
+    return _sceneKo;
+  }
+
+  String get _sceneKo => scene.contains('학습자') ? scene.replaceAllMapped(RegExp(r'학습자(이|가|은|는|을|를|와|과|의|에게|도|만)?'), (m) => _me(m.group(1))) : scene;
 
   /// 학습자 이름 + 그 이름에 맞는 조사. 이름이 없으면 「나」(나가→내가).
   String _me(String? j) {

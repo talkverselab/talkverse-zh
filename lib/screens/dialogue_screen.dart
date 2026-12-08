@@ -194,7 +194,7 @@ class _ContinueReadingCardState extends State<ContinueReadingCard> {
               child: Row(crossAxisAlignment: CrossAxisAlignment.center, children: [
                 Expanded(
                   child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                    Text(tr(last == null ? '오늘의 컷' : '이어서 읽기'), style: AppFonts.captionText(weight: FontWeight.w600, color: AppColors.copper)),
+                    Text((last == null ? tr('오늘의 컷') : tr('이어서 읽기')), style: AppFonts.captionText(weight: FontWeight.w600, color: AppColors.copper)),
                     const SizedBox(height: 4),
                     Text(d.title, maxLines: 1, overflow: TextOverflow.ellipsis, style: AppFonts.titleText(size: 20)),
                     const SizedBox(height: 3),
