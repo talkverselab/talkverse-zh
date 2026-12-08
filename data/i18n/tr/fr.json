@@ -341,9 +341,9 @@
 "이용권 선택": "Choisir un pass",
 "토크버스 커리큘럼 2단계 이상 · HSK 준비": "Programme Talkverse, étape 2 et plus · préparation au HSK",
 "회화 2단계 이상(L2~) 전 편": "Tous les épisodes des dialogues à partir de l'étape 2 (L2~)",
-"문법 3스텝부터 · 언어감각 S6부터": "Grammaire à partir du module 3 · Sens de la langue à partir de S6",
+"문법 3스텝부터 · 언어감각 6단계부터": "Grammaire à partir du module 3 · Sens de la langue à partir de S6",
 "HSK 4·5급(단어장·HSK 준비)은 프로+HSK · 평생 · 종합 패키지에 포함": "HSK 4·5 (lexique · préparation au HSK) inclus dans Pro+HSK · à vie · pack complet",
-"자주 쓰는 문장(L0) 전부, 회화 L1 절반·L2~L4 다섯 편씩, 글자·발음·단어 기본, 문법 1~2스텝, 언어감각 S1~S5는 무료": "Toutes les phrases courantes (L0), la moitié des dialogues L1 et cinq épisodes par niveau en L2~L4, les bases de l'écriture, de la prononciation et des mots, la grammaire modules 1~2 et le Sens de la langue S1~S5 sont gratuits",
+"자주 쓰는 문장(L0) 전부, 회화 L1 절반·L2~L4 다섯 편씩, 글자·발음·단어 기본, 문법 1~2스텝, 언어감각 1~5단계는 무료": "Toutes les phrases courantes (L0), la moitié des dialogues L1 et cinq épisodes par niveau en L2~L4, les bases de l'écriture, de la prononciation et des mots, la grammaire modules 1~2 et le Sens de la langue S1~S5 sont gratuits",
 "스토어에서 상품을 불러오지 못했어요. 잠시 뒤 다시 시도해 주세요.": "Impossible de charger les produits depuis la boutique. Veuillez réessayer dans un instant.",
 "다시 시도": "Réessayer",
 "닫기": "Fermer",
@@ -388,7 +388,7 @@
 "취소": "Annuler",
 "저장": "Enregistrer",
 "학습자": "Apprenant",
-"Day 1 · 입문": "Jour 1 · Initiation",
+"1일째": "Jour 1 · Initiation",
 "계정": "Compte",
 "성과": "Réussites",
 "학습자 프로필": "Profil d'apprenant",
@@ -829,8 +829,8 @@
 "땅에 묻다": "enterrer",
 "오늘의 컷": "Scène du jour",
 "이어서 읽기": "Reprendre la lecture",
-"문법 L3부터 · 언어감각 S6부터": "Grammaire à partir de L3 · Sens de la langue à partir de S6",
-"자주 쓰는 문장(L0) 전부, 회화 L1 절반·L2~L4 다섯 편씩, 글자·발음·단어 기본, 문법 L1~L2, 언어감각 S1~S5는 무료": "Toutes les phrases courantes (L0), la moitié des dialogues L1 et cinq épisodes par niveau en L2~L4, les bases de l'écriture, de la prononciation et des mots, la grammaire L1~L2 et le Sens de la langue S1~S5 sont gratuits",
+"문법 L3부터 · 언어감각 6단계부터": "Grammaire à partir de L3 · Sens de la langue à partir de S6",
+"자주 쓰는 문장(L0) 전부, 회화 L1 절반·L2~L4 다섯 편씩, 글자·발음·단어 기본, 문법 L1~L2, 언어감각 1~5단계는 무료": "Toutes les phrases courantes (L0), la moitié des dialogues L1 et cinq épisodes par niveau en L2~L4, les bases de l'écriture, de la prononciation et des mots, la grammaire L1~L2 et le Sens de la langue S1~S5 sont gratuits",
 "오늘도 한 걸음씩 시작해요": "C'est parti pour une nouvelle journée d'étude"
 }
 }

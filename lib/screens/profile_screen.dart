@@ -101,7 +101,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
                   ),
                   const SizedBox(height: 4),
                   Text(
-                    tr('Day 1 · 입문'),
+                    tr('1일째'),
                     style: TextStyle(color: AppColors.jinBright, fontSize: 13, fontWeight: FontWeight.w600, letterSpacing: 2),
                   ),
                 ],

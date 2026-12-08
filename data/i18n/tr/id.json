@@ -341,9 +341,9 @@
 "이용권 선택": "Pilih pass",
 "토크버스 커리큘럼 2단계 이상 · HSK 준비": "Kurikulum Talkverse tahap 2 ke atas · persiapan HSK",
 "회화 2단계 이상(L2~) 전 편": "Semua episode percakapan tahap 2 ke atas (L2~)",
-"문법 3스텝부터 · 언어감각 S6부터": "Mulai langkah 3 tata bahasa · mulai Rasa Bahasa S6",
+"문법 3스텝부터 · 언어감각 6단계부터": "Mulai langkah 3 tata bahasa · mulai Rasa Bahasa S6",
 "HSK 4·5급(단어장·HSK 준비)은 프로+HSK · 평생 · 종합 패키지에 포함": "HSK 4·5 (daftar kata·persiapan HSK) termasuk dalam Pro+HSK · seumur hidup · Paket Lengkap",
-"자주 쓰는 문장(L0) 전부, 회화 L1 절반·L2~L4 다섯 편씩, 글자·발음·단어 기본, 문법 1~2스텝, 언어감각 S1~S5는 무료": "Semua kalimat yang sering dipakai (L0), separuh percakapan L1·lima episode tiap L2~L4, dasar huruf·pelafalan·kata, tata bahasa langkah 1~2, Rasa Bahasa S1~S5 gratis",
+"자주 쓰는 문장(L0) 전부, 회화 L1 절반·L2~L4 다섯 편씩, 글자·발음·단어 기본, 문법 1~2스텝, 언어감각 1~5단계는 무료": "Semua kalimat yang sering dipakai (L0), separuh percakapan L1·lima episode tiap L2~L4, dasar huruf·pelafalan·kata, tata bahasa langkah 1~2, Rasa Bahasa S1~S5 gratis",
 "스토어에서 상품을 불러오지 못했어요. 잠시 뒤 다시 시도해 주세요.": "Produk gagal dimuat dari toko. Silakan coba lagi sebentar lagi.",
 "다시 시도": "Coba lagi",
 "닫기": "Tutup",
@@ -388,7 +388,7 @@
 "취소": "Batal",
 "저장": "Simpan",
 "학습자": "Pelajar",
-"Day 1 · 입문": "Day 1 · Pengantar",
+"1일째": "Day 1 · Pengantar",
 "계정": "Akun",
 "성과": "Pencapaian",
 "학습자 프로필": "Profil pelajar",
@@ -829,8 +829,8 @@
 "땅에 묻다": "mengubur di tanah",
 "오늘의 컷": "Adegan hari ini",
 "이어서 읽기": "Lanjut membaca",
-"문법 L3부터 · 언어감각 S6부터": "Mulai Tata Bahasa L3 · mulai Rasa Bahasa S6",
-"자주 쓰는 문장(L0) 전부, 회화 L1 절반·L2~L4 다섯 편씩, 글자·발음·단어 기본, 문법 L1~L2, 언어감각 S1~S5는 무료": "Semua kalimat yang sering dipakai (L0), separuh percakapan L1·lima episode tiap L2~L4, dasar huruf·pelafalan·kata, Tata Bahasa L1~L2, Rasa Bahasa S1~S5 gratis",
+"문법 L3부터 · 언어감각 6단계부터": "Mulai Tata Bahasa L3 · mulai Rasa Bahasa S6",
+"자주 쓰는 문장(L0) 전부, 회화 L1 절반·L2~L4 다섯 편씩, 글자·발음·단어 기본, 문법 L1~L2, 언어감각 1~5단계는 무료": "Semua kalimat yang sering dipakai (L0), separuh percakapan L1·lima episode tiap L2~L4, dasar huruf·pelafalan·kata, Tata Bahasa L1~L2, Rasa Bahasa S1~S5 gratis",
 "오늘도 한 걸음씩 시작해요": "Para pelajar, ayo mulai lagi hari ini"
 }
 }

@@ -341,9 +341,9 @@
 "이용권 선택": "Pilih pas",
 "토크버스 커리큘럼 2단계 이상 · HSK 준비": "Kurikulum Talkverse peringkat 2 ke atas · persediaan HSK",
 "회화 2단계 이상(L2~) 전 편": "Semua episod perbualan peringkat 2 ke atas (L2~)",
-"문법 3스텝부터 · 언어감각 S6부터": "Bermula langkah 3 tatabahasa · bermula Deria Bahasa S6",
+"문법 3스텝부터 · 언어감각 6단계부터": "Bermula langkah 3 tatabahasa · bermula Deria Bahasa S6",
 "HSK 4·5급(단어장·HSK 준비)은 프로+HSK · 평생 · 종합 패키지에 포함": "HSK Tahap 4·5 (senarai perkataan·persediaan HSK) termasuk dalam Pro+HSK · seumur hidup · Pakej Lengkap",
-"자주 쓰는 문장(L0) 전부, 회화 L1 절반·L2~L4 다섯 편씩, 글자·발음·단어 기본, 문법 1~2스텝, 언어감각 S1~S5는 무료": "Semua ayat yang kerap digunakan (L0), separuh perbualan L1·lima episod bagi setiap L2~L4, asas huruf·sebutan·perkataan, tatabahasa langkah 1~2, Deria Bahasa S1~S5 adalah percuma",
+"자주 쓰는 문장(L0) 전부, 회화 L1 절반·L2~L4 다섯 편씩, 글자·발음·단어 기본, 문법 1~2스텝, 언어감각 1~5단계는 무료": "Semua ayat yang kerap digunakan (L0), separuh perbualan L1·lima episod bagi setiap L2~L4, asas huruf·sebutan·perkataan, tatabahasa langkah 1~2, Deria Bahasa S1~S5 adalah percuma",
 "스토어에서 상품을 불러오지 못했어요. 잠시 뒤 다시 시도해 주세요.": "Produk tidak dapat dimuatkan dari kedai. Sila cuba lagi sebentar lagi.",
 "다시 시도": "Cuba lagi",
 "닫기": "Tutup",
@@ -388,7 +388,7 @@
 "취소": "Batal",
 "저장": "Simpan",
 "학습자": "Pelajar",
-"Day 1 · 입문": "Day 1 · Pengenalan",
+"1일째": "Day 1 · Pengenalan",
 "계정": "Akaun",
 "성과": "Pencapaian",
 "학습자 프로필": "Profil pelajar",
@@ -829,8 +829,8 @@
 "땅에 묻다": "menimbus dalam tanah",
 "오늘의 컷": "Babak hari ini",
 "이어서 읽기": "Sambung membaca",
-"문법 L3부터 · 언어감각 S6부터": "Bermula Tatabahasa L3 · bermula Deria Bahasa S6",
-"자주 쓰는 문장(L0) 전부, 회화 L1 절반·L2~L4 다섯 편씩, 글자·발음·단어 기본, 문법 L1~L2, 언어감각 S1~S5는 무료": "Semua ayat yang kerap digunakan (L0), separuh perbualan L1·lima episod bagi setiap L2~L4, asas huruf·sebutan·perkataan, Tatabahasa L1~L2, Deria Bahasa S1~S5 adalah percuma",
+"문법 L3부터 · 언어감각 6단계부터": "Bermula Tatabahasa L3 · bermula Deria Bahasa S6",
+"자주 쓰는 문장(L0) 전부, 회화 L1 절반·L2~L4 다섯 편씩, 글자·발음·단어 기본, 문법 L1~L2, 언어감각 1~5단계는 무료": "Semua ayat yang kerap digunakan (L0), separuh perbualan L1·lima episod bagi setiap L2~L4, asas huruf·sebutan·perkataan, Tatabahasa L1~L2, Deria Bahasa S1~S5 adalah percuma",
 "오늘도 한 걸음씩 시작해요": "Para pelajar, jom mula lagi hari ini"
 }
 }

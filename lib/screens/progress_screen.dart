@@ -109,8 +109,6 @@ class _ProgressScreenState extends State<ProgressScreen> {
           mainAxisSize: MainAxisSize.min,
           children: [
             Text(tr('학습 진행'), style: TextStyle(color: AppColors.mo, fontWeight: FontWeight.w800, fontSize: 16)),
-            SizedBox(height: 2),
-            Text('Progress', style: TextStyle(color: AppColors.moLight, fontSize: 10, letterSpacing: 2)),
           ],
         ),
         centerTitle: true,
