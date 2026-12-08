@@ -88,7 +88,7 @@
      "zh": "我叫小丽，也可以叫我 Lily。",
      "pinyin": "Wǒ jiào Xiǎolì, yě kěyǐ jiào wǒ Lily.",
      "ko": "저는 샤오리예요, Lily라고 불러도 돼요.",
-     "note": "자기소개 + 也…可以. Lily↔小丽 hook",
+     "note": "자기소개 + 也…可以 (~해도 된다). 영어 이름 Lily 와 중국 이름 小丽",
      "tags": [
       "self-intro",
       "hook:naming"
@@ -1428,7 +1428,7 @@
      "zh": "……月亮太大了。",
      "pinyin": "…… Yuèliang tài dà le.",
      "ko": "……달이 너무 커서요.",
-     "note": "callback: ep2 달 + 유머",
+     "note": "앞에서 나온 달 이야기를 다시 꺼내는 농담",
      "tags": [
       "joke",
       "callback:ep2"
@@ -1593,7 +1593,7 @@
      "zh": "她问：外国人能相信吗？",
      "pinyin": "Tā wèn: wàiguó rén néng xiāngxìn ma?",
      "ko": "'외국인은 믿을 수 있니?'라고 물으셨어요.",
-     "note": "能 + 相信 — #40 '我相信你'와 호응",
+     "note": "能 + 相信 — 앞서 나온 '我相信你(너를 믿어)'와 이어짐",
      "tags": [
       "family",
       "hook:worry"
@@ -1617,7 +1617,7 @@
      "zh": "嗯，我相信你。",
      "pinyin": "Ǹg, wǒ xiāngxìn nǐ.",
      "ko": "응, 믿어요.",
-     "note": "어기조사 嗯 + 相信 (신뢰) — 반말 전환 시작",
+     "note": "어기조사 嗯 + 相信 (신뢰) — 말투가 편해지기 시작",
      "tags": [
       "feeling",
       "particle:嗯"
@@ -1896,7 +1896,7 @@
      "zh": "让我想想… 请我吃火锅。",
      "pinyin": "Ràng wǒ xiǎngxiang… qǐng wǒ chī huǒguō.",
      "ko": "생각 좀 해보고… 훠궈 사줘.",
-     "note": "callback: ep2 훠궈",
+     "note": "앞에서 함께 먹은 훠궈 이야기를 다시 꺼냄",
      "tags": [
       "tease",
       "callback:ep2"
@@ -2058,7 +2058,7 @@
      "zh": "这次原谅你，没有下次哦。",
      "pinyin": "Zhè cì yuánliàng nǐ, méiyǒu xià cì o.",
      "ko": "이번엔 용서해줄게, 다음은 없어.",
-     "note": "这次/下次 대비 + 哦 (경고) — ep2 下次 hook callback",
+     "note": "这次(이번)/下次(다음번) 대비 + 哦 (가벼운 경고)",
      "tags": [
       "accept",
       "culture"
@@ -2094,7 +2094,7 @@
      "zh": "口误！中文太难了！",
      "pinyin": "Kǒuwù! Zhōngwén tài nán le!",
      "ko": "말실수! 중국어 너무 어려워!",
-     "note": "口误 (말실수) + callback",
+     "note": "口误 (말실수) — 앞 이야기를 다시 꺼냄",
      "tags": [
       "joke",
       "callback:ep2"
@@ -2444,7 +2444,7 @@
      "zh": "那以后我教你韩语吧… 啊不对！",
      "pinyin": "Nà yǐhòu wǒ jiāo nǐ Hányǔ ba… a bú duì!",
      "ko": "그럼 앞으로 내가 한국어 가르쳐줄게… 아 반대다!",
-     "note": "말 꼬임 유머 (한국어는 Mark 모어)",
+     "note": "말 꼬임 유머 (Mark 의 모국어가 한국어)",
      "tags": [
       "joke",
       "particle:吧"
@@ -2561,7 +2561,7 @@
      "zh": "那… 你要见我爸妈吗？",
      "pinyin": "Nà… nǐ yào jiàn wǒ bà mā ma?",
      "ko": "그럼… 우리 부모님 만날래?",
-     "note": "要 (의향) + 见家长 callback",
+     "note": "要 (의향) + 见家长 (부모님을 뵙다) — 앞 이야기와 이어짐",
      "tags": [
       "family",
       "callback:ep3"
@@ -2582,7 +2582,7 @@
      "zh": "见！春节一起回四川！",
      "pinyin": "Jiàn! Chūnjié yìqǐ huí Sìchuān!",
      "ko": "만나! 춘절에 같이 쓰촨 가자!",
-     "note": "春节 + 回 callback",
+     "note": "春节 (설) + 回 (돌아가다) — 앞 이야기와 이어짐",
      "tags": [
       "plan",
       "callback:ep3"
