@@ -178,7 +178,8 @@ class _HanziStagesScreenState extends State<HanziStagesScreen> {
 
   @override
   Widget build(BuildContext context) {
-    final title = _data?['title'] as String? ?? tr('한자');
+    final rawTitle = _data?['title'] as String?;
+    final title = rawTitle == null ? tr('한자') : tr(rawTitle); // 자료 제목 = 메뉴 문구와 같은 키
     final subtitle = _data?['subtitle'] as String? ?? '';
     return Scaffold(
       backgroundColor: AppColors.xuanZhi,
