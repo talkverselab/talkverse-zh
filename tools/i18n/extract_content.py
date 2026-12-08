@@ -61,12 +61,20 @@ def main():
     for p in bundled():
         walk(json.loads(p.read_text(encoding='utf-8')), by.setdefault(area_of(p), []))
     seen, rows_all = set(ui), []
+    # 한자 훈음(「윗 상」)은 한자 없이 넘기면 틀리게 옮겨진다 — 훈음 표(hanzi_ko.json)에서 한자를 찾아 붙인다(2026-12-08)
+    hun = {}
+    try:
+        for h, v in json.loads((ROOT / 'assets/data/hanzi/hanzi_ko.json').read_text(encoding='utf-8')).items():
+            if h != '_meta': hun.setdefault(v, []).append(h)
+    except Exception:
+        pass
     dst = ROOT / 'data/i18n/content_src'
     dst.mkdir(parents=True, exist_ok=True)
     for a, out in by.items():
         rows = []
         for ko, zh in out:
             if ko in seen or len(ko.strip()) == 1: continue  # 한 음절 = 한국 한자음(소리)
+            if not zh and ko in hun: zh = ' / '.join(hun[ko])
             seen.add(ko); rows.append({'ko': ko, 'zh': zh} if zh else {'ko': ko})
         (dst / f'{a}.json').write_text(json.dumps(rows, ensure_ascii=False, indent=0) + '\n', encoding='utf-8')
         rows_all += rows
