@@ -329,7 +329,7 @@
 "dialogues/R4/love/r4_love_l4_d08.json": "487d1a43810c",
 "dialogues/R4/love/r4_love_l4_d09.json": "b7049d82e4b5",
 "dialogues/R4/love/r4_love_l4_d10.json": "10fb680c125c",
-"freq/conv_words_zh.json": "add6652a9d0f",
+"freq/conv_words_zh.json": "2bc8f253556a",
 "grammar/hanzi_info.json": "250ee84cdf8d",
 "grammar/lesson1.json": "6d8414c490e9",
 "grammar/points_zh.json": "1d92825b73cb",
@@ -359,5 +359,5 @@
 "sentences/zh_l0_sentences.json": "e9d1c1059256",
 "topics/topics_zh.json": "6ad5866ec92d"
 },
-"rev": 24
+"rev": 25
 }
