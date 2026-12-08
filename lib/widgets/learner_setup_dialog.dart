@@ -21,7 +21,8 @@ Future<void> ensureLearnerName(BuildContext context, {required bool needed}) asy
       builder: (ctx, setS) => AlertDialog(
         backgroundColor: AppColors.xuanZhi,
         title: Text(tr('회화 속 「나」 이름'), style: AppFonts.titleText(size: 17)),
-        content: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.start, children: [
+        // 자판이 올라와 창이 낮아져도 넘치지 않게 스크롤(2026-12-08)
+        content: SingleChildScrollView(child: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.start, children: [
           Text(tr('대사의 ○○ 자리에 들어갑니다. 「나」 탭에서 언제든 바꿀 수 있어요.'), style: AppFonts.uiText(size: 12.5, color: AppColors.moLight)),
           const SizedBox(height: 12),
           TextField(controller: c, maxLength: 20, autofocus: true, decoration: InputDecoration(hintText: tr('이름 (예: Alex, Stella)'), counterText: '')),
@@ -34,7 +35,7 @@ Future<void> ensureLearnerName(BuildContext context, {required bool needed}) asy
           ),
           const SizedBox(height: 4),
           Text(tr('성별 = 「나」의 목소리와 그림'), style: AppFonts.captionText(size: 11)),
-        ]),
+        ])),
         actions: [
           TextButton(onPressed: () => Navigator.pop(ctx, false), child: Text(tr('나중에'))),
           FilledButton(

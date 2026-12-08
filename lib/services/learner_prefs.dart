@@ -1,4 +1,5 @@
 import 'package:flutter/foundation.dart';
+import '../core/l10n.dart';
 import '../core/prefs.dart';
 
 /// 학습자 프로필(「나」) — 2026-11-02 사용자 지시 "성별이 정해지면 나가 나오는 거니까".
@@ -41,6 +42,8 @@ class LearnerPrefs {
   /// 본문의 `{name}` 치환. 이름이 없으면 기본 이름(Alex·Stella).
   static String fill(String text, {bool ko = false}) {
     if (!text.contains('{')) return text;
+    // 다른 화면 언어: 이름을 끼우기 전에 옮긴 글부터 찾는다(끼운 뒤에는 원문과 달라 못 찾는다 — 2026-12-08)
+    text = trc(text);
     final n = shownName;
     return text.replaceAll('{name}', n).replaceAll(RegExp(r'\{(country|city|lang)\}'), '○○');
   }
