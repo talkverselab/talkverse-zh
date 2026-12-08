@@ -56,6 +56,7 @@ def raw_pinyin(ch):
     p = pinyin(ch, style=Style.TONE3, neutral_tone_with_five=True)[0][0]
     return p
 
+HIDE = {'婊', '妓'}   # 화면에서 뺌(12+ 기준 — 성매매·성적 욕, uk 판정 12-08). 순위·커버리지는 그대로 두고 단원 목록에서만 뺀다
 chars = []; missing = []
 for i, (rk, ch, fq, cum, _) in enumerate(rows[:TOP], 1):
     m = info.get(ch)
@@ -82,7 +83,7 @@ for ph in phases:
     for k in range(0, len(seg), 20):
         chunk = seg[k:k + 20]
         stages.append({'stage': len(stages) + 1, 'phase': ph['phase'], 'coverage_pct': chunk[-1]['cum_pct'],
-                       'chars': [{'char': c['char'], 'meaning': c['meaning'], 'pinyin_raw': c['pinyin_raw'], 'hsk': c['hsk'], 'rank': c['rank']} for c in chunk]})
+                       'chars': [{'char': c['char'], 'meaning': c['meaning'], 'pinyin_raw': c['pinyin_raw'], 'hsk': c['hsk'], 'rank': c['rank']} for c in chunk if c['char'] not in HIDE]})
 out = {'title': '절벽 한자', 'subtitle': '영화·드라마 대사 한자 빈도 — R1~R4 누적 55/60/70/80%, R5 2,000자',
        'total': len(chars), 'phases': phases, 'stages': stages}
 json.dump(out, open('assets/data/hanzi/hanzi_cliff.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))

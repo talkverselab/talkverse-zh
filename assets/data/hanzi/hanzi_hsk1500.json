@@ -113,7 +113,7 @@
     {
      "char": "么",
      "meaning": "(什么의 일부) 의문 표지",
-     "pinyin_raw": "ma2",
+     "pinyin_raw": "me5",
      "hsk": "HSK1",
      "rank": 11
     },
@@ -134,14 +134,14 @@
     {
      "char": "个",
      "meaning": "개 (일반 양사)",
-     "pinyin_raw": "ge3",
+     "pinyin_raw": "ge4",
      "hsk": "HSK1",
      "rank": 14
     },
     {
      "char": "要",
      "meaning": "원하다·~할 것이다",
-     "pinyin_raw": "yao1",
+     "pinyin_raw": "yao4",
      "hsk": "HSK1",
      "rank": 15
     },
@@ -162,7 +162,7 @@
     {
      "char": "吗",
      "meaning": "의문 어기조사",
-     "pinyin_raw": "ma2",
+     "pinyin_raw": "ma5",
      "hsk": "HSK1",
      "rank": 18
     },
@@ -190,7 +190,7 @@
     {
      "char": "那",
      "meaning": "저·저것·그러면",
-     "pinyin_raw": "na3",
+     "pinyin_raw": "na4",
      "hsk": "HSK1",
      "rank": 21
     },
@@ -211,7 +211,7 @@
     {
      "char": "说",
      "meaning": "말하다",
-     "pinyin_raw": "shui4",
+     "pinyin_raw": "shuo1",
      "hsk": "HSK1",
      "rank": 24
     },
@@ -232,7 +232,7 @@
     {
      "char": "吧",
      "meaning": "제안·추측 어기조사",
-     "pinyin_raw": "ba1",
+     "pinyin_raw": "ba5",
      "hsk": "HSK1",
      "rank": 27
     },
@@ -246,7 +246,7 @@
     {
      "char": "为",
      "meaning": "~을 위하여·~이 되다",
-     "pinyin_raw": "wei2",
+     "pinyin_raw": "wei4",
      "hsk": "HSK2",
      "rank": 29
     },
@@ -302,7 +302,7 @@
     {
      "char": "看",
      "meaning": "보다",
-     "pinyin_raw": "kan1",
+     "pinyin_raw": "kan4",
      "hsk": "HSK1",
      "rank": 37
     },
@@ -365,7 +365,7 @@
     {
      "char": "啊",
      "meaning": "감탄·확인 어기조사",
-     "pinyin_raw": "a1",
+     "pinyin_raw": "a5",
      "hsk": "HSK2",
      "rank": 45
     },
@@ -407,7 +407,7 @@
     {
      "char": "上",
      "meaning": "위·올라가다",
-     "pinyin_raw": "shang3",
+     "pinyin_raw": "shang4",
      "hsk": "HSK1",
      "rank": 51
     },
@@ -470,7 +470,7 @@
     {
      "char": "只",
      "meaning": "단지·~만 (양사)",
-     "pinyin_raw": "zhi1",
+     "pinyin_raw": "zhi3",
      "hsk": "HSK2",
      "rank": 60
     }
@@ -596,7 +596,7 @@
     {
      "char": "着",
      "meaning": "~하고 있다 (지속·진행)",
-     "pinyin_raw": "zhao1",
+     "pinyin_raw": "zhe5",
      "hsk": "HSK1",
      "rank": 77
     },
@@ -680,14 +680,14 @@
     {
      "char": "听",
      "meaning": "듣다",
-     "pinyin_raw": "yin3",
+     "pinyin_raw": "ting1",
      "hsk": "HSK1",
      "rank": 88
     },
     {
      "char": "子",
      "meaning": "아들·접미사",
-     "pinyin_raw": "zi3",
+     "pinyin_raw": "zi5",
      "hsk": "HSK1",
      "rank": 89
     },
@@ -827,7 +827,7 @@
     {
      "char": "觉",
      "meaning": "느끼다·깨닫다",
-     "pinyin_raw": "jiao4",
+     "pinyin_raw": "jue2",
      "hsk": "HSK1",
      "rank": 108
     },
@@ -946,7 +946,7 @@
     {
      "char": "地",
      "meaning": "땅·~게 (부사 표지)",
-     "pinyin_raw": "de5",
+     "pinyin_raw": "di4",
      "hsk": "HSK1",
      "rank": 124
     },
@@ -981,7 +981,7 @@
     {
      "char": "打",
      "meaning": "때리다·치다·전화하다",
-     "pinyin_raw": "da2",
+     "pinyin_raw": "da3",
      "hsk": "HSK1",
      "rank": 129
     },
@@ -1072,7 +1072,7 @@
     {
      "char": "干",
      "meaning": "마르다·하다·줄기",
-     "pinyin_raw": "gan1",
+     "pinyin_raw": "gan4",
      "hsk": "HSK1",
      "rank": 141
     },
@@ -1128,7 +1128,7 @@
     {
      "char": "行",
      "meaning": "가다·되다·줄",
-     "pinyin_raw": "hang2",
+     "pinyin_raw": "xing2",
      "hsk": "HSK1",
      "rank": 149
     },
@@ -1148,49 +1148,49 @@
     },
     {
      "char": "拿",
-     "meaning": "old variant o…",
+     "meaning": "잡을 나",
      "pinyin_raw": "na2",
      "hsk": "HSK1",
      "rank": 152
     },
     {
      "char": "吃",
-     "meaning": "to eat; to co…",
+     "meaning": "먹을 흘",
      "pinyin_raw": "chi1",
      "hsk": "HSK1",
      "rank": 153
     },
     {
      "char": "作",
-     "meaning": "(bound form) …",
-     "pinyin_raw": "zuo1",
+     "meaning": "지을 작",
+     "pinyin_raw": "zuo4",
      "hsk": "HSK1",
      "rank": 154
     },
     {
      "char": "中",
-     "meaning": "(bound form) …",
+     "meaning": "가운데 중",
      "pinyin_raw": "zhong1",
      "hsk": "HSK1",
      "rank": 155
     },
     {
      "char": "直",
-     "meaning": "surname Zhi",
+     "meaning": "곧을 직",
      "pinyin_raw": "zhi2",
      "hsk": "HSK2",
      "rank": 156
     },
     {
      "char": "始",
-     "meaning": "to begin",
+     "meaning": "비로소 시",
      "pinyin_raw": "shi3",
      "hsk": "HSK3",
      "rank": 158
     },
     {
      "char": "面",
-     "meaning": "face",
+     "meaning": "낯 면",
      "pinyin_raw": "mian4",
      "hsk": "HSK1",
      "rank": 159
@@ -1204,7 +1204,7 @@
     },
     {
      "char": "信",
-     "meaning": "letter",
+     "meaning": "믿을 신",
      "pinyin_raw": "xin4",
      "hsk": "HSK2",
      "rank": 161
@@ -1218,84 +1218,84 @@
    "chars": [
     {
      "char": "何",
-     "meaning": "surname He",
+     "meaning": "어찌 하",
      "pinyin_raw": "he2",
      "hsk": "HSK3",
      "rank": 162
     },
     {
      "char": "友",
-     "meaning": "friend",
+     "meaning": "벗 우",
      "pinyin_raw": "you3",
      "hsk": "HSK1",
      "rank": 163
     },
     {
      "char": "种",
-     "meaning": "seed",
+     "meaning": "씨 종",
      "pinyin_raw": "zhong3",
      "hsk": "HSK3",
      "rank": 164
     },
     {
      "char": "离",
-     "meaning": "mythical beas…",
-     "pinyin_raw": "chi1",
+     "meaning": "떠날 리",
+     "pinyin_raw": "li2",
      "hsk": "HSK2",
      "rank": 165
     },
     {
      "char": "正",
-     "meaning": "first month o…",
-     "pinyin_raw": "zheng1",
+     "meaning": "바를 정",
+     "pinyin_raw": "zheng4",
      "hsk": "HSK1",
      "rank": 166
     },
     {
      "char": "带",
-     "meaning": "band",
+     "meaning": "띠 대",
      "pinyin_raw": "dai4",
      "hsk": "HSK2",
      "rank": 167
     },
     {
      "char": "朋",
-     "meaning": "friend",
+     "meaning": "벗 붕",
      "pinyin_raw": "peng2",
      "hsk": "HSK1",
      "rank": 168
     },
     {
      "char": "望",
-     "meaning": "full moon",
+     "meaning": "바랄 망",
      "pinyin_raw": "wang4",
      "hsk": "HSK3",
      "rank": 169
     },
     {
      "char": "相",
-     "meaning": "surname Xiang",
+     "meaning": "서로 상",
      "pinyin_raw": "xiang1",
      "hsk": "HSK2",
      "rank": 170
     },
     {
      "char": "工",
-     "meaning": "work",
+     "meaning": "장인 공",
      "pinyin_raw": "gong1",
      "hsk": "HSK1",
      "rank": 171
     },
     {
      "char": "将",
-     "meaning": "will",
+     "meaning": "장수 장/장차 장",
      "pinyin_raw": "jiang1",
      "hsk": "HSK3",
      "rank": 172
     },
     {
      "char": "进",
-     "meaning": "to go forward",
+     "meaning": "나아갈 진",
      "pinyin_raw": "jin4",
      "hsk": "HSK1",
      "rank": 173
@@ -1317,41 +1317,41 @@
     {
      "char": "更",
      "meaning": "더욱·다시",
-     "pinyin_raw": "geng1",
+     "pinyin_raw": "geng4",
      "hsk": "HSK2",
      "rank": 176
     },
     {
      "char": "希",
-     "meaning": "to hope",
+     "meaning": "바랄 희",
      "pinyin_raw": "xi1",
      "hsk": "HSK3",
      "rank": 177
     },
     {
      "char": "感",
-     "meaning": "to feel",
+     "meaning": "느낄 감",
      "pinyin_raw": "gan3",
      "hsk": "HSK2",
      "rank": 178
     },
     {
      "char": "晚",
-     "meaning": "evening",
+     "meaning": "늦을 만",
      "pinyin_raw": "wan3",
      "hsk": "HSK1",
      "rank": 179
     },
     {
      "char": "钱",
-     "meaning": "surname Qian",
+     "meaning": "돈 전",
      "pinyin_raw": "qian2",
      "hsk": "HSK1",
      "rank": 180
     },
     {
      "char": "亲",
-     "meaning": "parent",
+     "meaning": "친할 친",
      "pinyin_raw": "qin1",
      "hsk": "HSK3",
      "rank": 181
@@ -1365,28 +1365,28 @@
    "chars": [
     {
      "char": "许",
-     "meaning": "surname Xu",
+     "meaning": "허락할 허",
      "pinyin_raw": "xu3",
      "hsk": "HSK2",
      "rank": 182
     },
     {
      "char": "法",
-     "meaning": "variant of 法[…",
+     "meaning": "법 법",
      "pinyin_raw": "fa3",
      "hsk": "HSK2",
      "rank": 183
     },
     {
      "char": "杀",
-     "meaning": "to kill; to s…",
+     "meaning": "죽일 살",
      "pinyin_raw": "sha1",
      "hsk": "HSK5",
      "rank": 184
     },
     {
      "char": "准",
-     "meaning": "to allow",
+     "meaning": "준할 준",
      "pinyin_raw": "zhun3",
      "hsk": "HSK1",
      "rank": 185
@@ -1400,35 +1400,35 @@
     },
     {
      "char": "思",
-     "meaning": "to think",
+     "meaning": "생각 사",
      "pinyin_raw": "si1",
      "hsk": "HSK2",
      "rank": 187
     },
     {
      "char": "放",
-     "meaning": "to put",
+     "meaning": "놓을 방",
      "pinyin_raw": "fang4",
      "hsk": "HSK1",
      "rank": 188
     },
     {
      "char": "必",
-     "meaning": "certainly",
+     "meaning": "반드시 필",
      "pinyin_raw": "bi4",
      "hsk": "HSK2",
      "rank": 189
     },
     {
      "char": "比",
-     "meaning": "Belgium",
-     "pinyin_raw": "bi1",
+     "meaning": "견줄 비",
+     "pinyin_raw": "bi3",
      "hsk": "HSK1",
      "rank": 190
     },
     {
      "char": "备",
-     "meaning": "variant of 備|…",
+     "meaning": "갖출 비",
      "pinyin_raw": "bei4",
      "hsk": "HSK1",
      "rank": 191
@@ -1442,50 +1442,50 @@
     },
     {
      "char": "记",
-     "meaning": "to record",
+     "meaning": "기록할 기",
      "pinyin_raw": "ji4",
      "hsk": "HSK1",
      "rank": 193
     },
     {
      "char": "关",
-     "meaning": "surname Guan",
+     "meaning": "관계할 관/빗장 관",
      "pinyin_raw": "guan1",
      "hsk": "HSK1",
      "rank": 194
     },
     {
      "char": "全",
-     "meaning": "surname Quan",
+     "meaning": "온전할 전",
      "pinyin_raw": "quan2",
      "hsk": "HSK2",
      "rank": 195
     },
     {
      "char": "电",
-     "meaning": "lightning",
+     "meaning": "번개 전",
      "pinyin_raw": "dian4",
      "hsk": "HSK1",
      "rank": 196
     },
     {
      "char": "住",
-     "meaning": "to live; to r…",
+     "meaning": "살 주",
      "pinyin_raw": "zhu4",
      "hsk": "HSK1",
      "rank": 197
     },
     {
      "char": "切",
-     "meaning": "to cut; to sl…",
-     "pinyin_raw": "qie1",
+     "meaning": "끊을 절/온통 체",
+     "pinyin_raw": "qie4",
      "hsk": "HSK3",
      "rank": 198
     },
     {
      "char": "呀",
      "meaning": "감탄·강조 어기조사",
-     "pinyin_raw": "ya1",
+     "pinyin_raw": "ya5",
      "hsk": "HSK4",
      "rank": 199
     },
@@ -1498,7 +1498,7 @@
     },
     {
      "char": "其",
-     "meaning": "his",
+     "meaning": "그 기",
      "pinyin_raw": "qi2",
      "hsk": "HSK2",
      "rank": 201
@@ -1512,35 +1512,35 @@
    "chars": [
     {
      "char": "非",
-     "meaning": "abbr. for 非洲[…",
+     "meaning": "아닐 비",
      "pinyin_raw": "fei1",
      "hsk": "HSK1",
      "rank": 202
     },
     {
      "char": "或",
-     "meaning": "maybe",
+     "meaning": "혹 혹",
      "pinyin_raw": "huo4",
      "hsk": "HSK2",
      "rank": 203
     },
     {
      "char": "任",
-     "meaning": "surname Ren",
+     "meaning": "맡길 임",
      "pinyin_raw": "ren4",
      "hsk": "HSK3",
      "rank": 204
     },
     {
      "char": "完",
-     "meaning": "to finish",
+     "meaning": "완전할 완",
      "pinyin_raw": "wan2",
      "hsk": "HSK2",
      "rank": 205
     },
     {
      "char": "须",
-     "meaning": "must",
+     "meaning": "모름지기 수",
      "pinyin_raw": "xu1",
      "hsk": "HSK2",
      "rank": 206
@@ -1646,7 +1646,7 @@
     {
      "char": "重",
      "meaning": "무거울 중/거듭 중",
-     "pinyin_raw": "chong2",
+     "pinyin_raw": "zhong4",
      "hsk": "HSK1",
      "rank": 226
     }
@@ -1667,7 +1667,7 @@
     {
      "char": "结",
      "meaning": "맺을 결",
-     "pinyin_raw": "jie1",
+     "pinyin_raw": "jie2",
      "hsk": "HSK2",
      "rank": 228
     },
@@ -1695,7 +1695,7 @@
     {
      "char": "与",
      "meaning": "더불 여/줄 여",
-     "pinyin_raw": "yu2",
+     "pinyin_raw": "yu3",
      "hsk": "HSK4",
      "rank": 232
     },
@@ -1842,7 +1842,7 @@
     {
      "char": "无",
      "meaning": "없을 무",
-     "pinyin_raw": "mo2",
+     "pinyin_raw": "wu2",
      "hsk": "HSK4",
      "rank": 252
     },
@@ -1863,7 +1863,7 @@
     {
      "char": "跑",
      "meaning": "달릴 포",
-     "pinyin_raw": "pao2",
+     "pinyin_raw": "pao3",
      "hsk": "HSK1",
      "rank": 255
     },
@@ -1919,7 +1919,7 @@
     {
      "char": "底",
      "meaning": "밑 저",
-     "pinyin_raw": "de5",
+     "pinyin_raw": "di3",
      "hsk": "HSK3",
      "rank": 263
     },
@@ -1982,7 +1982,7 @@
     {
      "char": "喂",
      "meaning": "먹일 위",
-     "pinyin_raw": "wei2",
+     "pinyin_raw": "wei4",
      "hsk": "HSK2",
      "rank": 271
     },
@@ -2115,7 +2115,7 @@
     {
      "char": "几",
      "meaning": "몇 기",
-     "pinyin_raw": "ji1",
+     "pinyin_raw": "ji3",
      "hsk": "HSK1",
      "rank": 290
     },
@@ -2353,7 +2353,7 @@
     {
      "char": "处",
      "meaning": "곳 처",
-     "pinyin_raw": "chu3",
+     "pinyin_raw": "chu4",
      "hsk": "HSK2",
      "rank": 324
     },
@@ -2402,7 +2402,7 @@
     {
      "char": "号",
      "meaning": "이름 호",
-     "pinyin_raw": "hao2",
+     "pinyin_raw": "hao4",
      "hsk": "HSK1",
      "rank": 331
     },
@@ -2605,7 +2605,7 @@
     {
      "char": "弄",
      "meaning": "희롱할 롱",
-     "pinyin_raw": "long4",
+     "pinyin_raw": "nong4",
      "hsk": "HSK2",
      "rank": 360
     },
@@ -2619,7 +2619,7 @@
     {
      "char": "答",
      "meaning": "대답 답",
-     "pinyin_raw": "da1",
+     "pinyin_raw": "da2",
      "hsk": "HSK1",
      "rank": 362
     },
@@ -2668,7 +2668,7 @@
     {
      "char": "待",
      "meaning": "기다릴 대",
-     "pinyin_raw": "dai1",
+     "pinyin_raw": "dai4",
      "hsk": "HSK3",
      "rank": 369
     },
@@ -2752,7 +2752,7 @@
     {
      "char": "划",
      "meaning": "그을 획",
-     "pinyin_raw": "hua2",
+     "pinyin_raw": "hua4",
      "hsk": "HSK2",
      "rank": 380
     },
@@ -2780,7 +2780,7 @@
     {
      "char": "体",
      "meaning": "몸 체",
-     "pinyin_raw": "ti1",
+     "pinyin_raw": "ti3",
      "hsk": "HSK1",
      "rank": 384
     },
@@ -2857,7 +2857,7 @@
     {
      "char": "乐",
      "meaning": "즐길 락/노래 악",
-     "pinyin_raw": "lao4",
+     "pinyin_raw": "le4",
      "hsk": "HSK2",
      "rank": 394
     },
@@ -2878,14 +2878,14 @@
     {
      "char": "场",
      "meaning": "마당 장",
-     "pinyin_raw": "chang2",
+     "pinyin_raw": "chang3",
      "hsk": "HSK1",
      "rank": 397
     },
     {
      "char": "约",
      "meaning": "맺을 약",
-     "pinyin_raw": "yao1",
+     "pinyin_raw": "yue1",
      "hsk": "HSK3",
      "rank": 398
     },
@@ -2948,7 +2948,7 @@
     {
      "char": "奇",
      "meaning": "기특할 기",
-     "pinyin_raw": "ji1",
+     "pinyin_raw": "qi2",
      "hsk": "HSK3",
      "rank": 407
     },
@@ -2997,7 +2997,7 @@
     {
      "char": "甚",
      "meaning": "심할 심",
-     "pinyin_raw": "shen2",
+     "pinyin_raw": "shen4",
      "hsk": "HSK4",
      "rank": 413
     },
@@ -3018,7 +3018,7 @@
     {
      "char": "单",
      "meaning": "홑 단",
-     "pinyin_raw": "chan2",
+     "pinyin_raw": "dan1",
      "hsk": "HSK2",
      "rank": 416
     },
@@ -3088,7 +3088,7 @@
     {
      "char": "倒",
      "meaning": "넘어질 도",
-     "pinyin_raw": "dao3",
+     "pinyin_raw": "dao4",
      "hsk": "HSK2",
      "rank": 426
     },
@@ -3235,7 +3235,7 @@
     {
      "char": "片",
      "meaning": "조각 편",
-     "pinyin_raw": "pian1",
+     "pinyin_raw": "pian4",
      "hsk": "HSK2",
      "rank": 446
     },
@@ -3256,7 +3256,7 @@
     {
      "char": "提",
      "meaning": "끌 제",
-     "pinyin_raw": "di1",
+     "pinyin_raw": "ti2",
      "hsk": "HSK2",
      "rank": 449
     },
@@ -3284,14 +3284,14 @@
     {
      "char": "教",
      "meaning": "가르칠 교",
-     "pinyin_raw": "jiao1",
+     "pinyin_raw": "jiao4",
      "hsk": "HSK1",
      "rank": 452
     },
     {
      "char": "合",
      "meaning": "합할 합",
-     "pinyin_raw": "ge3",
+     "pinyin_raw": "he2",
      "hsk": "HSK2",
      "rank": 453
     },
@@ -3354,7 +3354,7 @@
     {
      "char": "校",
      "meaning": "학교 교",
-     "pinyin_raw": "jiao4",
+     "pinyin_raw": "xiao4",
      "hsk": "HSK1",
      "rank": 462
     },
@@ -3424,7 +3424,7 @@
     {
      "char": "令",
      "meaning": "하여금 령",
-     "pinyin_raw": "ling2",
+     "pinyin_raw": "ling4",
      "hsk": "HSK5",
      "rank": 471
     },
@@ -3473,7 +3473,7 @@
     {
      "char": "派",
      "meaning": "갈래 파",
-     "pinyin_raw": "pa1",
+     "pinyin_raw": "pai4",
      "hsk": "HSK3",
      "rank": 478
     },
@@ -3550,7 +3550,7 @@
     {
      "char": "差",
      "meaning": "다를 차/어긋날 차",
-     "pinyin_raw": "cha1",
+     "pinyin_raw": "cha4",
      "hsk": "HSK1",
      "rank": 491
     },
@@ -3851,7 +3851,7 @@
     {
      "char": "量",
      "meaning": "헤아릴 량",
-     "pinyin_raw": "liang2",
+     "pinyin_raw": "liang4",
      "hsk": "HSK2",
      "rank": 533
     }
@@ -4033,7 +4033,7 @@
     {
      "char": "恶",
      "meaning": "악할 악/미워할 오",
-     "pinyin_raw": "e3",
+     "pinyin_raw": "e4",
      "hsk": "HSK4",
      "rank": 558
     },
@@ -4194,7 +4194,7 @@
     {
      "char": "适",
      "meaning": "맞을 적",
-     "pinyin_raw": "kuo4",
+     "pinyin_raw": "shi4",
      "hsk": "HSK2",
      "rank": 580
     },
@@ -4278,7 +4278,7 @@
     {
      "char": "万",
      "meaning": "일만 만",
-     "pinyin_raw": "mo4",
+     "pinyin_raw": "wan4",
      "hsk": "HSK2",
      "rank": 592
     },
@@ -4376,7 +4376,7 @@
     {
      "char": "假",
      "meaning": "거짓 가",
-     "pinyin_raw": "gei1",
+     "pinyin_raw": "jia3",
      "hsk": "HSK1",
      "rank": 607
     },
@@ -4572,7 +4572,7 @@
     {
      "char": "足",
      "meaning": "발 족",
-     "pinyin_raw": "ju4",
+     "pinyin_raw": "zu2",
      "hsk": "HSK3",
      "rank": 636
     },
@@ -4607,7 +4607,7 @@
     {
      "char": "吓",
      "meaning": "성낼 혁/놀랄 하",
-     "pinyin_raw": "he4",
+     "pinyin_raw": "xia4",
      "hsk": "HSK5",
      "rank": 640
     },
@@ -4873,7 +4873,7 @@
     {
      "char": "强",
      "meaning": "강할 강",
-     "pinyin_raw": "jiang4",
+     "pinyin_raw": "qiang2",
      "hsk": "HSK3",
      "rank": 682
     },
@@ -4950,7 +4950,7 @@
     {
      "char": "追",
      "meaning": "쫓을 추",
-     "pinyin_raw": "dui1",
+     "pinyin_raw": "zhui1",
      "hsk": "HSK3",
      "rank": 696
     },
@@ -5006,7 +5006,7 @@
     {
      "char": "居",
      "meaning": "살 거",
-     "pinyin_raw": "ji1",
+     "pinyin_raw": "ju1",
      "hsk": "HSK4",
      "rank": 705
     },
@@ -5041,7 +5041,7 @@
     {
      "char": "咖",
      "meaning": "커피 가",
-     "pinyin_raw": "ga1",
+     "pinyin_raw": "ka1",
      "hsk": "HSK3",
      "rank": 709
     },
@@ -5076,14 +5076,14 @@
     {
      "char": "血",
      "meaning": "피 혈",
-     "pinyin_raw": "xie3",
+     "pinyin_raw": "xue4",
      "hsk": "HSK3",
      "rank": 718
     },
     {
      "char": "转",
      "meaning": "구를 전",
-     "pinyin_raw": "zhuai3",
+     "pinyin_raw": "zhuan3",
      "hsk": "HSK3",
      "rank": 721
     },
@@ -5265,7 +5265,7 @@
     {
      "char": "句",
      "meaning": "글귀 구",
-     "pinyin_raw": "gou1",
+     "pinyin_raw": "ju4",
      "hsk": "HSK2",
      "rank": 753
     },
@@ -5447,7 +5447,7 @@
     {
      "char": "数",
      "meaning": "셈 수",
-     "pinyin_raw": "shu3",
+     "pinyin_raw": "shu4",
      "hsk": "HSK2",
      "rank": 780
     },
@@ -5461,7 +5461,7 @@
     {
      "char": "称",
      "meaning": "일컬을 칭",
-     "pinyin_raw": "chen4",
+     "pinyin_raw": "cheng1",
      "hsk": "HSK2",
      "rank": 783
     },
@@ -5503,7 +5503,7 @@
     {
      "char": "节",
      "meaning": "마디 절",
-     "pinyin_raw": "jie1",
+     "pinyin_raw": "jie2",
      "hsk": "HSK2",
      "rank": 788
     },
@@ -5601,7 +5601,7 @@
     {
      "char": "背",
      "meaning": "등 배",
-     "pinyin_raw": "bei1",
+     "pinyin_raw": "bei4",
      "hsk": "HSK2",
      "rank": 802
     },
@@ -5671,7 +5671,7 @@
     {
      "char": "读",
      "meaning": "읽을 독",
-     "pinyin_raw": "dou4",
+     "pinyin_raw": "du2",
      "hsk": "HSK1",
      "rank": 812
     },
@@ -5699,7 +5699,7 @@
     {
      "char": "价",
      "meaning": "값 가",
-     "pinyin_raw": "jie4",
+     "pinyin_raw": "jia4",
      "hsk": "HSK3",
      "rank": 816
     },
@@ -5783,7 +5783,7 @@
     {
      "char": "斗",
      "meaning": "말 두/싸울 투",
-     "pinyin_raw": "dou3",
+     "pinyin_raw": "dou4",
      "hsk": "HSK4",
      "rank": 827
     },
@@ -5804,7 +5804,7 @@
     {
      "char": "格",
      "meaning": "격식 격",
-     "pinyin_raw": "ge1",
+     "pinyin_raw": "ge2",
      "hsk": "HSK3",
      "rank": 832
     },
@@ -5881,7 +5881,7 @@
     {
      "char": "抢",
      "meaning": "빼앗을 창",
-     "pinyin_raw": "qiang1",
+     "pinyin_raw": "qiang3",
      "hsk": "HSK5",
      "rank": 845
     },
@@ -5958,7 +5958,7 @@
     {
      "char": "拾",
      "meaning": "주울 습/열 십",
-     "pinyin_raw": "she4",
+     "pinyin_raw": "shi2",
      "hsk": "HSK5",
      "rank": 858
     },
@@ -6175,7 +6175,7 @@
     {
      "char": "红",
      "meaning": "붉을 홍",
-     "pinyin_raw": "gong1",
+     "pinyin_raw": "hong2",
      "hsk": "HSK2",
      "rank": 900
     },
@@ -6462,7 +6462,7 @@
     {
      "char": "络",
      "meaning": "이을 락",
-     "pinyin_raw": "lao4",
+     "pinyin_raw": "luo4",
      "hsk": "HSK4",
      "rank": 947
     },
@@ -6518,7 +6518,7 @@
     {
      "char": "落",
      "meaning": "떨어질 락",
-     "pinyin_raw": "la4",
+     "pinyin_raw": "luo4",
      "hsk": "HSK3",
      "rank": 957
     },
@@ -6539,14 +6539,14 @@
     {
      "char": "化",
      "meaning": "될 화",
-     "pinyin_raw": "hua1",
+     "pinyin_raw": "hua4",
      "hsk": "HSK3",
      "rank": 960
     },
     {
      "char": "石",
      "meaning": "돌 석",
-     "pinyin_raw": "dan4",
+     "pinyin_raw": "shi2",
      "hsk": "HSK3",
      "rank": 961
     },
@@ -6581,14 +6581,14 @@
     {
      "char": "累",
      "meaning": "여러 루/지칠 루",
-     "pinyin_raw": "lei3",
+     "pinyin_raw": "lei4",
      "hsk": "HSK1",
      "rank": 967
     },
     {
      "char": "台",
      "meaning": "대 대",
-     "pinyin_raw": "tai1",
+     "pinyin_raw": "tai2",
      "hsk": "HSK3",
      "rank": 968
     },
@@ -6714,7 +6714,7 @@
     {
      "char": "末",
      "meaning": "끝 말",
-     "pinyin_raw": "me5",
+     "pinyin_raw": "mo4",
      "hsk": "HSK2",
      "rank": 989
     },
@@ -6728,7 +6728,7 @@
     {
      "char": "刺",
      "meaning": "찌를 자",
-     "pinyin_raw": "ci1",
+     "pinyin_raw": "ci4",
      "hsk": "HSK4",
      "rank": 991
     },
@@ -6966,7 +6966,7 @@
     {
      "char": "汤",
      "meaning": "끓일 탕",
-     "pinyin_raw": "shang1",
+     "pinyin_raw": "tang1",
      "hsk": "HSK3",
      "rank": 1031
     },
@@ -7001,7 +7001,7 @@
     {
      "char": "鸟",
      "meaning": "새 조",
-     "pinyin_raw": "diao3",
+     "pinyin_raw": "niao3",
      "hsk": "HSK2",
      "rank": 1037
     },
@@ -7575,7 +7575,7 @@
     {
      "char": "宁",
      "meaning": "편안할 녕",
-     "pinyin_raw": "ning4",
+     "pinyin_raw": "ning2",
      "hsk": "HSK4",
      "rank": 1148
     },
@@ -7631,14 +7631,14 @@
     {
      "char": "禁",
      "meaning": "금할 금",
-     "pinyin_raw": "jin1",
+     "pinyin_raw": "jin4",
      "hsk": "HSK4",
      "rank": 1156
     },
     {
      "char": "骑",
      "meaning": "말 탈 기",
-     "pinyin_raw": "ji4",
+     "pinyin_raw": "qi2",
      "hsk": "HSK2",
      "rank": 1157
     },
@@ -7659,7 +7659,7 @@
     {
      "char": "华",
      "meaning": "빛날 화",
-     "pinyin_raw": "hua1",
+     "pinyin_raw": "hua2",
      "hsk": "HSK3",
      "rank": 1160
     },
@@ -7743,7 +7743,7 @@
     {
      "char": "广",
      "meaning": "넓을 광",
-     "pinyin_raw": "yan3",
+     "pinyin_raw": "guang3",
      "hsk": "HSK2",
      "rank": 1175
     },
@@ -7764,7 +7764,7 @@
     {
      "char": "折",
      "meaning": "꺾을 절",
-     "pinyin_raw": "she2",
+     "pinyin_raw": "zhe2",
      "hsk": "HSK4",
      "rank": 1180
     },
@@ -7785,7 +7785,7 @@
     {
      "char": "肚",
      "meaning": "배 두",
-     "pinyin_raw": "du3",
+     "pinyin_raw": "du4",
      "hsk": "HSK4",
      "rank": 1187
     },
@@ -8086,7 +8086,7 @@
     {
      "char": "尺",
      "meaning": "자 척",
-     "pinyin_raw": "che3",
+     "pinyin_raw": "chi3",
      "hsk": "HSK4",
      "rank": 1258
     },
@@ -8100,7 +8100,7 @@
     {
      "char": "鲜",
      "meaning": "고울 선",
-     "pinyin_raw": "xian3",
+     "pinyin_raw": "xian1",
      "hsk": "HSK4",
      "rank": 1262
     },
@@ -8219,7 +8219,7 @@
     {
      "char": "南",
      "meaning": "남녘 남",
-     "pinyin_raw": "na1",
+     "pinyin_raw": "nan2",
      "hsk": "HSK1",
      "rank": 1288
     },
@@ -8576,14 +8576,14 @@
     {
      "char": "绿",
      "meaning": "푸를 록",
-     "pinyin_raw": "lu4",
+     "pinyin_raw": "lu:4",
      "hsk": "HSK2",
      "rank": 1382
     },
     {
      "char": "胖",
      "meaning": "클 반/살찔 반",
-     "pinyin_raw": "pan2",
+     "pinyin_raw": "pang4",
      "hsk": "HSK3",
      "rank": 1384
     },
@@ -8646,7 +8646,7 @@
     {
      "char": "厂",
      "meaning": "공장 창",
-     "pinyin_raw": "han3",
+     "pinyin_raw": "chang3",
      "hsk": "HSK3",
      "rank": 1407
     },
@@ -8695,7 +8695,7 @@
     {
      "char": "委",
      "meaning": "맡길 위",
-     "pinyin_raw": "wei1",
+     "pinyin_raw": "wei3",
      "hsk": "HSK5",
      "rank": 1426
     },
@@ -8765,7 +8765,7 @@
     {
      "char": "圈",
      "meaning": "우리 권",
-     "pinyin_raw": "juan1",
+     "pinyin_raw": "quan1",
      "hsk": "HSK4",
      "rank": 1442
     },
@@ -8786,7 +8786,7 @@
     {
      "char": "摩",
      "meaning": "문지를 마",
-     "pinyin_raw": "ma1",
+     "pinyin_raw": "mo2",
      "hsk": "HSK5",
      "rank": 1448
     },
@@ -8870,7 +8870,7 @@
     {
      "char": "骨",
      "meaning": "뼈 골",
-     "pinyin_raw": "gu1",
+     "pinyin_raw": "gu3",
      "hsk": "HSK4",
      "rank": 1466
     },
@@ -8947,7 +8947,7 @@
     {
      "char": "渐",
      "meaning": "점점 점",
-     "pinyin_raw": "jian1",
+     "pinyin_raw": "jian4",
      "hsk": "HSK4",
      "rank": 1487
     },
@@ -8961,7 +8961,7 @@
     {
      "char": "载",
      "meaning": "실을 재",
-     "pinyin_raw": "zai3",
+     "pinyin_raw": "zai4",
      "hsk": "HSK4",
      "rank": 1490
     },
@@ -9066,7 +9066,7 @@
     {
      "char": "陆",
      "meaning": "뭍 륙",
-     "pinyin_raw": "liu4",
+     "pinyin_raw": "lu4",
      "hsk": "HSK4",
      "rank": 1525
     },
@@ -9129,7 +9129,7 @@
     {
      "char": "济",
      "meaning": "건널 제",
-     "pinyin_raw": "ji3",
+     "pinyin_raw": "ji4",
      "hsk": "HSK3",
      "rank": 1548
     },
@@ -9640,7 +9640,7 @@
     {
      "char": "夹",
      "meaning": "낄 협",
-     "pinyin_raw": "ga1",
+     "pinyin_raw": "jia1",
      "hsk": "HSK5",
      "rank": 1694
     },
@@ -9920,7 +9920,7 @@
     {
      "char": "扇",
      "meaning": "부채 선",
-     "pinyin_raw": "shan1",
+     "pinyin_raw": "shan4",
      "hsk": "HSK5",
      "rank": 1787
     },
@@ -10123,7 +10123,7 @@
     {
      "char": "页",
      "meaning": "머리 혈",
-     "pinyin_raw": "xie2",
+     "pinyin_raw": "ye4",
      "hsk": "HSK1",
      "rank": 1898
     },
@@ -10361,7 +10361,7 @@
     {
      "char": "汗",
      "meaning": "땀 한",
-     "pinyin_raw": "han2",
+     "pinyin_raw": "han4",
      "hsk": "HSK5",
      "rank": 2030
     },
@@ -10389,7 +10389,7 @@
     {
      "char": "叶",
      "meaning": "잎 엽",
-     "pinyin_raw": "xie2",
+     "pinyin_raw": "ye4",
      "hsk": "HSK4",
      "rank": 2046
     },
@@ -10606,7 +10606,7 @@
     {
      "char": "咳",
      "meaning": "기침 해",
-     "pinyin_raw": "hai1",
+     "pinyin_raw": "ke2",
      "hsk": "HSK5",
      "rank": 2212
     },
@@ -10865,7 +10865,7 @@
     {
      "char": "综",
      "meaning": "모을 종",
-     "pinyin_raw": "zeng4",
+     "pinyin_raw": "zong1",
      "hsk": "HSK4",
      "rank": 2604
     },
@@ -10879,7 +10879,7 @@
     {
      "char": "浅",
      "meaning": "얕을 천",
-     "pinyin_raw": "jian1",
+     "pinyin_raw": "qian3",
      "hsk": "HSK4",
      "rank": 2628
     },
