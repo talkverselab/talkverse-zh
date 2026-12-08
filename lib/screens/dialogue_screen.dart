@@ -242,7 +242,7 @@ class _LevelHeader extends StatelessWidget {
       crossAxisAlignment: CrossAxisAlignment.baseline,
       textBaseline: TextBaseline.alphabetic,
       children: [
-        Text(lv, style: AppFonts.captionText(size: 12, weight: FontWeight.w600, color: AppColors.copper)),
+        Text(dialogueL(lv), style: AppFonts.captionText(size: 12, weight: FontWeight.w600, color: AppColors.copper)),
         const SizedBox(width: 8),
         Text(tr(DialogueService.levelKo[lv] ?? lv), style: AppFonts.uiText(size: 14, weight: FontWeight.w600, color: AppColors.mo)),
         const SizedBox(width: 8),
@@ -289,7 +289,7 @@ class DialogueListScreen extends StatelessWidget {
     return Scaffold(
       backgroundColor: AppColors.xuanZhi,
       appBar: AppBar(
-        title: Text('${DialogueService.topicEmoji(island)} ${tr(DialogueService.topicKo(island))} · $region'),
+        title: Text('${DialogueService.topicEmoji(island)} ${tr(DialogueService.topicKo(island))} · ${dialogueL(region)}'),
       ),
       body: SafeArea(
         top: false,

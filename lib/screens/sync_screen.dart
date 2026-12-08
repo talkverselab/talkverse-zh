@@ -9,6 +9,9 @@ import '../widgets/chinese_decor.dart';
 
 /// 시작 로딩 화면 — 그림(장면 컷·단어 그림)을 기기에 내려받는 동안 진행률을 보이고, 끝나면 홈으로.
 /// 「나중에」 = 앱을 먼저 열고 뒤에서 계속 받는다(사용자 지시 2026-11-04, 일본어앱 `sync_screen.dart` 를 옮김).
+/// 이번 실행에서 내려받기 화면을 이미 지났는가 — 화면 언어를 고르면 앱이 새로 그려지는데, 그때 이 화면이 다시 뜨지 않게(2026-12-08).
+bool syncScreenPassed = false;
+
 class SyncScreen extends StatefulWidget {
   final Widget next;
   const SyncScreen({super.key, required this.next});
@@ -30,6 +33,7 @@ class _SyncScreenState extends State<SyncScreen> {
 
   void _go() {
     _left = true;
+    syncScreenPassed = true;
     Navigator.of(context).pushReplacement(PageRouteBuilder(
       pageBuilder: (_, _, _) => widget.next,
       transitionsBuilder: (_, a, _, child) => FadeTransition(opacity: a, child: child),

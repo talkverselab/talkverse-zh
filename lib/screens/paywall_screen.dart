@@ -105,11 +105,11 @@ class _PaywallScreenState extends State<PaywallScreen> {
                   // 혜택 = PAYWALL_SPEC §2 유료 목록 그대로
                   _row(Icons.check_circle, tr('토크버스 커리큘럼 2단계 이상 · HSK 준비')),
                   _row(Icons.check_circle, tr('회화 2단계 이상(L2~) 전 편')),
-                  _row(Icons.check_circle, tr('문법 3스텝부터 · 언어감각 S6부터')),
+                  _row(Icons.check_circle, tr('문법 L3부터 · 언어감각 S6부터')),
                   if (kCustomScriptLive) _row(Icons.check_circle, tr('맞춤 회화 만들기')),
                   // 시험 내용(2026-11-28 확정) — 프로만으로는 안 열린다
                   _row(Icons.workspace_premium, tr('HSK 4·5급(단어장·HSK 준비)은 프로+HSK · 평생 · 종합 패키지에 포함')),
-                  _row(Icons.check_circle_outline, tr('자주 쓰는 문장(L0) 전부, 회화 L1 절반·L2~L4 다섯 편씩, 글자·발음·단어 기본, 문법 1~2스텝, 언어감각 S1~S5는 무료'), muted: true),
+                  _row(Icons.check_circle_outline, tr('자주 쓰는 문장(L0) 전부, 회화 L1 절반·L2~L4 다섯 편씩, 글자·발음·단어 기본, 문법 L1~L2, 언어감각 S1~S5는 무료'), muted: true),
                   if (_loadFailed)
                     Padding(
                       padding: const EdgeInsets.symmetric(vertical: 10),

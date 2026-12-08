@@ -246,7 +246,7 @@ class LearnTab extends StatelessWidget {
           child: Row(crossAxisAlignment: CrossAxisAlignment.baseline, textBaseline: TextBaseline.alphabetic, children: [
             Text('你好', style: AppFonts.zhText(size: AppFonts.title, weight: FontWeight.w600)),
             const SizedBox(width: 10),
-            Expanded(child: Text(tr('한국 학습자, 오늘도 시작해요'), style: AppFonts.captionText(size: 12.5, color: AppColors.moLight))),
+            Expanded(child: Text(tr('오늘도 한 걸음씩 시작해요'), style: AppFonts.captionText(size: 12.5, color: AppColors.moLight))),
           ]),
         ),
         ContinueReadingCard(level: DialogueService.instance.startLevel),
