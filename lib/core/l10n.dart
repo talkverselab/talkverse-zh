@@ -62,6 +62,9 @@ class AppLangPrefs {
 
   /// 학습 자료 뜻풀이(한국어 → 고른 언어). 화면 문구 묶음에 없는 것만 여기서 찾는다.
   static Map<String, String> _content = const {};
+
+  /// 뜻풀이 묶음을 처음 받아 실었을 때 1씩 오른다 — 이미 그려진 홈이 한국어로 남지 않게 홈이 이것을 듣고 다시 그린다(2026-12-08).
+  static final ValueNotifier<int> contentRev = ValueNotifier<int>(0);
   static Map<String, String> _contentEn = const {};
 
   static Future<void> load() async {
@@ -133,7 +136,11 @@ class AppLangPrefs {
 
   static Future<void> _fetchContent(AppLang l) async {
     final own = await _fetchOne(l);
-    if (own != null && lang.value == l) _content = own;
+    if (own != null && lang.value == l) {
+      final first = _content.isEmpty;
+      _content = own;
+      if (first) contentRev.value++;
+    }
     if (l == AppLang.en) return;
     final en = await _fetchOne(AppLang.en);
     if (en != null && lang.value == l) _contentEn = en;

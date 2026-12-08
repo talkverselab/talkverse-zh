@@ -142,6 +142,11 @@ class _LangGate extends StatelessWidget {
   @override
   Widget build(BuildContext context) => ValueListenableBuilder<bool>(
         valueListenable: AppLangPrefs.chosenN,
-        builder: (context, chosen, _) => !chosen ? UiLangSelectScreen(onDone: () {}) : const MainScreen(),
+        builder: (context, chosen, _) => !chosen
+            ? UiLangSelectScreen(onDone: () {})
+            : ValueListenableBuilder<int>(
+                valueListenable: AppLangPrefs.contentRev,
+                builder: (context, rev, _) => MainScreen(key: ValueKey('main-$rev')),
+              ),
       );
 }
