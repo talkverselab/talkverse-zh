@@ -341,9 +341,9 @@
 "이용권 선택": "Pumili ng pass",
 "토크버스 커리큘럼 2단계 이상 · HSK 준비": "Kurikulum ng Talkverse mula Hakbang 2 pataas · Paghahanda sa HSK",
 "회화 2단계 이상(L2~) 전 편": "Lahat ng episode ng usapan mula Hakbang 2 pataas (L2~)",
-"문법 3스텝부터 · 언어감각 6단계부터": "Mula step 3 ng gramatika · mula S6 ng Language Sense",
+"문법 3스텝부터 · 언어감각 S6부터": "Mula step 3 ng gramatika · mula S6 ng Language Sense",
 "HSK 4·5급(단어장·HSK 준비)은 프로+HSK · 평생 · 종합 패키지에 포함": "Kasama ang HSK 4·5 (listahan ng salita·paghahanda sa HSK) sa Pro+HSK · lifetime · all-in-one package",
-"자주 쓰는 문장(L0) 전부, 회화 L1 절반·L2~L4 다섯 편씩, 글자·발음·단어 기본, 문법 1~2스텝, 언어감각 1~5단계는 무료": "Libre ang lahat ng madalas gamiting pangungusap (L0), kalahati ng usapan sa L1·tig-5 episode sa L2~L4, batayan ng titik·bigkas·salita, Gramatika Step 1~2, at Language Sense stages 1–5",
+"자주 쓰는 문장(L0) 전부, 회화 L1 절반·L2~L4 다섯 편씩, 글자·발음·단어 기본, 문법 1~2스텝, 언어감각 S1~S5는 무료": "Libre ang lahat ng madalas gamiting pangungusap (L0), kalahati ng usapan sa L1·tig-5 episode sa L2~L4, batayan ng titik·bigkas·salita, Gramatika Step 1~2, at Language Sense S1–S5",
 "스토어에서 상품을 불러오지 못했어요. 잠시 뒤 다시 시도해 주세요.": "Hindi ma-load ang mga produkto mula sa store. Pakisubukang muli mamaya.",
 "다시 시도": "Subukang muli",
 "닫기": "Isara",
@@ -829,8 +829,8 @@
 "땅에 묻다": "ibaon sa lupa",
 "오늘의 컷": "Eksena ngayong araw",
 "이어서 읽기": "Ituloy ang pagbasa",
-"문법 L3부터 · 언어감각 6단계부터": "Mula Gramatika L3 · mula S6 ng Language Sense",
-"자주 쓰는 문장(L0) 전부, 회화 L1 절반·L2~L4 다섯 편씩, 글자·발음·단어 기본, 문법 L1~L2, 언어감각 1~5단계는 무료": "Libre ang lahat ng madalas gamiting pangungusap (L0), kalahati ng usapan sa L1·tig-5 episode sa L2~L4, batayan ng titik·bigkas·salita, Gramatika L1~L2, at Language Sense stages 1–5",
+"문법 L3부터 · 언어감각 S6부터": "Mula Gramatika L3 · mula S6 ng Language Sense",
+"자주 쓰는 문장(L0) 전부, 회화 L1 절반·L2~L4 다섯 편씩, 글자·발음·단어 기본, 문법 L1~L2, 언어감각 S1~S5는 무료": "Libre ang lahat ng madalas gamiting pangungusap (L0), kalahati ng usapan sa L1·tig-5 episode sa L2~L4, batayan ng titik·bigkas·salita, Gramatika L1~L2, at Language Sense S1–S5",
 "오늘도 한 걸음씩 시작해요": "Simulan natin ulit ngayong araw"
 }
 }

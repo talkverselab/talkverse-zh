@@ -79,6 +79,18 @@ def main():
         (dst / f'{a}.json').write_text(json.dumps(rows, ensure_ascii=False, indent=0) + '\n', encoding='utf-8')
         rows_all += rows
         print(f'{a}: {len(rows)}문장 · {sum(len(r["ko"]) for r in rows):,}글자 · 중국어 짝 {sum("zh" in r for r in rows)}')
+    # 낱말 뜻 가운데 한국어만으로는 못 옮기는 것 — 한 음절(「비」: 한자음과 구별 안 됨)·화면 문구와 같은 말(「친구」→ 메뉴 이름으로 옮겨짐)은
+    # 「낱말|뜻」 열쇠로 따로 싣는다. 앱은 trw(zh, ko) 로 이 열쇠를 먼저 찾는다(2026-12-09, NOTICES 06:50).
+    wk, wseen = [], set()
+    for a in ('vocab', 'freq', 'tone_drill'):
+        for ko, zh in by.get(a, []):
+            if not zh or len(zh) > 6 or '{' in zh: continue
+            if len(ko.strip()) == 1 or ko in ui:
+                k = f'{zh}|{ko}'
+                if k not in wseen: wseen.add(k); wk.append({'ko': k, 'zh': zh})
+    (dst / 'word_keys.json').write_text(json.dumps(wk, ensure_ascii=False, indent=0) + '\n', encoding='utf-8')
+    rows_all += wk
+    print(f'word_keys: {len(wk)}줄(낱말|뜻 열쇠)')
     cd = ROOT / 'data/i18n/content_chunks'
     cd.mkdir(parents=True, exist_ok=True)
     for f in cd.glob('c*.json'): f.unlink()

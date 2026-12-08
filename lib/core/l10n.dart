@@ -219,6 +219,13 @@ String trf(String template, List<Object?> args) {
 
 final _hangul = RegExp('[가-힣]');
 
+/// 낱말 뜻 — 「낱말|뜻」 열쇠를 먼저 찾는다(한 음절 뜻 「비」·동음이의어는 한국어만으로는 못 옮긴다 — 2026-12-09), 없으면 [trc].
+String trw(String zh, String ko) {
+  if (AppLangPrefs.lang.value == AppLang.ko || ko.isEmpty) return ko;
+  final k = '$zh|$ko';
+  return AppLangPrefs._content[k] ?? AppLangPrefs._contentEn[k] ?? trc(ko);
+}
+
 /// 학습 자료의 한국어 뜻풀이 — 화면 문구 묶음 → 뜻풀이 묶음 → 앱 안 사전 차례로 찾고, 그 언어 뜻풀이가 없으면 영어 뜻풀이로,
 /// 그것도 없으면 한국어 그대로(한국어를 모르는 사용자에게는 영어 뜻이 낫다 — 베트남어앱과 같게).
 /// 한글이 없는 글(중국어·병음·이미 옮긴 문구)은 그대로 돌려준다. [Text](tr_text.dart)가 부른다.

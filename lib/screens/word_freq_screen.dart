@@ -238,7 +238,7 @@ class _Tile extends StatelessWidget {
               ),
             ),
             if (w.gloss != null && w.gloss!.isNotEmpty)
-              Text(w.gloss!, maxLines: 1, overflow: TextOverflow.ellipsis, textAlign: TextAlign.center, style: AppFonts.captionText(size: 10.5, color: AppColors.moLight)),
+              Text(trw(w.word, w.gloss!), maxLines: 1, overflow: TextOverflow.ellipsis, textAlign: TextAlign.center, style: AppFonts.captionText(size: 10.5, color: AppColors.moLight)),
           ]),
         ),
       ),

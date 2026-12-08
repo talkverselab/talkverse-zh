@@ -425,7 +425,7 @@ class _ToneRoundScreenState extends State<ToneRoundScreen> {
         ]),
       ),
       Center(child: Text(w.rd, style: const TextStyle(fontSize: 18, color: AppColors.moLight, fontStyle: FontStyle.italic))),
-      Center(child: Text(w.ko, style: const TextStyle(fontSize: 13, color: AppColors.moLight))),
+      Center(child: Text(trw(w.zh, w.ko), style: const TextStyle(fontSize: 13, color: AppColors.moLight))),
       if (sandhiNote(targets, chars) != null)
         Padding(
           padding: const EdgeInsets.only(top: 6),

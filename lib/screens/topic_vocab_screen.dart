@@ -115,7 +115,10 @@ class VocabCatalog {
   bool _glossLoaded = false;
 
   /// zh → 한국어 뜻 (주제별 단어·표현에서 수집).
-  String? koFor(String zh) => _gloss[zh];
+  String? koFor(String zh) {
+    final k = _gloss[zh];
+    return k == null ? null : trw(zh, k);
+  }
 
   Future<void> ensureGloss() async {
     if (_glossLoaded) return;
@@ -507,7 +510,7 @@ class _WordTileState extends State<_WordTile> {
   Widget build(BuildContext context) {
     final word = widget.word;
     var rd = word.rd;
-    var ko = word.ko;
+    var ko = trw(word.zh, word.ko);
     if ((rd.isEmpty || ko.isEmpty) && widget.chunkReady) {
       final ce = LexiconService.instance.lookup(word.zh);
       if (rd.isEmpty) rd = ce?.pinyin ?? '';
@@ -803,7 +806,7 @@ class _WordRowState extends State<_WordRow> {
                       const SizedBox(height: 2),
                       Builder(builder: (context) {
                         var rd = word.rd;
-                        var ko = word.ko;
+                        var ko = trw(word.zh, word.ko);
                         if ((rd.isEmpty || ko.isEmpty) && chunkReady) {
                           final ce = LexiconService.instance.lookup(word.zh);
                           if (rd.isEmpty) rd = ce?.pinyin ?? '';
