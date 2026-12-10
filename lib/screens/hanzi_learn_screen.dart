@@ -158,7 +158,7 @@ class _Grid extends StatelessWidget {
           final on = i == idx;
           final done = seen.contains(i);
           final c = chars[i];
-          final meaning = (c['meaning'] as String? ?? '').split(RegExp(r'[·,(]')).first.trim();
+          final meaning = trw(c['char'] as String? ?? '', c['meaning'] as String? ?? '').split(RegExp(r'[·,(]')).first.trim();   // 옮긴 뒤 자름 — 한국어 조각이 남지 않게, 같은 훈음 두 글자는 글자로 가림(uk 12-10)
           return InkWell(
             onTap: () => onTap(i),
             borderRadius: BorderRadius.circular(12),

@@ -71,12 +71,12 @@ class _HanziQuizScreenState extends State<HanziQuizScreen> {
     final shuffled = List<Map>.from(currentChars)..shuffle(_rand);
     for (final c in shuffled) {
       final correctChar = c['char'] as String;
-      final correctMeaning = c['meaning'] as String;
+      final correctMeaning = trw(correctChar, c['meaning'] as String);   // 같은 훈음 두 글자는 글자로 가림(uk 12-10)
       // distractor — 누적 pool 에서 자신 외 3개 뽑기
       final distractors = <String>[];
       final candidates = all.where((x) => x['char'] != correctChar).toList()..shuffle(_rand);
       for (final d in candidates) {
-        final m = d['meaning'] as String;
+        final m = trw(d['char'] as String, d['meaning'] as String);
         if (m == correctMeaning) continue;
         if (distractors.contains(m)) continue;
         distractors.add(m);

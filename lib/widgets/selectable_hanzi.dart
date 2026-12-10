@@ -343,7 +343,7 @@ class _ChunkInfoSheetState extends State<_ChunkInfoSheet> {
                     runSpacing: 8,
                     children: chunk.characters.map((c) {
                       final info = HanziInfoService.instance.lookup(c);
-                      final hun = info?.koHun;
+                      final hun = info?.koHun == null ? null : trw(c, info!.koHun!);   // 같은 훈음 두 글자는 글자로 가림(uk 12-10)
                       final phon = info?.phonetic;
                       return Column(
                         mainAxisSize: MainAxisSize.min,
@@ -453,8 +453,8 @@ class _HanziInfoBodyState extends State<HanziInfoBody> {
     final lex = widget.lex;
     final pinyin = (lex?.pinyin.isNotEmpty ?? false) ? lex!.pinyin : pinyinOf(char);
     final meanings = lex?.meanings ?? const [];
-    final hun = info?.koHun;
-    final meaning = info?.meaning;
+    final hun = info?.koHun == null ? null : trw(char, info!.koHun!);   // 같은 훈음 두 글자(창 창: 窗·枪)는 글자로 가림(uk 12-10)
+    final meaning = info?.meaning == null ? null : trw(char, info!.meaning!);
     final family = familyFor(char);
     final phonPy = family == null ? '' : pinyinOf(family.phonetic);
 
@@ -1053,8 +1053,9 @@ class _FamilyTile extends StatelessWidget {
   Widget build(BuildContext context) {
     final meaning = member.info?.meaning ?? member.info?.koHun;
     // 뜻을 먼저 고른 화면 언어로 옮긴 뒤 앞부분만 — 한국어 조각(「청하다」)이 남지 않게(uk 12-10)
-    final tm = trc(meaning ?? '');
-    final shortMeaning = AppLangPrefs.isKo || !RegExp('[가-힣]').hasMatch(tm) ? tm.split(RegExp(r'[·,()(;]')).first.trim() : '';
+    final tm = trw(member.char, meaning ?? '');
+    final short0 = AppLangPrefs.isKo || !RegExp('[가-힣]').hasMatch(tm) ? tm.split(RegExp(r'[·,()(;]')).first.trim() : '';
+    final shortMeaning = _lowerFirst(short0);
     return InkWell(
       onTap: onTap,
       child: Container(
@@ -1162,4 +1163,12 @@ class _HanziWordArt extends StatelessWidget {
       },
     );
   }
+}
+
+/// 낱글자 뜻 첫 글자를 소문자로 — 「Blue · clear · Pupil」처럼 섞이지 않게(uk 12-10). 독일어(명사 대문자)·약어(HSK)는 그대로.
+String _lowerFirst(String s) {
+  if (s.length < 2 || AppLangPrefs.lang.value == AppLang.de) return s;
+  final a = s[0], b = s[1];
+  if (a.toUpperCase() == a && a.toLowerCase() != a && b.toLowerCase() == b && b.toUpperCase() != b) return a.toLowerCase() + s.substring(1);
+  return s;
 }
