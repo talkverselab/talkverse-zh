@@ -39,6 +39,10 @@ def build(path):
         segs = t.get('segs')
         if segs:
             T['segs'] = [list(s) for s in segs]
+        elif t.get('emotion') and ':' in t['emotion']:   # 「cheerful:放心…|shout:老板…」 꼴로 감정 칸에 조각이 적힌 턴(12-03 새 회화)
+            T['segs'] = [[x.split(':', 1)[0].strip(), x.split(':', 1)[1].strip()] for x in t['emotion'].split('|') if ':' in x]
+            if ''.join(s[1] for s in T['segs']).replace(' ', '') != t['zh'].replace(' ', ''):
+                probs.append(f"턴 {t['num']} 감정 조각을 이어 붙인 것이 본문과 다름")
         elif t.get('emotion'):
             T['segs'] = [[t['emotion'], t['zh']]]
         else:
@@ -51,7 +55,7 @@ def build(path):
             T['f'] = {'text': fem(t['zh']), 'reading': fem(t.get('pinyin', '')), 'rd': fem(t.get('rd', '')), 'ko': fem(t.get('ko', '')),
                       'segs': [[s[0], fem(s[1])] + s[2:] for s in T['segs']]}
         turns[str(t['num'])] = T
-    if any('감정 없음' in p or '모름' in p for p in probs):
+    if any('감정 없음' in p or '모름' in p or '본문과 다름' in p for p in probs):
         return None, probs
     return {'ep': d['id'], 'cast': cast, 'turns': turns}, probs
 
