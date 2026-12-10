@@ -3,6 +3,7 @@
 규칙의 기준은 `CLAUDE.md`(서명·배포·공개 저장소). 이 파일은 지금 상태와 남은 일만. 옛 내용(2026-10-11 Zealot 설정 메모)은 모두 끝났거나 낡아서 지웠다.
 
 ## 지금 상태
+- **12-10 최신**: 낱말 뜻 「낱말|뜻」 120줄 20개 언어(4d2092c), 화면 문구 「1일째」 17개 언어(01c2935) · **Zealot 빌드 98** https://apps.talkverse.uk/vpiwj/1247 · **TestFlight 2612101100**. 번역 남은 것 없음(뜻풀이·화면 문구 20개 언어 빠짐 0).
 - **12-08 밤 최신**: 앱 코드 `2c36468`, 뜻풀이 20개 언어 20/20(서버, 마지막 `0dc3bf6`) · **Zealot 빌드 96** https://apps.talkverse.uk/vpiwj/1151 · **TestFlight 2612082232**. 「사용자 리뷰 안내」는 `~/talkverse/READY/zh.md` 맨 위. 남은 것: uk 확인 컷 다섯 장(촬영 줄 대기 — `integration_test/shots_test.dart` 는 일부러 커밋 안 함), 17개 언어 화면 문구의 「S6」「Day 1」 꼴, 사용자 결정 둘(회화 단어 목록 455→632 다시 만들지 · 프랑스어 ?/! 앞 공백).
 - 마지막 앱 커밋 `4eb601f`(master, 푸시됨). 최신 빌드: **Zealot 중국어유니버스 빌드 31** https://apps.talkverse.uk/vpiwj/505 · **TestFlight 2611181442**(11/18 원고 서버 받기·한자 연습; CI 는 Flutter 3.47.7 고정)(11/11 성조연습 개편). PC `D:\OneDrive\app project\chinese-universe\` 백업.
 - 배포 규칙: 고치면 push → CI APK → `ZEALOT_FROM_CI=1 tools/zealot_push.sh "<한 줄>"` + `bash tools/ios_release.sh`, 보고에 둘 다. 맥에는 업로드 키가 없다(CI 빌드만 덮어 설치됨). CI 가 러너 NDK 손상으로 실패하면 `gh run rerun <id> --failed`.
