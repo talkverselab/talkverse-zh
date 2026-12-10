@@ -3,6 +3,7 @@
 규칙의 기준은 `CLAUDE.md`(서명·배포·공개 저장소). 이 파일은 지금 상태와 남은 일만. 옛 내용(2026-10-11 Zealot 설정 메모)은 모두 끝났거나 낡아서 지웠다.
 
 ## 지금 상태
+- **12-10 저녁 최신 — 영어 화면 네 곳(uk EN_SCREEN_CHECK)**: c2dd0f8 · Zealot 빌드 99 https://apps.talkverse.uk/vpiwj/1311 · TestFlight 2612101710 · 컷 `~/talkverse/READY/shots/zh/en_check/`(촬영 `integration_test/en_check_test.dart`, 커밋 안 함). 사용자 결정 남은 것: ① 언어감각 주석·병음 「한국어와 비교」는 한국어와 견준 내용이라 다른 언어에서는 비교 칸을 숨기고 주석은 번역만 둠 — 언어별 비교 설명을 새로 만들지 ② 언어감각 영상은 한국어 자막이 박혀 있음(영상 아래 안내 한 줄만) ③ 精 뜻 「정밀·정수」가 영어 「Precise · integer」(精髓를 정수=integer 로 옮김) — 20개 언어 같은 오역 가능.
 - **12-10 최신**: 낱말 뜻 「낱말|뜻」 120줄 20개 언어(4d2092c), 화면 문구 「1일째」 17개 언어(01c2935) · **Zealot 빌드 98** https://apps.talkverse.uk/vpiwj/1247 · **TestFlight 2612101100**. 번역 남은 것 없음(뜻풀이·화면 문구 20개 언어 빠짐 0).
 - **12-08 밤 최신**: 앱 코드 `2c36468`, 뜻풀이 20개 언어 20/20(서버, 마지막 `0dc3bf6`) · **Zealot 빌드 96** https://apps.talkverse.uk/vpiwj/1151 · **TestFlight 2612082232**. 「사용자 리뷰 안내」는 `~/talkverse/READY/zh.md` 맨 위. 남은 것: uk 확인 컷 다섯 장(촬영 줄 대기 — `integration_test/shots_test.dart` 는 일부러 커밋 안 함), 17개 언어 화면 문구의 「S6」「Day 1」 꼴, 사용자 결정 둘(회화 단어 목록 455→632 다시 만들지 · 프랑스어 ?/! 앞 공백).
 - 마지막 앱 커밋 `4eb601f`(master, 푸시됨). 최신 빌드: **Zealot 중국어유니버스 빌드 31** https://apps.talkverse.uk/vpiwj/505 · **TestFlight 2611181442**(11/18 원고 서버 받기·한자 연습; CI 는 Flutter 3.47.7 고정)(11/11 성조연습 개편). PC `D:\OneDrive\app project\chinese-universe\` 백업.
