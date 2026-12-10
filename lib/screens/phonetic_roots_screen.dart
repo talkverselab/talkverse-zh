@@ -112,7 +112,7 @@ class _PhoneticRootsScreenState extends State<PhoneticRootsScreen> {
         title: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
-            Text(tr('발음부 + 한국 한자음'),
+            Text(tr(AppLangPrefs.isKo ? '발음부 + 한국 한자음' : '발음부'),
                 style: TextStyle(
                     color: AppColors.mo, fontSize: 16, fontWeight: FontWeight.w800)),
             SizedBox(height: 2),
@@ -136,7 +136,7 @@ class _PhoneticRootsScreenState extends State<PhoneticRootsScreen> {
                       style: const TextStyle(
                           fontSize: 16, fontWeight: FontWeight.w700, color: AppColors.mo),
                       decoration: InputDecoration(
-                        hintText: tr('马 · ma · 마'),
+                        hintText: AppLangPrefs.isKo ? tr('马 · ma · 마') : '马 · ma',
                         hintStyle:
                             const TextStyle(color: AppColors.moLight, fontSize: 14),
                         prefixIcon:
@@ -162,16 +162,18 @@ class _PhoneticRootsScreenState extends State<PhoneticRootsScreen> {
                       children: [
                         const SealStamp(text: '声旁', size: 22),
                         const SizedBox(width: 8),
-                        Text(
+                        Flexible(child: Text(   // 영어 등 긴 언어에서 넘치지 않게(uk 12-10)
                           trf('발음부 {0}개 · 한자 {1}자 커버', [_roots.length, total]),
+                          maxLines: 2,
+                          overflow: TextOverflow.ellipsis,
                           style: TextStyle(
                             fontSize: 12,
                             fontWeight: FontWeight.w800,
                             color: AppColors.mo,
                             letterSpacing: 1,
                           ),
-                        ),
-                        const Spacer(),
+                        )),
+                        const SizedBox(width: 8),
                         Text(
                           tr('탭 → 한자 가족'),
                           style: TextStyle(fontSize: 10, color: AppColors.moLight),
@@ -244,7 +246,7 @@ class _RootCard extends StatelessWidget {
                         fontStyle: FontStyle.italic,
                       ),
                     ),
-                    if (root.ko != null)
+                    if (root.ko != null && AppLangPrefs.isKo)   // 한국 한자음은 한국어 화면 전용(uk 12-10)
                       Text(
                         '${root.ko}(${root.root})',
                         style: const TextStyle(

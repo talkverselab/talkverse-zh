@@ -122,7 +122,7 @@ class _ToneDrillHubScreenState extends State<ToneDrillHubScreen> {
 String comboName(String k) => '${_toneName(int.parse(k[0]))} ${_toneName(int.parse(k[2]))}';
 /// 조합을 실제로 읽는 법 — 변조가 있는 조합만(3성 3성 → 2성 3성, 3성 + 다른 성조 → 반3성).
 String? comboReading(String k) => k == '3-3' ? tr('읽을 때는 2성 3성 — 앞 3성이 2성으로 바뀌어요') : (k.startsWith('3-') ? tr('앞 3성은 낮게만 깔아요(반3성)') : null);
-String _cellLabel(String k) => k.endsWith('-0') ? trf('{0}·경', [k[0]]) : k.replaceAll('-', '·');
+String _cellLabel(String k) => k.endsWith('-0') ? (AppLangPrefs.isKo ? trf('{0}·경', [k[0]]) : '${k[0]}·0') : k.replaceAll('-', '·');   // 다른 언어는 「1·neutral」이 칸을 넘어 0 으로(uk 12-10)
 
 Widget _badge(String s, Color c) => CircleAvatar(
       radius: 15,

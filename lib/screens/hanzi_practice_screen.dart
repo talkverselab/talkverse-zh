@@ -359,7 +359,8 @@ class _FamilyCard extends StatelessWidget {
             Expanded(
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                 Text(trf('「{0}」 패밀리', [f.root]), style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w900, color: AppColors.mo)),
-                Text(trf('소리 {0} · 한국음 {1}', [f.on, f.ko]), style: const TextStyle(fontSize: 12.5, color: AppColors.zhuHong, fontWeight: FontWeight.w700)),
+                Text(AppLangPrefs.isKo ? trf('소리 {0} · 한국음 {1}', [f.on, f.ko]) : f.on,   // 한국 한자음은 한국어 화면 전용(uk 12-10)
+                    style: const TextStyle(fontSize: 12.5, color: AppColors.zhuHong, fontWeight: FontWeight.w700)),
                 Text(tr('이 부품이 들어간 글자는 소리가 비슷해요'), style: const TextStyle(fontSize: 11.5, color: AppColors.moLight)),
               ]),
             ),

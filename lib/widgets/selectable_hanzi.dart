@@ -1008,15 +1008,19 @@ class _FamilyGroup extends StatelessWidget {
                 ),
               ),
               const SizedBox(width: 8),
-              Text(
-                subtitle,
-                style: const TextStyle(
-                  fontSize: 10,
-                  color: AppColors.moLight,
-                  letterSpacing: 1,
+              Expanded(   // 영어 등 긴 언어에서 넘치지 않게(uk 12-10)
+                child: Text(
+                  subtitle,
+                  maxLines: 2,
+                  overflow: TextOverflow.ellipsis,
+                  style: const TextStyle(
+                    fontSize: 10,
+                    color: AppColors.moLight,
+                    letterSpacing: 1,
+                  ),
                 ),
               ),
-              const Spacer(),
+              const SizedBox(width: 6),
               Text(
                 trf('{0}자', [members.length]),
                 style: TextStyle(
@@ -1048,7 +1052,9 @@ class _FamilyTile extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final meaning = member.info?.meaning ?? member.info?.koHun;
-    final shortMeaning = (meaning ?? '').split(RegExp(r'[·,()(]')).first.trim();
+    // 뜻을 먼저 고른 화면 언어로 옮긴 뒤 앞부분만 — 한국어 조각(「청하다」)이 남지 않게(uk 12-10)
+    final tm = trc(meaning ?? '');
+    final shortMeaning = AppLangPrefs.isKo || !RegExp('[가-힣]').hasMatch(tm) ? tm.split(RegExp(r'[·,()(;]')).first.trim() : '';
     return InkWell(
       onTap: onTap,
       child: Container(

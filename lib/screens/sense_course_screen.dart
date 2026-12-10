@@ -133,7 +133,7 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
       final locked = !Entitlement.senseLevelFree(lvNo) && !Entitlement.premium;
       children.add(Padding(
         padding: const EdgeInsets.fromLTRB(2, 18, 2, 8),
-        child: Text('${senseLabel(lv['id'] as String)}  ${lv['title']}',
+        child: Text('${senseLabel(lv['id'] as String)}  ${trc(lv['title'] as String)}',
             style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w800, color: AppColors.mo)),
       ));
       var n = 1;
@@ -173,12 +173,13 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
                 padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 12),
                 child: Row(children: [
                   SizedBox(
-                    width: 44,
+                    width: AppLangPrefs.isKo ? 44 : 84,   // 「Lesson 1」「Reference」가 끊기지 않게(uk 12-10)
                     child: Text(isRef(ls) ? tr('참고') : trf('{0}회', [n]),
-                        style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: AppColors.zhuHong)),
+                        maxLines: 2,
+                        style: TextStyle(fontSize: AppLangPrefs.isKo ? 13 : 12, fontWeight: FontWeight.w800, color: AppColors.zhuHong)),
                   ),
                   Expanded(
-                    child: Text(ls['title'] as String,
+                    child: Text(trc(ls['title'] as String),
                         style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w700, color: AppColors.mo)),
                   ),
                   if (locked)
@@ -264,7 +265,7 @@ class _SenseLessonScreenState extends State<SenseLessonScreen> {
     return Scaffold(
       backgroundColor: AppColors.xuanZhi,
       appBar: AppBar(
-        title: Text('${senseLabel(lv['id'] as String)} · ${isRef ? tr('참고') : trf('{0}회', [n])}  ${ls['title']}', overflow: TextOverflow.ellipsis),
+        title: Text('${senseLabel(lv['id'] as String)} · ${isRef ? tr('참고') : trf('{0}회', [n])}  ${trc(ls['title'] as String)}', overflow: TextOverflow.ellipsis),
         actions: const [KoReadingToggleAction()],
       ),
       body: ListView(
@@ -301,13 +302,13 @@ class _Point extends StatelessWidget {
       ),
       padding: const EdgeInsets.all(14),
       child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-        Text(point['head'] as String,
+        Text(trc(point['head'] as String),
             style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w900, color: AppColors.zhuHong)),
         const SizedBox(height: 8),
         Container(
           padding: const EdgeInsets.all(10),
           decoration: BoxDecoration(color: AppColors.xuanZhiDeep, borderRadius: BorderRadius.circular(8)),
-          child: Text('💡 ${point['tip']}', style: const TextStyle(fontSize: 13, color: AppColors.mo, height: 1.45)),
+          child: Text('💡 ${trc(point['tip'] as String)}', style: const TextStyle(fontSize: 13, color: AppColors.mo, height: 1.45)),
         ),
         const SizedBox(height: 6),
         for (final s in sentences)
@@ -319,7 +320,7 @@ class _Point extends StatelessWidget {
                   Text(s['zh'] as String, style: AppFonts.zhText(size: 18, weight: FontWeight.w700, height: 1.35)),
                   if (s['pinyin'] != null)
                     KoReadingText(s['pinyin'] as String, style: const TextStyle(fontSize: 12, color: AppColors.moLight, fontStyle: FontStyle.italic)),
-                  Text(s['ko'] as String,
+                  Text(trc(s['ko'] as String),
                       style: const TextStyle(fontSize: 13, color: AppColors.zhuHong, fontWeight: FontWeight.w600)),
                 ]),
               ),
@@ -374,10 +375,15 @@ class _Memorize extends StatelessWidget {
     const koStyle = TextStyle(fontSize: 14, color: AppColors.mo, height: 1.45);
     return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
       _ServerLessonVideo(lessonId: (lesson['id'] as String?) ?? '', video: video),   // 영상이 없으면 빈 「영상 준비 중」 칸을 안 보인다(11/22 심사 대비)
+      if (AppLangPrefs.lang.value != AppLang.ko && _ServerLessonVideo.urlFor((lesson['id'] as String?) ?? '', video) != null)
+        Padding(   // 영상 자막은 한국어로 박혀 있다 — 다른 화면 언어에서는 한 줄 알림(uk 12-10, it 과 같게)
+          padding: const EdgeInsets.only(top: 6, bottom: 4),
+          child: Text(tr('영상은 한국어 자막이에요'), style: const TextStyle(fontSize: 11.5, color: AppColors.moLight)),
+        ),
       Container(
         padding: const EdgeInsets.all(12),
         decoration: BoxDecoration(color: AppColors.xuanZhiDeep, borderRadius: BorderRadius.circular(10)),
-        child: Text('💡 ${lesson['note'] ?? ''}', style: const TextStyle(fontSize: 13.5, fontWeight: FontWeight.w700, color: AppColors.mo, height: 1.45)),
+        child: Text('💡 ${trc((lesson['note'] as String?) ?? '')}', style: const TextStyle(fontSize: 13.5, fontWeight: FontWeight.w700, color: AppColors.mo, height: 1.45)),
       ),
       const SizedBox(height: 6),
       for (var i = 0; i < sentences.length; i++)
@@ -390,12 +396,12 @@ class _Memorize extends StatelessWidget {
             const SizedBox(width: 10),
             Expanded(
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                if (sentences[i]['who'] != null) Text(sentences[i]['who'] as String, style: const TextStyle(fontSize: 11, fontWeight: FontWeight.w800, color: AppColors.moLight)),
+                if (sentences[i]['who'] != null) Text(_who(sentences[i]['who'] as String), style: const TextStyle(fontSize: 11, fontWeight: FontWeight.w800, color: AppColors.moLight)),
                 Text.rich(TextSpan(style: jaStyle, children: markedSpans(sentences[i]['zh'] as String, jaStyle))),
                 if (sentences[i]['pinyin'] != null)
                   KoReadingText(sentences[i]['pinyin'] as String, style: const TextStyle(fontSize: 12, color: AppColors.moLight, fontStyle: FontStyle.italic)),
                 const SizedBox(height: 4),
-                Text.rich(TextSpan(style: koStyle, children: markedSpans(sentences[i]['ko'] as String, koStyle))),
+                Text.rich(TextSpan(style: koStyle, children: markedSpans(trc(sentences[i]['ko'] as String), koStyle))),
               ]),
             ),
             IconButton(
@@ -412,7 +418,7 @@ class _Memorize extends StatelessWidget {
         for (final f in (lesson['footnotes'] as List).cast<String>())
           Padding(
             padding: const EdgeInsets.only(top: 3),
-            child: Text('· $f', style: const TextStyle(fontSize: 11.5, color: AppColors.moLight, height: 1.45)),
+            child: Text('· ${trc(f)}', style: const TextStyle(fontSize: 11.5, color: AppColors.moLight, height: 1.45)),
           ),
       ],
     ]);
@@ -539,3 +545,6 @@ class _LessonVideoState extends State<LessonVideo> {
     );
   }
 }
+
+/// 화자 이름 — 「나」는 화면 문구로, 이름(샤오리)은 뜻풀이 번역으로.
+String _who(String w) => w == '나' ? tr('나(화자)') : trc(w);

@@ -153,7 +153,7 @@ class _Tile extends StatelessWidget {
               Text(s.py, style: AppFonts.pinyinText(size: s.py.length > 3 ? 18 : 22, weight: FontWeight.w600, color: color)),
               const SizedBox(height: 2),
               if (aid) ...[
-                Text(s.hangul, maxLines: 1, overflow: TextOverflow.ellipsis, style: AppFonts.captionText(size: 11, color: AppColors.moLight)),
+                if (AppLangPrefs.isKo) Text(s.hangul, maxLines: 1, overflow: TextOverflow.ellipsis, style: AppFonts.captionText(size: 11, color: AppColors.moLight)),
                 Text('${s.ex} ${s.exPy}', maxLines: 1, overflow: TextOverflow.ellipsis, style: AppFonts.zhText(size: 11, color: AppColors.muted)),
               ] else
                 Text(s.ex, style: AppFonts.zhText(size: 14, color: AppColors.muted)),
@@ -232,13 +232,13 @@ class _SoundSheetState extends State<_SoundSheet> {
                   Text('${s.ex}  ${s.exPy}', style: AppFonts.zhText(size: 22, weight: FontWeight.w600, color: c)),
                   const SizedBox(height: 4),
                   Text(tone ? trf('성조값 {0}', [s.ipa]) : 'IPA [${s.ipa}]', style: AppFonts.uiText(size: 15, weight: FontWeight.w600, color: AppColors.mo)),
-                  Text(trf('한글 근사: {0}', [s.hangul]), style: AppFonts.captionText(size: 12)),
+                  if (AppLangPrefs.isKo) Text(trf('한글 근사: {0}', [s.hangul]), style: AppFonts.captionText(size: 12)),   // 한글 근사·한국어 비교는 한국어 화면 전용(uk 12-10)
                 ]),
               ),
               IconButton(iconSize: 44, color: c, tooltip: tr('다시 듣기'), icon: const Icon(Icons.play_circle_fill), onPressed: _play),
             ]),
             const SizedBox(height: 20),
-            _box(tr('👄 소리 나는 곳 · 입모양'), s.place, c),
+            _box(tr('👄 소리 나는 곳 · 입모양'), tr(s.place), c),
             if (s.consonant) ...[
               const SizedBox(height: 6),
               InkWell(
@@ -258,8 +258,8 @@ class _SoundSheetState extends State<_SoundSheet> {
                 ),
               ],
             ],
-            const SizedBox(height: 14),
-            _box(tr('🇰🇷 한국어와 비교'), s.diff.isEmpty ? trf('비슷한 소리: {0}', [s.ko]) : trf('비슷한 소리: {0}\n\n{1}', [s.ko, s.diff]), c),
+            if (AppLangPrefs.isKo) const SizedBox(height: 14),
+            if (AppLangPrefs.isKo) _box(tr('🇰🇷 한국어와 비교'), s.diff.isEmpty ? trf('비슷한 소리: {0}', [s.ko]) : trf('비슷한 소리: {0}\n\n{1}', [s.ko, s.diff]), c),
           ],
         ),
       ),

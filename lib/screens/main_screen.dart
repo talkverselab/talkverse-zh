@@ -441,7 +441,7 @@ class ExploreTab extends StatelessWidget {
         seal: '声旁',
         sealColor: const Color(0xFF6A1B9A),
         title: tr('발음부'),
-        subtitle: tr('발음부 + 한국 한자음'),
+        subtitle: tr(AppLangPrefs.isKo ? '발음부 + 한국 한자음' : '발음부'),
         onTap: () => openPane(context, (_) => const PhoneticRootsScreen()),
       ),
       _NavRow(

@@ -214,8 +214,13 @@ String trf(String template, List<Object?> args) {
   for (var i = 0; i < args.length; i++) {
     s = s.replaceAll('{$i}', '${args[i]}');
   }
-  return s;
+  return AppLangPrefs.lang.value == AppLang.en ? enSingular(s) : s;
 }
+
+/// 영어 단수 — 「1 episodes」「1 days」를 「1 episode」「1 day」로(uk 12-10, trf 공통).
+String enSingular(String s) => s.replaceAllMapped(_enOnePlural, (m) => '${m[1]}${_enSing[m[2]!.toLowerCase()] ?? m[2]!.substring(0, m[2]!.length - 1)}');
+final _enOnePlural = RegExp(r'(?<![\d.,])(1 )(episodes|sessions|days|lessons|characters|words|sentences|questions|turns|lines|minutes|seconds|families|stages|levels|units|cards|courses|times|items|hours|weeks|months|steps|points|reviews|parts|dialogues|stories|syllables|sounds|tones|chunks|phrases|mistakes)\b', caseSensitive: false);
+const _enSing = {'families': 'family', 'stories': 'story'};
 
 final _hangul = RegExp('[가-힣]');
 
