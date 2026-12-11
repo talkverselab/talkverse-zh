@@ -21,6 +21,17 @@ def bad_segs(wav):
     Q = json.load(open(qf, encoding='utf-8')) if os.path.exists(qf) else {}
     return {k for k, v in Q.items() if isinstance(v, dict) and 'sim' in v and v['sim'] < LIST_MIN}
 SLOW = [(L.V.get('ref_speed_hanzi_per_sec') or 4.0) * 0.9]   # 한자/초 — 참고 음성 중앙값(voices.json)의 0.9배 미만이면 당긴다
+# 음질 후처리(인도네시아어앱 pack.py 와 같은 단계 — 2026-11-07 사용자 청취 뒤 만든 것): 저역 웅웅 제거 → 잡음 제거 → 치찰음 완화 → 거친 대역 낮춤 → 턴 안 크기 고르기. 뒤에 loudnorm.
+# 환경변수 TTS_POST=<1|2|3> 로 켠다(없으면 후처리 없음 = 예전과 같음). 12-11 사용자 「CPM 작업뒤에 무조건 후처리」「2단계로」 → VoxCPM2 음성은 2단계로 묶는다(문법 세션이 넣음). 후처리판은 48kHz 그대로 다룬다(VoxCPM2 출력).
+POSTS = {
+    1: ('highpass=f=70,afftdn=nr=10:nf=-45,deesser=i=0.5:m=0.5:f=0.5:s=o,equalizer=f=6500:t=q:w=1.2:g=-2,'
+        'acompressor=threshold=-22dB:ratio=2:attack=10:release=120:makeup=1,'),
+    2: ('highpass=f=80,afftdn=nr=16:nf=-42:tn=1,deesser=i=0.7:m=0.6:f=0.45:s=o,equalizer=f=200:t=q:w=1:g=1.5,'
+        'equalizer=f=3500:t=q:w=1.5:g=-2,equalizer=f=6500:t=q:w=1.2:g=-3,acompressor=threshold=-24dB:ratio=2.5:attack=8:release=150:makeup=1.5,'),
+    3: ('highpass=f=90,afftdn=nr=24:nf=-40:tn=1,deesser=i=0.85:m=0.7:f=0.4:s=o,equalizer=f=220:t=q:w=1:g=2,'
+        'equalizer=f=3500:t=q:w=1.5:g=-3,equalizer=f=6500:t=q:w=1.2:g=-4,lowpass=f=10500,acompressor=threshold=-24dB:ratio=3:attack=8:release=150:makeup=2,'),
+}
+POST = int(os.environ.get('TTS_POST', 0)); SR = '48000' if POST else '24000'
 W = ['npx', '-y', 'wrangler@4']
 
 
@@ -31,7 +42,7 @@ def run(*a):
 def gapfile(tmp, sec):
     g = f'{tmp}/gap{sec}.wav'
     if not os.path.exists(g):
-        run('ffmpeg', '-y', '-f', 'lavfi', '-i', 'anullsrc=r=24000:cl=mono', '-t', str(sec), g)
+        run('ffmpeg', '-y', '-f', 'lavfi', '-i', f'anullsrc=r={SR}:cl=mono', '-t', str(sec), g)
     return g
 
 
@@ -40,9 +51,9 @@ def build(wav, ep, num, tag, segs, pause, out, tmp):
     for i, (_, text) in enumerate(segs):
         o = f'{tmp}/{ep}_{num}_{i}_{tag}.wav'
         src = f'{wav}/{ep}/{num:02d}_{i}_{tag}.wav'
-        run('ffmpeg', '-y', '-i', src, '-af', TRIM, '-ar', '24000', '-ac', '1', o)
+        run('ffmpeg', '-y', '-i', src, '-af', TRIM, '-ar', SR, '-ac', '1', o)
         if os.path.getsize(o) < 1000:            # 소리가 작아 무음 자르기에 전부 잘려 나간 조각(ffmpeg 는 0 을 돌려준다) → 자르지 않고 쓴다
-            run('ffmpeg', '-y', '-i', src, '-ar', '24000', '-ac', '1', o)
+            run('ffmpeg', '-y', '-i', src, '-ar', SR, '-ac', '1', o)
         n = len(L.HAN.findall(text)); d = dur(o)
         if n >= 3 and d > 0 and n / d < SLOW[0]:  # 느린 조각은 속도만 올린다(음높이 유지)
             t = min(MAX_TEMPO, SLOW[0] / (n / d)); o2 = o[:-4] + '_t.wav'
@@ -58,7 +69,7 @@ def build(wav, ep, num, tag, segs, pause, out, tmp):
         seq.append(p)
     lst = f'{tmp}/{ep}_{num}_{tag}.txt'; open(lst, 'w').write(''.join(f"file '{x}'\n" for x in seq))
     j = f'{tmp}/{ep}_{num}_{tag}_j.wav'; run('ffmpeg', '-y', '-f', 'concat', '-safe', '0', '-i', lst, '-c', 'copy', j)
-    run('ffmpeg', '-y', '-i', j, '-af', 'apad=pad_dur=0.12,loudnorm=I=-18:TP=-1.5:LRA=11,aresample=44100', '-ac', '1',
+    run('ffmpeg', '-y', '-i', j, '-af', POSTS.get(POST, '') + 'apad=pad_dur=0.12,loudnorm=I=-18:TP=-1.5:LRA=11,aresample=44100', '-ac', '1',
         '-c:a', 'aac', '-b:a', '80k', '-movflags', '+faststart', '-f', 'mp4', '-map_metadata', '-1', out)
     ms = max_silence(out)
     if ms > MAX_SIL:
@@ -114,7 +125,8 @@ def main():
             if x.returncode:
                 sys.exit('D1 실패 ' + ep + x.stderr[-400:] + x.stdout[-300:])
         M = json.load(open(mf, encoding='utf-8')) if os.path.exists(mf) else {}
-        M[ep] = [{k: v for k, v in r.items() if k not in ('f', 'text', 'reading', 'rd', 'ko', 'bad') or (k == 'bad' and v)} for r in rows]
+        # 기록(12-11 사용자): 줄마다 엔진(vox|moss)과 음질 후처리 단계(post 0 = 안 함)를 적는다.
+        M[ep] = [{**{k: v for k, v in r.items() if k not in ('f', 'text', 'reading', 'rd', 'ko', 'bad') or (k == 'bad' and v)}, 'engine': os.environ.get('TTS_ENGINE', 'moss'), 'post': POST} for r in rows]
         json.dump(M, open(mf, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
         nb = sum(r['bad'] for r in rows)
         print(ep, len(rows), '줄', f'(목록 뺌 {nb})' if nb else '', sum(r['ms'] for r in rows) // 1000, '초', '올림' if UP else '안 올림', flush=True)
