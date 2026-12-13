@@ -1,0 +1,168 @@
+{
+ "id": "tv_05",
+ "title": "큰 숫자 필수 다이얼로그 · 천만요?",
+ "scene": "부동산 중개소. 방을 구하러 온 학습자와 중개인.",
+ "register": "polite",
+ "goal": "千·万·十万·百万·千万·亿, 一万二, 两百",
+ "speakers": {
+  "A": "{name}",
+  "B": "中介"
+ },
+ "keys": [
+  {
+   "zh": "一万二",
+   "pinyin": "yíwàn èr",
+   "ko": "1만 2천",
+   "when": "万 뒤의 二는 2천"
+  },
+  {
+   "zh": "一千万",
+   "pinyin": "yìqiān wàn",
+   "ko": "천만",
+   "when": "큰 숫자는 万 단위로 끊는다"
+  },
+  {
+   "zh": "亿",
+   "pinyin": "yì",
+   "ko": "억",
+   "when": "千万 다음 자리"
+  },
+  {
+   "zh": "押一付三",
+   "pinyin": "yā yī fù sān",
+   "ko": "보증금 한 달 + 석 달 치 선불",
+   "when": "중국에서 방을 빌릴 때 흔한 조건"
+  }
+ ],
+ "level": "L1",
+ "series": "토크버스 필수 회화",
+ "by": "claude 2026-12-14 (사용자 확정, 외부 검수 반영)",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "你好，我想租房子。",
+   "pinyin": "Nǐ hǎo, wǒ xiǎng zū fángzi.",
+   "ko": "안녕하세요, 방을 구하고 싶어요.",
+   "en": "Hello, I'd like to rent a place.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "zh": "欢迎。这套怎么样？一个月三千块。",
+   "pinyin": "Huānyíng. Zhè tào zěnmeyàng? Yí ge yuè sānqiān kuài.",
+   "ko": "어서 오세요. 이 집 어때요? 한 달에 3천 콰이예요.",
+   "en": "Welcome. How about this one? Three thousand a month.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "三千？行！水电费呢？",
+   "pinyin": "Sānqiān? Xíng! Shuǐdiàn fèi ne?",
+   "ko": "3천요? 좋아요! 수도·전기 요금은요?",
+   "en": "Three thousand? Deal! What about utilities?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "zh": "水电费一个月两百左右。",
+   "pinyin": "Shuǐdiàn fèi yí ge yuè liǎngbǎi zuǒyòu.",
+   "ko": "수도·전기 요금은 한 달에 200쯤이에요.",
+   "en": "Utilities are about two hundred a month.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "不错。我现在就签。",
+   "pinyin": "Búcuò. Wǒ xiànzài jiù qiān.",
+   "ko": "괜찮네요. 지금 바로 계약할게요.",
+   "en": "Not bad. I'll sign right now.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "zh": "行。押一付三，先交一万二。",
+   "pinyin": "Xíng. Yā yī fù sān, xiān jiāo yíwàn èr.",
+   "ko": "좋아요. 보증금 한 달에 석 달 치 선불이니까 먼저 1만 2천 내세요.",
+   "en": "Okay. One month's deposit plus three months up front, so twelve thousand first.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "一万二？我只有五千。",
+   "pinyin": "Yíwàn èr? Wǒ zhǐ yǒu wǔqiān.",
+   "ko": "1만 2천요? 저 5천밖에 없어요.",
+   "en": "Twelve thousand? I only have five thousand.",
+   "emotion": "surprised"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "zh": "那您买房吧。买了就不用交房租了。",
+   "pinyin": "Nà nín mǎi fáng ba. Mǎi le jiù búyòng jiāo fángzū le.",
+   "ko": "그럼 집을 사세요. 사면 월세를 안 내도 돼요.",
+   "en": "Then buy a place. Once you buy, there's no rent to pay.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "zh": "不用交房租？这么好？",
+   "pinyin": "Búyòng jiāo fángzū? Zhème hǎo?",
+   "ko": "월세를 안 내요? 그렇게 좋아요?",
+   "en": "No rent? That good?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "zh": "对，一千万就行。",
+   "pinyin": "Duì, yìqiān wàn jiù xíng.",
+   "ko": "네, 천만이면 돼요.",
+   "en": "Yes, just ten million.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "zh": "一……千万？个、十、百、千、万、十万、百万、千万……",
+   "pinyin": "Yì… qiān wàn? Gè, shí, bǎi, qiān, wàn, shíwàn, bǎiwàn, qiānwàn…",
+   "ko": "천… 만요? 일, 십, 백, 천, 만, 십만, 백만, 천만…",
+   "en": "Ten… million? Ones, tens, hundreds, thousands, ten thousands, hundred thousands, millions, ten millions…",
+   "emotion": "surprised"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "zh": "对，您数得真好。再往上就是亿了。",
+   "pinyin": "Duì, nín shǔ de zhēn hǎo. Zài wǎng shàng jiù shì yì le.",
+   "ko": "맞아요, 숫자 잘 세시네요. 그 위는 억이에요.",
+   "en": "Right, you count well. One more step up is a hundred million.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "zh": "那……有没有五十块一晚的房间？",
+   "pinyin": "Nà… yǒu méiyǒu wǔshí kuài yì wǎn de fángjiān?",
+   "ko": "그럼… 하룻밤에 50콰이짜리 방은 없어요?",
+   "en": "Then… is there a room for fifty kuai a night?",
+   "emotion": "flustered"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "zh": "有啊。网吧。",
+   "pinyin": "Yǒu a. Wǎngbā.",
+   "ko": "있죠. PC방이요.",
+   "en": "Sure. An internet café.",
+   "emotion": "teasing"
+  }
+ ]
+}

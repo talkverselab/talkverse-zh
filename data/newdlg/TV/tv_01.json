@@ -1,0 +1,164 @@
+{
+ "id": "tv_01",
+ "title": "숫자 외우기 필수 다이얼로그 · 번호 좀 주세요",
+ "scene": "카페 계산대. 손님들이 직원 小雨에게 전화번호를 묻는다.",
+ "register": "polite",
+ "goal": "숫자 一~十, 두 잔은 两杯, 전화번호의 1은 幺(yāo)",
+ "speakers": {
+  "A": "{name}",
+  "B": "小雨",
+  "C": "顾客1",
+  "D": "顾客2"
+ },
+ "keys": [
+  {
+   "zh": "幺",
+   "pinyin": "yāo",
+   "ko": "(번호를 읽을 때) 1",
+   "when": "전화번호·방 번호에서 一 대신"
+  },
+  {
+   "zh": "两杯",
+   "pinyin": "liǎng bēi",
+   "ko": "두 잔",
+   "when": "개수를 셀 때 2는 二이 아니라 两"
+  },
+  {
+   "zh": "手机号",
+   "pinyin": "shǒujī hào",
+   "ko": "휴대폰 번호",
+   "when": "번호를 묻거나 알려 줄 때"
+  }
+ ],
+ "level": "L1",
+ "series": "토크버스 필수 회화",
+ "by": "claude 2026-12-14 (사용자 확정, 외부 검수 반영)",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "zh": "一杯美式。还有，能给我你的手机号吗？",
+   "pinyin": "Yì bēi měishì. Hái yǒu, néng gěi wǒ nǐ de shǒujī hào ma?",
+   "ko": "아메리카노 한 잔요. 그리고 휴대폰 번호 좀 줄 수 있어요?",
+   "en": "One americano. Also, could I get your phone number?",
+   "emotion": "teasing"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "zh": "可以啊，幺幺零。下一位！",
+   "pinyin": "Kěyǐ a, yāo yāo líng. Xià yí wèi!",
+   "ko": "그럼요, 110이에요. 다음 분!",
+   "en": "Sure, it's 110. Next!",
+   "emotion": "teasing"
+  },
+  {
+   "num": 3,
+   "speaker": "D",
+   "zh": "两杯拿铁。我想要一个真的号码。",
+   "pinyin": "Liǎng bēi nátiě. Wǒ xiǎng yào yí ge zhēn de hàomǎ.",
+   "ko": "라떼 두 잔요. 저는 진짜 번호를 받고 싶어요.",
+   "en": "Two lattes. I'd like a real number.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "zh": "好的，您的号码是三号。",
+   "pinyin": "Hǎo de, nín de hàomǎ shì sān hào.",
+   "ko": "네, 손님 번호는 3번이에요.",
+   "en": "Sure, your number is number three.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 5,
+   "speaker": "D",
+   "zh": "三号？怎么这么短？",
+   "pinyin": "Sān hào? Zěnme zhème duǎn?",
+   "ko": "3번요? 왜 이렇게 짧아요?",
+   "en": "Number three? Why is it so short?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "zh": "这是取餐号。三号，请在那边等。",
+   "pinyin": "Zhè shì qǔcān hào. Sān hào, qǐng zài nàbiān děng.",
+   "ko": "픽업 번호예요. 3번 손님, 저쪽에서 기다리세요.",
+   "en": "It's your pickup number. Number three, please wait over there.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "你好，我的卡盖满了。",
+   "pinyin": "Nǐ hǎo, wǒ de kǎ gài mǎn le.",
+   "ko": "안녕하세요, 제 카드 도장 다 찼어요.",
+   "en": "Hi, my stamp card is full.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "zh": "我看看。一、二、三、四、五、六、七、八、九、十！十个章，送您一杯。",
+   "pinyin": "Wǒ kànkan. Yī, èr, sān, sì, wǔ, liù, qī, bā, jiǔ, shí! Shí ge zhāng, sòng nín yì bēi.",
+   "ko": "볼게요. 하나, 둘, 셋, 넷, 다섯, 여섯, 일곱, 여덟, 아홉, 열! 도장 열 개네요. 한 잔 드릴게요.",
+   "en": "Let me see. One, two, three, four, five, six, seven, eight, nine, ten! Ten stamps. One drink is on us.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "zh": "哇，谢谢！那我要一杯草莓汁。",
+   "pinyin": "Wā, xièxie! Nà wǒ yào yì bēi cǎoméi zhī.",
+   "ko": "와, 감사합니다! 그럼 딸기 주스 한 잔 주세요.",
+   "en": "Wow, thanks! Then I'll have a strawberry juice.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "zh": "可以帮您积分，您的手机号是多少？",
+   "pinyin": "Kěyǐ bāng nín jīfēn, nín de shǒujī hào shì duōshao?",
+   "ko": "적립해 드릴게요. 휴대폰 번호가 어떻게 되세요?",
+   "en": "I can add your points. What's your phone number?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "zh": "幺三八，幺二三四，五六七八。",
+   "pinyin": "Yāo sān bā, yāo èr sān sì, wǔ liù qī bā.",
+   "ko": "138, 1234, 5678이에요.",
+   "en": "138-1234-5678.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "zh": "好了。我的号码也给你：幺八六，八七六五，四三二幺。",
+   "pinyin": "Hǎo le. Wǒ de hàomǎ yě gěi nǐ: yāo bā liù, bā qī liù wǔ, sì sān èr yāo.",
+   "ko": "됐어요. 제 번호도 줄게요. 186, 8765, 4321.",
+   "en": "Done. Here's my number, too: 186-8765-4321.",
+   "emotion": "shy"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "zh": "啊？真的吗？",
+   "pinyin": "Á? Zhēn de ma?",
+   "ko": "네? 정말요?",
+   "en": "Huh? Really?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "zh": "嗯。我十分钟后下班。",
+   "pinyin": "Ǹg. Wǒ shí fēnzhōng hòu xiàbān.",
+   "ko": "네. 저 십 분 뒤에 퇴근해요.",
+   "en": "Yeah. I get off in ten minutes.",
+   "emotion": "shy"
+  }
+ ]
+}

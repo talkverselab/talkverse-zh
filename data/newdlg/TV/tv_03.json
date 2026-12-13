@@ -1,0 +1,162 @@
+{
+ "id": "tv_03",
+ "title": "요일 필수 다이얼로그 · 금요일에 만나요",
+ "scene": "학습자가 친구 小美에게 지난번에 알게 된 남자를 언제 다시 만나는지 묻는다. 小美는 요일마다 회의가 있다.",
+ "register": "casual",
+ "goal": "星期一~星期六, 일요일은 星期七이 아니라 星期天, 两个会",
+ "speakers": {
+  "A": "{name}",
+  "B": "小美"
+ },
+ "keys": [
+  {
+   "zh": "星期几",
+   "pinyin": "xīngqī jǐ",
+   "ko": "무슨 요일",
+   "when": "요일은 星期 뒤에 숫자를 붙인다"
+  },
+  {
+   "zh": "星期天",
+   "pinyin": "xīngqītiān",
+   "ko": "일요일",
+   "when": "星期七이라고 하지 않는다"
+  },
+  {
+   "zh": "两个会",
+   "pinyin": "liǎng ge huì",
+   "ko": "회의 두 개",
+   "when": "개수를 셀 때 2는 两"
+  }
+ ],
+ "level": "L1",
+ "series": "토크버스 필수 회화",
+ "by": "claude 2026-12-14 (사용자 확정, 외부 검수 반영)",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "小美，上次认识的那个男生，你什么时候再见他？星期一？",
+   "pinyin": "Xiǎo Měi, shàng cì rènshi de nàge nánshēng, nǐ shénme shíhou zài jiàn tā? Xīngqīyī?",
+   "ko": "샤오메이, 지난번에 알게 된 그 남자 언제 또 만나? 월요일?",
+   "en": "Xiao Mei, that guy you met last time, when are you seeing him again? Monday?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "zh": "星期一不行，我有一个会。",
+   "pinyin": "Xīngqīyī bùxíng, wǒ yǒu yí ge huì.",
+   "ko": "월요일은 안 돼. 회의가 하나 있어.",
+   "en": "Monday's no good. I have a meeting.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "那星期二呢？",
+   "pinyin": "Nà xīngqī'èr ne?",
+   "ko": "그럼 화요일은?",
+   "en": "Then Tuesday?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "zh": "星期二有两个会。",
+   "pinyin": "Xīngqī'èr yǒu liǎng ge huì.",
+   "ko": "화요일엔 회의가 두 개 있어.",
+   "en": "On Tuesday I have two meetings.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "星期三呢？",
+   "pinyin": "Xīngqīsān ne?",
+   "ko": "수요일은?",
+   "en": "Wednesday?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "zh": "星期三有三个会。",
+   "pinyin": "Xīngqīsān yǒu sān ge huì.",
+   "ko": "수요일엔 회의가 세 개 있어.",
+   "en": "On Wednesday I have three meetings.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "那星期四有四个会？",
+   "pinyin": "Nà xīngqīsì yǒu sì ge huì?",
+   "ko": "그럼 목요일엔 회의가 네 개야?",
+   "en": "So on Thursday you have four meetings?",
+   "emotion": "teasing"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "zh": "对！你怎么知道？",
+   "pinyin": "Duì! Nǐ zěnme zhīdào?",
+   "ko": "맞아! 어떻게 알았어?",
+   "en": "Right! How did you know?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "zh": "……那星期五有五个会吧？",
+   "pinyin": "…Nà xīngqīwǔ yǒu wǔ ge huì ba?",
+   "ko": "…그럼 금요일엔 회의가 다섯 개겠네?",
+   "en": "…Then Friday must be five meetings?",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "zh": "星期五没有会。我星期五见他。",
+   "pinyin": "Xīngqīwǔ méiyǒu huì. Wǒ xīngqīwǔ jiàn tā.",
+   "ko": "금요일엔 회의 없어. 금요일에 그 사람 만나.",
+   "en": "No meetings on Friday. I'm seeing him on Friday.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "zh": "星期五？那星期六、星期七呢？",
+   "pinyin": "Xīngqīwǔ? Nà xīngqīliù, xīngqīqī ne?",
+   "ko": "금요일? 그럼 토요일, '星期七'는?",
+   "en": "Friday? What about Saturday and \"weekday seven\"?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "zh": "哈哈，没有星期七，是星期天！",
+   "pinyin": "Hāhā, méiyǒu xīngqīqī, shì xīngqītiān!",
+   "ko": "하하, 星期七는 없어. 星期天(일요일)이야!",
+   "en": "Haha, there's no \"weekday seven\". It's xīngqītiān, Sunday!",
+   "emotion": "teasing"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "zh": "对，星期天。可是为什么是星期五？你喜欢他吧？",
+   "pinyin": "Duì, xīngqītiān. Kěshì wèi shénme shì xīngqīwǔ? Nǐ xǐhuan tā ba?",
+   "ko": "맞다, 일요일. 근데 왜 금요일이야? 너 그 사람 좋아하지?",
+   "en": "Right, Sunday. But why Friday? You like him, don't you?",
+   "emotion": "teasing"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "zh": "嗯。星期五见了，星期六、星期天还可以再见啊。",
+   "pinyin": "Ǹg. Xīngqīwǔ jiàn le, xīngqīliù, xīngqītiān hái kěyǐ zài jiàn a.",
+   "ko": "응. 금요일에 만나면 토요일, 일요일에도 또 만날 수 있잖아.",
+   "en": "Yeah. If we meet on Friday, we can meet again on Saturday and Sunday.",
+   "emotion": "shy"
+  }
+ ]
+}
