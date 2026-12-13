@@ -1,0 +1,597 @@
+{
+ "id": "tv_02",
+ "written_by": "c",
+ "free": true,
+ "draft": true,
+ "series": "토크버스 필수 회화",
+ "region": "R1",
+ "island": "life",
+ "kind": "chat",
+ "title": "시간 읽기 필수 다이얼로그 · 오 분만!",
+ "emoji": "⏰",
+ "scene": "저녁, 카페 앞에서 친구 小杰를 기다리는 학습자. 메시지로 주고받는다.",
+ "goal": "几点, 差十分六点, 一刻, 半, 2시는 两点",
+ "speakers": {
+  "A": "{name}",
+  "B": "小杰"
+ },
+ "learner_gender": "M",
+ "register": "chat",
+ "twist": 15,
+ "expressions": [
+  "几点",
+  "差十分六点",
+  "一刻",
+  "两点"
+ ],
+ "key_notes": [
+  {
+   "zh": "几点",
+   "pinyin": "jǐ diǎn",
+   "ko": "몇 시",
+   "when": "시간을 물을 때"
+  },
+  {
+   "zh": "差十分六点",
+   "pinyin": "chà shí fēn liù diǎn",
+   "ko": "여섯 시 십 분 전",
+   "when": "몇 분 전이라고 말할 때"
+  },
+  {
+   "zh": "一刻",
+   "pinyin": "yí kè",
+   "ko": "15분",
+   "when": "六点一刻 = 6시 15분"
+  },
+  {
+   "zh": "两点",
+   "pinyin": "liǎng diǎn",
+   "ko": "두 시",
+   "when": "2시는 二点이 아니라 两点"
+  }
+ ],
+ "dictation": [],
+ "variant": "north",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "小杰，我们晚上几点见？",
+   "pinyin": "Xiǎo Jié, wǒmen wǎnshang jǐ diǎn jiàn?",
+   "ko": "샤오제, 우리 저녁 몇 시에 만나?",
+   "en": "Xiao Jie, what time are we meeting tonight?",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "我们",
+     "我们",
+     "wǒ men"
+    ],
+    [
+     "晚上",
+     "晚上",
+     "wǎn shàng"
+    ],
+    [
+     "几点",
+     "点",
+     "diǎn"
+    ],
+    [
+     "见",
+     "见",
+     "jiàn"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "zh": "六点吧，在咖啡店门口。",
+   "pinyin": "Liù diǎn ba, zài kāfēi diàn ménkǒu.",
+   "ko": "여섯 시에 보자. 카페 앞에서.",
+   "en": "Let's say six, in front of the café.",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "六点",
+     "点",
+     "diǎn"
+    ],
+    [
+     "咖啡",
+     "咖啡",
+     "kā fēi"
+    ],
+    [
+     "店",
+     "店",
+     "diàn"
+    ],
+    [
+     "门口",
+     "门口",
+     "mén kǒu"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "我到了。现在差十分六点，你在哪儿？",
+   "pinyin": "Wǒ dào le. Xiànzài chà shí fēn liù diǎn, nǐ zài nǎr?",
+   "ko": "나 도착했어. 지금 여섯 시 십 분 전이야. 어디야?",
+   "en": "I'm here. It's ten to six. Where are you?",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "到",
+     "到",
+     "dào"
+    ],
+    [
+     "现在",
+     "现在",
+     "xiàn zài"
+    ],
+    [
+     "差",
+     "差",
+     "chà"
+    ],
+    [
+     "十分",
+     "十分",
+     "shí fēn"
+    ],
+    [
+     "六点",
+     "点",
+     "diǎn"
+    ],
+    [
+     "哪儿",
+     "哪儿",
+     "nǎ ér"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "zh": "对不起！我六点十分到。",
+   "pinyin": "Duìbuqǐ! Wǒ liù diǎn shí fēn dào.",
+   "ko": "미안! 여섯 시 십 분에 도착해.",
+   "en": "Sorry! I'll be there at 6:10.",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "对不起",
+     "对不起",
+     "duì bù qǐ"
+    ],
+    [
+     "六点",
+     "点",
+     "diǎn"
+    ],
+    [
+     "十分",
+     "十分",
+     "shí fēn"
+    ],
+    [
+     "到",
+     "到",
+     "dào"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "现在已经六点一刻了。",
+   "pinyin": "Xiànzài yǐjīng liù diǎn yí kè le.",
+   "ko": "지금 벌써 여섯 시 십오 분이야.",
+   "en": "It's already a quarter past six.",
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "现在",
+     "现在",
+     "xiàn zài"
+    ],
+    [
+     "已经",
+     "已经",
+     "yǐ jīng"
+    ],
+    [
+     "六点",
+     "点",
+     "diǎn"
+    ],
+    [
+     "一刻",
+     "刻",
+     "kè"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "zh": "真对不起，六点半一定到。",
+   "pinyin": "Zhēn duìbuqǐ, liù diǎn bàn yídìng dào.",
+   "ko": "진짜 미안. 여섯 시 반에는 꼭 갈게.",
+   "en": "I'm really sorry. I'll definitely be there by half past six.",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "真",
+     "真",
+     "zhēn"
+    ],
+    [
+     "对不起",
+     "对不起",
+     "duì bù qǐ"
+    ],
+    [
+     "六点半",
+     "点半",
+     "diǎn bàn"
+    ],
+    [
+     "一定",
+     "一定",
+     "yí dìng"
+    ],
+    [
+     "到",
+     "到",
+     "dào"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "现在七点了。我等了一个小时了。",
+   "pinyin": "Xiànzài qī diǎn le. Wǒ děng le yí ge xiǎoshí le.",
+   "ko": "지금 일곱 시야. 나 한 시간 기다렸어.",
+   "en": "It's seven now. I've been waiting for an hour.",
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "现在",
+     "现在",
+     "xiàn zài"
+    ],
+    [
+     "七点",
+     "点",
+     "diǎn"
+    ],
+    [
+     "一个",
+     "一个",
+     "yí gè"
+    ],
+    [
+     "小时",
+     "小时",
+     "xiǎo shí"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "zh": "马上到！八点！最晚九点。",
+   "pinyin": "Mǎshàng dào! Bā diǎn! Zuì wǎn jiǔ diǎn.",
+   "ko": "금방 가! 여덟 시! 늦어도 아홉 시.",
+   "en": "Almost there! Eight! Nine at the latest.",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "马上",
+     "马上",
+     "mǎ shàng"
+    ],
+    [
+     "到",
+     "到",
+     "dào"
+    ],
+    [
+     "八点",
+     "点",
+     "diǎn"
+    ],
+    [
+     "最",
+     "最",
+     "zuì"
+    ],
+    [
+     "晚",
+     "晚",
+     "wǎn"
+    ],
+    [
+     "九点",
+     "点",
+     "diǎn"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "zh": "九点、十点、十一点……快十二点了！",
+   "pinyin": "Jiǔ diǎn, shí diǎn, shíyī diǎn… kuài shí'èr diǎn le!",
+   "ko": "아홉 시, 열 시, 열한 시… 곧 열두 시야!",
+   "en": "Nine, ten, eleven… it's almost twelve!",
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "九点",
+     "点",
+     "diǎn"
+    ],
+    [
+     "十点",
+     "点",
+     "diǎn"
+    ],
+    [
+     "十一点",
+     "点",
+     "diǎn"
+    ],
+    [
+     "快",
+     "快",
+     "kuài"
+    ],
+    [
+     "十二点",
+     "点",
+     "diǎn"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "zh": "再等五分钟！就五分钟！",
+   "pinyin": "Zài děng wǔ fēnzhōng! Jiù wǔ fēnzhōng!",
+   "ko": "오 분만 더 기다려! 딱 오 분만!",
+   "en": "Five more minutes! Just five minutes!",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "再",
+     "再",
+     "zài"
+    ],
+    [
+     "五分钟",
+     "分钟",
+     "fēn zhōng"
+    ],
+    [
+     "就",
+     "就",
+     "jiù"
+    ],
+    [
+     "五分钟",
+     "分钟",
+     "fēn zhōng"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "zh": "咖啡店十点就关门了。说实话，你现在在哪儿？",
+   "pinyin": "Kāfēi diàn shí diǎn jiù guānmén le. Shuō shíhuà, nǐ xiànzài zài nǎr?",
+   "ko": "카페는 열 시에 벌써 문 닫았어. 솔직히 말해. 지금 어디야?",
+   "en": "The café closed at ten. Be honest. Where are you right now?",
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "咖啡",
+     "咖啡",
+     "kā fēi"
+    ],
+    [
+     "店",
+     "店",
+     "diàn"
+    ],
+    [
+     "十点",
+     "点",
+     "diǎn"
+    ],
+    [
+     "就",
+     "就",
+     "jiù"
+    ],
+    [
+     "关",
+     "关",
+     "guān"
+    ],
+    [
+     "门",
+     "门",
+     "mén"
+    ],
+    [
+     "说",
+     "说",
+     "shuō"
+    ],
+    [
+     "实",
+     "实",
+     "shí"
+    ],
+    [
+     "话",
+     "话",
+     "huà"
+    ],
+    [
+     "现在",
+     "现在",
+     "xiàn zài"
+    ],
+    [
+     "哪儿",
+     "哪儿",
+     "nǎ ér"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "zh": "……其实我还在家。",
+   "pinyin": "…Qíshí wǒ hái zài jiā.",
+   "ko": "…사실 나 아직 집이야.",
+   "en": "…Actually, I'm still at home.",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "其实",
+     "其实",
+     "qí shí"
+    ],
+    [
+     "还",
+     "还",
+     "hái"
+    ],
+    [
+     "在家",
+     "在家",
+     "zài jiā"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "zh": "什么？那你明天几点能来？",
+   "pinyin": "Shénme? Nà nǐ míngtiān jǐ diǎn néng lái?",
+   "ko": "뭐? 그럼 내일은 몇 시에 올 수 있어?",
+   "en": "What? Then what time can you come tomorrow?",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "什么",
+     "什么",
+     "shén me"
+    ],
+    [
+     "那",
+     "那",
+     "nà"
+    ],
+    [
+     "明天",
+     "明天",
+     "míng tiān"
+    ],
+    [
+     "几点",
+     "点",
+     "diǎn"
+    ],
+    [
+     "能",
+     "能",
+     "néng"
+    ],
+    [
+     "来",
+     "来",
+     "lái"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "zh": "嗯……明天一点、两点、三点、四点、五点都可以！",
+   "pinyin": "Ǹg… míngtiān yī diǎn, liǎng diǎn, sān diǎn, sì diǎn, wǔ diǎn dōu kěyǐ!",
+   "ko": "음… 내일은 한 시, 두 시, 세 시, 네 시, 다섯 시 다 괜찮아!",
+   "en": "Hmm… tomorrow one, two, three, four, five o'clock all work!",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "明天",
+     "明天",
+     "míng tiān"
+    ],
+    [
+     "一点",
+     "一点",
+     "yì diǎn"
+    ],
+    [
+     "两点",
+     "点",
+     "diǎn"
+    ],
+    [
+     "三点",
+     "点",
+     "diǎn"
+    ],
+    [
+     "四点",
+     "点",
+     "diǎn"
+    ],
+    [
+     "五点",
+     "点",
+     "diǎn"
+    ],
+    [
+     "都",
+     "都",
+     "dōu"
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "zh": "你太过分了！",
+   "pinyin": "Nǐ tài guòfèn le!",
+   "ko": "너 진짜 너무한다!",
+   "en": "You're too much!",
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "太",
+     "太",
+     "tài"
+    ],
+    [
+     "过分",
+     "过分",
+     "guò fèn"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,583 @@
+{
+ "id": "tv_04",
+ "written_by": "c",
+ "free": true,
+ "draft": true,
+ "series": "토크버스 필수 회화",
+ "region": "R1",
+ "island": "life",
+ "kind": "short",
+ "title": "돈 세기 필수 다이얼로그 · 십 달러요?",
+ "emoji": "💰",
+ "scene": "길거리 노점. 중국 돈이 낯선 학습자와 사장님.",
+ "goal": "多少钱, 말할 때는 块·쓸 때는 元, 三块五, 找钱",
+ "speakers": {
+  "A": "{name}",
+  "B": "老板"
+ },
+ "learner_gender": "M",
+ "register": "polite",
+ "twist": 16,
+ "expressions": [
+  "多少钱",
+  "块",
+  "三块五",
+  "找你八十"
+ ],
+ "key_notes": [
+  {
+   "zh": "多少钱",
+   "pinyin": "duōshao qián",
+   "ko": "얼마예요",
+   "when": "값을 물을 때"
+  },
+  {
+   "zh": "块",
+   "pinyin": "kuài",
+   "ko": "위안(입말)",
+   "when": "말할 때는 块, 쓸 때는 元"
+  },
+  {
+   "zh": "三块五",
+   "pinyin": "sān kuài wǔ",
+   "ko": "3.5위안",
+   "when": "끝의 五는 5마오(0.5위안)"
+  },
+  {
+   "zh": "找你八十",
+   "pinyin": "zhǎo nǐ bāshí",
+   "ko": "80위안 거슬러 드려요",
+   "when": "거스름돈을 줄 때"
+  }
+ ],
+ "dictation": [],
+ "variant": "north",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "老板，煎饼多少钱？",
+   "pinyin": "Lǎobǎn, jiānbing duōshao qián?",
+   "ko": "사장님, 젠빙 얼마예요?",
+   "en": "Excuse me, how much is the jianbing?",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "煎饼",
+     "煎饼",
+     "jiān bǐng"
+    ],
+    [
+     "多少",
+     "多少",
+     "duō shǎo"
+    ],
+    [
+     "钱",
+     "钱",
+     "qián"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "zh": "十块。",
+   "pinyin": "Shí kuài.",
+   "ko": "10콰이요.",
+   "en": "Ten kuai.",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "十块",
+     "块",
+     "kuài"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "十块……十美元？太贵了！",
+   "pinyin": "Shí kuài… shí měiyuán? Tài guì le!",
+   "ko": "10콰이… 10달러요? 너무 비싸요!",
+   "en": "Ten kuai… ten dollars? That's too expensive!",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "十块",
+     "块",
+     "kuài"
+    ],
+    [
+     "十美元",
+     "美元",
+     "měi yuán"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "zh": "哈哈，不是美元，是人民币。十块人民币，一美元多一点。",
+   "pinyin": "Hāhā, bú shì měiyuán, shì rénmínbì. Shí kuài rénmínbì, yì měiyuán duō yìdiǎn.",
+   "ko": "하하, 달러가 아니라 인민폐예요. 10콰이면 1달러 조금 넘어요.",
+   "en": "Haha, not dollars, renminbi. Ten kuai is a little over one dollar.",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "美元",
+     "美元",
+     "měi yuán"
+    ],
+    [
+     "是",
+     "是",
+     "shì"
+    ],
+    [
+     "人民币",
+     "人民币",
+     "rén mín bì"
+    ],
+    [
+     "十块",
+     "块",
+     "kuài"
+    ],
+    [
+     "人民币",
+     "人民币",
+     "rén mín bì"
+    ],
+    [
+     "美元",
+     "美元",
+     "měi yuán"
+    ],
+    [
+     "多一点",
+     "多一点",
+     "duō yì diǎn"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "一美元多？好便宜！那这个多少钱？",
+   "pinyin": "Yì měiyuán duō? Hǎo piányi! Nà zhège duōshao qián?",
+   "ko": "1달러 조금요? 정말 싸네요! 그럼 이건 얼마예요?",
+   "en": "A bit over a dollar? So cheap! Then how much is this?",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "美元",
+     "美元",
+     "měi yuán"
+    ],
+    [
+     "多",
+     "多",
+     "duō"
+    ],
+    [
+     "好",
+     "好",
+     "hǎo"
+    ],
+    [
+     "便宜",
+     "便宜",
+     "pián yi"
+    ],
+    [
+     "那",
+     "那",
+     "nà"
+    ],
+    [
+     "这个",
+     "这个",
+     "zhè ge"
+    ],
+    [
+     "多少",
+     "多少",
+     "duō shǎo"
+    ],
+    [
+     "钱",
+     "钱",
+     "qián"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "zh": "烤串，两块一串。",
+   "pinyin": "Kǎochuàn, liǎng kuài yí chuàn.",
+   "ko": "꼬치는 한 개에 2콰이요.",
+   "en": "Skewers are two kuai each.",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "烤串",
+     "烤串",
+     "kǎo chuàn"
+    ],
+    [
+     "两块",
+     "块",
+     "kuài"
+    ],
+    [
+     "一串",
+     "串",
+     "chuàn"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "可是这儿写的是“2元”。块和元不一样吗？",
+   "pinyin": "Kěshì zhèr xiě de shì \"liǎng yuán\". Kuài hé yuán bù yíyàng ma?",
+   "ko": "근데 여기엔 '2元'이라고 써 있는데요. 块랑 元은 달라요?",
+   "en": "But it says \"2 yuan\" here. Aren't kuai and yuan different?",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "这儿",
+     "这儿",
+     "zhè ér"
+    ],
+    [
+     "写",
+     "写",
+     "xiě"
+    ],
+    [
+     "是",
+     "是",
+     "shì"
+    ],
+    [
+     "元",
+     "元",
+     "yuán"
+    ],
+    [
+     "块",
+     "块",
+     "kuài"
+    ],
+    [
+     "元",
+     "元",
+     "yuán"
+    ],
+    [
+     "不",
+     "不",
+     "bù"
+    ],
+    [
+     "一样",
+     "一样",
+     "yī yàng"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "zh": "一样。说的时候说“块”，写的时候写“元”。",
+   "pinyin": "Yíyàng. Shuō de shíhou shuō \"kuài\", xiě de shíhou xiě \"yuán\".",
+   "ko": "같아요. 말할 때는 '块', 쓸 때는 '元'이에요.",
+   "en": "Same thing. We say \"kuai\" and write \"yuan\".",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "一样",
+     "一样",
+     "yī yàng"
+    ],
+    [
+     "说",
+     "说",
+     "shuō"
+    ],
+    [
+     "时候",
+     "时候",
+     "shí hòu"
+    ],
+    [
+     "说",
+     "说",
+     "shuō"
+    ],
+    [
+     "块",
+     "块",
+     "kuài"
+    ],
+    [
+     "写",
+     "写",
+     "xiě"
+    ],
+    [
+     "时候",
+     "时候",
+     "shí hòu"
+    ],
+    [
+     "写",
+     "写",
+     "xiě"
+    ],
+    [
+     "元",
+     "元",
+     "yuán"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "zh": "那豆浆呢？",
+   "pinyin": "Nà dòujiāng ne?",
+   "ko": "그럼 두유는요?",
+   "en": "And the soy milk?",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "那",
+     "那",
+     "nà"
+    ],
+    [
+     "豆浆",
+     "豆浆",
+     "dòu jiāng"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "zh": "豆浆三块五。",
+   "pinyin": "Dòujiāng sān kuài wǔ.",
+   "ko": "두유는 3.5콰이요.",
+   "en": "Soy milk is three fifty.",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "豆浆",
+     "豆浆",
+     "dòu jiāng"
+    ],
+    [
+     "三块",
+     "块",
+     "kuài"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "zh": "三块五？这儿什么都便宜！来十串烤串！",
+   "pinyin": "Sān kuài wǔ? Zhèr shénme dōu piányi! Lái shí chuàn kǎochuàn!",
+   "ko": "3.5콰이요? 여긴 뭐든 다 싸네요! 꼬치 열 개 주세요!",
+   "en": "Three fifty? Everything here is cheap! Ten skewers, please!",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "三块",
+     "块",
+     "kuài"
+    ],
+    [
+     "这儿",
+     "这儿",
+     "zhè ér"
+    ],
+    [
+     "什么",
+     "什么",
+     "shén me"
+    ],
+    [
+     "都",
+     "都",
+     "dōu"
+    ],
+    [
+     "便宜",
+     "便宜",
+     "pián yi"
+    ],
+    [
+     "来",
+     "来",
+     "lái"
+    ],
+    [
+     "十串",
+     "串",
+     "chuàn"
+    ],
+    [
+     "烤串",
+     "烤串",
+     "kǎo chuàn"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "zh": "十串？十串二十块。",
+   "pinyin": "Shí chuàn? Shí chuàn èrshí kuài.",
+   "ko": "열 개요? 열 개는 20콰이요.",
+   "en": "Ten? Ten is twenty kuai.",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "十串",
+     "串",
+     "chuàn"
+    ],
+    [
+     "十串",
+     "串",
+     "chuàn"
+    ],
+    [
+     "二十块",
+     "块",
+     "kuài"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "zh": "二十块……贵吗？",
+   "pinyin": "Èrshí kuài… guì ma?",
+   "ko": "20콰이… 비싼 거예요?",
+   "en": "Twenty kuai… is that expensive?",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "二十块",
+     "块",
+     "kuài"
+    ],
+    [
+     "贵",
+     "贵",
+     "guì"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "zh": "嗯……差不多三美元。",
+   "pinyin": "Ǹg… chàbuduō sān měiyuán.",
+   "ko": "음… 3달러쯤이요.",
+   "en": "Hmm… about three dollars.",
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "差不多",
+     "差不多",
+     "chà bu duō"
+    ],
+    [
+     "美元",
+     "美元",
+     "měi yuán"
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "zh": "三美元！真便宜！给你一百块。",
+   "pinyin": "Sān měiyuán! Zhēn piányi! Gěi nǐ yìbǎi kuài.",
+   "ko": "3달러! 진짜 싸네요! 100콰이 여기요.",
+   "en": "Three dollars! So cheap! Here's a hundred.",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "美元",
+     "美元",
+     "měi yuán"
+    ],
+    [
+     "真",
+     "真",
+     "zhēn"
+    ],
+    [
+     "便宜",
+     "便宜",
+     "pián yi"
+    ],
+    [
+     "一百块",
+     "块",
+     "kuài"
+    ]
+   ]
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "zh": "好，找你八十。……你一个人吃十串？",
+   "pinyin": "Hǎo, zhǎo nǐ bāshí. …Nǐ yí ge rén chī shí chuàn?",
+   "ko": "네, 80콰이 거슬러 드려요. …열 개를 혼자 다 먹어요?",
+   "en": "Okay, eighty back. …You're eating ten by yourself?",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "好",
+     "好",
+     "hǎo"
+    ],
+    [
+     "找",
+     "找",
+     "zhǎo"
+    ],
+    [
+     "一个",
+     "一个",
+     "yí gè"
+    ],
+    [
+     "人",
+     "人",
+     "rén"
+    ],
+    [
+     "吃",
+     "吃",
+     "chī"
+    ],
+    [
+     "十串",
+     "串",
+     "chuàn"
+    ]
+   ]
+  }
+ ]
+}

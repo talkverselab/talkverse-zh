@@ -102,6 +102,9 @@ class Dialogue {
   final List<DialogueTurn> turns;
   final String? approved;
   final String? art; // 편 대표 장면 그림 URL(나중에 채움)
+  /// 묶음 태그(편 파일의 `series`, 예 「토크버스 필수 회화」) — 있으면 회화 목록 맨 위 묶음 줄에 모이고 「★ 필수」 뱃지가 붙는다.
+  /// 서버 원고의 태그만 보고 붙으므로 새 빌드 없이 늘거나 바뀐다(사용자 2026-12-13).
+  final String? series;
   const Dialogue({
     required this.id,
     required this.region,
@@ -118,6 +121,7 @@ class Dialogue {
     required this.turns,
     this.approved,
     this.art,
+    this.series,
   });
   factory Dialogue.fromJson(Map<String, dynamic> j) => Dialogue(
         id: j['id'] as String,
@@ -135,6 +139,7 @@ class Dialogue {
         turns: ((j['turns'] as List?) ?? const []).map((t) => DialogueTurn.fromJson(t as Map<String, dynamic>)).toList(),
         approved: j['approved'] as String?,
         art: j['art'] as String?,
+        series: (j['series'] as String?)?.trim().isEmpty ?? true ? null : (j['series'] as String).trim(),
       );
   bool get isChat => kind == 'chat';
   /// 화자 표시 이름: `{name}`(학습자 자리) → 「나」, 그 밖의 중괄호는 뗀다.
@@ -338,7 +343,7 @@ class DialogueService {
   List<Dialogue> list({String? region, String? island, String? topic}) {
     final r = region ?? _level;
     final out = _byId.values
-        .where((d) => d.region == r && (island == null || d.island == island) && (topic == null || topicOf(d.island) == topic))
+        .where((d) => d.region == r && (island == null || d.island == island) && (topic == null || (d.series == null && topicOf(d.island) == topic)))
         .toList();
     out.sort((a, b) => a.orderKey.compareTo(b.orderKey));
     return out;
@@ -352,9 +357,15 @@ class DialogueService {
 
   /// 레벨별 화면 주제 목록(편이 있는 것만, 표의 차례 — 표에 없는 주제는 뒤에).
   List<String> topicsOf(String region) {
-    final has = _byId.values.where((d) => d.region == region).map((d) => topicOf(d.island)).toSet();
+    final has = _byId.values.where((d) => d.region == region && d.series == null).map((d) => topicOf(d.island)).toSet();
     return [...topicOrder.where(has.contains), ...has.where((t) => !topicOrder.contains(t))];
   }
+
+  /// 그 레벨의 묶음 태그 목록(나온 차례) — 회화 목록 맨 위에 줄 하나씩.
+  List<String> seriesOf(String region) => {for (final d in list(region: region)) ?d.series}.toList();
+
+  /// 묶음 태그가 붙은 편(편 순서대로). 이 편들은 주제 줄에서는 빠진다.
+  List<Dialogue> seriesList(String region, String series) => [for (final d in list(region: region)) if (d.series == series) d];
 
   int count(String region) => _byId.values.where((d) => d.region == region).length;
 }
