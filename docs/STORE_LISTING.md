@@ -32,7 +32,16 @@
 ## 심사 메모(App Review Notes)
 > This app is one of a family of language-specific apps by Universal Talking Lab (Talkverse). Each app is built from scratch for one target language for Korean speakers and is NOT a re-skin: the Chinese app has its own script & pronunciation module (Pinyin: 21 initials, 36 finals, 4 tones + neutral tone, each with IPA, place of articulation and a comparison with Korean sounds; a tone-color matrix and a pitch-tracking tone trainer), its own character tools (a frequency "cliff" of Chinese characters measured from 121 million characters of Chinese film & drama subtitles — 96 characters cover 55%, 411 cover 80% — and phonetic-component families linked to Korean Sino-Korean readings), 220 original conversation episodes with 3,444 recorded audio lines written for this language, and a vocabulary list measured from a Chinese conversation corpus (2,500-word cliff, HSK 1–5). Content, curriculum and UI flows differ between apps; we keep them separate because learners search for and buy one language at a time.
 >
-> Paid items are optional (1 month / 3 months / 1 year auto-renewing subscriptions, lifetime, and an all-languages bundle); at launch all content is unlocked. Restore Purchases: Profile → Account → Restore purchases. Sign in is optional; a demo email account can be provided on request.
+> Paid items are optional: Pro 1 month / 3 months / 1 year (auto-renewing), Pro+HSK 1 month / 3 months / 1 year (auto-renewing, adds HSK levels 4–5), lifetime (includes HSK 4–5), and an all-languages bundle (1 year / lifetime). Free without purchase: everyday sentences (L0), half of conversation L1 and five episodes in each of L2–L4, script / pronunciation / basic vocabulary, grammar L1–L2, language-feel S1–S5. Locked (opens the paywall when tapped): curriculum stage 2 and above, conversation episodes beyond the free ones, grammar L3+, language-feel S6+, and HSK 4–5 (word list / HSK prep, Pro+HSK, lifetime or bundle only). To see the paywall: Home → any 🔒 conversation episode, or Profile → Pass. Restore Purchases is the "Restore previous purchases" button inside that paywall sheet. Sign in is optional; the "Sign in with email (review/testing)" link on the sign-in screen works only for the demo account we provide.
+>
+> HSK is a trademark of its owner; this app is not affiliated with the test organiser.
+
+## 개인정보 표(App Store 개인정보 · Google Play 데이터 보안) — 12-13 외부 리뷰로 고침
+- **사용 데이터(제품 상호작용 — 어느 학습 화면을 언제 열었는지)**: 수집함. 로그인한 경우에만, 계정과 연결, 앱 기능·환불 심사용(광고·추적 아님). 로그아웃·탈퇴하면 기기에 남은 보내지 않은 기록을 지운다.
+- **연락처 정보(이메일·이름)·사용자 ID**: 로그인한 경우에만 수집, 계정과 연결.
+- **구매 내역**: 수집(이용권 확인), 계정과 연결.
+- **오디오(말하기 연습)**: 앱은 녹음을 서버에 보내지 않는다. 다만 음성 인식은 기기의 음성 인식 서비스(Apple·Google)를 쓰므로 그 회사 서버로 갈 수 있다 — 개인정보처리방침에 적는다. 성조 연습은 기기 안에서만 분석.
+- 시험 이름 HSK 는 상표 안내 한 줄(위 심사 메모 끝, 결제창 아래)을 둔다.
 
 ## 스크린샷 순서(첫 두 장은 중국어 고유 화면)
 1. 한자 배우기 → **절벽 한자 R1~R5**(구간 표 + 20자 단원)

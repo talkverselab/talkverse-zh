@@ -85,9 +85,13 @@ class _PaywallScreenState extends State<PaywallScreen> {
       builder: (c, st, _) {
         if (st == 'done' || st == 'restored') {
           WidgetsBinding.instance.addPostFrameCallback((_) {
+            if (st == 'restored') {
+              ScaffoldMessenger.maybeOf(c)?.showSnackBar(SnackBar(content: Text(tr('구매를 복원했어요.')))); // 복원 성공도 한 줄 알림(외부 리뷰 12-13)
+            }
             if (Navigator.canPop(c)) Navigator.pop(c);
           });
         }
+        final noProducts = Purchase.products.value.isEmpty; // 상품을 못 받았으면 상품 목록·구매 단추를 숨긴다
         final busy = st == 'pending';
         return ValueListenableBuilder(
           valueListenable: Purchase.products,
@@ -99,8 +103,16 @@ class _PaywallScreenState extends State<PaywallScreen> {
               child: SingleChildScrollView(
                 padding: EdgeInsets.fromLTRB(20, 0, 20, 16 + bottomInset(context)),
                 child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-                  Text(tr('유료 기능입니다'), style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: AppColors.zhuHong)),
-                  Text(tr('이용권 선택'), style: const TextStyle(fontSize: 22, fontWeight: FontWeight.w900, color: AppColors.mo)),
+                  Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                    Expanded(
+                      child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                        Text(tr('유료 기능입니다'), style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: AppColors.zhuHong)),
+                        Text(tr('이용권 선택'), style: const TextStyle(fontSize: 22, fontWeight: FontWeight.w900, color: AppColors.mo)),
+                      ]),
+                    ),
+                    // 닫기(X) — 끌어내리지 않아도 닫히게(외부 리뷰 12-13)
+                    IconButton(tooltip: tr('닫기'), icon: const Icon(Icons.close), onPressed: () => Navigator.maybePop(context)),
+                  ]),
                   const SizedBox(height: 10),
                   // 혜택 = PAYWALL_SPEC §2 유료 목록 그대로
                   _row(Icons.check_circle, tr('토크버스 커리큘럼 2단계 이상 · HSK 준비')),
@@ -125,6 +137,7 @@ class _PaywallScreenState extends State<PaywallScreen> {
                     ),
                   const SizedBox(height: 10),
                   // 시험 칸에서 열면 프로+HSK 가 먼저
+                  if (!noProducts)
                   for (final g in widget.exam ? const ['exam', 'pro', 'life'] : const ['pro', 'exam', 'life']) ...[
                     Text(
                       switch (g) {
@@ -138,12 +151,15 @@ class _PaywallScreenState extends State<PaywallScreen> {
                     for (final p in Purchase.plans.where((x) => !x.bundle && (g == 'exam' ? x.exam : g == 'life' ? x.lifetime : !x.exam && !x.lifetime))) _planTile(p, busy),
                     const SizedBox(height: 4),
                   ],
+                  if (!noProducts) ...[
                   const SizedBox(height: 8),
                   Text(tr('종합 패키지 — Talkverse 모든 언어 앱'), style: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w800, color: AppColors.moLight)),
                   const SizedBox(height: 6),
                   for (final p in Purchase.plans.where((x) => x.bundle)) _planTile(p, busy),
+                  ],
                   const SizedBox(height: 10),
                   if (st == 'error') Padding(padding: const EdgeInsets.only(bottom: 8), child: Text(tr('결제를 마치지 못했습니다. 다시 시도해 주세요.'), style: const TextStyle(color: Colors.redAccent, fontWeight: FontWeight.w700))),
+                  if (st == 'expired') Padding(padding: const EdgeInsets.only(bottom: 8), child: Text(tr('기간이 끝난 구독입니다. 이용권을 다시 골라 주세요.'), style: const TextStyle(color: AppColors.muted, fontWeight: FontWeight.w700))),
                   if (st == 'nothing') Padding(padding: const EdgeInsets.only(bottom: 8), child: Text(tr('복원할 구매가 없습니다.'), style: const TextStyle(color: AppColors.muted, fontWeight: FontWeight.w700))),
                   // 구매 버튼 바로 위: 고른 상품의 가격·기간·갱신·해지
                   if (sel != null)
@@ -156,6 +172,7 @@ class _PaywallScreenState extends State<PaywallScreen> {
                         style: const TextStyle(fontSize: 12, color: AppColors.mo, height: 1.45, fontWeight: FontWeight.w600),
                       ),
                     ),
+                  if (!noProducts)
                   FilledButton(
                     style: FilledButton.styleFrom(backgroundColor: AppColors.zhuHong, foregroundColor: Colors.white, minimumSize: const Size.fromHeight(54), textStyle: const TextStyle(fontSize: 16.5, fontWeight: FontWeight.w900), shape: const StadiumBorder()),
                     onPressed: busy || sel == null || selPrice == null ? null : () => Purchase.buy(sel.id),
@@ -170,7 +187,7 @@ class _PaywallScreenState extends State<PaywallScreen> {
                   const SizedBox(height: 8),
                   Text(
                     isIOS
-                        ? tr('구독 해지: 아이폰 설정 → 내 이름(Apple ID) → 구독 → Talkverse → 구독 취소')
+                        ? tr('구독 해지: 설정 → 내 이름(Apple ID) → 구독 → Talkverse → 구독 취소')
                         : tr('구독 해지: Google Play → 프로필 → 결제 및 정기 결제 → 정기 결제 → Talkverse → 해지'),
                     textAlign: TextAlign.center,
                     style: const TextStyle(fontSize: 11.5, color: AppColors.moLight, height: 1.4),
@@ -197,6 +214,7 @@ class _PaywallScreenState extends State<PaywallScreen> {
                     style: const TextStyle(fontSize: 11, color: AppColors.muted, height: 1.4),
                   ),
                   const RefundNote(),
+                  Text(tr('HSK는 해당 시험 주관 기관의 상표이며, 이 앱은 그 기관과 관계가 없습니다.'), textAlign: TextAlign.center, style: const TextStyle(fontSize: 10.5, color: AppColors.muted, height: 1.4)),
                   const LegalLinks(),
                 ]),
               ),

@@ -6,6 +6,7 @@ import '../core/theme.dart';
 import '../main.dart';
 import '../widgets/chinese_decor.dart';
 import '../core/l10n.dart';
+import '../services/curriculum_service.dart';
 
 /// 학습 진행 — Turns/UserProgress 실데이터 기반.
 class ProgressScreen extends StatefulWidget {
@@ -78,6 +79,14 @@ class _ProgressScreenState extends State<ProgressScreen> {
       streak++;
       cursor = cursor.subtract(const Duration(days: 1));
     }
+    // 카드의 lastReviewed 는 마지막 날짜만 남아 지난 날이 빠진다 — 그래서 늘 1 로 보였다(외부 리뷰 12-13).
+    // 날마다 쌓는 커리큘럼 연속 기록과 견줘 큰 쪽을 쓴다.
+    try {
+      final cs = CurriculumService.instance;
+      await cs.ensureLoaded();
+      final c = cs.state.streakShown(cs.today);
+      if (c > streak) streak = c;
+    } catch (_) {}
     // 이번 주 (월요일 시작)
     final monday = todayDate.subtract(Duration(days: todayDate.weekday - 1));
     final week = List.generate(7, (i) {

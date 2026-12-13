@@ -32,7 +32,7 @@ class UsagePages {
   static const refundUrl = 'https://talkverse.uk/refund/';
 
   /// 「내 정보」의 한 줄(한국어 원문 — 화면에서 trf 로 감싼다). 숫자는 서버 rule.none_from 이 있으면 그것.
-  static const refundLineKo = '유료 화면의 {0}% 이상을 열람하면 환불되지 않습니다';
+  static const refundLineKo = '환불은 구입한 스토어(App Store · Google Play)의 정책에 따릅니다.'; // 외부 리뷰 12-13 — 30% 문구 뺌
 
   /// 결제 화면(이용권 사는 화면)의 한 줄 — 앱 안 결제 환불은 스토어가 정한다(사용자 확정 11-28, uk 전달).
   static const storeNoticeKo = '환불 심사 때 이용 기록이 스토어에 제공될 수 있습니다.';

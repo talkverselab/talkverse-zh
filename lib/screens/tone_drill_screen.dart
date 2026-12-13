@@ -6,6 +6,8 @@ import '../core/tr_text.dart';
 import 'package:talkverse_pitch/talkverse_pitch.dart';
 
 import '../core/l10n.dart';
+import '../services/speech_service.dart' show micUnavailable;
+import '../core/platform.dart' show openAppSettings;
 import '../core/theme.dart';
 import '../services/dialogue_audio.dart';
 import '../services/pitch_coach.dart';
@@ -283,7 +285,7 @@ class _ToneRoundScreenState extends State<ToneRoundScreen> {
   Future<bool> _mic() async {
     if (await ToneAnalyzer.instance.hasPermission()) return true;
     if (mounted) {
-      ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(tr('마이크 권한이 필요해요.')), backgroundColor: AppColors.zhuHongDeep));
+      ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(micUnavailable()), backgroundColor: AppColors.zhuHongDeep, duration: const Duration(seconds: 8), action: SnackBarAction(label: tr('설정 열기'), textColor: Colors.white, onPressed: openAppSettings)));
     }
     return false;
   }

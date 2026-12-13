@@ -8,6 +8,8 @@ import '../services/tone_analyzer.dart';
 import '../services/tts_service.dart';
 import '../widgets/chinese_decor.dart';
 import '../core/l10n.dart';
+import '../services/speech_service.dart' show micUnavailable;
+import '../core/platform.dart' show openAppSettings;
 
 /// 성조 연습 — 목표 성조를 듣고 따라 말하면 피치 곡선을 추적해 4성 판정.
 class TonePracticeScreen extends StatefulWidget {
@@ -53,8 +55,7 @@ class _TonePracticeScreenState extends State<TonePracticeScreen> {
     final ok = await ToneAnalyzer.instance.hasPermission();
     if (!ok) {
       if (!mounted) return;
-      ScaffoldMessenger.of(context).showSnackBar(SnackBar(
-          content: Text(tr('마이크 권한이 필요해요.')), backgroundColor: AppColors.zhuHongDeep));
+      ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(micUnavailable()), backgroundColor: AppColors.zhuHongDeep, duration: const Duration(seconds: 8), action: SnackBarAction(label: tr('설정 열기'), textColor: Colors.white, onPressed: openAppSettings)));
       return;
     }
     setState(() {

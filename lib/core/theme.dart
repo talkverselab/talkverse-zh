@@ -71,7 +71,10 @@ class AppFonts {
   static String get zh => fontName('NotoSansSC');
   static String get glyph => fontName('LXGWWenKai');
   static String get pinyin => fontName('NotoSans');
-  static List<String> get fallback => [zh];
+  /// 화면 언어가 일본어인가(embed 가 MaterialApp 을 그리기 전에 정함). 일본어 화면에서는 설명 속 한자가 중국식(간체 글꼴) 모양으로
+  /// 나오지 않게 중국어 글꼴을 대체 글꼴에서 빼고 아이폰은 히라기노(일본어 시스템 글꼴), 안드로이드는 시스템 대체 글꼴로 그린다(외부 리뷰 12-13). 중국어 본문은 zh 글꼴을 직접 쓴다.
+  static bool jaUi = false;
+  static List<String> get fallback => jaUi ? const ['Hiragino Sans', 'Hiragino Kaku Gothic ProN'] : [zh];
 
   // 크기 표(논리 픽셀)
   static const double glyphBig = 60; // 팝업·한자 배우기 큰 자형

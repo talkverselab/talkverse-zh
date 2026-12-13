@@ -4,6 +4,14 @@ import 'package:speech_to_text/speech_recognition_error.dart';
 import 'package:speech_to_text/speech_recognition_result.dart';
 import 'package:speech_to_text/speech_to_text.dart';
 
+import '../core/l10n.dart';
+import '../core/platform.dart' show isIOS;
+
+/// 마이크·음성 인식을 못 쓸 때 안내(아이폰·안드로이드를 나눔, 외부 리뷰 12-13).
+String micUnavailable() => isIOS
+    ? tr('마이크나 음성 인식을 쓸 수 없어요. 설정에서 이 앱의 마이크·음성 인식을 켜 주세요.')
+    : tr('마이크나 음성 인식을 쓸 수 없어요. 설정에서 이 앱의 마이크 권한을 켜고, Google 음성 서비스가 설치돼 있는지 확인해 주세요.');
+
 /// speech_to_text (BSD-3) 래퍼 — Android SpeechRecognizer zh-CN 스트리밍.
 ///
 /// - [listen] 은 마이크가 실제로 열린 뒤 완료되므로, 완료 직후 타이머를 시작하면
@@ -28,7 +36,7 @@ class SpeechService {
 
   /// 1회 초기화 (마이크 권한 요청 포함). 실패 시 false.
   Future<bool> init() async {
-    if (_available != null) return _available!;
+    if (_available == true) return true; // 실패는 기억하지 않는다 — 설정에서 허락을 켜고 돌아오면 다시 확인(외부 리뷰 12-13)
     try {
       final ok = await _stt.initialize(
         onError: (SpeechRecognitionError e) => _lastError = e.errorMsg,

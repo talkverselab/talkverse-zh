@@ -3,6 +3,8 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
+import 'platform.dart' show avoidDisplayFeatures;
+
 /// 갤럭시(Android)·아이폰(iOS) 두 기기에서 화면이 같게 보이도록 맞추는 공통 규칙.
 ///
 /// - 세로 고정: 두 폰 모두 세로로만 쓴다 (가로 회전 시 레이아웃 깨짐 방지).
@@ -42,7 +44,7 @@ class PlatformUi {
     final clamped = scaled.clamp(minTextScale, maxTextScale);
     return MediaQuery(
       data: mq.copyWith(textScaler: TextScaler.linear(clamped)),
-      child: child ?? const SizedBox.shrink(),
+      child: Builder(builder: (c) => avoidDisplayFeatures(c, child ?? const SizedBox.shrink())), // 듀오 가림 비키기(외부 리뷰 12-13)
     );
   }
 }

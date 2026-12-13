@@ -25,6 +25,12 @@ import 'services/learner_prefs.dart';
 import 'services/script_sync.dart';
 import 'services/shared_hanja_service.dart';
 import 'usage_log.dart';
+import 'core/platform.dart' show appPauseHooks;
+import 'services/audio_service.dart';
+import 'services/dialogue_audio.dart';
+import 'services/speech_service.dart';
+import 'services/tone_analyzer.dart';
+import 'services/tts_service.dart';
 
 export 'core/embed_env.dart' show embedded;
 export 'data/purchase.dart' show Purchase;
@@ -48,13 +54,21 @@ Future<void> embedInit({bool standalone = false}) async {
   embedded = !standalone;
   WidgetsFlutterBinding.ensureInitialized();
   appDb = AppDatabase();
-  await SeedLoader(appDb).seedIfNeeded();
-  await KoReadingPrefs.load();
-  await AppLangPrefs.load();
-  await ReviewService.instance.load(); // 라이트너 복습 기록
-  await LearnerPrefs.load(); // 학습자 이름·성별 → 회화 「나」
-  await AchievementService.instance.load();
-  await Entitlement.load();
+  // 준비 작업 하나가 실패해도 시작 화면에 멈추지 않고 기본값으로 연다(외부 리뷰 12-13)
+  Future<void> step(Future<void> Function() f) async {
+    try {
+      await f().timeout(const Duration(seconds: 20));
+    } catch (e) {
+      debugPrint('embedInit step failed: $e');
+    }
+  }
+  await step(() => SeedLoader(appDb).seedIfNeeded());
+  await step(KoReadingPrefs.load);
+  await step(AppLangPrefs.load);
+  await step(ReviewService.instance.load); // 라이트너 복습 기록
+  await step(LearnerPrefs.load); // 학습자 이름·성별 → 회화 「나」
+  await step(AchievementService.instance.load);
+  await step(Entitlement.load);
   Account.load(); // Talkverse ID(선택) — 저장된 로그인 표시 + 뒤에서 토큰 갱신(기다리지 않음)
   // 화면 열람 기록(환불 규정 열람률, uk 규격 11-28) — 학습 화면을 열 때 UsagePages.view, 앱이 뒤로 가면 보낸다. 실패해도 앱에 영향 없음.
   int? build;
@@ -62,7 +76,18 @@ Future<void> embedInit({bool standalone = false}) async {
     build = int.tryParse((await PackageInfo.fromPlatform()).buildNumber);
   } catch (_) {}
   UsageLog.init(lang: Entitlement.lang, token: Account.accessToken, appBuild: build);
-  AppLifecycleListener(onPause: () => unawaited(UsageLog.flush()));
+  // 앱이 뒤로 가면 기록을 보내고, 재생 중인 소리·영상·마이크를 멈춘다(외부 리뷰 12-13)
+  AppLifecycleListener(onPause: () {
+    unawaited(UsageLog.flush());
+    for (final f in <Future<void> Function()>[TtsService.instance.stop, AudioService.instance.stop, DialogueAudio.instance.stop, SpeechService.instance.cancel, ToneAnalyzer.instance.cancel]) {
+      unawaited(f().catchError((_) {}));
+    }
+    for (final h in [...appPauseHooks]) {
+      try {
+        h();
+      } catch (_) {}
+    }
+  });
   Purchase.ownStream = standalone;
   // 가격·상품 ID = Talkverse 공통(2026-11-09 사용자 최종 확정, ~/talkverse/PRICING.md — 앱 정가/할인가 30%). 스토어 등록은 사용자(docs/STORE_PRODUCTS.md).
   unawaited(Purchase.configure(Entitlement.lang, const [
@@ -82,7 +107,8 @@ Future<void> embedInit({bool standalone = false}) async {
     await ScriptSync.instance.refresh().timeout(ScriptSync.startupWait);
   } catch (_) {}
   // 그림(장면 컷·단어 그림)·회화 음성 기기 내려받기: 버전이 다르면 로딩 화면에서 받고 시작(2026-11-04). 태블릿(짧은 변 600 이상)은 큰 컷.
-  _syncFirst = await ContentSync.instance.init(large: _isLargeScreen(), female: LearnerPrefs.isFemale);
+  // 그림 목록을 끝없이 기다리지 않는다 — 10초가 넘으면 내려받기 화면 없이 연다(외부 리뷰 12-13)
+  _syncFirst = await ContentSync.instance.init(large: _isLargeScreen(), female: LearnerPrefs.isFemale).timeout(const Duration(seconds: 10), onTimeout: () => false).catchError((_) => false);
   // 한자 공용 DB(발음부·외우는 방법·GIF·쓰기 범위) — 화면을 막지 않고 뒤에서 받는다.
   unawaited(
     SharedHanjaService.instance.syncIfStale().then((changed) {
@@ -117,6 +143,7 @@ class ChineseUniverseApp extends StatelessWidget {
       valueListenable: AppLangPrefs.lang,
       builder: (context, lang, _) {
         ReviewText.en = lang != AppLang.ko; // 공용 복습 화면 문구: 한국어 외에는 영어
+        AppFonts.jaUi = lang == AppLang.ja; // 일본어 화면은 일본어 한자 모양으로(theme.dart)
         return MaterialApp(
           key: ValueKey(lang),
           title: tr('중국어유니버스'),

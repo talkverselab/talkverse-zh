@@ -283,6 +283,8 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen>
   Prefs? _prefs;
   bool _showHint = true;
   bool _sttReady = true;
+  bool _intro = false; // 처음 한 번: 마이크를 쓰는 이유 + 시작 단추를 먼저(외부 리뷰 12-13)
+  static const _kIntroSeen = 'speak_mic_intro_seen';
 
   int _index = 0;
   _Phase _phase = _Phase.preview;
@@ -312,15 +314,53 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen>
   Future<void> _init() async {
     _prefs = await Prefs.getInstance();
     _showHint = _prefs!.getBool(_kShowHint) ?? true;
-    _sttReady = await SpeechService.instance.init();
-    if (!mounted) return;
-    setState(() {});
-    if (!_sttReady) {
-      _snack(tr('음성 인식을 사용할 수 없어요. 마이크 권한과 Google 음성 서비스를 확인하세요.'));
+    if (!(_prefs!.getBool(_kIntroSeen) ?? false)) {
+      if (mounted) setState(() => _intro = true);
       return;
     }
+    await _begin();
+  }
+
+  /// 허락 확인 → 시작. 화면에 들어올 때마다·「다시 확인」 때마다 새로 묻는다(설정에서 켜고 돌아온 경우).
+  Future<void> _begin() async {
+    await _prefs?.setBool(_kIntroSeen, true);
+    _sttReady = await SpeechService.instance.init();
+    if (!mounted) return;
+    setState(() => _intro = false);
+    if (!_sttReady) return; // 화면에 남는 안내(_micBlocked)를 보인다
     _startSentence();
   }
+
+  Widget _introBody() => Center(
+        child: SingleChildScrollView(
+          padding: const EdgeInsets.all(24),
+          child: Column(mainAxisSize: MainAxisSize.min, children: [
+            const Icon(Icons.mic_none, size: 56, color: AppColors.zhuHong),
+            const SizedBox(height: 14),
+            Text(tr('마이크로 말한 문장을 듣고 맞았는지 확인해요.'), textAlign: TextAlign.center, style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w800, color: AppColors.mo)),
+            const SizedBox(height: 8),
+            Text(tr('음성 인식은 기기의 음성 인식 서비스(Apple·Google)를 써요. 시작을 누르면 마이크 허락을 물어요.'), textAlign: TextAlign.center, style: const TextStyle(fontSize: 13, height: 1.45, color: AppColors.moLight)),
+            const SizedBox(height: 18),
+            FilledButton(onPressed: _begin, child: Text(tr('시작'))),
+          ]),
+        ),
+      );
+
+  Widget _micBlocked() => Center(
+        child: Padding(
+          padding: const EdgeInsets.all(24),
+          child: Column(mainAxisSize: MainAxisSize.min, children: [
+            const Icon(Icons.mic_off, size: 48, color: AppColors.zhuHong),
+            const SizedBox(height: 12),
+            Text(micUnavailable(), textAlign: TextAlign.center, style: const TextStyle(fontSize: 14, height: 1.45, color: AppColors.mo, fontWeight: FontWeight.w600)),
+            const SizedBox(height: 16),
+            Wrap(spacing: 10, runSpacing: 8, alignment: WrapAlignment.center, children: [
+              FilledButton(onPressed: openAppSettings, child: Text(tr('설정 열기'))),
+              OutlinedButton(onPressed: _begin, child: Text(tr('다시 확인'))),
+            ]),
+          ]),
+        ),
+      );
 
   @override
   void dispose() {
@@ -438,12 +478,6 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen>
     _startSentence();
   }
 
-  void _snack(String msg) {
-    ScaffoldMessenger.of(context).showSnackBar(
-      SnackBar(content: Text(msg), backgroundColor: AppColors.zhuHongDeep),
-    );
-  }
-
   Future<void> _toggleHint() async {
     setState(() => _showHint = !_showHint);
     await _prefs?.setBool(_kShowHint, _showHint);
@@ -451,8 +485,35 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen>
 
   // ── UI ────────────────────────────────────────────────────────
 
+  bool get _active => !_intro && _sttReady && _phase != _Phase.batchDone && _phase != _Phase.allDone;
+
+  /// 연습 중 뒤로 가기 — 바로 나가지 않고 묻는다(외부 리뷰 12-13, 진행 중 화면 PopScope).
+  Future<void> _askLeave() async {
+    final leave = await showDialog<bool>(
+      context: context,
+      builder: (c) => AlertDialog(
+        content: Text(tr('연습을 그만두고 나갈까요?')),
+        actions: [
+          TextButton(onPressed: () => Navigator.pop(c, false), child: Text(tr('계속하기'))),
+          TextButton(onPressed: () => Navigator.pop(c, true), child: Text(tr('나가기'))),
+        ],
+      ),
+    );
+    if (leave == true && mounted) Navigator.of(context).pop();
+  }
+
   @override
   Widget build(BuildContext context) {
+    return PopScope(
+      canPop: !_active,
+      onPopInvokedWithResult: (didPop, _) {
+        if (!didPop) _askLeave();
+      },
+      child: _scaffold(context),
+    );
+  }
+
+  Widget _scaffold(BuildContext context) {
     return Scaffold(
       backgroundColor: AppColors.xuanZhi,
       appBar: AppBar(
@@ -469,7 +530,7 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen>
       body: SafeArea(
         // 아이폰 홈 표시줄·갤럭시 제스처 바 아래로 내용이 깔리지 않게
         top: false,
-        child: switch (_phase) {
+        child: _intro ? _introBody() : !_sttReady ? _micBlocked() : switch (_phase) {
           _Phase.batchDone => _batchSummary(final_: false),
           _Phase.allDone => _batchSummary(final_: true),
           _ => _testBody(),
