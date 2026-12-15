@@ -76,11 +76,11 @@
 "dialogues/R1/life/r1_life_n29.json": "c337862c6d1a",
 "dialogues/R1/life/r1_life_n30.json": "fd654eaddaed",
 "dialogues/R1/life/r1_life_n31.json": "8f887e36d15d",
-"dialogues/R1/life/tv_01.json": "f29849640743",
-"dialogues/R1/life/tv_02.json": "539a47b78522",
-"dialogues/R1/life/tv_03.json": "fb2b93455de5",
-"dialogues/R1/life/tv_04.json": "6587b122b360",
-"dialogues/R1/life/tv_05.json": "628e519d4912",
+"dialogues/R1/life/tv_01.json": "65077ce5c3cb",
+"dialogues/R1/life/tv_02.json": "3786075bdc9d",
+"dialogues/R1/life/tv_03.json": "130fd6cb4e97",
+"dialogues/R1/life/tv_04.json": "81d271c756b3",
+"dialogues/R1/life/tv_05.json": "0aa362fa24fb",
 "dialogues/R1/love/r1_love_a1.json": "cd5ada2be7e5",
 "dialogues/R1/love/r1_love_a10.json": "8841e993f3db",
 "dialogues/R1/love/r1_love_a11.json": "2d064160dd7c",
@@ -365,5 +365,5 @@
 "sentences/zh_l0_sentences.json": "e9d1c1059256",
 "topics/topics_zh.json": "6ad5866ec92d"
 },
-"rev": 32
+"rev": 33
 }
