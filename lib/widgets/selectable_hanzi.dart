@@ -402,7 +402,7 @@ class _ChunkInfoSheetState extends State<_ChunkInfoSheet> {
                                   border: Border.all(color: AppColors.jin),
                                 ),
                                 child: Text(
-                                  '声旁 $phon →',
+                                  '声旁 $phon $arrowFwd',
                                   style: const TextStyle(
                                     fontSize: 9,
                                     fontWeight: FontWeight.w800,

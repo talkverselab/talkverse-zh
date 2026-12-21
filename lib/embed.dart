@@ -152,7 +152,11 @@ class ChineseUniverseApp extends StatelessWidget {
           darkTheme: AppTheme.dark(),
           themeMode: ThemeMode.light,
           // 갤럭시·아이폰 글자 배율을 같은 범위로 (PlatformUi 참고)
-          builder: PlatformUi.clampTextScale,
+          // 아랍어·페르시아어 화면은 오른쪽에서 왼쪽으로(12-13) — 대화상자·메뉴도 이 아래라 함께 바뀐다
+          builder: (c, child) => Directionality(
+            textDirection: lang.rtl ? TextDirection.rtl : TextDirection.ltr,
+            child: PlatformUi.clampTextScale(c, child),
+          ),
           // 처음 켤 때: 내용 내려받기 → 화면 언어 고르기 → 홈(전 언어 공통 순서, 12-08). 언어를 고르면 앱이 그 언어로 다시 뜨는데
           // 내려받기 화면은 이미 지났으므로 바로 홈으로 간다.
           home: syncFirst && !syncScreenPassed ? const SyncScreen(next: _LangGate()) : const _LangGate(),
