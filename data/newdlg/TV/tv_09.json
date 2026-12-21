@@ -1,0 +1,159 @@
+{
+ "id": "tv_09",
+ "title": "了 필수 다이얼로그 · 다 왔어!",
+ "scene": "주말, 친구 小杰와 산에 온 학습자. 걸은 지 십 분 만에 투덜대기 시작한다.",
+ "register": "casual",
+ "goal": "了 하나로 끝난 일(吃了·喝了)과 바뀐 상태(累了·饿了·下雨了·到了), 不…了·别…了",
+ "speakers": {
+  "A": "{name}",
+  "B": "小杰"
+ },
+ "keys": [
+  {
+   "zh": "累了",
+   "pinyin": "lèi le",
+   "ko": "지쳤다",
+   "when": "상태가 바뀌었을 때: 饿了, 渴了, 下雨了"
+  },
+  {
+   "zh": "吃了",
+   "pinyin": "chī le",
+   "ko": "먹었다",
+   "when": "끝난 일: 喝了, 走了十分钟"
+  },
+  {
+   "zh": "到了",
+   "pinyin": "dào le",
+   "ko": "도착했다",
+   "when": "목적지에 닿았을 때"
+  },
+  {
+   "zh": "不走了",
+   "pinyin": "bù zǒu le",
+   "ko": "더는 안 걷는다",
+   "when": "不…了 = 이제 그만"
+  }
+ ],
+ "level": "L1",
+ "series": "토크버스 필수 회화",
+ "by": "claude fable 2026-12-21 (외부 검수 반영, 사용자 확정 전)",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "小杰，我累了。",
+   "pinyin": "Xiǎo Jié, wǒ lèi le.",
+   "ko": "샤오제, 나 지쳤어.",
+   "en": "Xiao Jie, I'm tired.",
+   "emotion": "sad"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "zh": "才走了十分钟，你就累了？",
+   "pinyin": "Cái zǒu le shí fēnzhōng, nǐ jiù lèi le?",
+   "ko": "겨우 십 분 걸었는데 벌써 지쳤어?",
+   "en": "We've only walked ten minutes and you're already tired?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "我饿了。面包呢？",
+   "pinyin": "Wǒ è le. Miànbāo ne?",
+   "ko": "배고파졌어. 빵은?",
+   "en": "I'm hungry. Where's the bread?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "zh": "面包你已经吃了。",
+   "pinyin": "Miànbāo nǐ yǐjīng chī le.",
+   "ko": "빵은 네가 이미 먹었어.",
+   "en": "You already ate the bread.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "那我渴了。水呢？",
+   "pinyin": "Nà wǒ kě le. Shuǐ ne?",
+   "ko": "그럼 목말라. 물은?",
+   "en": "Then I'm thirsty. Where's the water?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "zh": "水你也喝了。两瓶都喝了。",
+   "pinyin": "Shuǐ nǐ yě hē le. Liǎng píng dōu hē le.",
+   "ko": "물도 네가 마셨어. 두 병 다 마셨어.",
+   "en": "You drank the water, too. Both bottles.",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "啊，下雨了！我们回去吧。",
+   "pinyin": "À, xià yǔ le! Wǒmen huíqu ba.",
+   "ko": "어, 비 온다! 우리 돌아가자.",
+   "en": "Oh, it's raining! Let's go back.",
+   "emotion": "excited"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "zh": "没下雨。是你出汗了。",
+   "pinyin": "Méi xià yǔ. Shì nǐ chū hàn le.",
+   "ko": "비 안 와. 네가 땀 난 거야.",
+   "en": "It's not raining. You're just sweating.",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "zh": "我不想走了。真的不走了！",
+   "pinyin": "Wǒ bù xiǎng zǒu le. Zhēn de bù zǒu le!",
+   "ko": "나 이제 걷기 싫어. 진짜 더는 안 걸어!",
+   "en": "I don't want to walk anymore. I'm really done walking!",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "zh": "好了好了，别说了。我们到了。",
+   "pinyin": "Hǎo le hǎo le, bié shuō le. Wǒmen dào le.",
+   "ko": "됐어 됐어, 그만 말해. 우리 다 왔어.",
+   "en": "Okay, okay, stop it. We're here.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "zh": "到了？到山顶了？太好了！",
+   "pinyin": "Dào le? Dào shāndǐng le? Tài hǎo le!",
+   "ko": "다 왔어? 정상에 온 거야? 너무 좋다!",
+   "en": "We're here? At the top? Great!",
+   "emotion": "excited"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "zh": "不，到山下了。现在开始爬山。",
+   "pinyin": "Bù, dào shān xià le. Xiànzài kāishǐ pá shān.",
+   "ko": "아니, 산 아래에 도착한 거야. 이제부터 등산 시작이야.",
+   "en": "No, we're at the foot of the mountain. Now we start climbing.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "zh": "……那我回家了。再见！",
+   "pinyin": "…Nà wǒ huí jiā le. Zàijiàn!",
+   "ko": "…그럼 난 집에 갈게. 안녕!",
+   "en": "…Then I'm going home. Bye!",
+   "emotion": "flustered"
+  }
+ ]
+}

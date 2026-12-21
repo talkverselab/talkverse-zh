@@ -1,0 +1,192 @@
+{
+ "id": "tv_07",
+ "title": "양사 필수 다이얼로그 · 친구 한 마리",
+ "scene": "주말 벼룩시장. 뭐든 个로 세는 학습자를 좌판 주인이 하나하나 고쳐 준다.",
+ "register": "polite",
+ "goal": "세는 말은 물건마다 다르다: 一本书, 一条裤子, 一张桌子, 一只猫, 사람은 一个人",
+ "speakers": {
+  "A": "{name}",
+  "B": "老板"
+ },
+ "keys": [
+  {
+   "zh": "本",
+   "pinyin": "běn",
+   "ko": "권",
+   "when": "책·공책을 셀 때: 一本书"
+  },
+  {
+   "zh": "条",
+   "pinyin": "tiáo",
+   "ko": "벌·줄기",
+   "when": "길고 가는 것: 一条裤子"
+  },
+  {
+   "zh": "张",
+   "pinyin": "zhāng",
+   "ko": "장·개",
+   "when": "넓고 평평한 것: 一张桌子, 一张票"
+  },
+  {
+   "zh": "只",
+   "pinyin": "zhī",
+   "ko": "마리",
+   "when": "작은 동물: 一只猫, 一只狗"
+  },
+  {
+   "zh": "个",
+   "pinyin": "gè",
+   "ko": "명·개",
+   "when": "사람과 그 밖의 많은 것: 一个人, 一个朋友"
+  }
+ ],
+ "level": "L1",
+ "series": "토크버스 필수 회화",
+ "by": "claude fable 2026-12-21 (외부 검수 반영, 사용자 확정 전)",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "老板，我要这个书。",
+   "pinyin": "Lǎobǎn, wǒ yào zhège shū.",
+   "ko": "사장님, 이 책(这个书) 주세요.",
+   "en": "Excuse me, I'll take this book (\"zhège shū\").",
+   "emotion": "neutral"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "zh": "书要说“本”。这本书，一本书。",
+   "pinyin": "Shū yào shuō \"běn\". Zhè běn shū, yì běn shū.",
+   "ko": "책은 '本'이라고 해야 해요. 这本书, 一本书(책 한 권).",
+   "en": "For books you say \"běn\". Zhè běn shū, yì běn shū (one book).",
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "zh": "一本书。那个裤子呢？",
+   "pinyin": "Yì běn shū. Nàge kùzi ne?",
+   "ko": "책 한 권. 저 바지(那个裤子)는요?",
+   "en": "One book. What about those pants (\"nàge kùzi\")?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "zh": "裤子用“条”。一条裤子。",
+   "pinyin": "Kùzi yòng \"tiáo\". Yì tiáo kùzi.",
+   "ko": "바지는 '条'예요. 一条裤子(바지 한 벌).",
+   "en": "Pants take \"tiáo\". Yì tiáo kùzi (one pair of pants).",
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "一条裤子。这个桌子多少钱？",
+   "pinyin": "Yì tiáo kùzi. Zhège zhuōzi duōshao qián?",
+   "ko": "바지 한 벌. 이 탁자(这个桌子)는 얼마예요?",
+   "en": "One pair of pants. How much is this table (\"zhège zhuōzi\")?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "zh": "桌子用“张”。一张桌子，五十块。",
+   "pinyin": "Zhuōzi yòng \"zhāng\". Yì zhāng zhuōzi, wǔshí kuài.",
+   "ko": "탁자는 '张'이에요. 一张桌子(탁자 하나), 50콰이요.",
+   "en": "Tables take \"zhāng\". Yì zhāng zhuōzi (one table), fifty kuai.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "一张桌子。那个猫也卖吗？",
+   "pinyin": "Yì zhāng zhuōzi. Nàge māo yě mài ma?",
+   "ko": "탁자 하나. 저 고양이(那个猫)도 팔아요?",
+   "en": "One table. Is that cat (\"nàge māo\") for sale, too?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "zh": "猫用“只”，一只猫。它不卖，它是我的猫！",
+   "pinyin": "Māo yòng \"zhī\", yì zhī māo. Tā bú mài, tā shì wǒ de māo!",
+   "ko": "고양이는 '只', 一只猫(고양이 한 마리)예요. 얘는 안 팔아요, 제 고양이예요!",
+   "en": "Cats take \"zhī\", yì zhī māo (one cat). It's not for sale. It's my cat!",
+   "emotion": "surprised"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "zh": "本、条、张、只……那什么用“个”？",
+   "pinyin": "Běn, tiáo, zhāng, zhī… nà shénme yòng \"gè\"?",
+   "ko": "本, 条, 张, 只… 그럼 '个'는 뭐에 써요?",
+   "en": "Běn, tiáo, zhāng, zhī… then what takes \"gè\"?",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "zh": "人啊。一个人，两个人，一个朋友。",
+   "pinyin": "Rén a. Yí ge rén, liǎng ge rén, yí ge péngyou.",
+   "ko": "사람이죠. 一个人(한 명), 两个人(두 명), 一个朋友(친구 한 명).",
+   "en": "People. Yí ge rén (one person), liǎng ge rén (two people), yí ge péngyou (one friend).",
+   "emotion": "neutral"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "zh": "明白了！我买一本书、一条裤子、一张桌子。",
+   "pinyin": "Míngbai le! Wǒ mǎi yì běn shū, yì tiáo kùzi, yì zhāng zhuōzi.",
+   "ko": "알겠어요! 책 한 권, 바지 한 벌, 탁자 하나 살게요.",
+   "en": "Got it! I'll buy one book, one pair of pants and one table.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "zh": "好。这么多东西，你一个人能拿吗？",
+   "pinyin": "Hǎo. Zhème duō dōngxi, nǐ yí ge rén néng ná ma?",
+   "ko": "좋아요. 이렇게 많은데 혼자서 들 수 있어요?",
+   "en": "Okay. That's a lot. Can you carry it all by yourself?",
+   "emotion": "worried"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "zh": "没问题，我有一只朋友。",
+   "pinyin": "Méi wèntí, wǒ yǒu yì zhī péngyou.",
+   "ko": "문제없어요, 저 친구 '한 마리' 있어요.",
+   "en": "No problem. I have one friend (\"yì zhī péngyou\").",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "zh": "又错了！朋友是“一个”！",
+   "pinyin": "Yòu cuò le! Péngyou shì \"yí ge\"!",
+   "ko": "또 틀렸네! 친구는 '一个'라니까요!",
+   "en": "Wrong again! A friend is \"yí ge\"!",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "zh": "没错。我的朋友是一只狗。",
+   "pinyin": "Méi cuò. Wǒ de péngyou shì yì zhī gǒu.",
+   "ko": "안 틀렸어요. 제 친구는 개 한 마리예요.",
+   "en": "It's not wrong. My friend is a dog.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "zh": "……狗能拿桌子吗？",
+   "pinyin": "…Gǒu néng ná zhuōzi ma?",
+   "ko": "…개가 탁자를 들 수 있어요?",
+   "en": "…Can a dog carry a table?",
+   "emotion": "tsukkomi"
+  }
+ ]
+}

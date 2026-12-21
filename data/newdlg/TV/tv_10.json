@@ -1,0 +1,189 @@
+{
+ "id": "tv_10",
+ "title": "호칭 필수 다이얼로그 · 아주머니 아니에요",
+ "scene": "재래시장. 학습자가 친구 小美와 장을 보며 상인들을 부른다. 채소를 파는 젊은 여자, 달걀을 파는 예순 살 아저씨, 배추를 파는 예순쯤의 아주머니.",
+ "register": "casual",
+ "goal": "모르는 사람을 부르는 말: 美女·帅哥, 叔叔·阿姨, 그리고 姐",
+ "speakers": {
+  "A": "{name}",
+  "B": "小美",
+  "C": "女老板",
+  "D": "大叔",
+  "E": "大姐"
+ },
+ "keys": [
+  {
+   "zh": "美女",
+   "pinyin": "měinǚ",
+   "ko": "(젊은 여자를 부르는 말) 저기요",
+   "when": "가게·길에서 여자를 부를 때. 뜻은 미녀"
+  },
+  {
+   "zh": "帅哥",
+   "pinyin": "shuàigē",
+   "ko": "(젊은 남자를 부르는 말) 저기요",
+   "when": "가게·길에서 남자를 부를 때. 뜻은 미남"
+  },
+  {
+   "zh": "叔叔 / 阿姨",
+   "pinyin": "shūshu / āyí",
+   "ko": "아저씨 / 아주머니",
+   "when": "부모님 또래의 어른을 부를 때"
+  },
+  {
+   "zh": "姐",
+   "pinyin": "jiě",
+   "ko": "언니·누나",
+   "when": "나이가 조금 많은 여자를 친근하게 부를 때"
+  }
+ ],
+ "level": "L2",
+ "series": "토크버스 필수 회화",
+ "by": "claude fable 2026-12-21 (외부 검수 반영, 사용자 확정 전)",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "zh": "阿姨，西红柿多少钱？",
+   "pinyin": "Āyí, xīhóngshì duōshao qián?",
+   "ko": "아주머니, 토마토 얼마예요?",
+   "en": "Auntie, how much are the tomatoes?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 2,
+   "speaker": "C",
+   "zh": "阿姨？我才二十五岁！",
+   "pinyin": "Āyí? Wǒ cái èrshíwǔ suì!",
+   "ko": "아주머니요? 저 겨우 스물다섯 살이에요!",
+   "en": "Auntie? I'm only twenty-five!",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "zh": "年轻的女生要叫“美女”，男生叫“帅哥”。",
+   "pinyin": "Niánqīng de nǚshēng yào jiào \"měinǚ\", nánshēng jiào \"shuàigē\".",
+   "ko": "젊은 여자는 '美女(미녀)', 남자는 '帅哥(미남)'라고 불러야 해.",
+   "en": "Call a young woman \"měinǚ\" (beauty) and a young man \"shuàigē\" (handsome).",
+   "emotion": "amused"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "zh": "对不起，美女！西红柿多少钱？",
+   "pinyin": "Duìbuqǐ, měinǚ! Xīhóngshì duōshao qián?",
+   "ko": "죄송해요, 美女! 토마토 얼마예요?",
+   "en": "Sorry, měinǚ! How much are the tomatoes?",
+   "emotion": "flustered"
+  },
+  {
+   "num": 5,
+   "speaker": "C",
+   "zh": "这还差不多。四块一斤。",
+   "pinyin": "Zhè hái chàbuduō. Sì kuài yì jīn.",
+   "ko": "이제야 좀 낫네요. 한 근에 4콰이예요.",
+   "en": "That's more like it. Four kuai a jin.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "zh": "帅哥，鸡蛋怎么卖？",
+   "pinyin": "Shuàigē, jīdàn zěnme mài?",
+   "ko": "帅哥, 달걀 어떻게 팔아요?",
+   "en": "Shuàigē, how much are the eggs?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 7,
+   "speaker": "D",
+   "zh": "帅哥？我都六十了！叫我叔叔吧。",
+   "pinyin": "Shuàigē? Wǒ dōu liùshí le! Jiào wǒ shūshu ba.",
+   "ko": "帅哥? 나 벌써 예순이야! 아저씨라고 불러.",
+   "en": "Shuàigē? I'm already sixty! Call me Uncle.",
+   "emotion": "amused"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "zh": "年纪大的叫“叔叔”“阿姨”。",
+   "pinyin": "Niánjì dà de jiào \"shūshu\" \"āyí\".",
+   "ko": "나이 드신 분은 '叔叔(아저씨)', '阿姨(아주머니)'라고 불러.",
+   "en": "For older people, say \"shūshu\" (uncle) and \"āyí\" (auntie).",
+   "emotion": "neutral"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "zh": "明白了。阿姨，白菜多少钱？",
+   "pinyin": "Míngbai le. Āyí, báicài duōshao qián?",
+   "ko": "알겠어. 아주머니, 배추 얼마예요?",
+   "en": "Got it. Auntie, how much is the cabbage?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 10,
+   "speaker": "E",
+   "zh": "叫谁阿姨呢？叫姐！",
+   "pinyin": "Jiào shéi āyí ne? Jiào jiě!",
+   "ko": "누구더러 아주머니래? 언니라고 불러!",
+   "en": "Who are you calling Auntie? Call me Sis!",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "zh": "……美女，白菜多少钱？",
+   "pinyin": "…Měinǚ, báicài duōshao qián?",
+   "ko": "…美女, 배추 얼마예요?",
+   "en": "…Měinǚ, how much is the cabbage?",
+   "emotion": "flustered"
+  },
+  {
+   "num": 12,
+   "speaker": "E",
+   "zh": "哎，真会说话！白菜送你，葱也送你！",
+   "pinyin": "Āi, zhēn huì shuōhuà! Báicài sòng nǐ, cōng yě sòng nǐ!",
+   "ko": "아이고, 말 참 예쁘게 하네! 배추는 그냥 줄게, 파도 줄게!",
+   "en": "Oh, what a sweet talker! The cabbage is free, and the scallions, too!",
+   "emotion": "excited"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "zh": "小美，我明白了。女的都叫“美女”！",
+   "pinyin": "Xiǎo Měi, wǒ míngbai le. Nǚ de dōu jiào \"měinǚ\"!",
+   "ko": "샤오메이, 나 알았어. 여자는 다 '美女'라고 부르면 돼!",
+   "en": "Xiao Mei, I get it. Just call every woman \"měinǚ\"!",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "zh": "哈哈，对。那你怎么叫我？",
+   "pinyin": "Hāhā, duì. Nà nǐ zěnme jiào wǒ?",
+   "ko": "하하, 맞아. 그럼 나는 뭐라고 부를 거야?",
+   "en": "Haha, right. Then what do you call me?",
+   "emotion": "teasing"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "zh": "你？小美阿姨！",
+   "pinyin": "Nǐ? Xiǎo Měi āyí!",
+   "ko": "너? 샤오메이 아주머니!",
+   "en": "You? Auntie Xiao Mei!",
+   "emotion": "teasing"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "zh": "你说什么？！今天的菜你一个人拿！",
+   "pinyin": "Nǐ shuō shénme?! Jīntiān de cài nǐ yí ge rén ná!",
+   "ko": "뭐라고?! 오늘 장 본 건 너 혼자 들어!",
+   "en": "What did you say?! You're carrying all the groceries yourself today!",
+   "emotion": "shout"
+  }
+ ]
+}

@@ -1,0 +1,178 @@
+{
+ "id": "tv_06",
+ "title": "성조 필수 다이얼로그 · 물만두요, 잠 말고요",
+ "scene": "만둣집. 학습자가 친구 小美와 주문하는데, 성조가 틀릴 때마다 다른 말이 된다.",
+ "register": "casual",
+ "goal": "같은 소리도 성조가 다르면 다른 낱말: 水饺/睡觉, 汤/糖, 问/吻, 妈·麻·马·骂",
+ "speakers": {
+  "A": "{name}",
+  "B": "小美",
+  "C": "服务员"
+ },
+ "keys": [
+  {
+   "zh": "声调",
+   "pinyin": "shēngdiào",
+   "ko": "성조",
+   "when": "소리의 높낮이. 1성~4성, 틀리면 다른 낱말이 된다"
+  },
+  {
+   "zh": "水饺 / 睡觉",
+   "pinyin": "shuǐjiǎo / shuìjiào",
+   "ko": "물만두 / 잠을 자다",
+   "when": "3성·3성과 4성·4성"
+  },
+  {
+   "zh": "汤 / 糖",
+   "pinyin": "tāng / táng",
+   "ko": "국 / 설탕",
+   "when": "1성과 2성"
+  },
+  {
+   "zh": "问 / 吻",
+   "pinyin": "wèn / wěn",
+   "ko": "묻다 / 입 맞추다",
+   "when": "4성과 3성"
+  }
+ ],
+ "level": "L1",
+ "series": "토크버스 필수 회화",
+ "by": "claude fable 2026-12-21 (외부 검수 반영, 사용자 확정 전)",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "zh": "欢迎光临！想吃点儿什么？",
+   "pinyin": "Huānyíng guānglín! Xiǎng chī diǎnr shénme?",
+   "ko": "어서 오세요! 뭐 드시겠어요?",
+   "en": "Welcome! What would you like to eat?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "zh": "我想睡觉。",
+   "pinyin": "Wǒ xiǎng shuìjiào.",
+   "ko": "저는 자고 싶어요.",
+   "en": "I want to sleep.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "C",
+   "zh": "睡觉？这儿是饭馆，不能睡觉。",
+   "pinyin": "Shuìjiào? Zhèr shì fànguǎn, bù néng shuìjiào.",
+   "ko": "자요? 여긴 식당이라 못 자요.",
+   "en": "Sleep? This is a restaurant. You can't sleep here.",
+   "emotion": "surprised"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "zh": "哈哈，不是“睡觉”，是“水饺”！",
+   "pinyin": "Hāhā, bú shì \"shuìjiào\", shì \"shuǐjiǎo\"!",
+   "ko": "하하, '睡觉(자다)'가 아니라 '水饺(물만두)'야!",
+   "en": "Haha, not \"shuìjiào\" (sleep), it's \"shuǐjiǎo\" (dumplings)!",
+   "emotion": "teasing"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "对，水饺！再来一碗糖。",
+   "pinyin": "Duì, shuǐjiǎo! Zài lái yì wǎn táng.",
+   "ko": "맞아요, 물만두! 그리고 설탕 한 그릇 주세요.",
+   "en": "Right, dumplings! And a bowl of sugar.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "C",
+   "zh": "一碗糖？太甜了吧！",
+   "pinyin": "Yì wǎn táng? Tài tián le ba!",
+   "ko": "설탕 한 그릇요? 너무 달 텐데요!",
+   "en": "A bowl of sugar? That's way too sweet!",
+   "emotion": "surprised"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "zh": "是“汤”，一声。汤是喝的，糖是吃的。",
+   "pinyin": "Shì \"tāng\", yī shēng. Tāng shì hē de, táng shì chī de.",
+   "ko": "'汤(국)'이야, 1성. 汤은 마시는 거고, 糖(설탕)은 먹는 거야.",
+   "en": "It's \"tāng\" (soup), first tone. Tāng is for drinking, táng (sugar) is for eating.",
+   "emotion": "amused"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "zh": "汤，汤。声调太难了！",
+   "pinyin": "Tāng, tāng. Shēngdiào tài nán le!",
+   "ko": "탕, 탕. 성조 너무 어려워!",
+   "en": "Tāng, tāng. Tones are so hard!",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "zh": "慢慢来。跟我说：妈、麻、马、骂。",
+   "pinyin": "Mànmàn lái. Gēn wǒ shuō: mā, má, mǎ, mà.",
+   "ko": "천천히 해. 따라 해 봐. 妈(엄마), 麻(삼), 马(말), 骂(욕하다).",
+   "en": "Take it slow. Repeat after me: mā (mom), má (hemp), mǎ (horse), mà (scold).",
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "zh": "妈、麻、马、骂。……小美，我可以吻你吗？",
+   "pinyin": "Mā, má, mǎ, mà. …Xiǎo Měi, wǒ kěyǐ wěn nǐ ma?",
+   "ko": "마, 마, 마, 마. …샤오메이, 너한테 입 맞춰도 돼?",
+   "en": "Mā, má, mǎ, mà. …Xiao Mei, may I kiss you?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "zh": "啊？你、你说什么？",
+   "pinyin": "Á? Nǐ, nǐ shuō shénme?",
+   "ko": "어? 너, 너 뭐라고 했어?",
+   "en": "Huh? Wh-what did you say?",
+   "emotion": "flustered"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "zh": "我想吻你一个问题。",
+   "pinyin": "Wǒ xiǎng wěn nǐ yí ge wèntí.",
+   "ko": "너한테 질문 하나 '입 맞추고' 싶어.",
+   "en": "I want to \"kiss\" you a question.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "zh": "……那是“问”，四声！问和吻不一样！",
+   "pinyin": "…Nà shì \"wèn\", sì shēng! Wèn hé wěn bù yíyàng!",
+   "ko": "…그건 '问(묻다)'이야, 4성! 问이랑 吻(입 맞추다)은 달라!",
+   "en": "…That's \"wèn\" (ask), fourth tone! Wèn and wěn (kiss) are not the same!",
+   "emotion": "shout"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "zh": "啊，对不起！那我可以问你吗？",
+   "pinyin": "À, duìbuqǐ! Nà wǒ kěyǐ wèn nǐ ma?",
+   "ko": "아, 미안! 그럼 물어봐도 돼?",
+   "en": "Oh, sorry! Then may I ask you?",
+   "emotion": "flustered"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "zh": "问吧。……其实，说错了也没关系。",
+   "pinyin": "Wèn ba. …Qíshí, shuō cuò le yě méi guānxi.",
+   "ko": "물어봐. …사실, 틀리게 말해도 괜찮아.",
+   "en": "Go ahead. …Actually, it's okay if you say it wrong.",
+   "emotion": "shy"
+  }
+ ]
+}

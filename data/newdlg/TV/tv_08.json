@@ -1,0 +1,187 @@
+{
+ "id": "tv_08",
+ "title": "不와 没 필수 다이얼로그 · 안 먹어요? 아직 못 먹었어요!",
+ "scene": "친구 小美의 집에 처음 놀러 간 학습자. 小美의 어머니가 이것저것 묻는데, 不와 没를 자꾸 바꿔 말한다.",
+ "register": "polite",
+ "goal": "不吃(안 먹는다)와 没吃(아직 안 먹었다), 有의 부정은 언제나 没有",
+ "speakers": {
+  "A": "{name}",
+  "B": "小美",
+  "C": "阿姨"
+ },
+ "keys": [
+  {
+   "zh": "不吃",
+   "pinyin": "bù chī",
+   "ko": "안 먹는다",
+   "when": "먹기 싫거나 평소에 안 먹을 때: 我不吃辣"
+  },
+  {
+   "zh": "没吃",
+   "pinyin": "méi chī",
+   "ko": "(아직) 안 먹었다",
+   "when": "일어나지 않은 일: 我还没吃"
+  },
+  {
+   "zh": "没有",
+   "pinyin": "méiyǒu",
+   "ko": "없다",
+   "when": "有의 부정은 不有가 아니라 没有"
+  },
+  {
+   "zh": "对象",
+   "pinyin": "duìxiàng",
+   "ko": "사귀는 사람",
+   "when": "어른들이 자주 묻는 말: 你有对象吗？"
+  }
+ ],
+ "level": "L2",
+ "series": "토크버스 필수 회화",
+ "by": "claude fable 2026-12-21 (외부 검수 반영, 사용자 확정 전)",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "zh": "来，快坐！你吃饭了吗？",
+   "pinyin": "Lái, kuài zuò! Nǐ chī fàn le ma?",
+   "ko": "자, 어서 앉아! 밥은 먹었니?",
+   "en": "Come, sit down! Have you eaten?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "zh": "阿姨好！我不吃。",
+   "pinyin": "Āyí hǎo! Wǒ bù chī.",
+   "ko": "안녕하세요, 아주머니! 저 안 먹어요.",
+   "en": "Hello, Auntie! I won't eat.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "C",
+   "zh": "不吃？你不喜欢我做的菜吗？",
+   "pinyin": "Bù chī? Nǐ bù xǐhuan wǒ zuò de cài ma?",
+   "ko": "안 먹어? 내가 만든 음식이 싫으니?",
+   "en": "You won't eat? You don't like my cooking?",
+   "emotion": "sad"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "zh": "你想说“没吃”吧？“不吃”是不想吃。",
+   "pinyin": "Nǐ xiǎng shuō \"méi chī\" ba? \"Bù chī\" shì bù xiǎng chī.",
+   "ko": "'没吃(안 먹었다)'라고 하려던 거지? '不吃'는 먹기 싫다는 말이야.",
+   "en": "You meant \"méi chī\" (haven't eaten), right? \"Bù chī\" means you don't want to eat.",
+   "emotion": "amused"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "zh": "啊，对！阿姨，我没吃，还没吃！",
+   "pinyin": "À, duì! Āyí, wǒ méi chī, hái méi chī!",
+   "ko": "아, 맞아! 아주머니, 저 안 먹었어요, 아직 안 먹었어요!",
+   "en": "Oh, right! Auntie, I haven't eaten, not yet!",
+   "emotion": "flustered"
+  },
+  {
+   "num": 6,
+   "speaker": "C",
+   "zh": "哈哈，没吃就好。你吃辣吗？",
+   "pinyin": "Hāhā, méi chī jiù hǎo. Nǐ chī là ma?",
+   "ko": "하하, 안 먹었으면 됐어. 매운 거 먹니?",
+   "en": "Haha, good that you haven't. Do you eat spicy food?",
+   "emotion": "amused"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "zh": "我没吃辣。",
+   "pinyin": "Wǒ méi chī là.",
+   "ko": "저 매운 거 안 먹었어요.",
+   "en": "I haven't eaten spicy food.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "zh": "这次要说“不吃辣”。平时不吃，用“不”。",
+   "pinyin": "Zhè cì yào shuō \"bù chī là\". Píngshí bù chī, yòng \"bù\".",
+   "ko": "이번엔 '不吃辣'라고 해야 해. 평소에 안 먹는 건 '不'를 써.",
+   "en": "This time it's \"bù chī là\". For things you don't usually do, use \"bù\".",
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "zh": "我不吃辣。不吃辣，没吃饭……明白了！",
+   "pinyin": "Wǒ bù chī là. Bù chī là, méi chī fàn… míngbai le!",
+   "ko": "저 매운 거 안 먹어요. 매운 건 안 먹고, 밥은 안 먹었고… 알았다!",
+   "en": "I don't eat spicy food. Don't eat spicy, haven't eaten… got it!",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 10,
+   "speaker": "C",
+   "zh": "那你有对象吗？",
+   "pinyin": "Nà nǐ yǒu duìxiàng ma?",
+   "ko": "그럼 사귀는 사람은 있니?",
+   "en": "So, are you seeing anyone?",
+   "emotion": "teasing"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "zh": "不有。",
+   "pinyin": "Bù yǒu.",
+   "ko": "'안' 있어요.",
+   "en": "I \"not have\".",
+   "emotion": "neutral"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "zh": "没有“不有”！“有”只能说“没有”。",
+   "pinyin": "Méiyǒu \"bù yǒu\"! \"Yǒu\" zhǐ néng shuō \"méiyǒu\".",
+   "ko": "'不有'라는 말은 없어! '有'는 '没有'라고만 해.",
+   "en": "There's no \"bù yǒu\"! With \"yǒu\" you can only say \"méiyǒu\".",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "zh": "没有，没有！",
+   "pinyin": "Méiyǒu, méiyǒu!",
+   "ko": "없어요, 없어요!",
+   "en": "I don't, I don't!",
+   "emotion": "flustered"
+  },
+  {
+   "num": 14,
+   "speaker": "C",
+   "zh": "没有？太好了！我们小美也没有。",
+   "pinyin": "Méiyǒu? Tài hǎo le! Wǒmen Xiǎo Měi yě méiyǒu.",
+   "ko": "없어? 잘됐다! 우리 샤오메이도 없단다.",
+   "en": "You don't? Wonderful! Our Xiao Mei doesn't either.",
+   "emotion": "excited"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "zh": "妈！你说什么呢！",
+   "pinyin": "Mā! Nǐ shuō shénme ne!",
+   "ko": "엄마! 무슨 소리야!",
+   "en": "Mom! What are you saying!",
+   "emotion": "flustered"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "zh": "阿姨，我明天也没有时间做饭，可以再来吗？",
+   "pinyin": "Āyí, wǒ míngtiān yě méiyǒu shíjiān zuò fàn, kěyǐ zài lái ma?",
+   "ko": "아주머니, 저 내일도 밥할 시간이 없는데 또 와도 돼요?",
+   "en": "Auntie, I have no time to cook tomorrow either. May I come again?",
+   "emotion": "teasing"
+  }
+ ]
+}

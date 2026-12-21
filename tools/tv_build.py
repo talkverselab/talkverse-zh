@@ -100,6 +100,102 @@ A|一……千万？个、十、百、千、万、十万、百万、千万……
 B|对，您数得真好。再往上就是亿了。|Duì, nín shǔ de zhēn hǎo. Zài wǎng shàng jiù shì yì le.|맞아요, 숫자 잘 세시네요. 그 위는 억이에요.|Right, you count well. One more step up is a hundred million.|teasing
 A|那……有没有五十块一晚的房间？|Nà… yǒu méiyǒu wǔshí kuài yì wǎn de fángjiān?|그럼… 하룻밤에 50콰이짜리 방은 없어요?|Then… is there a room for fifty kuai a night?|flustered
 B|有啊。网吧。|Yǒu a. Wǎngbā.|있죠. PC방이요.|Sure. An internet café.|teasing'''),
+ dict(id='tv_06', by='claude fable 2026-12-21 (외부 검수 반영, 사용자 확정 전)', title='성조 필수 다이얼로그 · 물만두요, 잠 말고요', scene='만둣집. 학습자가 친구 小美와 주문하는데, 성조가 틀릴 때마다 다른 말이 된다.', register='casual',
+  goal='같은 소리도 성조가 다르면 다른 낱말: 水饺/睡觉, 汤/糖, 问/吻, 妈·麻·马·骂',
+  speakers={'A': '{name}', 'B': '小美', 'C': '服务员'},
+  keys=[('声调', 'shēngdiào', '성조', '소리의 높낮이. 1성~4성, 틀리면 다른 낱말이 된다'), ('水饺 / 睡觉', 'shuǐjiǎo / shuìjiào', '물만두 / 잠을 자다', '3성·3성과 4성·4성'), ('汤 / 糖', 'tāng / táng', '국 / 설탕', '1성과 2성'), ('问 / 吻', 'wèn / wěn', '묻다 / 입 맞추다', '4성과 3성')],
+  lines='''C|欢迎光临！想吃点儿什么？|Huānyíng guānglín! Xiǎng chī diǎnr shénme?|어서 오세요! 뭐 드시겠어요?|Welcome! What would you like to eat?|cheerful
+A|我想睡觉。|Wǒ xiǎng shuìjiào.|저는 자고 싶어요.|I want to sleep.|neutral
+C|睡觉？这儿是饭馆，不能睡觉。|Shuìjiào? Zhèr shì fànguǎn, bù néng shuìjiào.|자요? 여긴 식당이라 못 자요.|Sleep? This is a restaurant. You can't sleep here.|surprised
+B|哈哈，不是“睡觉”，是“水饺”！|Hāhā, bú shì "shuìjiào", shì "shuǐjiǎo"!|하하, '睡觉(자다)'가 아니라 '水饺(물만두)'야!|Haha, not "shuìjiào" (sleep), it's "shuǐjiǎo" (dumplings)!|teasing
+A|对，水饺！再来一碗糖。|Duì, shuǐjiǎo! Zài lái yì wǎn táng.|맞아요, 물만두! 그리고 설탕 한 그릇 주세요.|Right, dumplings! And a bowl of sugar.|cheerful
+C|一碗糖？太甜了吧！|Yì wǎn táng? Tài tián le ba!|설탕 한 그릇요? 너무 달 텐데요!|A bowl of sugar? That's way too sweet!|surprised
+B|是“汤”，一声。汤是喝的，糖是吃的。|Shì "tāng", yī shēng. Tāng shì hē de, táng shì chī de.|'汤(국)'이야, 1성. 汤은 마시는 거고, 糖(설탕)은 먹는 거야.|It's "tāng" (soup), first tone. Tāng is for drinking, táng (sugar) is for eating.|amused
+A|汤，汤。声调太难了！|Tāng, tāng. Shēngdiào tài nán le!|탕, 탕. 성조 너무 어려워!|Tāng, tāng. Tones are so hard!|annoyed
+B|慢慢来。跟我说：妈、麻、马、骂。|Mànmàn lái. Gēn wǒ shuō: mā, má, mǎ, mà.|천천히 해. 따라 해 봐. 妈(엄마), 麻(삼), 马(말), 骂(욕하다).|Take it slow. Repeat after me: mā (mom), má (hemp), mǎ (horse), mà (scold).|gentle
+A|妈、麻、马、骂。……小美，我可以吻你吗？|Mā, má, mǎ, mà. …Xiǎo Měi, wǒ kěyǐ wěn nǐ ma?|마, 마, 마, 마. …샤오메이, 너한테 입 맞춰도 돼?|Mā, má, mǎ, mà. …Xiao Mei, may I kiss you?|neutral
+B|啊？你、你说什么？|Á? Nǐ, nǐ shuō shénme?|어? 너, 너 뭐라고 했어?|Huh? Wh-what did you say?|flustered
+A|我想吻你一个问题。|Wǒ xiǎng wěn nǐ yí ge wèntí.|너한테 질문 하나 '입 맞추고' 싶어.|I want to "kiss" you a question.|neutral
+B|……那是“问”，四声！问和吻不一样！|…Nà shì "wèn", sì shēng! Wèn hé wěn bù yíyàng!|…그건 '问(묻다)'이야, 4성! 问이랑 吻(입 맞추다)은 달라!|…That's "wèn" (ask), fourth tone! Wèn and wěn (kiss) are not the same!|shout
+A|啊，对不起！那我可以问你吗？|À, duìbuqǐ! Nà wǒ kěyǐ wèn nǐ ma?|아, 미안! 그럼 물어봐도 돼?|Oh, sorry! Then may I ask you?|flustered
+B|问吧。……其实，说错了也没关系。|Wèn ba. …Qíshí, shuō cuò le yě méi guānxi.|물어봐. …사실, 틀리게 말해도 괜찮아.|Go ahead. …Actually, it's okay if you say it wrong.|shy'''),
+ dict(id='tv_07', by='claude fable 2026-12-21 (외부 검수 반영, 사용자 확정 전)', title='양사 필수 다이얼로그 · 친구 한 마리', scene='주말 벼룩시장. 뭐든 个로 세는 학습자를 좌판 주인이 하나하나 고쳐 준다.', register='polite',
+  goal='세는 말은 물건마다 다르다: 一本书, 一条裤子, 一张桌子, 一只猫, 사람은 一个人',
+  speakers={'A': '{name}', 'B': '老板'},
+  keys=[('本', 'běn', '권', '책·공책을 셀 때: 一本书'), ('条', 'tiáo', '벌·줄기', '길고 가는 것: 一条裤子'), ('张', 'zhāng', '장·개', '넓고 평평한 것: 一张桌子, 一张票'), ('只', 'zhī', '마리', '작은 동물: 一只猫, 一只狗'), ('个', 'gè', '명·개', '사람과 그 밖의 많은 것: 一个人, 一个朋友')],
+  lines='''A|老板，我要这个书。|Lǎobǎn, wǒ yào zhège shū.|사장님, 이 책(这个书) 주세요.|Excuse me, I'll take this book ("zhège shū").|neutral
+B|书要说“本”。这本书，一本书。|Shū yào shuō "běn". Zhè běn shū, yì běn shū.|책은 '本'이라고 해야 해요. 这本书, 一本书(책 한 권).|For books you say "běn". Zhè běn shū, yì běn shū (one book).|neutral
+A|一本书。那个裤子呢？|Yì běn shū. Nàge kùzi ne?|책 한 권. 저 바지(那个裤子)는요?|One book. What about those pants ("nàge kùzi")?|neutral
+B|裤子用“条”。一条裤子。|Kùzi yòng "tiáo". Yì tiáo kùzi.|바지는 '条'예요. 一条裤子(바지 한 벌).|Pants take "tiáo". Yì tiáo kùzi (one pair of pants).|neutral
+A|一条裤子。这个桌子多少钱？|Yì tiáo kùzi. Zhège zhuōzi duōshao qián?|바지 한 벌. 이 탁자(这个桌子)는 얼마예요?|One pair of pants. How much is this table ("zhège zhuōzi")?|neutral
+B|桌子用“张”。一张桌子，五十块。|Zhuōzi yòng "zhāng". Yì zhāng zhuōzi, wǔshí kuài.|탁자는 '张'이에요. 一张桌子(탁자 하나), 50콰이요.|Tables take "zhāng". Yì zhāng zhuōzi (one table), fifty kuai.|neutral
+A|一张桌子。那个猫也卖吗？|Yì zhāng zhuōzi. Nàge māo yě mài ma?|탁자 하나. 저 고양이(那个猫)도 팔아요?|One table. Is that cat ("nàge māo") for sale, too?|cheerful
+B|猫用“只”，一只猫。它不卖，它是我的猫！|Māo yòng "zhī", yì zhī māo. Tā bú mài, tā shì wǒ de māo!|고양이는 '只', 一只猫(고양이 한 마리)예요. 얘는 안 팔아요, 제 고양이예요!|Cats take "zhī", yì zhī māo (one cat). It's not for sale. It's my cat!|surprised
+A|本、条、张、只……那什么用“个”？|Běn, tiáo, zhāng, zhī… nà shénme yòng "gè"?|本, 条, 张, 只… 그럼 '个'는 뭐에 써요?|Běn, tiáo, zhāng, zhī… then what takes "gè"?|annoyed
+B|人啊。一个人，两个人，一个朋友。|Rén a. Yí ge rén, liǎng ge rén, yí ge péngyou.|사람이죠. 一个人(한 명), 两个人(두 명), 一个朋友(친구 한 명).|People. Yí ge rén (one person), liǎng ge rén (two people), yí ge péngyou (one friend).|neutral
+A|明白了！我买一本书、一条裤子、一张桌子。|Míngbai le! Wǒ mǎi yì běn shū, yì tiáo kùzi, yì zhāng zhuōzi.|알겠어요! 책 한 권, 바지 한 벌, 탁자 하나 살게요.|Got it! I'll buy one book, one pair of pants and one table.|cheerful
+B|好。这么多东西，你一个人能拿吗？|Hǎo. Zhème duō dōngxi, nǐ yí ge rén néng ná ma?|좋아요. 이렇게 많은데 혼자서 들 수 있어요?|Okay. That's a lot. Can you carry it all by yourself?|worried
+A|没问题，我有一只朋友。|Méi wèntí, wǒ yǒu yì zhī péngyou.|문제없어요, 저 친구 '한 마리' 있어요.|No problem. I have one friend ("yì zhī péngyou").|cheerful
+B|又错了！朋友是“一个”！|Yòu cuò le! Péngyou shì "yí ge"!|또 틀렸네! 친구는 '一个'라니까요!|Wrong again! A friend is "yí ge"!|tsukkomi
+A|没错。我的朋友是一只狗。|Méi cuò. Wǒ de péngyou shì yì zhī gǒu.|안 틀렸어요. 제 친구는 개 한 마리예요.|It's not wrong. My friend is a dog.|teasing
+B|……狗能拿桌子吗？|…Gǒu néng ná zhuōzi ma?|…개가 탁자를 들 수 있어요?|…Can a dog carry a table?|tsukkomi'''),
+ dict(id='tv_08', by='claude fable 2026-12-21 (외부 검수 반영, 사용자 확정 전)', level='L2', title='不와 没 필수 다이얼로그 · 안 먹어요? 아직 못 먹었어요!', scene='친구 小美의 집에 처음 놀러 간 학습자. 小美의 어머니가 이것저것 묻는데, 不와 没를 자꾸 바꿔 말한다.', register='polite',
+  goal='不吃(안 먹는다)와 没吃(아직 안 먹었다), 有의 부정은 언제나 没有',
+  speakers={'A': '{name}', 'B': '小美', 'C': '阿姨'},
+  keys=[('不吃', 'bù chī', '안 먹는다', '먹기 싫거나 평소에 안 먹을 때: 我不吃辣'), ('没吃', 'méi chī', '(아직) 안 먹었다', '일어나지 않은 일: 我还没吃'), ('没有', 'méiyǒu', '없다', '有의 부정은 不有가 아니라 没有'), ('对象', 'duìxiàng', '사귀는 사람', '어른들이 자주 묻는 말: 你有对象吗？')],
+  lines='''C|来，快坐！你吃饭了吗？|Lái, kuài zuò! Nǐ chī fàn le ma?|자, 어서 앉아! 밥은 먹었니?|Come, sit down! Have you eaten?|cheerful
+A|阿姨好！我不吃。|Āyí hǎo! Wǒ bù chī.|안녕하세요, 아주머니! 저 안 먹어요.|Hello, Auntie! I won't eat.|neutral
+C|不吃？你不喜欢我做的菜吗？|Bù chī? Nǐ bù xǐhuan wǒ zuò de cài ma?|안 먹어? 내가 만든 음식이 싫으니?|You won't eat? You don't like my cooking?|sad
+B|你想说“没吃”吧？“不吃”是不想吃。|Nǐ xiǎng shuō "méi chī" ba? "Bù chī" shì bù xiǎng chī.|'没吃(안 먹었다)'라고 하려던 거지? '不吃'는 먹기 싫다는 말이야.|You meant "méi chī" (haven't eaten), right? "Bù chī" means you don't want to eat.|amused
+A|啊，对！阿姨，我没吃，还没吃！|À, duì! Āyí, wǒ méi chī, hái méi chī!|아, 맞아! 아주머니, 저 안 먹었어요, 아직 안 먹었어요!|Oh, right! Auntie, I haven't eaten, not yet!|flustered
+C|哈哈，没吃就好。你吃辣吗？|Hāhā, méi chī jiù hǎo. Nǐ chī là ma?|하하, 안 먹었으면 됐어. 매운 거 먹니?|Haha, good that you haven't. Do you eat spicy food?|amused
+A|我没吃辣。|Wǒ méi chī là.|저 매운 거 안 먹었어요.|I haven't eaten spicy food.|neutral
+B|这次要说“不吃辣”。平时不吃，用“不”。|Zhè cì yào shuō "bù chī là". Píngshí bù chī, yòng "bù".|이번엔 '不吃辣'라고 해야 해. 평소에 안 먹는 건 '不'를 써.|This time it's "bù chī là". For things you don't usually do, use "bù".|gentle
+A|我不吃辣。不吃辣，没吃饭……明白了！|Wǒ bù chī là. Bù chī là, méi chī fàn… míngbai le!|저 매운 거 안 먹어요. 매운 건 안 먹고, 밥은 안 먹었고… 알았다!|I don't eat spicy food. Don't eat spicy, haven't eaten… got it!|cheerful
+C|那你有对象吗？|Nà nǐ yǒu duìxiàng ma?|그럼 사귀는 사람은 있니?|So, are you seeing anyone?|teasing
+A|不有。|Bù yǒu.|'안' 있어요.|I "not have".|neutral
+B|没有“不有”！“有”只能说“没有”。|Méiyǒu "bù yǒu"! "Yǒu" zhǐ néng shuō "méiyǒu".|'不有'라는 말은 없어! '有'는 '没有'라고만 해.|There's no "bù yǒu"! With "yǒu" you can only say "méiyǒu".|tsukkomi
+A|没有，没有！|Méiyǒu, méiyǒu!|없어요, 없어요!|I don't, I don't!|flustered
+C|没有？太好了！我们小美也没有。|Méiyǒu? Tài hǎo le! Wǒmen Xiǎo Měi yě méiyǒu.|없어? 잘됐다! 우리 샤오메이도 없단다.|You don't? Wonderful! Our Xiao Mei doesn't either.|excited
+B|妈！你说什么呢！|Mā! Nǐ shuō shénme ne!|엄마! 무슨 소리야!|Mom! What are you saying!|flustered
+A|阿姨，我明天也没有时间做饭，可以再来吗？|Āyí, wǒ míngtiān yě méiyǒu shíjiān zuò fàn, kěyǐ zài lái ma?|아주머니, 저 내일도 밥할 시간이 없는데 또 와도 돼요?|Auntie, I have no time to cook tomorrow either. May I come again?|teasing'''),
+ dict(id='tv_09', by='claude fable 2026-12-21 (외부 검수 반영, 사용자 확정 전)', title='了 필수 다이얼로그 · 다 왔어!', scene='주말, 친구 小杰와 산에 온 학습자. 걸은 지 십 분 만에 투덜대기 시작한다.', register='casual',
+  goal='了 하나로 끝난 일(吃了·喝了)과 바뀐 상태(累了·饿了·下雨了·到了), 不…了·别…了',
+  speakers={'A': '{name}', 'B': '小杰'},
+  keys=[('累了', 'lèi le', '지쳤다', '상태가 바뀌었을 때: 饿了, 渴了, 下雨了'), ('吃了', 'chī le', '먹었다', '끝난 일: 喝了, 走了十分钟'), ('到了', 'dào le', '도착했다', '목적지에 닿았을 때'), ('不走了', 'bù zǒu le', '더는 안 걷는다', '不…了 = 이제 그만')],
+  lines='''A|小杰，我累了。|Xiǎo Jié, wǒ lèi le.|샤오제, 나 지쳤어.|Xiao Jie, I'm tired.|sad
+B|才走了十分钟，你就累了？|Cái zǒu le shí fēnzhōng, nǐ jiù lèi le?|겨우 십 분 걸었는데 벌써 지쳤어?|We've only walked ten minutes and you're already tired?|surprised
+A|我饿了。面包呢？|Wǒ è le. Miànbāo ne?|배고파졌어. 빵은?|I'm hungry. Where's the bread?|neutral
+B|面包你已经吃了。|Miànbāo nǐ yǐjīng chī le.|빵은 네가 이미 먹었어.|You already ate the bread.|neutral
+A|那我渴了。水呢？|Nà wǒ kě le. Shuǐ ne?|그럼 목말라. 물은?|Then I'm thirsty. Where's the water?|neutral
+B|水你也喝了。两瓶都喝了。|Shuǐ nǐ yě hē le. Liǎng píng dōu hē le.|물도 네가 마셨어. 두 병 다 마셨어.|You drank the water, too. Both bottles.|annoyed
+A|啊，下雨了！我们回去吧。|À, xià yǔ le! Wǒmen huíqu ba.|어, 비 온다! 우리 돌아가자.|Oh, it's raining! Let's go back.|excited
+B|没下雨。是你出汗了。|Méi xià yǔ. Shì nǐ chū hàn le.|비 안 와. 네가 땀 난 거야.|It's not raining. You're just sweating.|tsukkomi
+A|我不想走了。真的不走了！|Wǒ bù xiǎng zǒu le. Zhēn de bù zǒu le!|나 이제 걷기 싫어. 진짜 더는 안 걸어!|I don't want to walk anymore. I'm really done walking!|annoyed
+B|好了好了，别说了。我们到了。|Hǎo le hǎo le, bié shuō le. Wǒmen dào le.|됐어 됐어, 그만 말해. 우리 다 왔어.|Okay, okay, stop it. We're here.|gentle
+A|到了？到山顶了？太好了！|Dào le? Dào shāndǐng le? Tài hǎo le!|다 왔어? 정상에 온 거야? 너무 좋다!|We're here? At the top? Great!|excited
+B|不，到山下了。现在开始爬山。|Bù, dào shān xià le. Xiànzài kāishǐ pá shān.|아니, 산 아래에 도착한 거야. 이제부터 등산 시작이야.|No, we're at the foot of the mountain. Now we start climbing.|teasing
+A|……那我回家了。再见！|…Nà wǒ huí jiā le. Zàijiàn!|…그럼 난 집에 갈게. 안녕!|…Then I'm going home. Bye!|flustered'''),
+ dict(id='tv_10', by='claude fable 2026-12-21 (외부 검수 반영, 사용자 확정 전)', level='L2', title='호칭 필수 다이얼로그 · 아주머니 아니에요', scene='재래시장. 학습자가 친구 小美와 장을 보며 상인들을 부른다. 채소를 파는 젊은 여자, 달걀을 파는 예순 살 아저씨, 배추를 파는 예순쯤의 아주머니.', register='casual',
+  goal='모르는 사람을 부르는 말: 美女·帅哥, 叔叔·阿姨, 그리고 姐',
+  speakers={'A': '{name}', 'B': '小美', 'C': '女老板', 'D': '大叔', 'E': '大姐'},
+  keys=[('美女', 'měinǚ', '(젊은 여자를 부르는 말) 저기요', '가게·길에서 여자를 부를 때. 뜻은 미녀'), ('帅哥', 'shuàigē', '(젊은 남자를 부르는 말) 저기요', '가게·길에서 남자를 부를 때. 뜻은 미남'), ('叔叔 / 阿姨', 'shūshu / āyí', '아저씨 / 아주머니', '부모님 또래의 어른을 부를 때'), ('姐', 'jiě', '언니·누나', '나이가 조금 많은 여자를 친근하게 부를 때')],
+  lines='''A|阿姨，西红柿多少钱？|Āyí, xīhóngshì duōshao qián?|아주머니, 토마토 얼마예요?|Auntie, how much are the tomatoes?|neutral
+C|阿姨？我才二十五岁！|Āyí? Wǒ cái èrshíwǔ suì!|아주머니요? 저 겨우 스물다섯 살이에요!|Auntie? I'm only twenty-five!|annoyed
+B|年轻的女生要叫“美女”，男生叫“帅哥”。|Niánqīng de nǚshēng yào jiào "měinǚ", nánshēng jiào "shuàigē".|젊은 여자는 '美女(미녀)', 남자는 '帅哥(미남)'라고 불러야 해.|Call a young woman "měinǚ" (beauty) and a young man "shuàigē" (handsome).|amused
+A|对不起，美女！西红柿多少钱？|Duìbuqǐ, měinǚ! Xīhóngshì duōshao qián?|죄송해요, 美女! 토마토 얼마예요?|Sorry, měinǚ! How much are the tomatoes?|flustered
+C|这还差不多。四块一斤。|Zhè hái chàbuduō. Sì kuài yì jīn.|이제야 좀 낫네요. 한 근에 4콰이예요.|That's more like it. Four kuai a jin.|cheerful
+A|帅哥，鸡蛋怎么卖？|Shuàigē, jīdàn zěnme mài?|帅哥, 달걀 어떻게 팔아요?|Shuàigē, how much are the eggs?|cheerful
+D|帅哥？我都六十了！叫我叔叔吧。|Shuàigē? Wǒ dōu liùshí le! Jiào wǒ shūshu ba.|帅哥? 나 벌써 예순이야! 아저씨라고 불러.|Shuàigē? I'm already sixty! Call me Uncle.|amused
+B|年纪大的叫“叔叔”“阿姨”。|Niánjì dà de jiào "shūshu" "āyí".|나이 드신 분은 '叔叔(아저씨)', '阿姨(아주머니)'라고 불러.|For older people, say "shūshu" (uncle) and "āyí" (auntie).|neutral
+A|明白了。阿姨，白菜多少钱？|Míngbai le. Āyí, báicài duōshao qián?|알겠어. 아주머니, 배추 얼마예요?|Got it. Auntie, how much is the cabbage?|cheerful
+E|叫谁阿姨呢？叫姐！|Jiào shéi āyí ne? Jiào jiě!|누구더러 아주머니래? 언니라고 불러!|Who are you calling Auntie? Call me Sis!|annoyed
+A|……美女，白菜多少钱？|…Měinǚ, báicài duōshao qián?|…美女, 배추 얼마예요?|…Měinǚ, how much is the cabbage?|flustered
+E|哎，真会说话！白菜送你，葱也送你！|Āi, zhēn huì shuōhuà! Báicài sòng nǐ, cōng yě sòng nǐ!|아이고, 말 참 예쁘게 하네! 배추는 그냥 줄게, 파도 줄게!|Oh, what a sweet talker! The cabbage is free, and the scallions, too!|excited
+A|小美，我明白了。女的都叫“美女”！|Xiǎo Měi, wǒ míngbai le. Nǚ de dōu jiào "měinǚ"!|샤오메이, 나 알았어. 여자는 다 '美女'라고 부르면 돼!|Xiao Mei, I get it. Just call every woman "měinǚ"!|cheerful
+B|哈哈，对。那你怎么叫我？|Hāhā, duì. Nà nǐ zěnme jiào wǒ?|하하, 맞아. 그럼 나는 뭐라고 부를 거야?|Haha, right. Then what do you call me?|teasing
+A|你？小美阿姨！|Nǐ? Xiǎo Měi āyí!|너? 샤오메이 아주머니!|You? Auntie Xiao Mei!|teasing
+B|你说什么？！今天的菜你一个人拿！|Nǐ shuō shénme?! Jīntiān de cài nǐ yí ge rén ná!|뭐라고?! 오늘 장 본 건 너 혼자 들어!|What did you say?! You're carrying all the groceries yourself today!|shout'''),
 ]
 OUT.mkdir(parents=True, exist_ok=True)
 for e in EP:
@@ -108,6 +204,7 @@ for e in EP:
         sp, zh, py, ko, en, emo = ln.split('|')
         turns.append({'num': n, 'speaker': sp, 'zh': zh, 'pinyin': py, 'ko': ko, 'en': en, 'emotion': emo})
     e['keys'] = [{'zh': a, 'pinyin': b, 'ko': c, 'when': d} for a, b, c, d in e['keys']]
-    out = {**e, 'level': 'L1', 'series': SERIES, 'by': 'claude 2026-12-14 (사용자 확정, 외부 검수 반영)', 'turns': turns}
+    level, by = e.pop('level', 'L1'), e.pop('by', 'claude 2026-12-14 (사용자 확정, 외부 검수 반영)')   # 편별로 줄 수 있다(없으면 기본값)
+    out = {**e, 'level': level, 'series': SERIES, 'by': by, 'turns': turns}
     (OUT / f"{e['id']}.json").write_text(json.dumps(out, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
     print(e['id'], len(turns))
