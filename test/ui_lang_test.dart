@@ -4,10 +4,19 @@ import 'package:flutter_test/flutter_test.dart';
 void main() {
   tearDown(() => AppLangPrefs.debugSet(AppLang.ko, const {}));
 
-  test('화면 언어: 22개(번체 없음), 코드가 겹치지 않는다', () {
-    expect(AppLang.values.length, 22);
-    expect(AppLang.values.map((l) => l.code).toSet().length, 22);
-    expect(AppLang.values.any((l) => l.code == 'zh-Hant'), isFalse);
+  test('화면 언어: 29개(번체 없음, 간체는 中文 하나), 코드가 겹치지 않는다', () {
+    expect(AppLang.values.length, 29);
+    expect(AppLang.values.map((l) => l.code).toSet().length, 29);
+    expect(AppLang.values.any((l) => l.code == 'zh-Hant' || l.code == 'zh-Hans'), isFalse);
+    expect(AppLang.values.map((l) => l.code).skip(22).toList(), ['ru', 'tr', 'pl', 'hu', 'el', 'ar', 'fa']);
+    expect(AppLang.values.where((l) => l.rtl).map((l) => l.code).toList(), ['ar', 'fa']);
+  });
+
+  test('화살표: 아랍어·페르시아어 화면에서는 ←', () {
+    AppLangPrefs.debugSet(AppLang.ar, const {});
+    expect(arrowFwd, '←');
+    AppLangPrefs.debugSet(AppLang.ru, const {});
+    expect(arrowFwd, '→');
   });
 
   test('찾는 차례: 번역 묶음 → 앱 안 사전 → 영어 → 한국어', () {

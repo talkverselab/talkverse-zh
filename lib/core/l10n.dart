@@ -14,7 +14,8 @@ import 'prefs.dart';
 /// 뜻풀이 묶음(서버 `i18n_content/<코드>.json`, 기기에 받아 둠)으로 바뀐다 — 뜻풀이 묶음이 없으면 한국어 그대로.
 /// English·日本語·中文 은 앱 안 사전(`l10n_dict.dart`)이 바탕이고, 나머지는 번역 묶음 `assets/data/i18n/<코드>.json`
 /// (`{"s": {한국어: 번역}}`, 서버 원고로도 받아 빌드 없이 고침 — `tools/i18n/pack_ui.py`)에서 읽는다.
-/// 가르치는 말이 중국어라 번체 중국어 화면은 두지 않는다.
+/// 가르치는 말이 중국어라 번체 중국어 화면은 두지 않는다. 「中文」(zh) 이 곧 간체 화면이라 간체(zh-Hans)를 따로 두지 않는다.
+/// + 사용자 12-13 추가: 러시아어·튀르키예어·폴란드어·헝가리어·그리스어·아랍어·페르시아어(간체는 위 zh) = 29개.
 enum AppLang {
   ko('ko', '한국어'),
   en('en', 'English'),
@@ -37,12 +38,25 @@ enum AppLang {
   de('de', 'Deutsch'),
   fr('fr', 'Français'),
   it('it', 'Italiano'),
-  nl('nl', 'Nederlands');
+  nl('nl', 'Nederlands'),
+  ru('ru', 'Русский'),
+  tr('tr', 'Türkçe'),
+  pl('pl', 'Polski'),
+  hu('hu', 'Magyar'),
+  el('el', 'Ελληνικά'),
+  ar('ar', 'العربية'),
+  fa('fa', 'فارسی');
 
   final String code;
   final String label;
   const AppLang(this.code, this.label);
+
+  /// 오른쪽에서 왼쪽으로 쓰는 말(아랍어·페르시아어) — 앱 틀이 화면 전체를 RTL 로 그린다(12-13).
+  bool get rtl => this == AppLang.ar || this == AppLang.fa;
 }
+
+/// 「A → B」 화살표 — 오른쪽에서 왼쪽으로 쓰는 화면(아랍어·페르시아어)에서는 차례가 거꾸로 그려지므로 ←(12-13).
+String get arrowFwd => AppLangPrefs.lang.value.rtl ? '←' : '→';
 
 /// 표시 언어 전역 설정. 바꾸면 앱 루트가 통째로 다시 그려진다.
 class AppLangPrefs {
@@ -69,7 +83,8 @@ class AppLangPrefs {
 
   static Future<void> load() async {
     final p = await Prefs.getInstance();
-    final v = p.getString(_key);
+    var v = p.getString(_key);
+    if (v == 'zh-Hans' || v == 'zh-Hant') v = 'zh'; // 다른 앱 표기(간체 = 이 앱의 中文)
     chosenN.value = v != null;
     final l = AppLang.values.firstWhere(
       (l) => l.code == (v ?? 'ko'),
@@ -87,7 +102,7 @@ class AppLangPrefs {
     chosenN.value = true;
   }
 
-  /// 기기 언어에서 짐작한 첫 제안(없으면 영어).
+  /// 기기 언어에서 짐작한 첫 제안(없으면 영어). 중국어 기기는 간체·번체 모두 中文(간체 — 번체 화면은 두지 않는다).
   static AppLang guess() {
     final c = PlatformDispatcher.instance.locale.languageCode;
     final code = c == 'tl' ? 'fil' : c;
