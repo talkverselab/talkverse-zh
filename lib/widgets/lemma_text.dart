@@ -106,7 +106,7 @@ class _LemmaTextState extends State<LemmaText> {
     if (hit == null && l.base.length == 1 && _isCjk(l.base)) {
       await showHanziSheet(context, l.base);
     } else {
-      await showChunkSheet(context, l.base, pinyin: l.reading);
+      await showChunkSheet(context, l.base, pinyin: l.reading, gloss: l.gloss);
     }
     if (mounted) setState(() => _focus = null);
   }

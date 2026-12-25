@@ -1,4 +1,6 @@
 {
+"빽빽하다·비밀스럽다": "dicht · geheim",
+"오히려·도리어": "juist · integendeel",
 "거리·길": "straat · weg",
 "훈련하다·양성하다": "trainen · opleiden",
 "혼자·홀로": "alleen · in z'n eentje",
@@ -184,7 +186,6 @@
 "복제하다": "kopiëren · dupliceren",
 "소화하다": "verteren · verwerken",
 "의문": "twijfel · vraag",
-"포장하다": "inpakken",
 "~에 능하다·뛰어나다": "goed zijn in",
 "저작·저서": "geschrift · werk",
 "정직하다": "eerlijk",
@@ -347,6 +348,5 @@
 "왕림하다·방문하다": "vereren met een bezoek",
 "점차·단계적으로": "stap voor stap",
 "상식": "algemene kennis",
-"알 수 있다·명백하다": "zo blijkt · duidelijk",
-"식당·구내식당": "kantine"
+"소포·포장하다": "pakket · inpakken"
 }

@@ -1,4 +1,5 @@
 {
+"남자의": "männlich",
 "움직이다": "sich bewegen",
 "1급 05 (201~250)": "Stufe 1 · 05 (201~250)",
 "무겁다": "schwer",
@@ -128,7 +129,6 @@
 "북경": "Peking",
 "유용하다": "nützlich",
 "취미": "Hobby",
-"그다지": "nicht sehr",
 "점심밥": "Mittagessen",
 "차에 타다": "einsteigen",
 "큰길": "Straße",
@@ -348,5 +348,5 @@
 "낮다": "niedrig",
 "프로그램·방송": "Programm · Sendung",
 "건강하다": "gesund",
-"작용·역할": "Wirkung · Rolle"
+"그다지 ~않다": "nicht besonders · nicht sehr"
 }

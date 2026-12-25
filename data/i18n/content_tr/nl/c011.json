@@ -1,4 +1,5 @@
 {
+"남자의": "mannelijk",
 "움직이다": "bewegen",
 "1급 05 (201~250)": "Niveau 1 · 05 (201~250)",
 "무겁다": "zwaar",
@@ -128,7 +129,6 @@
 "북경": "Beijing",
 "유용하다": "nuttig",
 "취미": "hobby",
-"그다지": "niet erg · niet zo",
 "점심밥": "lunch",
 "차에 타다": "instappen",
 "큰길": "straat",
@@ -348,5 +348,5 @@
 "낮다": "laag",
 "프로그램·방송": "programma · uitzending",
 "건강하다": "gezond",
-"작용·역할": "werking · rol"
+"그다지 ~않다": "niet zo ~"
 }

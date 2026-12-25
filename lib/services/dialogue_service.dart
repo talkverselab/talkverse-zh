@@ -20,7 +20,9 @@ import 'script_sync.dart';
 /// 문장 내용어 한 개: 표면형(文中)·기본형(사전형, 중국어는 대개 같음)·병음 읽기. `tools/add_lemmas.py` 가 채운다(2026-11-04).
 class Lemma {
   final String surface, base, reading;
-  const Lemma(this.surface, this.base, this.reading);
+  /// 이 문장에서의 뜻(한국어) — 사전의 뜻과 다를 때만(那 「그럼」, 会 「회의」, 2026-12-26). 없으면 빈 글 = 사전 뜻.
+  final String gloss;
+  const Lemma(this.surface, this.base, this.reading, [this.gloss = '']);
 }
 
 class DialogueTurn {
@@ -71,7 +73,7 @@ class DialogueTurn {
         stamp: j['stamp'] as String?,
         bubble: j['ui'] == 'bubble',
         art: j['art'] as String?,
-        lemmas: [for (final l in (j['lemmas'] as List? ?? const [])) if (l is List && l.length >= 2) Lemma('${l[0]}', '${l[1]}', l.length > 2 ? '${l[2]}' : '')],
+        lemmas: [for (final l in (j['lemmas'] as List? ?? const [])) if (l is List && l.length >= 2) Lemma('${l[0]}', '${l[1]}', l.length > 2 ? '${l[2]}' : '', l.length > 3 ? '${l[3]}' : '')],
       );
   }
 

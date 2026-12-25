@@ -4,6 +4,7 @@
 - 분석기 jieba(품사 태깅) + 읽기 pypinyin(성조 부호 병음). 중국어는 굴절이 없어 표면형 = 기본형이 대부분이고,
   수사+양사(一张)는 표면형 一张 · 기본형 张 으로 둔다.
 - 제외: 문장부호·조사(的 了 着 吗 吧 呢 …)·접속사·전치사·감탄사·한 글자 대명사(我 你 这 那 …)·숫자·로마자·화자 이름.
+- 손질: `tools/lemma_fixes.json`(문장마다 확인해 고친 칩 — 잘못 자른 낱말·읽기·그 문장에서의 뜻(넷째 칸), 2026-12-26)이 있으면 계산값 대신 쓴다. 원문이 바뀐 턴은 다시 계산한다.
 - 멱등: 이미 있어도 다시 계산해 덮어쓴다(다른 세션이 R1 JSON 을 계속 고치므로 마지막에 한 번 더 돌릴 것). `lemmas` 외 필드는 손대지 않는다.
 - 단어장(freq CSV + hsk_words.json + 한자 단계표 = 앱 LexiconService ∪ words 표)에 없는 레마는 빈도순으로
   data/review/lemmas_missing.csv 에 내보낸다(uk 세션에 넘겨 단어·그림 제작).
@@ -113,6 +114,7 @@ def lemmas_of(text, names, db):
 def main(argv):
     files = argv or sorted(glob.glob(str(ROOT / 'assets/data/dialogues/R*/*/*.json')))
     db = load_db()
+    fx = json.load(open(ROOT / 'tools/lemma_fixes.json', encoding='utf-8'))
     for w in WHOLE:
         jieba.add_word(w)
     miss, ex, tot, hit, changed = Counter(), {}, 0, 0, 0
@@ -123,8 +125,9 @@ def main(argv):
             jieba.add_word(n)
         ch = False
         for t in d.get('turns', []):
-            out = lemmas_of(t.get('zh', ''), names, db)
-            for _, b, _ in out:
+            fixed = fx.get(f"{d['id']}#{t.get('num')}")
+            out = fixed['lemmas'] if fixed and fixed['zh'] == t.get('zh') else lemmas_of(t.get('zh', ''), names, db)
+            for _, b, *_ in out:
                 tot += 1
                 if b in db:
                     hit += 1

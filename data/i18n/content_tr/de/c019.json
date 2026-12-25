@@ -1,4 +1,6 @@
 {
+"자살하다": "Selbstmord begehen",
+"책임자": "Verantwortliche(r)",
 "꽂다·끼우다": "einstecken · hineinstecken",
 "상세하다·자세하다": "ausführlich · detailliert",
 "단서·실마리": "Hinweis · Anhaltspunkt",
@@ -226,7 +228,6 @@
 "진실하다·성실하다": "aufrichtig · ehrlich",
 "계승하다·물려받다": "erben · fortführen",
 "~에 근거하여·근거": "auf Grundlage von · Grundlage",
-"발버둥치다·(挣扎에 쓰임)": "sich abmühen (in 挣扎)",
 "일시정지하다·중단하다": "pausieren · unterbrechen",
 "대담하다": "kühn · mutig",
 "개혁하다": "reformieren · Reform",
@@ -309,7 +310,6 @@
 "오래되다·유서깊다": "uralt · altehrwürdig",
 "사진작가": "Fotograf(in)",
 "사방·주위": "ringsum · Umgebung",
-"캐주얼": "Freizeit- · leger",
 "등급·계급": "Stufe · Rang",
 "서명하다": "unterschreiben",
 "연극·희곡": "Theater · Drama",
@@ -338,7 +338,6 @@
 "인간세상·세상": "Menschenwelt · Welt",
 "방향을 바꾸다·전환하다": "die Richtung ändern · sich zuwenden",
 "타다·탑승하다": "fahren mit · einsteigen",
-"과민": "Allergie · überempfindlich",
 "현황·현상": "gegenwärtige Lage",
 "상급자·상사": "Vorgesetzte(r)",
 "예외": "Ausnahme",
@@ -347,6 +346,7 @@
 "감자": "Kartoffel",
 "시범을 보이다·본보기": "vorführen · Vorbild",
 "엄격하다·엄하다": "streng · hart",
-"전시하다·전시회": "ausstellen · Ausstellung",
-"처벌하다": "bestrafen"
+"(돈을) 벌다·애써 벗어나다": "(Geld) verdienen · sich losreißen",
+"여가·한가하게 쉬다·캐주얼": "Freizeit · sich entspannen · leger",
+"알레르기·과민하다": "Allergie · überempfindlich"
 }

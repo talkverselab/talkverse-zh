@@ -7,6 +7,7 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart' show rootBundle;
 
 import '../core/embed_env.dart';
+import '../core/l10n.dart';
 import '../core/prefs.dart';
 import '../data/entitlement.dart';
 import 'dialogue_service.dart';
@@ -361,13 +362,15 @@ List<CurQuestion> wordQuestions(List<CurWord> words, int n, {int seed = 0}) {
   if (n <= 0 || words.length < 4) return const [];
   final rnd = Random(seed);
   final pick = [...words]..shuffle(rnd);
-  final kos = {for (final w in words) w.ko};
+  // 보기는 낱말로 옮긴 뜻(같은 한국어 뜻이라도 낱말마다 번역이 다르다). 옮긴 뒤 같아진 뜻은 하나로.
+  final kos = {for (final w in words) trw(w.zh, w.ko)};
   return [
     for (final w in pick.take(n))
       () {
-        final wrong = (kos.toList()..remove(w.ko)..shuffle(rnd)).take(3).toList();
-        final ch = [w.ko, ...wrong]..shuffle(rnd);
-        return CurQuestion('', 0, 'word', w.zh, w.rd, ch, ch.indexOf(w.ko));
+        final right = trw(w.zh, w.ko);
+        final wrong = (kos.toList()..remove(right)..shuffle(rnd)).take(3).toList();
+        final ch = [right, ...wrong]..shuffle(rnd);
+        return CurQuestion('', 0, 'word', w.zh, w.rd, ch, ch.indexOf(right));
       }(),
   ];
 }

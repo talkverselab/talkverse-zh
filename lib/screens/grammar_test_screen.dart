@@ -141,7 +141,7 @@ class _GrammarTestScreenState extends State<GrammarTestScreen> {
         pinyin = LexiconService.instance.lookup(txt)?.pinyin;
       }
       if (meaning == null || meaning.isEmpty) continue;
-      hints.add(_Hint(text: txt, meaning: meaning, pinyin: pinyin, compound: compound));
+      hints.add(_Hint(text: txt, meaning: trw(txt, meaning), pinyin: pinyin, compound: compound));
     }
     return hints;
   }

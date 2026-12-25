@@ -244,6 +244,15 @@ String trw(String zh, String ko) {
   return AppLangPrefs._content[k] ?? AppLangPrefs._contentEn[k] ?? trc(ko);
 }
 
+/// 낱말 뜻의 첫 갈래만(칩·작은 칸) — 반드시 옮긴 뒤에 자른다. 한국어를 먼저 자르면 「일·사건」의 「일」이 「일요일」로 나오거나
+/// 번역을 못 찾아 한국어가 그대로 나온다(2026-12-26). 다른 화면 언어에서 옮긴 뜻이 없으면 빈 글.
+String trwShort(String zh, String ko) {
+  final t = trw(zh, ko);
+  if (AppLangPrefs.lang.value != AppLang.ko && _hangul.hasMatch(t)) return '';
+  return t.split(_senseSep).map((x) => x.trim()).firstWhere((x) => x.isNotEmpty, orElse: () => '');
+}
+final _senseSep = RegExp(r'[,;·/・](?![^()]*\))'); // 괄호 안의 쉼표에서는 자르지 않는다
+
 /// 학습 자료의 한국어 뜻풀이 — 화면 문구 묶음 → 뜻풀이 묶음 → 앱 안 사전 차례로 찾고, 그 언어 뜻풀이가 없으면 영어 뜻풀이로,
 /// 그것도 없으면 한국어 그대로(한국어를 모르는 사용자에게는 영어 뜻이 낫다 — 베트남어앱과 같게).
 /// 한글이 없는 글(중국어·병음·이미 옮긴 문구)은 그대로 돌려준다. [Text](tr_text.dart)가 부른다.

@@ -1,4 +1,5 @@
 {
+"남자의": "de homem · masculino",
 "움직이다": "mover",
 "1급 05 (201~250)": "Nível 1 · 05 (201~250)",
 "무겁다": "pesado",
@@ -128,7 +129,6 @@
 "북경": "Pequim",
 "유용하다": "útil",
 "취미": "hobby",
-"그다지": "não muito",
 "점심밥": "almoço",
 "차에 타다": "subir no carro",
 "큰길": "avenida",
@@ -348,5 +348,5 @@
 "낮다": "baixo",
 "프로그램·방송": "programa",
 "건강하다": "saudável",
-"작용·역할": "efeito · papel"
+"그다지 ~않다": "não muito"
 }

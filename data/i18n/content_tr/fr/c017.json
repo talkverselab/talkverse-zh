@@ -1,4 +1,6 @@
 {
+"빽빽하다·비밀스럽다": "dense · secret",
+"오히려·도리어": "au contraire · plutôt",
 "거리·길": "rue",
 "훈련하다·양성하다": "former · entraîner",
 "혼자·홀로": "seul · tout seul",
@@ -184,7 +186,6 @@
 "복제하다": "copier · dupliquer",
 "소화하다": "digérer",
 "의문": "doute · question",
-"포장하다": "emballer · paquet",
 "~에 능하다·뛰어나다": "être doué pour",
 "저작·저서": "ouvrage · œuvre écrite",
 "정직하다": "honnête",
@@ -347,6 +348,5 @@
 "왕림하다·방문하다": "honorer de sa présence",
 "점차·단계적으로": "peu à peu · par étapes",
 "상식": "culture générale · bon sens",
-"알 수 있다·명백하다": "on voit que · il est évident que",
-"식당·구내식당": "cantine · restaurant d'entreprise"
+"소포·포장하다": "colis · emballer"
 }

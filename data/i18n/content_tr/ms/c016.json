@@ -1,4 +1,6 @@
 {
+"포함하다": "termasuk",
+"법률": "undang-undang",
 "(양사) 항목·가지": "(penjodoh bilangan) perkara · jenis",
 "밑·바닥·끝": "dasar · bawah · hujung",
 "~중 하나": "salah satu daripada",
@@ -183,7 +185,6 @@
 "기업": "perusahaan",
 "추구하다": "mengejar · memburu",
 "벗다·벗어나다": "menanggalkan · melepaskan diri",
-"릴렉스": "berehat · santai",
 "저지하다·막다": "menghalang",
 "남편(구어)": "suami (bahasa lisan)",
 "자원": "sumber",
@@ -219,7 +220,6 @@
 "재산": "harta",
 "찌르다·가시": "menusuk · duri",
 "공사·공학": "kejuruteraan · projek",
-"헐렁하다": "longgar · besar",
 "렌즈·장면": "kanta · babak",
 "실시하다·시행하다": "melaksanakan",
 "축축하다·젖다": "lembap · basah",
@@ -347,6 +347,6 @@
 "부담·짐": "beban · tanggungan",
 "이기다·극복하다": "mengalahkan · mengatasi",
 "지나치다·과분하다": "keterlaluan",
-"빽빽하다·비밀스럽다": "padat · rahsia",
-"오히려·도리어": "sebaliknya · malah"
+"긴장을 풀다·늦추다": "bertenang · melonggarkan",
+"기름지다·살찌다·헐렁하다": "berlemak · gemuk · longgar"
 }

@@ -9,6 +9,7 @@ import '../core/pane.dart';
 import '../core/platform.dart';
 import '../core/prefs.dart';
 import '../core/theme.dart';
+import '../services/hanzi_info_service.dart';
 import '../services/shared_hanja_service.dart';
 import '../services/tts_service.dart';
 import '../widgets/selectable_hanzi.dart' show showHanziSheet;
@@ -97,6 +98,10 @@ String _readingOf(String c) {
 String _meaningOf(String c) {
   final h = _idx.lookup(c);
   if (h == null) return '';
+  if (!AppLangPrefs.isKo) {
+    final i = HanziInfoService.instance.lookup(c); // 한국 훈은 한국어 화면 전용 — 다른 언어는 글자 뜻의 번역
+    return trwShort(c, i?.meaning ?? i?.koHun ?? '');
+  }
   final hun = h.krHun ?? '';
   return hun.isNotEmpty ? hun : h.kr;
 }
@@ -118,6 +123,7 @@ class _KanjiPracticeScreenState extends State<KanjiPracticeScreen> {
   }
 
   Future<void> _load() async {
+    await HanziInfoService.instance.ensureLoaded();
     final d = await KanjiPractice.days();
     final done = await KanjiPractice.done();
     if (mounted) {

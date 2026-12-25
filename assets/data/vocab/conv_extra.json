@@ -1,5 +1,5 @@
 {
- "_meta": "회화 레마 보충 단어(단어장 미수록분, 2026-11-04 uk 세션 작성) · 절벽 단어 가운데 뜻이 비었던 것(2026-12-26)",
+ "_meta": "회화 레마 보충 단어(단어장 미수록분, 2026-11-04 uk 세션 작성) · 절벽 단어 가운데 뜻이 비었던 것(2026-12-26) · 회화 칩에 빠졌던 낱말(2026-12-26)",
  "words": [
   {
    "zh": "烫",
@@ -3681,6 +3681,1488 @@
    "pinyin": "xū",
    "ko": "반드시 ~해야 한다 (글말)",
    "en": "must (written)"
+  },
+  {
+   "zh": "要不要",
+   "pinyin": "yào bu yào",
+   "ko": "원하는지 안 원하는지·~할래 말래",
+   "en": "want or not · whether to"
+  },
+  {
+   "zh": "本命年",
+   "pinyin": "běn mìng nián",
+   "ko": "자기 띠의 해",
+   "en": "one's zodiac year"
+  },
+  {
+   "zh": "没事",
+   "pinyin": "méi shì",
+   "ko": "괜찮다·일이 없다",
+   "en": "it's okay · no problem · be free"
+  },
+  {
+   "zh": "中秋",
+   "pinyin": "zhōng qiū",
+   "ko": "추석·중추절",
+   "en": "Mid-Autumn Festival"
+  },
+  {
+   "zh": "难怪",
+   "pinyin": "nán guài",
+   "ko": "어쩐지·~하는 것도 당연하다",
+   "en": "no wonder"
+  },
+  {
+   "zh": "抹茶",
+   "pinyin": "mǒ chá",
+   "ko": "말차",
+   "en": "matcha"
+  },
+  {
+   "zh": "打招呼",
+   "pinyin": "dǎ zhāo hu",
+   "ko": "인사하다·미리 알리다",
+   "en": "to greet · to say hello · to give notice"
+  },
+  {
+   "zh": "拍不到",
+   "pinyin": "pāi bu dào",
+   "ko": "(사진에) 찍히지 않다·찍을 수 없다",
+   "en": "can't get in the shot · unable to capture"
+  },
+  {
+   "zh": "您好",
+   "pinyin": "nín hǎo",
+   "ko": "안녕하세요(높임말)",
+   "en": "hello (polite)"
+  },
+  {
+   "zh": "热身",
+   "pinyin": "rè shēn",
+   "ko": "준비 운동을 하다·몸을 풀다",
+   "en": "to warm up · warm-up"
+  },
+  {
+   "zh": "调子",
+   "pinyin": "diào zi",
+   "ko": "가락·말투",
+   "en": "tune · tone"
+  },
+  {
+   "zh": "会儿",
+   "pinyin": "huì r",
+   "ko": "잠깐·잠시",
+   "en": "a little while · a moment"
+  },
+  {
+   "zh": "情书",
+   "pinyin": "qíng shū",
+   "ko": "연애편지",
+   "en": "love letter"
+  },
+  {
+   "zh": "算了",
+   "pinyin": "suàn le",
+   "ko": "됐다·그만두다",
+   "en": "forget it · never mind"
+  },
+  {
+   "zh": "死活",
+   "pinyin": "sǐ huó",
+   "ko": "한사코·무슨 일이 있어도·생사",
+   "en": "no matter what · simply · life or death"
+  },
+  {
+   "zh": "火锅",
+   "pinyin": "huǒ guō",
+   "ko": "훠궈·중국식 샤부샤부",
+   "en": "hot pot"
+  },
+  {
+   "zh": "家伙",
+   "pinyin": "jiā huo",
+   "ko": "녀석·놈·도구",
+   "en": "guy · fellow · tool"
+  },
+  {
+   "zh": "这下",
+   "pinyin": "zhè xià",
+   "ko": "이제·이렇게 되면",
+   "en": "now · this time"
+  },
+  {
+   "zh": "聊天",
+   "pinyin": "liáo tiān",
+   "ko": "이야기를 나누다·채팅하다",
+   "en": "to chat"
+  },
+  {
+   "zh": "丢人",
+   "pinyin": "diū rén",
+   "ko": "창피하다·망신스럽다",
+   "en": "to be embarrassing · to lose face"
+  },
+  {
+   "zh": "拜托",
+   "pinyin": "bài tuō",
+   "ko": "제발·부탁하다",
+   "en": "please · to request a favor"
+  },
+  {
+   "zh": "头像",
+   "pinyin": "tóu xiàng",
+   "ko": "프로필 사진·초상",
+   "en": "profile picture · avatar · portrait"
+  },
+  {
+   "zh": "上线",
+   "pinyin": "shàng xiàn",
+   "ko": "접속하다·온라인에 올라오다·출시되다",
+   "en": "to go online · to log on · to launch"
+  },
+  {
+   "zh": "拜拜",
+   "pinyin": "bái bái",
+   "ko": "안녕·잘 가",
+   "en": "bye-bye"
+  },
+  {
+   "zh": "看上",
+   "pinyin": "kàn shàng",
+   "ko": "마음에 들다·반하다",
+   "en": "to take a fancy to · to like"
+  },
+  {
+   "zh": "松开",
+   "pinyin": "sōng kāi",
+   "ko": "놓다·풀다",
+   "en": "to let go · to loosen"
+  },
+  {
+   "zh": "备注",
+   "pinyin": "bèi zhù",
+   "ko": "메모·비고",
+   "en": "note · remark"
+  },
+  {
+   "zh": "等下",
+   "pinyin": "děng xià",
+   "ko": "잠시 후·잠깐 기다리다",
+   "en": "in a moment · wait a moment"
+  },
+  {
+   "zh": "迷路",
+   "pinyin": "mí lù",
+   "ko": "길을 잃다",
+   "en": "to get lost"
+  },
+  {
+   "zh": "美式",
+   "pinyin": "měi shì",
+   "ko": "아메리카노·미국식",
+   "en": "Americano · American-style"
+  },
+  {
+   "zh": "拿铁",
+   "pinyin": "ná tiě",
+   "ko": "카페라테",
+   "en": "latte"
+  },
+  {
+   "zh": "积分",
+   "pinyin": "jī fēn",
+   "ko": "포인트를 적립하다·포인트",
+   "en": "to earn points · reward points"
+  },
+  {
+   "zh": "网吧",
+   "pinyin": "wǎng bā",
+   "ko": "PC방",
+   "en": "internet cafe"
+  },
+  {
+   "zh": "大叔",
+   "pinyin": "dà shū",
+   "ko": "아저씨",
+   "en": "middle-aged man · mister"
+  },
+  {
+   "zh": "傻瓜",
+   "pinyin": "shǎ guā",
+   "ko": "바보",
+   "en": "fool · silly"
+  },
+  {
+   "zh": "听不见",
+   "pinyin": "tīng bu jiàn",
+   "ko": "안 들리다",
+   "en": "can't hear"
+  },
+  {
+   "zh": "干嘛",
+   "pinyin": "gàn má",
+   "ko": "왜·뭐 해",
+   "en": "why · what for · what are you doing"
+  },
+  {
+   "zh": "发愁",
+   "pinyin": "fā chóu",
+   "ko": "걱정하다·근심하다",
+   "en": "to worry"
+  },
+  {
+   "zh": "长官",
+   "pinyin": "zhǎng guān",
+   "ko": "상관님·장관",
+   "en": "sir · commanding officer"
+  },
+  {
+   "zh": "好不好",
+   "pinyin": "hǎo bu hǎo",
+   "ko": "어때·좋은지 안 좋은지",
+   "en": "okay? · how about it · good or not"
+  },
+  {
+   "zh": "没意思",
+   "pinyin": "méi yì si",
+   "ko": "재미없다·시시하다",
+   "en": "boring · no fun"
+  },
+  {
+   "zh": "中铺",
+   "pinyin": "zhōng pù",
+   "ko": "(침대칸의) 가운데 침대",
+   "en": "middle berth"
+  },
+  {
+   "zh": "还好",
+   "pinyin": "hái hǎo",
+   "ko": "괜찮다·그런대로 좋다·다행히",
+   "en": "okay · not bad · fortunately"
+  },
+  {
+   "zh": "找不到",
+   "pinyin": "zhǎo bu dào",
+   "ko": "찾을 수 없다·못 찾다",
+   "en": "can't find"
+  },
+  {
+   "zh": "泳池",
+   "pinyin": "yǒng chí",
+   "ko": "수영장",
+   "en": "swimming pool"
+  },
+  {
+   "zh": "订单",
+   "pinyin": "dìng dān",
+   "ko": "주문서·주문 내역",
+   "en": "order · order form"
+  },
+  {
+   "zh": "站台",
+   "pinyin": "zhàn tái",
+   "ko": "승강장·플랫폼",
+   "en": "platform"
+  },
+  {
+   "zh": "看不到",
+   "pinyin": "kàn bu dào",
+   "ko": "안 보이다·볼 수 없다",
+   "en": "can't see"
+  },
+  {
+   "zh": "无论如何",
+   "pinyin": "wú lùn rú hé",
+   "ko": "어쨌든·무슨 일이 있어도",
+   "en": "no matter what · in any case"
+  },
+  {
+   "zh": "买单",
+   "pinyin": "mǎi dān",
+   "ko": "계산하다·계산서",
+   "en": "to pay the bill · check, please"
+  },
+  {
+   "zh": "值日",
+   "pinyin": "zhí rì",
+   "ko": "당번을 서다·당번",
+   "en": "to be on duty · day duty"
+  },
+  {
+   "zh": "朋友圈",
+   "pinyin": "péng you quān",
+   "ko": "모멘트(위챗 게시물)·친구 무리",
+   "en": "WeChat Moments · circle of friends"
+  },
+  {
+   "zh": "小子",
+   "pinyin": "xiǎo zi",
+   "ko": "녀석·놈",
+   "en": "guy · brat"
+  },
+  {
+   "zh": "内向",
+   "pinyin": "nèi xiàng",
+   "ko": "내성적이다·내향적이다",
+   "en": "introverted · shy"
+  },
+  {
+   "zh": "一会",
+   "pinyin": "yī huì",
+   "ko": "잠시·잠깐",
+   "en": "a while · a moment"
+  },
+  {
+   "zh": "明知故问",
+   "pinyin": "míng zhī gù wèn",
+   "ko": "뻔히 알면서 묻다",
+   "en": "to ask while knowing the answer"
+  },
+  {
+   "zh": "说得过去",
+   "pinyin": "shuō de guò qù",
+   "ko": "그런대로 말이 되다·그럭저럭 괜찮다",
+   "en": "passable · acceptable · to make sense"
+  },
+  {
+   "zh": "碰上",
+   "pinyin": "pèng shàng",
+   "ko": "마주치다·우연히 겪다",
+   "en": "to run into · to happen upon"
+  },
+  {
+   "zh": "差点",
+   "pinyin": "chà diǎn",
+   "ko": "하마터면·거의 ~할 뻔하다",
+   "en": "almost · nearly"
+  },
+  {
+   "zh": "想不起来",
+   "pinyin": "xiǎng bu qǐ lái",
+   "ko": "생각나지 않다·기억이 안 나다",
+   "en": "can't recall"
+  },
+  {
+   "zh": "不怎么样",
+   "pinyin": "bù zěn me yàng",
+   "ko": "별로다·그저 그렇다",
+   "en": "not very good · so-so"
+  },
+  {
+   "zh": "起不来",
+   "pinyin": "qǐ bu lái",
+   "ko": "못 일어나다",
+   "en": "can't get up"
+  },
+  {
+   "zh": "靠得住",
+   "pinyin": "kào de zhù",
+   "ko": "믿을 만하다",
+   "en": "reliable · trustworthy"
+  },
+  {
+   "zh": "错过",
+   "pinyin": "cuò guò",
+   "ko": "놓치다",
+   "en": "to miss (a chance, a sight)"
+  },
+  {
+   "zh": "派对",
+   "pinyin": "pài duì",
+   "ko": "파티",
+   "en": "party"
+  },
+  {
+   "zh": "要不",
+   "pinyin": "yào bù",
+   "ko": "아니면 ~할까·그러지 않으면",
+   "en": "how about · or else · otherwise"
+  },
+  {
+   "zh": "忍住",
+   "pinyin": "rěn zhù",
+   "ko": "참다·참아 내다",
+   "en": "to hold back · to resist"
+  },
+  {
+   "zh": "想起来",
+   "pinyin": "xiǎng qǐ lái",
+   "ko": "생각나다·기억나다",
+   "en": "to remember · to recall"
+  },
+  {
+   "zh": "少来",
+   "pinyin": "shǎo lái",
+   "ko": "그만해·시치미 떼지 마",
+   "en": "come off it · cut it out"
+  },
+  {
+   "zh": "没怎么",
+   "pinyin": "méi zěn me",
+   "ko": "별일 아니다·별로 ~하지 않다",
+   "en": "nothing much · not really"
+  },
+  {
+   "zh": "得罪",
+   "pinyin": "dé zuì",
+   "ko": "기분을 상하게 하다·미움을 사다",
+   "en": "to offend"
+  },
+  {
+   "zh": "聊得来",
+   "pinyin": "liáo de lái",
+   "ko": "말이 잘 통하다",
+   "en": "to get along in conversation · to click"
+  },
+  {
+   "zh": "对上",
+   "pinyin": "duì shàng",
+   "ko": "들어맞다·맞추다",
+   "en": "to match · to match up"
+  },
+  {
+   "zh": "走不开",
+   "pinyin": "zǒu bu kāi",
+   "ko": "자리를 비울 수 없다·빠져나올 수 없다",
+   "en": "can't get away · tied up"
+  },
+  {
+   "zh": "够不够",
+   "pinyin": "gòu bu gòu",
+   "ko": "충분한지 아닌지·충분해?",
+   "en": "enough or not · is it enough"
+  },
+  {
+   "zh": "天使",
+   "pinyin": "tiān shǐ",
+   "ko": "천사",
+   "en": "angel"
+  },
+  {
+   "zh": "可算",
+   "pinyin": "kě suàn",
+   "ko": "드디어·마침내",
+   "en": "at last · finally"
+  },
+  {
+   "zh": "带上",
+   "pinyin": "dài shàng",
+   "ko": "챙겨 가다·데리고 가다",
+   "en": "to take along · to bring"
+  },
+  {
+   "zh": "老天",
+   "pinyin": "lǎo tiān",
+   "ko": "맙소사·하늘",
+   "en": "my goodness · heavens"
+  },
+  {
+   "zh": "赶上",
+   "pinyin": "gǎn shàng",
+   "ko": "(시간에) 대다·따라잡다",
+   "en": "to make it in time · to catch · to catch up"
+  },
+  {
+   "zh": "多亏",
+   "pinyin": "duō kuī",
+   "ko": "덕분에·다행히",
+   "en": "thanks to · luckily"
+  },
+  {
+   "zh": "光顾着",
+   "pinyin": "guāng gù zhe",
+   "ko": "~하는 데만 정신이 팔리다",
+   "en": "to be too absorbed in · to only focus on"
+  },
+  {
+   "zh": "活儿",
+   "pinyin": "huó r",
+   "ko": "일·일거리",
+   "en": "work · job · task"
+  },
+  {
+   "zh": "借口",
+   "pinyin": "jiè kǒu",
+   "ko": "핑계·구실로 삼다",
+   "en": "excuse · to use as an excuse"
+  },
+  {
+   "zh": "喜欢上",
+   "pinyin": "xǐ huan shàng",
+   "ko": "좋아하게 되다",
+   "en": "to come to like · to fall for"
+  },
+  {
+   "zh": "行不行",
+   "pinyin": "xíng bu xíng",
+   "ko": "돼 안 돼·괜찮아?",
+   "en": "is it okay · will that do"
+  },
+  {
+   "zh": "怪不得",
+   "pinyin": "guài bu de",
+   "ko": "어쩐지·탓할 수 없다",
+   "en": "no wonder · can't blame"
+  },
+  {
+   "zh": "上头",
+   "pinyin": "shàng tóu",
+   "ko": "푹 빠지다·중독되다·술기운이 오르다",
+   "en": "to get hooked · to go to one's head"
+  },
+  {
+   "zh": "心脏",
+   "pinyin": "xīn zàng",
+   "ko": "심장",
+   "en": "heart"
+  },
+  {
+   "zh": "分明",
+   "pinyin": "fēn míng",
+   "ko": "분명히·뚜렷하다",
+   "en": "clearly · obviously · distinct"
+  },
+  {
+   "zh": "负责任",
+   "pinyin": "fù zé rèn",
+   "ko": "책임을 지다·책임감 있다",
+   "en": "to take responsibility · responsible"
+  },
+  {
+   "zh": "一模一样",
+   "pinyin": "yī mú yī yàng",
+   "ko": "똑같다·판박이다",
+   "en": "exactly the same · identical"
+  },
+  {
+   "zh": "赶不上",
+   "pinyin": "gǎn bu shàng",
+   "ko": "(시간에) 대지 못하다·따라잡지 못하다",
+   "en": "can't make it in time · can't catch up"
+  },
+  {
+   "zh": "过头",
+   "pinyin": "guò tóu",
+   "ko": "지나치다·도를 넘다",
+   "en": "to overshoot · excessive · to go too far"
+  },
+  {
+   "zh": "掉头",
+   "pinyin": "diào tóu",
+   "ko": "방향을 돌리다·유턴하다",
+   "en": "to turn around · to make a U-turn"
+  },
+  {
+   "zh": "玩意",
+   "pinyin": "wán yì",
+   "ko": "물건·것·장난감",
+   "en": "thing · gadget · toy"
+  },
+  {
+   "zh": "看不上",
+   "pinyin": "kàn bu shàng",
+   "ko": "눈에 차지 않다·마음에 안 들다",
+   "en": "to not think much of · to not care for"
+  },
+  {
+   "zh": "没收",
+   "pinyin": "mò shōu",
+   "ko": "압수하다·몰수하다",
+   "en": "to confiscate"
+  },
+  {
+   "zh": "小票",
+   "pinyin": "xiǎo piào",
+   "ko": "영수증",
+   "en": "receipt"
+  },
+  {
+   "zh": "标签",
+   "pinyin": "biāo qiān",
+   "ko": "라벨·태그·꼬리표",
+   "en": "tag · label"
+  },
+  {
+   "zh": "用不上",
+   "pinyin": "yòng bu shàng",
+   "ko": "쓸 일이 없다·쓸모없다",
+   "en": "to have no use for · not needed"
+  },
+  {
+   "zh": "点心",
+   "pinyin": "diǎn xin",
+   "ko": "간식·과자·딤섬",
+   "en": "pastry · snack · dim sum"
+  },
+  {
+   "zh": "冰箱贴",
+   "pinyin": "bīng xiāng tiē",
+   "ko": "냉장고 자석",
+   "en": "fridge magnet"
+  },
+  {
+   "zh": "老板娘",
+   "pinyin": "lǎo bǎn niáng",
+   "ko": "여사장·사장 부인",
+   "en": "female shop owner · boss's wife"
+  },
+  {
+   "zh": "香菜",
+   "pinyin": "xiāng cài",
+   "ko": "고수",
+   "en": "cilantro · coriander"
+  },
+  {
+   "zh": "记性",
+   "pinyin": "jì xing",
+   "ko": "기억력",
+   "en": "memory"
+  },
+  {
+   "zh": "靠谱",
+   "pinyin": "kào pǔ",
+   "ko": "믿을 만하다·확실하다",
+   "en": "reliable · dependable"
+  },
+  {
+   "zh": "会不会",
+   "pinyin": "huì bu huì",
+   "ko": "~할까 안 할까·할 줄 아는지",
+   "en": "will or won't · can or can't"
+  },
+  {
+   "zh": "相册",
+   "pinyin": "xiàng cè",
+   "ko": "앨범·사진첩",
+   "en": "photo album"
+  },
+  {
+   "zh": "首尔",
+   "pinyin": "Shǒu ěr",
+   "ko": "서울(지명)",
+   "en": "Seoul (place name)"
+  },
+  {
+   "zh": "踩雷",
+   "pinyin": "cǎi léi",
+   "ko": "잘못 고르다·지뢰를 밟다",
+   "en": "to pick a dud · to step on a mine"
+  },
+  {
+   "zh": "介意",
+   "pinyin": "jiè yì",
+   "ko": "신경 쓰다·언짢아하다",
+   "en": "to mind · to take offense"
+  },
+  {
+   "zh": "当面",
+   "pinyin": "dāng miàn",
+   "ko": "직접 만나서·면전에서",
+   "en": "face to face · in person"
+  },
+  {
+   "zh": "想得开",
+   "pinyin": "xiǎng de kāi",
+   "ko": "마음을 편히 먹다·훌훌 털어 버리다",
+   "en": "to take things easy · to not dwell on things"
+  },
+  {
+   "zh": "过意不去",
+   "pinyin": "guò yì bù qù",
+   "ko": "미안하다·마음이 편치 않다",
+   "en": "to feel bad · to feel apologetic"
+  },
+  {
+   "zh": "上上次",
+   "pinyin": "shàng shàng cì",
+   "ko": "지지난번·저저번",
+   "en": "the time before last"
+  },
+  {
+   "zh": "点赞",
+   "pinyin": "diǎn zàn",
+   "ko": "‘좋아요’를 누르다",
+   "en": "to like (a post) · to give a thumbs-up"
+  },
+  {
+   "zh": "表妹",
+   "pinyin": "biǎo mèi",
+   "ko": "사촌 여동생(외사촌·고종사촌)",
+   "en": "younger female cousin"
+  },
+  {
+   "zh": "手心",
+   "pinyin": "shǒu xīn",
+   "ko": "손바닥",
+   "en": "palm (of the hand)"
+  },
+  {
+   "zh": "管用",
+   "pinyin": "guǎn yòng",
+   "ko": "효과가 있다·쓸모 있다",
+   "en": "effective · to work"
+  },
+  {
+   "zh": "难吃",
+   "pinyin": "nán chī",
+   "ko": "맛없다",
+   "en": "bad-tasting · unpalatable"
+  },
+  {
+   "zh": "笨蛋",
+   "pinyin": "bèn dàn",
+   "ko": "바보·멍청이",
+   "en": "idiot · fool"
+  },
+  {
+   "zh": "救星",
+   "pinyin": "jiù xīng",
+   "ko": "구세주·은인",
+   "en": "savior · lifesaver"
+  },
+  {
+   "zh": "算话",
+   "pinyin": "suàn huà",
+   "ko": "말한 대로 하다·약속을 지키다",
+   "en": "to keep one's word · to mean what one says"
+  },
+  {
+   "zh": "当真",
+   "pinyin": "dàng zhēn",
+   "ko": "진담으로 받아들이다·정말로 여기다",
+   "en": "to take seriously"
+  },
+  {
+   "zh": "看得出来",
+   "pinyin": "kàn de chū lái",
+   "ko": "보면 알 수 있다·알아볼 수 있다",
+   "en": "can tell · to be able to see"
+  },
+  {
+   "zh": "兼职",
+   "pinyin": "jiān zhí",
+   "ko": "아르바이트·겸직하다",
+   "en": "part-time job · to work a second job"
+  },
+  {
+   "zh": "点单",
+   "pinyin": "diǎn dān",
+   "ko": "주문을 받다·주문하다",
+   "en": "to take an order · to order"
+  },
+  {
+   "zh": "世上",
+   "pinyin": "shì shàng",
+   "ko": "세상·세상에",
+   "en": "in the world · on earth"
+  },
+  {
+   "zh": "小偷",
+   "pinyin": "xiǎo tōu",
+   "ko": "도둑·좀도둑",
+   "en": "thief"
+  },
+  {
+   "zh": "从头",
+   "pinyin": "cóng tóu",
+   "ko": "처음부터·새로",
+   "en": "from the beginning · anew"
+  },
+  {
+   "zh": "剧透",
+   "pinyin": "jù tòu",
+   "ko": "스포일러를 하다·스포일러",
+   "en": "to give spoilers · spoiler"
+  },
+  {
+   "zh": "周日",
+   "pinyin": "zhōu rì",
+   "ko": "일요일",
+   "en": "Sunday"
+  },
+  {
+   "zh": "饭局",
+   "pinyin": "fàn jú",
+   "ko": "식사 자리·회식",
+   "en": "dinner gathering · dinner party"
+  },
+  {
+   "zh": "活该",
+   "pinyin": "huó gāi",
+   "ko": "쌤통이다·그래도 싸다",
+   "en": "serves you right"
+  },
+  {
+   "zh": "小气鬼",
+   "pinyin": "xiǎo qi guǐ",
+   "ko": "구두쇠·쩨쩨한 사람",
+   "en": "cheapskate · miser"
+  },
+  {
+   "zh": "单词",
+   "pinyin": "dān cí",
+   "ko": "단어",
+   "en": "word · vocabulary word"
+  },
+  {
+   "zh": "办公",
+   "pinyin": "bàn gōng",
+   "ko": "업무를 보다·근무하다",
+   "en": "to work · to do office work"
+  },
+  {
+   "zh": "朝阳",
+   "pinyin": "Cháo yáng",
+   "ko": "차오양(지명)",
+   "en": "Chaoyang (place name)"
+  },
+  {
+   "zh": "发音",
+   "pinyin": "fā yīn",
+   "ko": "발음·발음하다",
+   "en": "pronunciation · to pronounce"
+  },
+  {
+   "zh": "肉麻",
+   "pinyin": "ròu má",
+   "ko": "오글거리다·낯간지럽다",
+   "en": "cheesy · mushy · cringey"
+  },
+  {
+   "zh": "口误",
+   "pinyin": "kǒu wù",
+   "ko": "말실수·잘못 말하다",
+   "en": "slip of the tongue · to misspeak"
+  },
+  {
+   "zh": "和好",
+   "pinyin": "hé hǎo",
+   "ko": "화해하다",
+   "en": "to make up · to reconcile"
+  },
+  {
+   "zh": "死党",
+   "pinyin": "sǐ dǎng",
+   "ko": "절친·단짝",
+   "en": "best friend · close buddy"
+  },
+  {
+   "zh": "特意",
+   "pinyin": "tè yì",
+   "ko": "일부러·특별히",
+   "en": "specially · on purpose"
+  },
+  {
+   "zh": "周到",
+   "pinyin": "zhōu dào",
+   "ko": "세심하다·꼼꼼하다",
+   "en": "thoughtful · considerate"
+  },
+  {
+   "zh": "合得来",
+   "pinyin": "hé de lái",
+   "ko": "마음이 맞다·잘 지내다",
+   "en": "to get along well"
+  },
+  {
+   "zh": "天哪",
+   "pinyin": "tiān na",
+   "ko": "맙소사·세상에",
+   "en": "oh my God · good heavens"
+  },
+  {
+   "zh": "合照",
+   "pinyin": "hé zhào",
+   "ko": "함께 찍은 사진·함께 사진을 찍다",
+   "en": "group photo · to take a photo together"
+  },
+  {
+   "zh": "后海",
+   "pinyin": "Hòu hǎi",
+   "ko": "허우하이(지명)",
+   "en": "Houhai (place name)"
+  },
+  {
+   "zh": "外婆",
+   "pinyin": "wài pó",
+   "ko": "외할머니",
+   "en": "maternal grandmother"
+  },
+  {
+   "zh": "西安",
+   "pinyin": "Xī ān",
+   "ko": "시안(지명)",
+   "en": "Xi'an (place name)"
+  },
+  {
+   "zh": "台词",
+   "pinyin": "tái cí",
+   "ko": "대사",
+   "en": "line (in a script) · dialogue"
+  },
+  {
+   "zh": "戒指",
+   "pinyin": "jiè zhi",
+   "ko": "반지",
+   "en": "ring"
+  },
+  {
+   "zh": "结局",
+   "pinyin": "jié jú",
+   "ko": "결말",
+   "en": "ending · outcome"
+  },
+  {
+   "zh": "感人",
+   "pinyin": "gǎn rén",
+   "ko": "감동적이다",
+   "en": "touching · moving"
+  },
+  {
+   "zh": "说不上来",
+   "pinyin": "shuō bu shàng lái",
+   "ko": "딱히 말할 수 없다·말이 안 나오다",
+   "en": "can't put into words · can't say"
+  },
+  {
+   "zh": "散场",
+   "pinyin": "sàn chǎng",
+   "ko": "(공연·영화가) 끝나다·끝나고 흩어지다",
+   "en": "to end (of a show) · to disperse after a show"
+  },
+  {
+   "zh": "求之不得",
+   "pinyin": "qiú zhī bù dé",
+   "ko": "바라던 바다·더 바랄 것이 없다",
+   "en": "just what one wished for · most welcome"
+  },
+  {
+   "zh": "日落",
+   "pinyin": "rì luò",
+   "ko": "일몰·해가 지다",
+   "en": "sunset"
+  },
+  {
+   "zh": "咒",
+   "pinyin": "zhòu",
+   "ko": "저주하다·주문",
+   "en": "to curse · spell"
+  },
+  {
+   "zh": "吉利",
+   "pinyin": "jí lì",
+   "ko": "길하다·운이 좋다",
+   "en": "lucky · auspicious"
+  },
+  {
+   "zh": "溜",
+   "pinyin": "liù",
+   "ko": "유창하다·능숙하다",
+   "en": "fluent · smooth · skilled"
+  },
+  {
+   "zh": "废",
+   "pinyin": "fèi",
+   "ko": "녹초가 되다·못 쓰게 되다",
+   "en": "to be wiped out · useless · to abandon"
+  },
+  {
+   "zh": "乖不乖",
+   "pinyin": "guāi bu guāi",
+   "ko": "말을 잘 듣는지·얌전한지",
+   "en": "well-behaved or not"
+  },
+  {
+   "zh": "乖",
+   "pinyin": "guāi",
+   "ko": "말을 잘 듣다·얌전하다",
+   "en": "well-behaved · good"
+  },
+  {
+   "zh": "抱歉",
+   "pinyin": "bào qiàn",
+   "ko": "미안하다·죄송하다",
+   "en": "sorry · to apologize"
+  },
+  {
+   "zh": "大杯",
+   "pinyin": "dà bēi",
+   "ko": "큰 컵·라지 사이즈",
+   "en": "large cup · large size"
+  },
+  {
+   "zh": "扯平",
+   "pinyin": "chě píng",
+   "ko": "비기다·피장파장이 되다",
+   "en": "to be even · to call it quits"
+  },
+  {
+   "zh": "韩国泡菜",
+   "pinyin": "Hán guó pào cài",
+   "ko": "김치",
+   "en": "kimchi"
+  },
+  {
+   "zh": "掏",
+   "pinyin": "tāo",
+   "ko": "꺼내다·끄집어내다",
+   "en": "to take out · to fish out"
+  },
+  {
+   "zh": "泡面",
+   "pinyin": "pào miàn",
+   "ko": "컵라면·라면",
+   "en": "instant noodles"
+  },
+  {
+   "zh": "混蛋",
+   "pinyin": "hún dàn",
+   "ko": "나쁜 놈",
+   "en": "jerk · bastard"
+  },
+  {
+   "zh": "炸鸡",
+   "pinyin": "zhá jī",
+   "ko": "치킨·닭튀김",
+   "en": "fried chicken"
+  },
+  {
+   "zh": "草莓",
+   "pinyin": "cǎo méi",
+   "ko": "딸기",
+   "en": "strawberry"
+  },
+  {
+   "zh": "等会儿",
+   "pinyin": "děng huì r",
+   "ko": "이따가·잠시 기다리다",
+   "en": "in a bit · later · to wait a moment"
+  },
+  {
+   "zh": "煎饼",
+   "pinyin": "jiān bing",
+   "ko": "젠빙·중국식 전병",
+   "en": "jianbing · Chinese savory crepe"
+  },
+  {
+   "zh": "串",
+   "pinyin": "chuàn",
+   "ko": "꼬치·꿰다",
+   "en": "skewer · to string together"
+  },
+  {
+   "zh": "豆浆",
+   "pinyin": "dòu jiāng",
+   "ko": "콩국·중국식 두유",
+   "en": "soy milk"
+  },
+  {
+   "zh": "水饺",
+   "pinyin": "shuǐ jiǎo",
+   "ko": "물만두",
+   "en": "boiled dumplings"
+  },
+  {
+   "zh": "声调",
+   "pinyin": "shēng diào",
+   "ko": "성조·말의 높낮이",
+   "en": "tone (of a Chinese syllable) · intonation"
+  },
+  {
+   "zh": "吻",
+   "pinyin": "wěn",
+   "ko": "키스하다·입맞춤",
+   "en": "to kiss · kiss"
+  },
+  {
+   "zh": "山顶",
+   "pinyin": "shān dǐng",
+   "ko": "산꼭대기·정상",
+   "en": "mountaintop · summit"
+  },
+  {
+   "zh": "葱",
+   "pinyin": "cōng",
+   "ko": "파",
+   "en": "green onion · scallion"
+  },
+  {
+   "zh": "扎",
+   "pinyin": "zā",
+   "ko": "묶다·동여매다",
+   "en": "to tie · to bind"
+  },
+  {
+   "zh": "歪",
+   "pinyin": "wāi",
+   "ko": "비뚤다·기울다",
+   "en": "crooked · askew"
+  },
+  {
+   "zh": "乖乖",
+   "pinyin": "guāi guāi",
+   "ko": "얌전히·고분고분",
+   "en": "obediently · nicely"
+  },
+  {
+   "zh": "车厢",
+   "pinyin": "chē xiāng",
+   "ko": "(열차의) 객차·칸",
+   "en": "train car · carriage"
+  },
+  {
+   "zh": "羡慕",
+   "pinyin": "xiàn mù",
+   "ko": "부러워하다",
+   "en": "to envy"
+  },
+  {
+   "zh": "哟",
+   "pinyin": "yō",
+   "ko": "어머·아이고(놀람)",
+   "en": "oh · oh my"
+  },
+  {
+   "zh": "盯",
+   "pinyin": "dīng",
+   "ko": "뚫어지게 보다·주시하다",
+   "en": "to stare at · to keep an eye on"
+  },
+  {
+   "zh": "探员",
+   "pinyin": "tàn yuán",
+   "ko": "형사·수사관",
+   "en": "detective · agent"
+  },
+  {
+   "zh": "凶手",
+   "pinyin": "xiōng shǒu",
+   "ko": "범인·살인범",
+   "en": "murderer · culprit"
+  },
+  {
+   "zh": "公寓",
+   "pinyin": "gōng yù",
+   "ko": "아파트",
+   "en": "apartment"
+  },
+  {
+   "zh": "愉快",
+   "pinyin": "yú kuài",
+   "ko": "즐겁다·유쾌하다",
+   "en": "happy · pleasant"
+  },
+  {
+   "zh": "道歉",
+   "pinyin": "dào qiàn",
+   "ko": "사과하다",
+   "en": "to apologize"
+  },
+  {
+   "zh": "耽误",
+   "pinyin": "dān wu",
+   "ko": "(시간을) 빼앗다·지체시키다·일을 그르치다",
+   "en": "to take up (time) · to delay · to hold up"
+  },
+  {
+   "zh": "倒霉",
+   "pinyin": "dǎo méi",
+   "ko": "재수 없다·운이 나쁘다",
+   "en": "unlucky · to have bad luck"
+  },
+  {
+   "zh": "发誓",
+   "pinyin": "fā shì",
+   "ko": "맹세하다",
+   "en": "to swear · to vow"
+  },
+  {
+   "zh": "手柄",
+   "pinyin": "shǒu bǐng",
+   "ko": "(게임) 컨트롤러·손잡이",
+   "en": "game controller · handle"
+  },
+  {
+   "zh": "赖",
+   "pinyin": "lài",
+   "ko": "남의 탓을 하다·발뺌하다",
+   "en": "to blame · to deny responsibility"
+  },
+  {
+   "zh": "少废话",
+   "pinyin": "shǎo fèi huà",
+   "ko": "헛소리 그만해·잔말 마",
+   "en": "cut the crap · stop talking nonsense"
+  },
+  {
+   "zh": "辣酱",
+   "pinyin": "là jiàng",
+   "ko": "매운 양념장·고추장",
+   "en": "chili sauce"
+  },
+  {
+   "zh": "贴膜",
+   "pinyin": "tiē mó",
+   "ko": "보호 필름을 붙이다·보호 필름",
+   "en": "to apply a screen protector · protective film"
+  },
+  {
+   "zh": "撑",
+   "pinyin": "chēng",
+   "ko": "버티다·떠받치다·배부르다",
+   "en": "to hold out · to prop up · to be stuffed"
+  },
+  {
+   "zh": "撑住",
+   "pinyin": "chēng zhù",
+   "ko": "버텨 내다·견디다",
+   "en": "to hang in there · to hold on"
+  },
+  {
+   "zh": "撒",
+   "pinyin": "sǎ",
+   "ko": "흘리다·쏟다·뿌리다",
+   "en": "to spill · to scatter · to sprinkle"
+  },
+  {
+   "zh": "涂",
+   "pinyin": "tú",
+   "ko": "바르다·칠하다",
+   "en": "to apply · to smear · to paint"
+  },
+  {
+   "zh": "懒",
+   "pinyin": "lǎn",
+   "ko": "게으르다",
+   "en": "lazy"
+  },
+  {
+   "zh": "惹",
+   "pinyin": "rě",
+   "ko": "화나게 하다·건드리다",
+   "en": "to provoke · to annoy"
+  },
+  {
+   "zh": "炒鸡蛋",
+   "pinyin": "chǎo jī dàn",
+   "ko": "달걀볶음·스크램블드에그",
+   "en": "stir-fried eggs · scrambled eggs"
+  },
+  {
+   "zh": "舌头",
+   "pinyin": "shé tou",
+   "ko": "혀",
+   "en": "tongue"
+  },
+  {
+   "zh": "勺",
+   "pinyin": "sháo",
+   "ko": "숟갈(양을 세는 말)·국자",
+   "en": "spoonful · scoop · ladle"
+  },
+  {
+   "zh": "勺子",
+   "pinyin": "sháo zi",
+   "ko": "숟가락·국자",
+   "en": "spoon · ladle"
+  },
+  {
+   "zh": "拯救",
+   "pinyin": "zhěng jiù",
+   "ko": "구하다·구제하다",
+   "en": "to save · to rescue"
+  },
+  {
+   "zh": "盛上",
+   "pinyin": "chéng shàng",
+   "ko": "(음식을) 담다·푸다",
+   "en": "to dish up · to serve into a bowl"
+  },
+  {
+   "zh": "记账",
+   "pinyin": "jì zhàng",
+   "ko": "가계부를 쓰다·장부에 적다",
+   "en": "to keep track of expenses · to keep accounts"
+  },
+  {
+   "zh": "屁股",
+   "pinyin": "pì gu",
+   "ko": "엉덩이",
+   "en": "butt · buttocks"
+  },
+  {
+   "zh": "结账",
+   "pinyin": "jié zhàng",
+   "ko": "계산하다·결제하다",
+   "en": "to pay the bill · to check out"
+  },
+  {
+   "zh": "殿下",
+   "pinyin": "diàn xià",
+   "ko": "전하·마마(왕족 존칭)",
+   "en": "Your Highness"
+  },
+  {
+   "zh": "丝巾",
+   "pinyin": "sī jīn",
+   "ko": "실크 스카프",
+   "en": "silk scarf"
+  },
+  {
+   "zh": "大碗",
+   "pinyin": "dà wǎn",
+   "ko": "큰 그릇·곱빼기",
+   "en": "large bowl · large portion"
+  },
+  {
+   "zh": "哼",
+   "pinyin": "hēng",
+   "ko": "흥·콧방귀를 뀌다",
+   "en": "hmph · to snort"
+  },
+  {
+   "zh": "谱",
+   "pinyin": "pǔ",
+   "ko": "믿을 만한 근거·악보",
+   "en": "something to count on · musical score"
+  },
+  {
+   "zh": "不只",
+   "pinyin": "bù zhǐ",
+   "ko": "~만이 아니다·~뿐만 아니라",
+   "en": "not only · not just"
+  },
+  {
+   "zh": "吉言",
+   "pinyin": "jí yán",
+   "ko": "덕담·좋은 말",
+   "en": "kind words · auspicious words"
+  },
+  {
+   "zh": "监视",
+   "pinyin": "jiān shì",
+   "ko": "감시하다",
+   "en": "to monitor · to spy on"
+  },
+  {
+   "zh": "舅舅",
+   "pinyin": "jiù jiu",
+   "ko": "외삼촌",
+   "en": "maternal uncle"
+  },
+  {
+   "zh": "趁热",
+   "pinyin": "chèn rè",
+   "ko": "식기 전에·뜨거울 때",
+   "en": "while it's hot"
+  },
+  {
+   "zh": "魔法",
+   "pinyin": "mó fǎ",
+   "ko": "마법",
+   "en": "magic"
+  },
+  {
+   "zh": "毁",
+   "pinyin": "huǐ",
+   "ko": "망가뜨리다·망치다",
+   "en": "to ruin · to destroy"
+  },
+  {
+   "zh": "救命恩人",
+   "pinyin": "jiù mìng ēn rén",
+   "ko": "생명의 은인",
+   "en": "lifesaver · person who saved one's life"
+  },
+  {
+   "zh": "遗憾",
+   "pinyin": "yí hàn",
+   "ko": "아쉽다·유감스럽다",
+   "en": "regrettable · to be a pity · regret"
+  },
+  {
+   "zh": "抖",
+   "pinyin": "dǒu",
+   "ko": "떨다·털다",
+   "en": "to tremble · to shake"
+  },
+  {
+   "zh": "说谎",
+   "pinyin": "shuō huǎng",
+   "ko": "거짓말하다",
+   "en": "to lie"
+  },
+  {
+   "zh": "恭喜",
+   "pinyin": "gōng xǐ",
+   "ko": "축하하다",
+   "en": "congratulations · to congratulate"
+  },
+  {
+   "zh": "踢",
+   "pinyin": "tī",
+   "ko": "(공을) 차다·발로 차다",
+   "en": "to kick · to play (soccer)"
+  },
+  {
+   "zh": "赌",
+   "pinyin": "dǔ",
+   "ko": "내기하다·도박하다",
+   "en": "to bet · to gamble"
+  },
+  {
+   "zh": "撒谎",
+   "pinyin": "sā huǎng",
+   "ko": "거짓말하다",
+   "en": "to lie · to tell a lie"
+  },
+  {
+   "zh": "逗",
+   "pinyin": "dòu",
+   "ko": "놀리다·장난치다·웃기다",
+   "en": "to tease · to kid · funny"
+  },
+  {
+   "zh": "猜拳",
+   "pinyin": "cāi quán",
+   "ko": "가위바위보를 하다",
+   "en": "to play rock-paper-scissors"
+  },
+  {
+   "zh": "煮汤",
+   "pinyin": "zhǔ tāng",
+   "ko": "국을 끓이다",
+   "en": "to make soup"
+  },
+  {
+   "zh": "撤",
+   "pinyin": "chè",
+   "ko": "취소하다·거두다·물러나다",
+   "en": "to unsend · to withdraw · to retreat"
+  },
+  {
+   "zh": "烦恼",
+   "pinyin": "fán nǎo",
+   "ko": "고민·걱정하다",
+   "en": "worry · troubles · to be vexed"
+  },
+  {
+   "zh": "做主",
+   "pinyin": "zuò zhǔ",
+   "ko": "결정권을 가지다·책임지고 결정하다",
+   "en": "to have the final say · to decide"
+  },
+  {
+   "zh": "吓一跳",
+   "pinyin": "xià yī tiào",
+   "ko": "깜짝 놀라다",
+   "en": "to be startled · to get a fright"
+  },
+  {
+   "zh": "放鸽子",
+   "pinyin": "fàng gē zi",
+   "ko": "바람맞히다·약속을 어기다",
+   "en": "to stand someone up"
   }
  ]
 }

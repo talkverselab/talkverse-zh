@@ -1,4 +1,6 @@
 {
+"포함하다": "incluir",
+"법률": "ley",
 "(양사) 항목·가지": "(clasificador) punto, asunto",
 "밑·바닥·끝": "fondo · base · final",
 "~중 하나": "uno de",
@@ -183,7 +185,6 @@
 "기업": "empresa",
 "추구하다": "perseguir",
 "벗다·벗어나다": "quitarse · librarse",
-"릴렉스": "relajarse",
 "저지하다·막다": "impedir",
 "남편(구어)": "marido (coloquial)",
 "자원": "recursos",
@@ -219,7 +220,6 @@
 "재산": "patrimonio",
 "찌르다·가시": "pinchar · espina",
 "공사·공학": "obra · ingeniería",
-"헐렁하다": "graso · holgado",
 "렌즈·장면": "lente · escena",
 "실시하다·시행하다": "aplicar, ejecutar",
 "축축하다·젖다": "húmedo",
@@ -347,6 +347,6 @@
 "부담·짐": "carga",
 "이기다·극복하다": "vencer",
 "지나치다·과분하다": "excesivo",
-"빽빽하다·비밀스럽다": "denso · secreto",
-"오히려·도리어": "al contrario"
+"긴장을 풀다·늦추다": "relajarse · aflojar",
+"기름지다·살찌다·헐렁하다": "graso · gordo · holgado"
 }

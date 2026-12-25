@@ -32,9 +32,9 @@ class LemmaChips extends StatelessWidget {
             for (final l in lemmas)
               _Chip(
                 label: l.base,
-                gloss: found[l.base]?.gloss,
+                gloss: trwShort(l.base, l.gloss.isNotEmpty ? l.gloss : found[l.base]?.gloss ?? ''),
                 compact: compact,
-                onTap: found[l.base] == null ? null : () => showChunkSheet(context, l.base, pinyin: l.reading),
+                onTap: found[l.base] == null ? null : () => showChunkSheet(context, l.base, pinyin: l.reading, gloss: l.gloss),
               ),
             if (snap.connectionState == ConnectionState.done && found.isEmpty)
               Padding(padding: const EdgeInsets.only(top: 2), child: Text(tr('단어장에 없는 말'), style: AppFonts.captionText(size: 10))),
@@ -68,7 +68,7 @@ class _Chip extends StatelessWidget {
           Text(label, style: AppFonts.zhText(size: compact ? 12 : 13.5, weight: FontWeight.w600, color: on ? AppColors.mo : AppColors.muted, height: 1.2)),
           if (gloss != null && gloss!.isNotEmpty) ...[
             const SizedBox(width: 5),
-            Text(gloss!.split(RegExp(r'[,;·/]')).first.trim(), maxLines: 1, overflow: TextOverflow.ellipsis, style: AppFonts.captionText(size: compact ? 10 : 11, color: AppColors.moLight)),
+            Text(gloss!, maxLines: 1, overflow: TextOverflow.ellipsis, style: AppFonts.captionText(size: compact ? 10 : 11, color: AppColors.moLight)),
           ],
         ]),
       ),

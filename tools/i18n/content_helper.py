@@ -43,7 +43,10 @@ def main():
         for line in Path(f).read_text(encoding='utf-8').splitlines():
             if '\t' not in line: continue
             n, tr = line.split('\t', 1)
-            if n.strip().isdigit() and int(n) < len(rs): d[rs[int(n)]['ko']] = tr.replace('\\n', '\n').strip()
+            if n.strip().isdigit() and int(n) < len(rs):
+                k, tr = rs[int(n)]['ko'], tr.replace('\\n', '\n').strip()
+                if '|' in k and '{' not in k: tr = tr.removeprefix(k.split('|', 1)[0] + '|').strip()   # 「公司|회사」 → 「公司|company」로 온 답에서 낱말을 뗀다
+                d[k] = tr
         p.write_text(json.dumps(d, ensure_ascii=False, indent=0) + '\n', encoding='utf-8')
         print(f'{code}/{c}: {len(d)}/{len(rs)}')
     if cmd in ('check', 'merge'):

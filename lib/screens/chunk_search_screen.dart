@@ -47,8 +47,8 @@ class _ChunkSearchScreenState extends State<ChunkSearchScreen> {
     setState(() {
       _lastQuery = q.trim();
       _hits = hits;
-      // 한국어 질의인데 청크 매치가 빈약하면 문장 번역 직접 검색도 함께
-      _koFallback = RegExp(r'[가-힣]').hasMatch(q) ? svc.searchSentencesByKo(q) : [];
+      // 뜻으로 찾을 때는 문장 번역에서도 함께 찾는다(화면 언어·한국어)
+      _koFallback = svc.searchSentencesByMeaning(q);
     });
   }
 
@@ -247,7 +247,7 @@ class _ChunkCardState extends State<_ChunkCard> {
                           ),
                         if (firstMeaning != null)
                           Text(
-                            firstMeaning,
+                            trw(h.chunk, firstMeaning),
                             maxLines: 1,
                             overflow: TextOverflow.ellipsis,
                             style: const TextStyle(

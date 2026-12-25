@@ -1,4 +1,14 @@
 {
+"단과대학·학원": "học viện · phân khoa đại học",
+"그다지": "không lắm",
+"하늘의": "trên trời",
+"내후년": "năm sau nữa · hai năm nữa",
+"릴렉스": "thư giãn",
+"헐렁하다": "rộng · rộng thùng thình",
+"포장하다": "bọc · gói · bưu kiện",
+"발버둥치다·(挣扎에 쓰임)": "vùng vẫy (dùng trong 挣扎)",
+"캐주얼": "thư giãn · giản dị (casual)",
+"과민": "dị ứng",
 "맛있다!": "ngon!",
 "호텔(술집)": "khách sạn (quán rượu)",
 "실례하겠습니다.": "Xin hỏi.",
@@ -123,5 +133,7 @@
 "它|그것 (사물·동물)": "nó (vật · con vật)",
 "起|일어나다·시작": "đứng dậy · bắt đầu",
 "祝贺|축하하다": "chúc mừng · ăn mừng",
-"当|당연·~할 때·맞다": "nên · khi · làm (vai trò)"
+"当|당연·~할 때·맞다": "nên · khi · làm (vai trò)",
+"猜测|추측하다·짐작하다": "đoán · phỏng đoán",
+"发愁|걱정하다·근심하다": "lo lắng · buồn rầu"
 }

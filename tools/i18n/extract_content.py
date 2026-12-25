@@ -26,7 +26,7 @@ CHUNK = 350
 # 새 낱말을 넣을 때 같은 뜻 글자가 이미 다른 말로 쓰이면 여기에 더한다.
 SPLIT = [('市场', '시장'), ('桥', '다리'), ('距离', '거리'), ('苦', '쓰다'), ('票价', '가격'),
          ('窗', '창 창'), ('瓶', '병 병'), ('限', '한할 한'), ('敲', '두드릴 고'), ('挣', '다툴 쟁'), ('倡', '부를 창'), ('份', '나눌 분'),
-         ('返', '돌이킬 반'), ('辑', '모을 집'), ('押', '누를 압'), ('豫', '미리 예'), ('厘', '다스릴 리')]
+         ('返', '돌이킬 반'), ('辑', '모을 집'), ('押', '누를 압'), ('豫', '미리 예'), ('厘', '다스릴 리'), ('恭喜', '축하하다'), ('周到', '세심하다·꼼꼼하다')]
 
 
 def walk(o, out):
@@ -95,7 +95,10 @@ def main():
             if len(ko.strip()) == 1 or ko in ui:
                 k = f'{zh}|{ko}'
                 if k not in wseen: wseen.add(k); wk.append({'ko': k, 'zh': zh})
-    for zh, ko in SPLIT:
+    # 회화 칩의 「이 문장에서의 뜻」(lemmas 넷째 칸) — 뜻이 여럿인 말이라 늘 「낱말|뜻」 열쇠로(2026-12-26)
+    senses = {(l[1], l[3]) for p in (ROOT / 'assets/data/dialogues').glob('R*/*/*.json')
+              for t in json.loads(p.read_text(encoding='utf-8')).get('turns', []) for l in t.get('lemmas') or [] if len(l) > 3}
+    for zh, ko in SPLIT + sorted(senses):
         k = f'{zh}|{ko}'
         if k not in wseen: wseen.add(k); wk.append({'ko': k, 'zh': zh})
     (dst / 'word_keys.json').write_text(json.dumps(wk, ensure_ascii=False, indent=0) + '\n', encoding='utf-8')

@@ -1,4 +1,14 @@
 {
+"단과대학·학원": "faculté · institut",
+"그다지": "pas très",
+"하늘의": "dans le ciel",
+"내후년": "dans deux ans · l'année après l'année prochaine",
+"릴렉스": "se détendre",
+"헐렁하다": "gras · ample (vêtement)",
+"포장하다": "emballer · paquet",
+"발버둥치다·(挣扎에 쓰임)": "se débattre (dans 挣扎)",
+"캐주얼": "décontracté · casual",
+"과민": "allergie · hypersensibilité",
 "맛있다!": "C'est bon!",
 "호텔(술집)": "hôtel (bar)",
 "실례하겠습니다.": "excusez-moi (pour demander quelque chose)",
@@ -122,5 +132,7 @@
 "它|그것 (사물·동물)": "cela (chose · animal)",
 "起|일어나다·시작": "se lever · commencer",
 "放大|확대하다": "agrandir · élargir",
-"行|가다·되다·줄": "aller · d'accord, ça va · rangée"
+"行|가다·되다·줄": "aller · d'accord, ça va · rangée",
+"猜测|추측하다·짐작하다": "deviner · supposer",
+"发愁|걱정하다·근심하다": "se faire du souci · s'inquiéter"
 }

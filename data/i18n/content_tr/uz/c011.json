@@ -1,4 +1,5 @@
 {
+"남자의": "erkak",
 "움직이다": "qimirlamoq",
 "1급 05 (201~250)": "(1-daraja · 05 (201~250))",
 "무겁다": "og‘ir",
@@ -128,7 +129,6 @@
 "북경": "Pekin",
 "유용하다": "foydali",
 "취미": "sevimli mashg‘ulot",
-"그다지": "unchalik emas",
 "점심밥": "tushlik",
 "차에 타다": "mashinaga chiqmoq",
 "큰길": "katta yo‘l",
@@ -348,5 +348,5 @@
 "낮다": "past",
 "프로그램·방송": "dastur · ko‘rsatuv",
 "건강하다": "sog‘lom",
-"작용·역할": "ta’sir · rol"
+"그다지 ~않다": "unchalik ~ emas"
 }

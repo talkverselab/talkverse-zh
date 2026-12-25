@@ -32,9 +32,12 @@ class EpisodeWordIntro extends StatefulWidget {
   static Future<List<IntroWord>> wordsOf(Dialogue d) async {
     final bases = <String>[];
     final read = <String, String>{};
+    final sense = <String, Lemma>{}; // 이 편에서 사전과 다른 뜻으로만 쓰인 낱말
     for (final t in d.turns) {
       for (final l in t.lemmas) {
+        if (l.gloss.isEmpty) sense.remove(l.base);
         if (l.base.isEmpty || bases.contains(l.base)) continue;
+        if (l.gloss.isNotEmpty) sense[l.base] = l;
         bases.add(l.base);
         read[l.base] = l.reading;
       }
@@ -50,15 +53,16 @@ class EpisodeWordIntro extends StatefulWidget {
     final out = <IntroWord>[];
     for (final b in bases) {
       final h = hits[b];
-      final ko = h?.gloss ?? '';
+      final own = sense[b];
+      final ko = own?.gloss ?? h?.gloss ?? '';
       if (ko.isEmpty) continue;
       final rk = rank[b];
       if (rk != null && rk > 0 && rk <= l0End) continue;
       String? url;
       try {
-        url = await ArtService.instance.urlFor(b);
+        if (own == null) url = await ArtService.instance.urlFor(b); // 그림은 사전 뜻의 것
       } catch (_) {}
-      final py = (h?.pinyin ?? '').isNotEmpty ? h!.pinyin! : (read[b] ?? '');
+      final py = own != null && own.reading.isNotEmpty ? own.reading : (h?.pinyin ?? '').isNotEmpty ? h!.pinyin! : (read[b] ?? '');
       out.add(IntroWord(b, py, ko, url));
     }
     return out;

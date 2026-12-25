@@ -1,4 +1,6 @@
 {
+"자살하다": "magpakamatay",
+"책임자": "taong namamahala",
 "꽂다·끼우다": "isingit · ipasok",
 "상세하다·자세하다": "detalyado · masinsin",
 "단서·실마리": "pahiwatig · bakas",
@@ -226,7 +228,6 @@
 "진실하다·성실하다": "taos-puso",
 "계승하다·물려받다": "magmana · magpatuloy",
 "~에 근거하여·근거": "batay sa · basehan",
-"발버둥치다·(挣扎에 쓰임)": "magpumiglas (ginagamit sa 挣扎)",
 "일시정지하다·중단하다": "pansamantalang huminto",
 "대담하다": "matapang",
 "개혁하다": "baguhin · repormahin",
@@ -309,7 +310,6 @@
 "오래되다·유서깊다": "sinauna · matagal na",
 "사진작가": "potograpo",
 "사방·주위": "paligid",
-"캐주얼": "kaswal",
 "등급·계급": "antas · ranggo",
 "서명하다": "pumirma",
 "연극·희곡": "dula · teatro",
@@ -338,7 +338,6 @@
 "인간세상·세상": "mundo ng tao · mundo",
 "방향을 바꾸다·전환하다": "lumiko · magbago ng direksyon",
 "타다·탑승하다": "sumakay",
-"과민": "allergy",
 "현황·현상": "kasalukuyang kalagayan",
 "상급자·상사": "nakatataas · amo",
 "예외": "eksepsyon",
@@ -347,6 +346,7 @@
 "감자": "patatas",
 "시범을 보이다·본보기": "magpakita ng halimbawa · modelo",
 "엄격하다·엄하다": "mahigpit · istrikto",
-"전시하다·전시회": "ipakita · eksibisyon",
-"처벌하다": "parusahan"
+"(돈을) 벌다·애써 벗어나다": "kumita (ng pera) · magpumiglas para makawala",
+"여가·한가하게 쉬다·캐주얼": "libangan · magpahinga nang walang inaalala · kaswal",
+"알레르기·과민하다": "allergy · sobrang sensitibo"
 }

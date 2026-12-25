@@ -114,7 +114,8 @@ class ArtService {
         if (k >= 0 && _light.hasMatch(g.substring(0, k) + g.substring(k + w.length))) out.add(w);
       }
     }
-    return out..removeWhere((w) => w.length < 2);
+    final other = {for (final l in lemmas) if (l.gloss.isNotEmpty) l.base}; // 이 문장에서 다른 뜻으로 쓰인 낱말(十分 「10분」)의 그림은 안 붙인다
+    return out..removeWhere((w) => w.length < 2 || other.contains(w));
   }
 
   /// 시험용 — 그림 목록을 바로 넣는다.

@@ -210,44 +210,65 @@ class ChunkIndexService {
     );
   }
 
-  static final _hangul = RegExp(r'[가-힣]');
   static final _cjk = RegExp(r'[一-鿿]');
 
-  /// 청크 검색. 한자·병음·한국어 자동 판별.
+  /// 띄어 쓰는 글자(로마자·키릴)는 낱말 첫머리부터 맞을 때만(ear 로 hear 가 나오지 않게), 나머지 글자는 들어 있으면 맞음.
+  static final _spaced = RegExp(r'^[\p{Script=Latin}\p{Script=Cyrillic}\p{M}\d\s\p{P}]+$', unicode: true);
+
+  /// 뜻 글 [text] 에 찾는 말 [query] 가 있는가(대소문자 무시).
+  static bool meaningMatches(String text, String query) {
+    final t = text.toLowerCase(), q = query.trim().toLowerCase();
+    if (q.isEmpty || t.isEmpty) return false;
+    if (!_spaced.hasMatch(q)) return t.contains(q);
+    if (q.length < 2) return false;
+    return RegExp('(^|[^\\p{L}\\p{M}])${RegExp.escape(q)}', unicode: true).hasMatch(t);
+  }
+
+  /// 이 낱말의 뜻 — 한국어와, 지금 화면 언어로 옮긴 것(2026-12-26).
+  Iterable<String> _meaningsShown(String chunk) sync* {
+    final ko = _chunkDict[chunk]?['ko'] as String?;
+    for (final m in [if (ko != null) ko, ...?LexiconService.instance.lookup(chunk)?.meanings]) {
+      if (m.isEmpty) continue;
+      yield m;
+      if (!AppLangPrefs.isKo) yield trw(chunk, m);
+    }
+  }
+
+  /// 청크 검색. 한자·병음·뜻(화면 언어·한국어)을 함께 본다.
   List<ChunkHit> search(String query) {
     final q = query.trim();
     if (q.isEmpty) return [];
 
-    final matches = <String>{};
-    if (_cjk.hasMatch(q)) {
-      // 한자: 청크에 부분일치
-      for (final chunk in _byChunk.keys) {
-        if (chunk.contains(q) || q.contains(chunk) && chunk.length >= 2) {
-          matches.add(chunk);
-        }
+    final matches = <String>{}, exact = <String>{};
+    final lq = q.toLowerCase();
+    // 병음: 성조·공백·아포스트로피 무시 prefix/전체 일치
+    final plain = PinyinUtil.stripTones(q).toLowerCase();
+    final nq = RegExp(r"^[a-zü0-9' ’]+$").hasMatch(plain) ? plain.replaceAll(RegExp(r"[^a-zü]"), '') : '';
+    final byHanzi = _cjk.hasMatch(q);
+    for (final chunk in _byChunk.keys) {
+      if (byHanzi && (chunk.contains(q) || q.contains(chunk) && chunk.length >= 2)) {
+        matches.add(chunk);
+        if (chunk == q) exact.add(chunk);
       }
-    } else if (_hangul.hasMatch(q)) {
-      // 한국어: 청크 뜻(ko) 부분일치
-      for (final chunk in _byChunk.keys) {
-        final ko = _chunkDict[chunk]?['ko'] as String?;
-        if (ko != null && ko.contains(q)) matches.add(chunk);
+      if (nq.isNotEmpty) {
+        final py = LexiconService.instance.lookup(chunk)?.pinyin ?? _chunkDict[chunk]?['pinyin'] as String?;
+        final np = py == null ? '' : PinyinUtil.stripTones(py).toLowerCase().replaceAll(RegExp(r"[^a-zü]"), '');
+        if (np.startsWith(nq)) matches.add(chunk);
+        if (np == nq) exact.add(chunk);
       }
-    } else {
-      // 병음: 성조·공백·아포스트로피 무시 prefix/전체 일치
-      final nq = PinyinUtil.stripTones(q).replaceAll(RegExp(r"[^a-zü]"), '');
-      if (nq.isEmpty) return [];
-      for (final chunk in _byChunk.keys) {
-        final py = LexiconService.instance.lookup(chunk)?.pinyin ??
-            _chunkDict[chunk]?['pinyin'] as String?;
-        if (py == null) continue;
-        final np = PinyinUtil.stripTones(py).replaceAll(RegExp(r"[^a-zü]"), '');
-        if (np == nq || np.startsWith(nq)) matches.add(chunk);
+      // 뜻: 화면에 보이는 뜻(학습자의 화면 언어)과 한국어 뜻
+      for (final m in _meaningsShown(chunk)) {
+        if (!meaningMatches(m, q)) continue;
+        matches.add(chunk);
+        if (m.toLowerCase().split(RegExp(r'[,;·/・、]')).any((x) => x.trim() == lq)) exact.add(chunk);
       }
     }
 
     final hits = matches.map(_hitFor).toList()
-      // 다(多)문장 청크 우선, 그다음 짧은 청크 우선
+      // 꼭 맞는 것 먼저, 그다음 다(多)문장 청크, 짧은 청크
       ..sort((a, b) {
+        final e = (exact.contains(b.chunk) ? 1 : 0) - (exact.contains(a.chunk) ? 1 : 0);
+        if (e != 0) return e;
         final c = b.sentences.length.compareTo(a.sentences.length);
         if (c != 0) return c;
         return a.chunk.length.compareTo(b.chunk.length);
@@ -255,12 +276,14 @@ class ChunkIndexService {
     return hits;
   }
 
-  /// 한국어 질의가 청크 뜻에 없을 때 문장 번역(ko) 직접 검색 폴백.
-  List<IndexedSentence> searchSentencesByKo(String query) {
+  /// 문장 번역에서 찾기 — 화면 언어로 옮긴 번역과 한국어 번역 모두.
+  List<IndexedSentence> searchSentencesByMeaning(String query) {
     final q = query.trim();
     if (q.isEmpty) return [];
-    return _sentences
-        .where((s) => s.ko != null && s.ko!.contains(q))
-        .toList(growable: false);
+    return _sentences.where((s) {
+      final ko = s.ko;
+      if (ko == null || ko.isEmpty) return false;
+      return meaningMatches(ko, q) || !AppLangPrefs.isKo && meaningMatches(trc(ko), q);
+    }).toList(growable: false);
   }
 }

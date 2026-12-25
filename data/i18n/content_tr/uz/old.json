@@ -1,4 +1,14 @@
 {
+"단과대학·학원": "Institut · akademiya",
+"그다지": "unchalik emas",
+"하늘의": "osmonda",
+"내후년": "ikki yildan keyin",
+"릴렉스": "bo‘shashmoq · dam olmoq",
+"헐렁하다": "keng (kiyim) · semiz",
+"포장하다": "o‘ramoq · posilka",
+"발버둥치다·(挣扎에 쓰임)": "kurashmoq (挣扎 so‘zida) · ishlab topmoq",
+"캐주얼": "bo‘sh vaqt · beparvo uslub",
+"과민": "allergiya",
 "맛있다!": "Mazali!",
 "호텔(술집)": "Mehmonxona (bar)",
 "실례하겠습니다.": "Kechirasiz, so‘rasam bo‘ladimi?",
@@ -133,5 +143,7 @@
 "祝贺|축하하다": "tabriklamoq",
 "太|클 태": "juda · haddan tashqari",
 "晴|맑다": "ochiq (havo) · quyoshli",
-"行|가다·되다·줄": "yurmoq · bo‘ladi · qator"
+"行|가다·되다·줄": "yurmoq · bo‘ladi · qator",
+"发愁|걱정하다·근심하다": "tashvishlanmoq",
+"猜测|추측하다·짐작하다": "taxmin qilmoq"
 }

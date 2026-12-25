@@ -1,4 +1,6 @@
 {
+"포함하다": "inclure · comprendre",
+"법률": "loi · droit",
 "(양사) 항목·가지": "(classificateur) article · élément",
 "밑·바닥·끝": "fond · base · fin",
 "~중 하나": "l'un des · l'une des",
@@ -183,7 +185,6 @@
 "기업": "entreprise",
 "추구하다": "poursuivre · rechercher",
 "벗다·벗어나다": "enlever (un vêtement) · se débarrasser de",
-"릴렉스": "se détendre",
 "저지하다·막다": "empêcher · arrêter",
 "남편(구어)": "mari (familier)",
 "자원": "ressource",
@@ -219,7 +220,6 @@
 "재산": "biens · patrimoine",
 "찌르다·가시": "piquer · épine",
 "공사·공학": "travaux · ingénierie",
-"헐렁하다": "gras · ample (vêtement)",
 "렌즈·장면": "objectif (photo) · plan (cinéma)",
 "실시하다·시행하다": "mettre en œuvre · appliquer",
 "축축하다·젖다": "humide · mouillé",
@@ -347,6 +347,6 @@
 "부담·짐": "charge · fardeau",
 "이기다·극복하다": "vaincre · surmonter",
 "지나치다·과분하다": "excessif · exagéré",
-"빽빽하다·비밀스럽다": "dense · secret",
-"오히려·도리어": "au contraire · plutôt"
+"긴장을 풀다·늦추다": "se détendre · relâcher",
+"기름지다·살찌다·헐렁하다": "gras · gros · ample"
 }

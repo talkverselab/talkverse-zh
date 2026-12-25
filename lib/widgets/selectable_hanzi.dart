@@ -144,7 +144,8 @@ class _SelectableHanziTextState extends State<SelectableHanziText> {
 }
 
 /// 단어(청크) 정보 시트를 바깥(레마 칩 등)에서 연다 — 앱 사전에 없으면 넘겨 준 병음만 보인다(2026-11-04).
-Future<void> showChunkSheet(BuildContext context, String word, {String? pinyin}) async {
+/// [gloss] = 그 문장에서의 뜻(사전 뜻과 다를 때) — 맨 위에 크게, 읽기도 [pinyin] 을 쓴다.
+Future<void> showChunkSheet(BuildContext context, String word, {String? pinyin, String gloss = ''}) async {
   await LexiconService.instance.ensureLoaded();
   await HanziInfoService.instance.ensureLoaded();
   await VocabCatalog.instance.ensureGloss();
@@ -155,7 +156,7 @@ Future<void> showChunkSheet(BuildContext context, String word, {String? pinyin})
     backgroundColor: AppColors.xuanZhi,
     isScrollControlled: true,
     shape: const RoundedRectangleBorder(borderRadius: BorderRadius.vertical(top: Radius.circular(2))),
-    builder: (_) => _ChunkInfoSheet(chunk: word, lex: lex, chunkData: lex == null && pinyin != null && pinyin.isNotEmpty ? {'pinyin': pinyin} : null),
+    builder: (_) => _ChunkInfoSheet(chunk: word, lex: lex, chunkData: {if (gloss.isNotEmpty) 'ko': gloss, if ((lex == null || gloss.isNotEmpty) && pinyin != null && pinyin.isNotEmpty) 'sheetPinyin': pinyin}),
   );
 }
 
@@ -178,7 +179,7 @@ class _ChunkInfoSheetState extends State<_ChunkInfoSheet> {
     final chunk = widget.chunk;
     final lex = widget.lex;
     final chunkData = widget.chunkData;
-    final rawPy = lex?.pinyin ?? (chunkData?['pinyin'] as String?);
+    final rawPy = (chunkData?['sheetPinyin'] as String?) ?? lex?.pinyin ?? (chunkData?['pinyin'] as String?);
     final pinyin = rawPy == null ? null : PinyinUtil.toTonedPinyin(rawPy);
     final meanings = lex?.meanings ??
         (chunkData?['meanings'] as List?)?.map((e) => e.toString()).toList() ??
@@ -280,7 +281,7 @@ class _ChunkInfoSheetState extends State<_ChunkInfoSheet> {
                   const SizedBox(height: 6),
                   if (ko != null)
                     Text(
-                      ko,
+                      trw(chunk, ko),
                       style: const TextStyle(
                         fontSize: 16,
                         fontWeight: FontWeight.w700,
@@ -303,7 +304,7 @@ class _ChunkInfoSheetState extends State<_ChunkInfoSheet> {
                     ...meanings.take(4).map((m) => Padding(
                           padding: const EdgeInsets.only(top: 3),
                           child: Text(
-                            '· ${m.trim()}',
+                            '· ${trw(chunk, m.trim())}',
                             style: const TextStyle(
                               fontSize: 12,
                               color: AppColors.mo,
@@ -488,7 +489,7 @@ class _HanziInfoBodyState extends State<HanziInfoBody> {
             child: Text(meaning, textAlign: TextAlign.center, style: AppFonts.uiText()),
           )
         else if (hun == null && meanings.isNotEmpty)
-          Text(meanings.first.trim(), textAlign: TextAlign.center, style: AppFonts.uiText()),
+          Text(trw(char, meanings.first.trim()), textAlign: TextAlign.center, style: AppFonts.uiText()),
         if (family != null) ...[
           const SizedBox(height: 22),
           HanziFamilyStrip(
@@ -529,7 +530,7 @@ class _HanziInfoBodyState extends State<HanziInfoBody> {
                   if (meanings.isNotEmpty) ...[
                     Text(tr('앱 사전'), style: AppFonts.captionText()),
                     const SizedBox(height: 2),
-                    for (final m in meanings.take(3)) Text('· ${m.trim()}', style: AppFonts.uiText(size: 13)),
+                    for (final m in meanings.take(3)) Text('· ${trw(char, m.trim())}', style: AppFonts.uiText(size: 13)),
                   ],
                   _SharedHanjaCard(char: char),
                 ]),

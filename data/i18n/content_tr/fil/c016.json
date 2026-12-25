@@ -1,4 +1,6 @@
 {
+"포함하다": "isama · kabilang",
+"법률": "batas",
 "(양사) 항목·가지": "(pantukoy na bilang) aytem · bagay",
 "밑·바닥·끝": "ilalim · batayan · dulo",
 "~중 하나": "isa sa",
@@ -183,7 +185,6 @@
 "기업": "negosyo · kumpanya",
 "추구하다": "habulin · hangarin",
 "벗다·벗어나다": "maghubad · makawala",
-"릴렉스": "mag-relax",
 "저지하다·막다": "pigilan · harangan",
 "남편(구어)": "asawa (kolokyal)",
 "자원": "yaman · mga mapagkukunan",
@@ -219,7 +220,6 @@
 "재산": "ari-arian",
 "찌르다·가시": "tusukin · tinik",
 "공사·공학": "proyekto · inhinyeriya",
-"헐렁하다": "maluwag",
 "렌즈·장면": "lente · eksena",
 "실시하다·시행하다": "ipatupad",
 "축축하다·젖다": "basa",
@@ -347,6 +347,6 @@
 "부담·짐": "pasanin · pabigat",
 "이기다·극복하다": "talunin · mapagtagumpayan",
 "지나치다·과분하다": "labis",
-"빽빽하다·비밀스럽다": "siksik · lihim",
-"오히려·도리어": "sa halip · taliwas"
+"긴장을 풀다·늦추다": "mag-relax · magluwag",
+"기름지다·살찌다·헐렁하다": "mamantika · mataba · maluwag"
 }

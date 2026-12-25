@@ -32,6 +32,11 @@ def rows():
     for f in ('hanzi_stages', 'hanzi_hsk1500'):
         for s in J(A / f'hanzi/{f}.json')['stages']: out += [(c['char'], c['meaning'], c.get('pinyin_raw') or '') for c in s['chars'] if c.get('meaning')]
     out += [(h, v, '') for h, v in J(A / 'hanzi/hanzi_ko.json').items() if h != '_meta' and isinstance(v, str)]
+    for f in sorted((A / 'dialogues').glob('R*/*/*.json')):   # 회화 칩의 「이 문장에서의 뜻」
+        out += [(l[1], l[3], l[2]) for t in J(f).get('turns', []) for l in t.get('lemmas') or [] if len(l) > 3]
+    if os.environ.get('SEEN'):   # 이미 본 것(「낱말|뜻」 목록 json)은 빼고 새 뜻만
+        old = set(J(os.environ['SEEN']))
+        out = [x for x in out if f'{x[0]}|{x[1]}' not in old]
     seen, r = set(), []
     for z, k, p in out:
         if k and (z, k) not in seen and len(k.strip()) > 0: seen.add((z, k)); r.append((z, k, p))

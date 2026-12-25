@@ -392,7 +392,7 @@ class _TodayReviewState extends State<_TodayReview> {
   ReviewFace? _resolve(String id) {
     final c = ReviewCards.instance.byId[id];
     if (c == null) return null;
-    return ReviewFace(prompt: c.ko, target: c.zh, reading: c.pinyin);
+    return ReviewFace(prompt: trw(c.zh, c.ko), target: c.zh, reading: c.pinyin);
   }
 
   @override
