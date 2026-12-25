@@ -1,5 +1,6 @@
 import 'dart:convert';
 import 'dart:io';
+import 'dart:ui' show Locale;
 
 import 'package:flutter/foundation.dart';
 import 'package:http/http.dart' as http;
@@ -71,10 +72,9 @@ class AppLangPrefs {
     final p = await Prefs.getInstance();
     final v = p.getString(_key);
     chosenN.value = v != null;
-    final l = AppLang.values.firstWhere(
-      (l) => l.code == (v ?? 'ko'),
-      orElse: () => AppLang.ko,
-    );
+    // 아직 안 골랐으면 기기 언어로 짐작해 둔다 — 첫 실행의 내려받기 화면이 언어 고르기보다 먼저 나온다(12-25).
+    // chosen 은 false 그대로라 고르기 화면은 나온다.
+    final l = v == null ? guess() : AppLang.values.firstWhere((l) => l.code == v, orElse: () => AppLang.ko);
     await _loadBundle(l);
     lang.value = l;
   }
@@ -88,8 +88,8 @@ class AppLangPrefs {
   }
 
   /// 기기 언어에서 짐작한 첫 제안(없으면 영어).
-  static AppLang guess() {
-    final c = PlatformDispatcher.instance.locale.languageCode;
+  static AppLang guess([Locale? device]) {
+    final c = (device ?? PlatformDispatcher.instance.locale).languageCode;
     final code = c == 'tl' ? 'fil' : c;
     return AppLang.values.firstWhere(
       (l) => l.code == code,
