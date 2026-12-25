@@ -1,9 +1,4 @@
 {
-"전시하다·전시회": "ko‘rgazma · ko‘rgazmaga qo‘ymoq",
-"처벌하다": "jazolamoq",
-"운행하다·주행하다": "yurmoq (transport)",
-"거실": "mehmonxona (uyda)",
-"음식·식생활": "ovqatlanish · taomlar",
 "발걸음": "qadam",
 "흐르다·유동하다": "oqmoq · harakatlanmoq",
 "외부·바깥세상": "tashqi dunyo",
@@ -155,7 +150,6 @@
 "구상하다·상상하다": "tasavvur qilmoq · reja",
 "(감탄사) 아이고·이런": "voy · eh (undov)",
 "돈을 벌다": "pul topmoq",
-"계단을 오르다": "terib olmoq · ko‘tarmoq",
 "온화하다·부드럽다": "muloyim · yumshoq",
 "광경·모습": "manzara",
 "간섭하다·개입하다": "aralashmoq",
@@ -328,7 +322,7 @@
 "소감·느낌": "taassurot · fikr",
 "제창하다·권장하다": "targ‘ib qilmoq",
 "보답하다": "minnatdorchilik bildirib qaytarmoq",
-"다두(원대 수도, 베이징)": "Dadu (Yuan davri poytaxti, Pekin)",
+"대부분·대체로": "asosan · ko‘pincha",
 "남북": "janub va shimol",
 "소시지": "kolbasa",
 "요식업·음식": "ovqatlanish tarmog‘i",
@@ -348,5 +342,11 @@
 "추진하다·실시하다": "joriy etmoq",
 "풍작": "mo‘l hosil",
 "수산물": "suv mahsulotlari",
-"겁이 많다": "qo‘rqoq"
+"겁이 많다": "qo‘rqoq",
+"단숨에": "bir nafasda",
+"확립하다": "o‘rnatmoq · mustahkamlamoq",
+"술고래·주정뱅이": "ichkilikbozlik",
+"북극": "Shimoliy qutb",
+"섣달그믐": "Yangi yil arafasi",
+"박람회": "ko‘rgazma-yarmarka"
 }

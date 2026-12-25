@@ -1,9 +1,4 @@
 {
-"扫码는 'QR코드를 스캔하다'. 위챗 친구 추가할 때 쓰는 필수 생활 표현.": "扫码 nghĩa là 'quét mã QR'. Cách nói thiết yếu hằng ngày khi thêm bạn WeChat.",
-"라운지바": "Lounge bar",
-"바에서 칵테일을 든 여자가 옆자리 남자에게 말을 건다": "Ở quầy bar, cô gái cầm ly cocktail bắt chuyện với chàng trai ngồi bên cạnh",
-"네 술 맛있어 보인다.": "Đồ uống của cậu trông ngon quá.",
-"看起来는 '~해 보이다'. 겉모습으로 판단할 때 쓰는 대표 표현.": "看起来 nghĩa là 'trông có vẻ ~'. Cách nói tiêu biểu khi đánh giá theo vẻ bề ngoài.",
 "그래? 한 모금 마셔 볼래?": "Vậy à? Cậu muốn nếm một ngụm không?",
 "尝은 '맛보다'. 一口는 '한 입, 한 모금'으로 口가 양사로 쓰였다.": "尝 nghĩa là 'nếm'. 一口 là 'một ngụm', 口 được dùng làm lượng từ.",
 "그럼 사양 안 할게.": "Vậy mình không khách sáo nhé.",
@@ -36,7 +31,6 @@
 "其实은 '사실은'이라며 속마음을 꺼낼 때 쓴다. 是가 想 앞에서 어감을 강조한다.": "其实 nghĩa là 'thật ra', dùng khi nói ra lòng mình. 是 đứng trước 想 để nhấn mạnh.",
 "하하, 그럼 같이 한잔하자.": "Haha, vậy cùng uống một ly nhé.",
 "吧는 제안을 부드럽게 만드는 어기조사. 那는 '그럼'으로 화제를 잇는다.": "吧 là trợ từ ngữ khí làm đề nghị mềm mại hơn. 那 nghĩa là 'vậy thì', nối chủ đề.",
-"카페": "Quán cà phê",
 "카페 옆 테이블 남자의 노트북을 핑계로 여자가 말을 건다": "Cô gái lấy cớ chiếc laptop của chàng trai ở bàn bên cạnh để bắt chuyện",
 "노트북 스티커 진짜 귀엽다.": "Hình dán trên laptop của cậu dễ thương quá.",
 "贴纸는 '스티커'. 好+형용사로 감탄하며 자연스럽게 말문을 연다.": "贴纸 nghĩa là 'hình dán (sticker)'. Dùng 好+tính từ để cảm thán và mở lời tự nhiên.",
@@ -348,5 +342,11 @@
 "세 번째야! 네가 쏴!": "Lần thứ ba rồi! Cậu mời!",
 "请客 = 한턱내다": "请客 = mời · đãi",
 "한 번 더! 진짜 마지막!": "Thêm lần nữa! Thật sự là lần cuối!",
-"再来一次 = 한 번 더": "再来一次 = thêm một lần nữa"
+"再来一次 = 한 번 더": "再来一次 = thêm một lần nữa",
+"좋아…… 가위바위보!": "Được rồi... oẳn tù tì!",
+"好吧 = 좋아(마지못해)": "好吧 = được thôi (miễn cưỡng)",
+"또 졌다! 하하, 내 돈 다 날아갔네……": "Lại thua rồi! Haha, tiền của mình bay hết rồi...",
+"我的钱 = 내 돈": "我的钱 = tiền của mình",
+"너 매번 보 냈잖아, 일부러지?": "Lần nào cậu cũng ra bao, cố ý đúng không?",
+"其实 = 사실": "其实 = thật ra"
 }

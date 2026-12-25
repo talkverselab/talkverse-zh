@@ -1,10 +1,4 @@
 {
-"괜찮아, 얼마 필요한데?": "Pas de souci, il t'en faut combien?",
-"장난치지 마, 너무 창피해.": "Arrête de plaisanter, j'ai trop honte.",
-"나 벌써 단체방에 올렸어.": "Je l'ai déjà posté dans le groupe.",
-"뭐? 제발 빨리 지워!": "Quoi? Supprime-le vite, je t'en supplie!",
-"늦었어, 걔네 다 웃고 있어.": "Trop tard, ils sont tous en train de rire.",
-"프로필 사진이 바뀌었네": "Tu as changé ta photo de profil",
 "학습자가 프로필 사진을 바꾸자 晨晨이 실물이랑 다르다고 놀린다.": "Tu as changé ta photo de profil, et Chen Chen se moque de toi en disant que tu ne ressembles pas à la réalité.",
 "예뻐? 괜찮아?": "Elle est belle? Elle te plaît?",
 "사진이나 옷이 어떤지 의견을 물을 때": "Pour demander ce qu'on pense d'une photo ou d'une tenue",
@@ -348,5 +342,11 @@
 "눈 감은 거 완전 귀엽다 ㅋㅋ.": "Tu es trop mignon(ne) les yeux fermés, mdr.",
 "그거 보지 마! 지워 지워!": "Ne regarde pas ça! Supprime, supprime!",
 "删掉 = 지워 버리다": "删掉 = supprimer",
-"안 지워. 네 생각날 때 볼 거야～": "Je ne supprime pas. Je les regarderai quand je penserai à toi~"
+"안 지워. 네 생각날 때 볼 거야～": "Je ne supprime pas. Je les regarderai quand je penserai à toi~",
+"~的时候 = ~할 때": "~的时候 = quand…, au moment où…",
+"……어느 게 제일 괜찮아?": "… Laquelle est la mieux?",
+"最 = 가장": "最 = le plus",
+"오늘 좀 보고 싶어서": "Tu me manques un peu aujourd'hui",
+"하루 종일 연락이 없던 학습자에게 小雨가 먼저 말을 걸고, 보고 싶었다고 털어놓는다.": "Tu n'as pas donné signe de vie de la journée, alors Xiao Yu t'écrit la première et avoue que tu lui as manqué.",
+"난 ~인 줄 알았어": "Je croyais que…"
 }

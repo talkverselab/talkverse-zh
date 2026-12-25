@@ -1,6 +1,4 @@
 {
-"상세하다·자세하다": "detallado",
-"단서·실마리": "pista",
 "냄새나다·구리다": "apestoso",
 "위법하다·불법이다": "ilegal",
 "5급 05 (201~250)": "Nivel 5 · 05 (201~250)",
@@ -36,7 +34,6 @@
 "보답하다·보상": "corresponder, recompensa",
 "드러내다·보여주다": "mostrar",
 "단계·부분": "etapa, eslabón",
-"식당": "comedor, restaurante",
 "위반하다": "infringir",
 "활력·생기": "vitalidad",
 "위탁하다·맡기다": "encargar, confiar",
@@ -132,7 +129,7 @@
 "뽑다·빼다": "arrancar, sacar",
 "찾다·구하다": "buscar",
 "장식하다·꾸미다": "decorar",
-"샤브샤브 탕(국물류)": "olla (de caldo para fondue china)",
+"솥·냄비": "olla · cacerola",
 "로비": "vestíbulo",
 "못생기다·추하다": "feo",
 "인내심·참을성": "paciencia",
@@ -167,7 +164,6 @@
 "성격·성질": "temperamento",
 "오르다·상승하다": "subir (precios)",
 "(양사) 톤": "(clasificador) tonelada",
-"엄호 (부수)": "cobertizo (radical)",
 "상황·정황": "circunstancia",
 "기숙사": "residencia de estudiantes",
 "합병하다·합치다": "fusionar",
@@ -193,7 +189,6 @@
 "불리하다": "desfavorable",
 "새다·빠뜨리다": "filtrarse · omitir",
 "지금·이 순간": "en este instante",
-"칸 (군주 칭호)": "sudor",
 "앞으로": "hacia delante",
 "장면·광경": "escena",
 "갑자기·순식간에": "de golpe",
@@ -348,5 +343,10 @@
 "현재의·기존의": "existente",
 "감자": "patata",
 "시범을 보이다·본보기": "demostrar, dar ejemplo",
-"엄격하다·엄하다": "severo"
+"엄격하다·엄하다": "severo",
+"전시하다·전시회": "exhibir · exposición",
+"처벌하다": "castigar",
+"운행하다·주행하다": "circular (un vehículo)",
+"거실": "sala de estar",
+"음식·식생활": "comida y bebida · alimentación"
 }

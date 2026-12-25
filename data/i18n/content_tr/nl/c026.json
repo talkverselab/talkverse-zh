@@ -1,9 +1,4 @@
 {
-"부사 真 (감탄 강조)": "bijwoord 真 (uitroepende nadruk)",
-"하하, 할머니가 들으시면 분명 좋아하실 거야.": "Haha, als oma dat hoort wordt ze vast blij.",
-"결과보어 到 + 부사 一定": "resultaatscomplement 到 + bijwoord 一定",
-"다음엔 나 데리고 할머니 뵈러 가자.": "Neem me de volgende keer mee om oma te bezoeken.",
-"연동문 带…去 + 청유 吧": "serieconstructie 带…去 + uitnodigend 吧",
 "좋아, 할머니가 분명 맛있는 거 해 주실 거야.": "Goed, oma maakt vast iets lekkers voor je klaar.",
 "너무 좋다, 나 매운 거 제일 좋아해.": "Wat fijn, ik hou het meest van pittig eten.",
 "그럼 마음의 준비 단단히 해 둬.": "Maak je dan maar goed mentaal klaar.",
@@ -31,7 +26,7 @@
 "죽 다 됐어, 뜨거우니까 조심해.": "De rijstepap is klaar, pas op, hij is heet.",
 "형용사 好 + 了 (완성됨)": "bijvoeglijk naamwoord 好 + 了 (klaar)",
 "진짜 맛있다, 너 진짜 잘 끓인다.": "Wat lekker, jij kookt echt goed.",
-"정도보어 得 (煮得棒) — 手艺를 유지하고 싶으면 note에 어휘 주석 추가 권장": "graadcomplement 得 (煮得棒) — voeg een woordtoelichting in de notitie toe als je 手艺 wilt behouden (productienotitie)",
+"정도보어 得 (煮得棒: 끓이는 솜씨가 좋다)": "graadcomplement 得 (煮得棒: goed koken)",
 "다 먹고 푹 한숨 자.": "Eet het op en slaap lekker uit.",
 "네가 곁에 있으니 금방 나을 것 같아.": "Met jou erbij ben ik zo weer beter.",
 "马上就… (곧, 금방)": "马上就… (zo meteen, binnenkort)",
@@ -161,7 +156,7 @@
 "샤오리, 내 설명 좀 들어봐……": "Xiao Li, luister even naar mijn uitleg……",
 "겸어문 '听我+동사' (내가 ~하는 걸 듣다)": "dubbele-functie-zin '听我+werkwoord' (horen dat ik ~)",
 "안 들어, 나 잘 거야.": "Ik luister niet, ik ga slapen.",
-"'要…了' 임박 표현 (要…了 태그 유지, 장소 모순 해소)": "uitdrukking van het nabije '要…了' (de 要…了-tag behouden, tegenstrijdigheid in de locatie opgelost) (productienotitie)",
+"'要…了' 임박 표현 (곧 ~하려 하다)": "uitdrukking voor nabije toekomst '要…了' (staat op het punt ~)",
 "샤오리, 문 좀 열어 봐, 얘기 좀 하자.": "Xiao Li, doe open, laten we praten.",
 "할 말 없어, 잘 자.": "Er valt niets te zeggen, welterusten.",
 "알았어, 그럼 우리 이틀만 진정하고 다시 얘기하자.": "Goed, laten we dan twee dagen kalmeren en daarna weer praten.",
@@ -210,7 +205,7 @@
 "기억나? 우리 첫 데이트.": "Herinner je je dat nog? Onze eerste date.",
 "서수 접두사 第 + 동량사 次": "rangtelwoordvoorvoegsel 第 + maatwoord voor handelingen 次",
 "너 그때 천엽을 반반 냄비에 빠뜨렸잖아.": "Je liet toen maodu in de yuanyang-pot vallen.",
-"把자문 + 방향보어 进. 毛肚 '천엽'·鸳鸯锅 '반반 냄비' (훠궈 문화, ep2 콜백)": "把-constructie + richtingscomplement 进. 毛肚 'runderpens' · 鸳鸯锅 'half-half hotpot' (hotpotcultuur, callback naar ep2)",
+"把자문 + 방향보어 进. 毛肚 '천엽'·鸳鸯锅 '반반 냄비' (훠궈 문화)": "把-zin + richtingscomplement 进. 毛肚 'pens' · 鸳鸯锅 'tweedelige pan' (hotpotcultuur)",
 "그날 너 눈물 나도록 웃었지.": "Die dag lachte je tot de tranen kwamen.",
 "정도보어 得 + 都 강조": "graadcomplement 得 + 都 nadruk",
 "사흘 못 본 사이에, 너 야위었네.": "In drie dagen tijd ben je vermagerd.",
@@ -348,5 +343,10 @@
 "放鸽子는 '바람맞히다'라는 유행 표현. 放+사람+鸽子 형태로 쓴다.": "放鸽子 is een populaire uitdrukking voor 'iemand laten zitten'. Gebruikt in de vorm 放+persoon+鸽子.",
 "그럼 잘됐네, 위챗 추가할까?": "Dan komt het goed uit, zullen we WeChat toevoegen?",
 "正好는 '마침 잘됐다'. 加微信은 '위챗 친구 추가하다', 个를 넣으면 가벼운 어감이 된다.": "正好 betekent 'dat komt goed uit'. 加微信 betekent 'iemand toevoegen op WeChat', met 个 klinkt het luchtiger.",
-"좋아, 내가 네 큐알 찍을게.": "Goed, ik scan jouw QR-code."
+"좋아, 내가 네 큐알 찍을게.": "Goed, ik scan jouw QR-code.",
+"扫码는 'QR코드를 스캔하다'. 위챗 친구 추가할 때 쓰는 필수 생활 표현.": "扫码 betekent 'een QR-code scannen'. Onmisbare alledaagse uitdrukking voor het toevoegen van WeChat-vrienden.",
+"라운지바": "Loungebar",
+"바에서 칵테일을 든 여자가 옆자리 남자에게 말을 건다": "In een bar spreekt een vrouw met een cocktail de man naast haar aan",
+"네 술 맛있어 보인다.": "Jouw drankje ziet er lekker uit.",
+"看起来는 '~해 보이다'. 겉모습으로 판단할 때 쓰는 대표 표현.": "看起来 betekent 'eruitzien als ~'. Een typische uitdrukking om op basis van het uiterlijk te oordelen."
 }

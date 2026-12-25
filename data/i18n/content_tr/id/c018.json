@@ -1,6 +1,4 @@
 {
-"연구제작하다·개발하다": "meneliti dan membuat · mengembangkan",
-"돌리다·회전하다": "memutar · berputar",
 "유달리·특별히": "terutama · luar biasa",
 "뗄 수 없다·필수적이다": "tidak terpisahkan · mutlak perlu",
 "~로 분류되다": "digolongkan sebagai",
@@ -9,7 +7,7 @@
 "4급 17 (801~850)": "Tingkat 4 17 (801~850)",
 "흔들리다·동요하다": "goyah · terguncang",
 "체조": "senam",
-"아저씨·거만한 사람": "paman · orang tua yang congkak",
+"할아버지(어르신)·큰아버지": "kakek (sapaan hormat untuk lelaki tua) · paman (kakak laki-laki ayah)",
 "간식·군것질": "camilan",
 "접시": "piring",
 "칭찬하다·표창하다": "memuji · memberi penghargaan",
@@ -319,7 +317,7 @@
 "물다": "menggigit",
 "소재지·위치": "lokasi · tempat berada",
 "대출(하다)": "pinjaman · kredit",
-"끼다": "kurus",
+"마르다·여위다": "kurus · ramping",
 "자물쇠·잠그다": "kunci · mengunci",
 "해치다·해로움": "merugikan · bahaya",
 "세우다·서다": "mendirikan · berdiri",
@@ -348,5 +346,7 @@
 "한마디로": "singkatnya · dalam satu kalimat",
 "자살하다": "bunuh diri",
 "책임자": "penanggung jawab",
-"꽂다·끼우다": "menancapkan · menyisipkan"
+"꽂다·끼우다": "menancapkan · menyisipkan",
+"상세하다·자세하다": "terperinci · rinci",
+"단서·실마리": "petunjuk · benang merah"
 }

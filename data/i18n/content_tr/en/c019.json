@@ -1,6 +1,4 @@
 {
-"상세하다·자세하다": "detailed",
-"단서·실마리": "clue · lead",
 "냄새나다·구리다": "smelly · stinky",
 "위법하다·불법이다": "illegal · violate the law",
 "5급 05 (201~250)": "Level 5, set 05 (201~250)",
@@ -36,7 +34,6 @@
 "보답하다·보상": "return · reward",
 "드러내다·보여주다": "show · display",
 "단계·부분": "link · step",
-"식당": "restaurant",
 "위반하다": "violate · go against",
 "활력·생기": "vitality · energy",
 "위탁하다·맡기다": "entrust · commission",
@@ -132,7 +129,7 @@
 "뽑다·빼다": "pull out · pull up",
 "찾다·구하다": "seek · pursue",
 "장식하다·꾸미다": "decorate · decoration",
-"샤브샤브 탕(국물류)": "pot · hot pot",
+"솥·냄비": "pot · pan",
 "로비": "lobby · hall",
 "못생기다·추하다": "ugly",
 "인내심·참을성": "patience · patient",
@@ -167,7 +164,6 @@
 "성격·성질": "temper · disposition",
 "오르다·상승하다": "rise · increase",
 "(양사) 톤": "ton",
-"엄호 (부수)": "wide · broad",
 "상황·정황": "situation · circumstance",
 "기숙사": "dormitory",
 "합병하다·합치다": "merge · combine",
@@ -193,7 +189,6 @@
 "불리하다": "unfavorable · disadvantageous",
 "새다·빠뜨리다": "leak · omit",
 "지금·이 순간": "at this moment",
-"칸 (군주 칭호)": "khan (ruler's title)",
 "앞으로": "forward · ahead",
 "장면·광경": "scene · situation",
 "갑자기·순식간에": "suddenly · all at once",
@@ -348,5 +343,10 @@
 "현재의·기존의": "existing · current",
 "감자": "potato",
 "시범을 보이다·본보기": "demonstrate · demonstration",
-"엄격하다·엄하다": "stern · severe"
+"엄격하다·엄하다": "stern · severe",
+"전시하다·전시회": "exhibition",
+"처벌하다": "punish · penalty",
+"운행하다·주행하다": "drive · travel (a vehicle)",
+"거실": "living room",
+"음식·식생활": "diet · food and drink"
 }

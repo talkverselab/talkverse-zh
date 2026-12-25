@@ -1,9 +1,4 @@
 {
-"전시하다·전시회": "pameran · mempamerkan",
-"처벌하다": "menghukum",
-"운행하다·주행하다": "berjalan · bergerak (kenderaan)",
-"거실": "ruang tamu",
-"음식·식생활": "makanan · pemakanan",
 "발걸음": "langkah kaki",
 "흐르다·유동하다": "mengalir · bergerak",
 "외부·바깥세상": "dunia luar · luar",
@@ -155,7 +150,6 @@
 "구상하다·상상하다": "membayangkan · merancang",
 "(감탄사) 아이고·이런": "(kata seru) aduhai · alamak",
 "돈을 벌다": "mencari wang",
-"계단을 오르다": "mendaki tangga",
 "온화하다·부드럽다": "lembut · sederhana",
 "광경·모습": "pemandangan · keadaan",
 "간섭하다·개입하다": "campur tangan",
@@ -248,7 +242,7 @@
 "만들어내다·제조하다": "membuat · menghasilkan",
 "증정하다·선사하다": "menghadiahkan · memberi",
 "아까워하다·아쉬워하다": "berat hati untuk melepaskan",
-"무대 매너·품격": "gaya di pentas · keperibadian",
+"태풍": "taufan",
 "맡아 처리하다·주관하다": "mengendalikan · menguruskan",
 "잘 해내다": "melakukan dengan baik",
 "그리하여·따라서": "oleh itu · maka",
@@ -328,7 +322,7 @@
 "소감·느낌": "perasaan · kesan",
 "제창하다·권장하다": "menggalakkan · menganjurkan",
 "보답하다": "membalas budi",
-"다두(원대 수도, 베이징)": "Dadu (ibu kota dinasti Yuan, Beijing)",
+"대부분·대체로": "kebanyakannya · pada umumnya",
 "남북": "utara dan selatan",
 "소시지": "sosej",
 "요식업·음식": "perkhidmatan makanan · katering",
@@ -348,5 +342,11 @@
 "추진하다·실시하다": "melaksanakan · menjalankan",
 "풍작": "hasil tuaian melimpah",
 "수산물": "hasil laut",
-"겁이 많다": "penakut"
+"겁이 많다": "penakut",
+"단숨에": "sekali nafas",
+"확립하다": "menetapkan · menegakkan",
+"술고래·주정뱅이": "kaki botol · kaki minum",
+"북극": "Kutub Utara",
+"섣달그믐": "malam tahun baru Cina (malam akhir tahun)",
+"박람회": "ekspo"
 }

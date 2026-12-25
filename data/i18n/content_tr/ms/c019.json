@@ -1,6 +1,4 @@
 {
-"상세하다·자세하다": "terperinci · mendalam",
-"단서·실마리": "petunjuk · klu",
 "냄새나다·구리다": "berbau busuk · busuk",
 "위법하다·불법이다": "menyalahi undang-undang",
 "5급 05 (201~250)": "Tahap 5 – 05 (201~250)",
@@ -36,7 +34,6 @@
 "보답하다·보상": "membalas · balasan",
 "드러내다·보여주다": "menzahirkan · mempamerkan",
 "단계·부분": "peringkat · bahagian",
-"식당": "restoran",
 "위반하다": "melanggar",
 "활력·생기": "daya hidup · semangat",
 "위탁하다·맡기다": "mengamanahkan · mewakilkan",
@@ -132,7 +129,7 @@
 "뽑다·빼다": "mencabut · menarik",
 "찾다·구하다": "mencari · mengejar",
 "장식하다·꾸미다": "menghias · menghiasi",
-"샤브샤브 탕(국물류)": "periuk (untuk steamboat)",
+"솥·냄비": "periuk · kuali",
 "로비": "lobi",
 "못생기다·추하다": "hodoh · buruk rupa",
 "인내심·참을성": "kesabaran",
@@ -167,7 +164,6 @@
 "성격·성질": "perangai · tabiat",
 "오르다·상승하다": "naik · meningkat",
 "(양사) 톤": "(penjodoh bilangan) tan",
-"엄호 (부수)": "radikal 广 (bumbung di sisi)",
 "상황·정황": "keadaan · situasi",
 "기숙사": "asrama",
 "합병하다·합치다": "menggabungkan · bergabung",
@@ -193,7 +189,6 @@
 "불리하다": "merugikan · tidak menguntungkan",
 "새다·빠뜨리다": "bocor · tertinggal",
 "지금·이 순간": "saat ini · sekarang",
-"칸 (군주 칭호)": "peluh",
 "앞으로": "ke hadapan",
 "장면·광경": "babak · pemandangan",
 "갑자기·순식간에": "tiba-tiba · sekaligus",
@@ -348,5 +343,10 @@
 "현재의·기존의": "yang sedia ada",
 "감자": "kentang",
 "시범을 보이다·본보기": "menunjukkan teladan · contoh",
-"엄격하다·엄하다": "tegas · keras"
+"엄격하다·엄하다": "tegas · keras",
+"전시하다·전시회": "pameran · mempamerkan",
+"처벌하다": "menghukum",
+"운행하다·주행하다": "berjalan · bergerak (kenderaan)",
+"거실": "ruang tamu",
+"음식·식생활": "makanan · pemakanan"
 }

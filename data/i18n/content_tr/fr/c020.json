@@ -1,9 +1,4 @@
 {
-"전시하다·전시회": "exposer · exposition",
-"처벌하다": "punir · sanctionner",
-"운행하다·주행하다": "circuler · rouler",
-"거실": "salon · séjour",
-"음식·식생활": "alimentation · régime alimentaire",
 "발걸음": "pas · démarche",
 "흐르다·유동하다": "couler · circuler",
 "외부·바깥세상": "extérieur · monde extérieur",
@@ -155,7 +150,6 @@
 "구상하다·상상하다": "concevoir · imaginer",
 "(감탄사) 아이고·이런": "(interjection) oh là là · hélas",
 "돈을 벌다": "gagner de l'argent",
-"계단을 오르다": "ramasser · monter (des marches)",
 "온화하다·부드럽다": "doux · modéré",
 "광경·모습": "scène · tableau",
 "간섭하다·개입하다": "intervenir · s'immiscer",
@@ -328,7 +322,7 @@
 "소감·느낌": "impressions · réflexions",
 "제창하다·권장하다": "préconiser · encourager",
 "보답하다": "remercier · s'acquitter d'une dette de gratitude",
-"다두(원대 수도, 베이징)": "Dadu (capitale de la dynastie Yuan, actuelle Pékin)",
+"대부분·대체로": "en grande partie · en général",
 "남북": "nord et sud",
 "소시지": "saucisse",
 "요식업·음식": "restauration",
@@ -348,5 +342,11 @@
 "추진하다·실시하다": "mettre en œuvre · pratiquer",
 "풍작": "bonne récolte",
 "수산물": "produits de la mer",
-"겁이 많다": "peureux · timide"
+"겁이 많다": "peureux · timide",
+"단숨에": "d'une traite · d'un seul souffle",
+"확립하다": "établir · instaurer",
+"술고래·주정뱅이": "ivrogne · grand buveur",
+"북극": "pôle Nord",
+"섣달그믐": "réveillon du Nouvel An lunaire",
+"박람회": "exposition universelle · foire"
 }

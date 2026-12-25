@@ -1,9 +1,4 @@
 {
-"전시하다·전시회": "exhibition",
-"처벌하다": "punish · penalty",
-"운행하다·주행하다": "drive · travel (a vehicle)",
-"거실": "living room",
-"음식·식생활": "diet · food and drink",
 "발걸음": "footstep · pace",
 "흐르다·유동하다": "flow · mobile",
 "외부·바깥세상": "outside world",
@@ -155,7 +150,6 @@
 "구상하다·상상하다": "imagine · envision",
 "(감탄사) 아이고·이런": "(interjection) oh · well",
 "돈을 벌다": "earn money",
-"계단을 오르다": "pick up · take up",
 "온화하다·부드럽다": "gentle · mild",
 "광경·모습": "scene · sight",
 "간섭하다·개입하다": "intervene · interfere",
@@ -248,7 +242,7 @@
 "만들어내다·제조하다": "manufacture · produce",
 "증정하다·선사하다": "present · bestow",
 "아까워하다·아쉬워하다": "hate to part with · reluctant to give up",
-"무대 매너·품격": "stage manner · demeanor",
+"태풍": "typhoon",
 "맡아 처리하다·주관하다": "undertake · handle",
 "잘 해내다": "do well · get it done",
 "그리하여·따라서": "therefore · as a result",
@@ -328,7 +322,7 @@
 "소감·느낌": "impressions · feelings",
 "제창하다·권장하다": "advocate · promote",
 "보답하다": "repay · return a favor",
-"다두(원대 수도, 베이징)": "Dadu (Yuan-dynasty capital, Beijing)",
+"대부분·대체로": "mostly · for the most part",
 "남북": "north and south",
 "소시지": "sausage",
 "요식업·음식": "catering · food service",
@@ -348,5 +342,11 @@
 "추진하다·실시하다": "promote · implement",
 "풍작": "bumper harvest",
 "수산물": "aquatic products",
-"겁이 많다": "timid · cowardly"
+"겁이 많다": "timid · cowardly",
+"단숨에": "in one breath · at one go",
+"확립하다": "establish · affirm",
+"술고래·주정뱅이": "drunkard · heavy drinker",
+"북극": "North Pole · arctic",
+"섣달그믐": "New Year's Eve",
+"박람회": "exposition · expo"
 }

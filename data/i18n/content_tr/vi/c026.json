@@ -1,9 +1,4 @@
 {
-"부사 真 (감탄 강조)": "phó từ 真 (nhấn mạnh cảm thán)",
-"하하, 할머니가 들으시면 분명 좋아하실 거야.": "Haha, bà mà nghe được chắc chắn sẽ vui.",
-"결과보어 到 + 부사 一定": "bổ ngữ kết quả 到 + phó từ 一定",
-"다음엔 나 데리고 할머니 뵈러 가자.": "Lần sau dẫn anh đi thăm bà nhé.",
-"연동문 带…去 + 청유 吧": "câu liên động 带…去 + 吧 rủ rê",
 "좋아, 할머니가 분명 맛있는 거 해 주실 거야.": "Được, bà chắc chắn sẽ nấu món ngon cho anh.",
 "너무 좋다, 나 매운 거 제일 좋아해.": "Tuyệt quá, anh thích ăn cay nhất.",
 "그럼 마음의 준비 단단히 해 둬.": "Vậy anh phải chuẩn bị tinh thần cho thật kỹ đó.",
@@ -31,7 +26,7 @@
 "죽 다 됐어, 뜨거우니까 조심해.": "Cháo xong rồi, cẩn thận nóng đấy.",
 "형용사 好 + 了 (완성됨)": "tính từ 好 + 了 (hoàn thành)",
 "진짜 맛있다, 너 진짜 잘 끓인다.": "Ngon thật, em nấu giỏi thật.",
-"정도보어 得 (煮得棒) — 手艺를 유지하고 싶으면 note에 어휘 주석 추가 권장": "bổ ngữ mức độ 得 (煮得棒) — nên thêm chú thích từ vựng vào note nếu muốn giữ 手艺",
+"정도보어 得 (煮得棒: 끓이는 솜씨가 좋다)": "bổ ngữ mức độ 得 (煮得棒: nấu giỏi)",
 "다 먹고 푹 한숨 자.": "Ăn xong ngủ một giấc cho thật ngon nhé.",
 "네가 곁에 있으니 금방 나을 것 같아.": "Có em ở đây, anh sẽ khỏi ngay thôi.",
 "马上就… (곧, 금방)": "马上就… (ngay, chẳng bao lâu)",
@@ -161,7 +156,7 @@
 "샤오리, 내 설명 좀 들어봐……": "Xiao Li, nghe anh giải thích đã...",
 "겸어문 '听我+동사' (내가 ~하는 걸 듣다)": "câu kiêm ngữ '听我+động từ' (nghe tôi ~)",
 "안 들어, 나 잘 거야.": "Không nghe, em đi ngủ đây.",
-"'要…了' 임박 표현 (要…了 태그 유지, 장소 모순 해소)": "cách nói sắp xảy ra '要…了' (giữ nguyên thẻ 要…了, đã giải quyết mâu thuẫn về địa điểm)",
+"'要…了' 임박 표현 (곧 ~하려 하다)": "cách nói sắp xảy ra '要…了' (sắp ~)",
 "샤오리, 문 좀 열어 봐, 얘기 좀 하자.": "Xiao Li, mở cửa đi, mình nói chuyện đàng hoàng.",
 "할 말 없어, 잘 자.": "Không có gì để nói cả, ngủ ngon.",
 "알았어, 그럼 우리 이틀만 진정하고 다시 얘기하자.": "Được rồi, vậy mình bình tĩnh hai ngày rồi nói tiếp.",
@@ -210,7 +205,7 @@
 "기억나? 우리 첫 데이트.": "Em còn nhớ không? Buổi hẹn hò đầu tiên của mình.",
 "서수 접두사 第 + 동량사 次": "tiền tố số thứ tự 第 + lượng từ động tác 次",
 "너 그때 천엽을 반반 냄비에 빠뜨렸잖아.": "Hôm đó em làm rơi dạ dày bò (毛肚) vào nồi uyên ương.",
-"把자문 + 방향보어 进. 毛肚 '천엽'·鸳鸯锅 '반반 냄비' (훠궈 문화, ep2 콜백)": "câu 把 + bổ ngữ xu hướng 进. 毛肚 'dạ dày bò' · 鸳鸯锅 'nồi uyên ương (hai ngăn)' (văn hóa lẩu, nhắc lại ep2)",
+"把자문 + 방향보어 进. 毛肚 '천엽'·鸳鸯锅 '반반 냄비' (훠궈 문화)": "câu 把 + bổ ngữ xu hướng 进. 毛肚 'lá sách bò' · 鸳鸯锅 'nồi lẩu hai ngăn' (văn hóa lẩu)",
 "그날 너 눈물 나도록 웃었지.": "Hôm đó em cười đến chảy cả nước mắt.",
 "정도보어 得 + 都 강조": "bổ ngữ mức độ 得 + 都 nhấn mạnh",
 "사흘 못 본 사이에, 너 야위었네.": "Ba ngày không gặp, em gầy đi rồi.",
@@ -348,5 +343,10 @@
 "放鸽子는 '바람맞히다'라는 유행 표현. 放+사람+鸽子 형태로 쓴다.": "放鸽子 là cách nói thịnh hành nghĩa là 'cho leo cây'. Dùng dạng 放+người+鸽子.",
 "그럼 잘됐네, 위챗 추가할까?": "Vậy thì hay quá, mình thêm WeChat nhé?",
 "正好는 '마침 잘됐다'. 加微信은 '위챗 친구 추가하다', 个를 넣으면 가벼운 어감이 된다.": "正好 là 'đúng lúc'. 加微信 là 'thêm bạn WeChat', chèn thêm 个 thì sắc thái nhẹ nhàng hơn.",
-"좋아, 내가 네 큐알 찍을게.": "Được, mình quét mã QR của cậu."
+"좋아, 내가 네 큐알 찍을게.": "Được, mình quét mã QR của cậu.",
+"扫码는 'QR코드를 스캔하다'. 위챗 친구 추가할 때 쓰는 필수 생활 표현.": "扫码 nghĩa là 'quét mã QR'. Cách nói thiết yếu hằng ngày khi thêm bạn WeChat.",
+"라운지바": "Lounge bar",
+"바에서 칵테일을 든 여자가 옆자리 남자에게 말을 건다": "Ở quầy bar, cô gái cầm ly cocktail bắt chuyện với chàng trai ngồi bên cạnh",
+"네 술 맛있어 보인다.": "Đồ uống của cậu trông ngon quá.",
+"看起来는 '~해 보이다'. 겉모습으로 판단할 때 쓰는 대표 표현.": "看起来 nghĩa là 'trông có vẻ ~'. Cách nói tiêu biểu khi đánh giá theo vẻ bề ngoài."
 }

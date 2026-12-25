@@ -1,9 +1,4 @@
 {
-"扫码는 'QR코드를 스캔하다'. 위챗 친구 추가할 때 쓰는 필수 생활 표현.": "Ang 扫码 ay 'mag-scan ng QR code'. Mahalagang pananalita sa araw-araw kapag nag-a-add ng kaibigan sa WeChat.",
-"라운지바": "Lounge bar",
-"바에서 칵테일을 든 여자가 옆자리 남자에게 말을 건다": "Sa bar, kinakausap ng babaeng may hawak na cocktail ang lalaki sa katabing upuan",
-"네 술 맛있어 보인다.": "Mukhang masarap ang inumin mo.",
-"看起来는 '~해 보이다'. 겉모습으로 판단할 때 쓰는 대표 표현.": "Ang 看起来 ay 'mukhang ...'. Karaniwang pananalita kapag humuhusga batay sa hitsura.",
 "그래? 한 모금 마셔 볼래?": "Ganoon ba? Gusto mo bang tikman nang isang higop?",
 "尝은 '맛보다'. 一口는 '한 입, 한 모금'으로 口가 양사로 쓰였다.": "Ang 尝 ay 'tumikim'. Ang 一口 ay 'isang subo / isang higop', kung saan ang 口 ay ginamit na pantukoy na bilang.",
 "그럼 사양 안 할게.": "Kung gayon, hindi na ako mahihiya.",
@@ -36,7 +31,6 @@
 "其实은 '사실은'이라며 속마음을 꺼낼 때 쓴다. 是가 想 앞에서 어감을 강조한다.": "Ang 其实 ay 'totoo niyan', ginagamit sa paglalahad ng tunay na nararamdaman. Ang 是 sa harap ng 想 ay nagdidiin.",
 "하하, 그럼 같이 한잔하자.": "Haha, kung gayon, uminom tayo nang magkasama.",
 "吧는 제안을 부드럽게 만드는 어기조사. 那는 '그럼'으로 화제를 잇는다.": "Ang 吧 ay panghuling katagang nagpapalambot ng mungkahi. Ang 那 ay 'kung gayon' na nag-uugnay ng paksa.",
-"카페": "Cafe",
 "카페 옆 테이블 남자의 노트북을 핑계로 여자가 말을 건다": "Ginagamit ng babae ang laptop ng lalaking nasa katabing mesa sa cafe bilang dahilan para kausapin ito",
 "노트북 스티커 진짜 귀엽다.": "Ang cute ng mga sticker sa laptop mo.",
 "贴纸는 '스티커'. 好+형용사로 감탄하며 자연스럽게 말문을 연다.": "Ang 贴纸 ay 'sticker'. Ang 好+pang-uri ay padamdam na natural na pambungad ng usapan.",
@@ -348,5 +342,11 @@
 "세 번째야! 네가 쏴!": "Pangatlong beses na iyan! Ikaw ang manlibre!",
 "请客 = 한턱내다": "请客 = manlibre",
 "한 번 더! 진짜 마지막!": "Isa pa! Talagang huli na ito!",
-"再来一次 = 한 번 더": "再来一次 = isa pang beses"
+"再来一次 = 한 번 더": "再来一次 = isa pang beses",
+"좋아…… 가위바위보!": "Sige na nga... bato-bato-pik!",
+"好吧 = 좋아(마지못해)": "好吧 = sige na (pagbigyan na lang)",
+"또 졌다! 하하, 내 돈 다 날아갔네……": "Talo na naman ako! Haha, ubos na ang pera ko...",
+"我的钱 = 내 돈": "我的钱 = ang pera ko",
+"너 매번 보 냈잖아, 일부러지?": "Puro \"papel\" ang labas mo, di ba? Sinadya mo 'yan, no?",
+"其实 = 사실": "其实 = ang totoo"
 }

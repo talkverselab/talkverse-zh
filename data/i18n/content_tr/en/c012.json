@@ -1,5 +1,4 @@
 {
-"많은·수많은": "many · numerous",
 "같은·마찬가지": "same · likewise",
 "곁·주변": "side · close by",
 "점점 더": "more and more",
@@ -20,7 +19,7 @@
 "화이팅!": "go for it!",
 "아끼다·성": "save · province",
 "바다": "sea",
-"어울리다·걸맞다": "call · suit",
+"부르다·일컫다": "call · be called",
 "젊다": "young",
 "조건": "condition",
 "그리다·그림": "draw · painting",
@@ -148,7 +147,6 @@
 "이상": "above · over",
 "명단": "list · roster",
 "승낙하다·대답하다": "agree · reply",
-"공원": "park",
 "빨간색": "red color",
 "열정적이다·친절하다": "enthusiastic · kind",
 "곳곳에·도처에": "everywhere",
@@ -348,5 +346,7 @@
 "명칭": "name · title",
 "점수·분수": "score · fraction",
 "손을 들다": "raise one's hand",
-"복습하다": "review · revise"
+"복습하다": "review · revise",
+"수업 시간·교실": "classroom · class",
+"출국하다": "leave the country"
 }

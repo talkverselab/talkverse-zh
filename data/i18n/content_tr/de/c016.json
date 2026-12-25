@@ -1,6 +1,4 @@
 {
-"(양사) 항목·가지": "(Zähleinheitswort) Posten · Punkt",
-"~중 하나": "einer von",
 "항목·프로젝트": "Projekt · Posten",
 "혼자인·홀수의": "einzeln · ungerade",
 "아니다·비~(부정 접두어)": "nicht · Nicht- (verneinendes Präfix)",
@@ -348,5 +346,7 @@
 "지나치다·과분하다": "übertrieben · zu weit gehend",
 "빽빽하다·비밀스럽다": "dicht · geheim",
 "오히려·도리어": "im Gegenteil · stattdessen",
-"거리·길": "Straße"
+"거리·길": "Straße",
+"훈련하다·양성하다": "schulen · ausbilden",
+"혼자·홀로": "allein"
 }

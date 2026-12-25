@@ -1,9 +1,4 @@
 {
-"커피 ①": "Coffee ①",
-"한여름 카페에서 아이스 아메리카노파 Mark와 핫 라떼파 小丽의 커피 취향 논쟁": "At a midsummer cafe: a debate over coffee tastes, iced Americano (Mark) vs hot latte (小丽)",
-"나와서 커피 마시자, 내가 살게.": "Let's go out for coffee, I'll treat you.",
-"방향보어 出来 + 我请 (내가 쏜다)": "Directional complement 出来 + 我请 (I'll treat)",
-"좋아, 나 핫 라떼 시켜줘.": "Sure, order me a hot latte.",
 "给+대상+동사 (~에게 시켜주다)": "给 + person + verb (order for someone)",
 "이렇게 더운 날에 뜨거운 걸 마신다고?": "You're going to drink something hot on a day this hot?",
 "这么+형용사 + 형용사+的 명사화": "这么 + adjective + adjective + 的 nominalization",
@@ -348,5 +343,10 @@
 "무슨 소리야! 이게 최고의 선물이지.": "What are you talking about! This is the best gift.",
 "반문 표현 怎么会 '그럴 리가'": "Rhetorical expression 怎么会 \"how could it be\".",
 "겨울에 이거 하면 안 추울 거야.": "If you wear this in winter, you won't be cold.",
-"변화의 了 (不冷了), 부사 就": "了 of change (不冷了 \"no longer cold\"), adverb 就."
+"변화의 了 (不冷了), 부사 就": "了 of change (不冷了 \"no longer cold\"), adverb 就.",
+"계속 하고 다닐게.": "I'll keep wearing it all the time.",
+"지속의 着 + 확신의 会…的": "Continuous 着 + certain 会…的.",
+"우리 매일 이렇게 행복했으면 좋겠어.": "I hope we're this happy every day.",
+"每…都 '매(번)마다 모두'": "每…都 \"every… all\".",
+"나도 바라, 계속 이렇게 행복했으면.": "I hope so too, let's stay this happy."
 }

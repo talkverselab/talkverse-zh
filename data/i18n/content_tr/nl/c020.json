@@ -1,9 +1,4 @@
 {
-"전시하다·전시회": "tentoonstellen · tentoonstelling",
-"처벌하다": "straffen · bestraffen",
-"운행하다·주행하다": "rijden · varen (voertuig)",
-"거실": "woonkamer",
-"음식·식생활": "voeding · eetgewoonten",
 "발걸음": "voetstap · pas",
 "흐르다·유동하다": "stromen · circuleren",
 "외부·바깥세상": "buitenwereld",
@@ -155,7 +150,6 @@
 "구상하다·상상하다": "zich voorstellen · bedenken",
 "(감탄사) 아이고·이런": "(uitroep) ach · hè",
 "돈을 벌다": "geld verdienen",
-"계단을 오르다": "oppakken · rapen",
 "온화하다·부드럽다": "zacht · vriendelijk",
 "광경·모습": "tafereel · aanblik",
 "간섭하다·개입하다": "ingrijpen · zich mengen in",
@@ -328,7 +322,7 @@
 "소감·느낌": "indruk · gedachten",
 "제창하다·권장하다": "bepleiten · aanmoedigen",
 "보답하다": "vergelden · terugbetalen",
-"다두(원대 수도, 베이징)": "Dadu (hoofdstad van de Yuan-dynastie, het huidige Peking)",
+"대부분·대체로": "grotendeels · over het algemeen",
 "남북": "noord en zuid",
 "소시지": "worst",
 "요식업·음식": "horeca · eten en drinken",
@@ -348,5 +342,11 @@
 "추진하다·실시하다": "doorvoeren · invoeren",
 "풍작": "rijke oogst",
 "수산물": "waterproducten · visproducten",
-"겁이 많다": "bang · laf"
+"겁이 많다": "bang · laf",
+"단숨에": "in één adem",
+"확립하다": "vestigen · vaststellen",
+"술고래·주정뱅이": "zuiplap · dronkaard",
+"북극": "Noordpool",
+"섣달그믐": "oudejaarsavond",
+"박람회": "beurs · expositie"
 }

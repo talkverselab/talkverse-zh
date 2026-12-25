@@ -1,5 +1,4 @@
 {
-"많은·수많은": "banyak · berbagai",
 "같은·마찬가지": "sama · serupa",
 "곁·주변": "di samping · sekitar",
 "점점 더": "semakin lama semakin",
@@ -20,7 +19,7 @@
 "화이팅!": "Semangat!",
 "아끼다·성": "menghemat · provinsi",
 "바다": "laut",
-"어울리다·걸맞다": "cocok · sepadan",
+"부르다·일컫다": "memanggil · disebut",
 "젊다": "muda",
 "조건": "syarat · kondisi",
 "그리다·그림": "menggambar · gambar",
@@ -148,7 +147,6 @@
 "이상": "ke atas · di atas",
 "명단": "daftar nama",
 "승낙하다·대답하다": "menyetujui · menjawab",
-"공원": "taman",
 "빨간색": "warna merah",
 "열정적이다·친절하다": "ramah · hangat",
 "곳곳에·도처에": "di mana-mana",
@@ -348,5 +346,7 @@
 "명칭": "nama · sebutan",
 "점수·분수": "nilai · skor",
 "손을 들다": "mengangkat tangan",
-"복습하다": "mengulang pelajaran"
+"복습하다": "mengulang pelajaran",
+"수업 시간·교실": "jam pelajaran · ruang kelas",
+"출국하다": "pergi ke luar negeri"
 }

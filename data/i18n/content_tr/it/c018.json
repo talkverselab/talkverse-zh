@@ -1,6 +1,4 @@
 {
-"연구제작하다·개발하다": "sviluppare · mettere a punto",
-"돌리다·회전하다": "girare · ruotare",
 "유달리·특별히": "particolarmente · in modo speciale",
 "뗄 수 없다·필수적이다": "non poter fare a meno di · indispensabile",
 "~로 분류되다": "essere classificato come",
@@ -9,7 +7,7 @@
 "4급 17 (801~850)": "Livello 4 · 17 (801~850)",
 "흔들리다·동요하다": "vacillare · esitare",
 "체조": "ginnastica",
-"아저씨·거만한 사람": "signore anziano · persona arrogante",
+"할아버지(어르신)·큰아버지": "nonno (anziano rispettabile) · zio paterno maggiore",
 "간식·군것질": "spuntino · snack",
 "접시": "piatto",
 "칭찬하다·표창하다": "elogiare · encomiare",
@@ -319,7 +317,7 @@
 "물다": "mordere",
 "소재지·위치": "luogo in cui si trova · posizione",
 "대출(하다)": "prestito · mutuo",
-"끼다": "magro · aderente",
+"마르다·여위다": "magro · snello",
 "자물쇠·잠그다": "serratura · chiudere a chiave",
 "해치다·해로움": "danneggiare · danno",
 "세우다·서다": "erigere · stare in piedi",
@@ -348,5 +346,7 @@
 "한마디로": "in una parola",
 "자살하다": "suicidarsi",
 "책임자": "responsabile · dirigente",
-"꽂다·끼우다": "inserire · infilare"
+"꽂다·끼우다": "inserire · infilare",
+"상세하다·자세하다": "dettagliato",
+"단서·실마리": "indizio · filo"
 }

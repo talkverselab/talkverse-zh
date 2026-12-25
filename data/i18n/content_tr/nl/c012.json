@@ -1,5 +1,4 @@
 {
-"많은·수많은": "veel · talrijk",
 "같은·마찬가지": "dezelfde · eveneens",
 "곁·주변": "naast je · om je heen",
 "점점 더": "steeds meer",
@@ -20,7 +19,7 @@
 "화이팅!": "Succes! · Hup!",
 "아끼다·성": "besparen · provincie",
 "바다": "zee",
-"어울리다·걸맞다": "passen bij · heten",
+"부르다·일컫다": "noemen · aanduiden als",
 "젊다": "jong",
 "조건": "voorwaarde",
 "그리다·그림": "tekenen · tekening",
@@ -148,7 +147,6 @@
 "이상": "hierboven · meer dan",
 "명단": "lijst",
 "승낙하다·대답하다": "toestemmen · antwoorden",
-"공원": "park",
 "빨간색": "rood",
 "열정적이다·친절하다": "hartelijk · vriendelijk",
 "곳곳에·도처에": "overal",
@@ -348,5 +346,7 @@
 "명칭": "naam",
 "점수·분수": "cijfer · punten",
 "손을 들다": "de hand opsteken",
-"복습하다": "herhalen (leerstof)"
+"복습하다": "herhalen (leerstof)",
+"수업 시간·교실": "klaslokaal · lestijd",
+"출국하다": "naar het buitenland gaan"
 }

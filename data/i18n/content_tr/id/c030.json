@@ -1,10 +1,4 @@
 {
-"~的时候 = ~할 때": "~的时候 = saat ~",
-"……어느 게 제일 괜찮아?": "......Yang mana yang paling oke?",
-"最 = 가장": "最 = paling",
-"오늘 좀 보고 싶어서": "Hari ini aku agak kangen",
-"하루 종일 연락이 없던 학습자에게 小雨가 먼저 말을 걸고, 보고 싶었다고 털어놓는다.": "Xiao Yu menyapa lebih dulu kepada si pelajar yang seharian tidak ada kabar, dan mengaku kangen.",
-"난 ~인 줄 알았어": "Aku kira ~",
 "내 짐작이 틀렸음을 알았을 때": "Saat menyadari dugaanku salah",
 "네가 좀 보고 싶어": "Aku agak kangen kamu",
 "보고 싶은 마음을 살짝 내비칠 때": "Saat mengisyaratkan perasaan kangen dengan halus",
@@ -348,5 +342,11 @@
 "就行 = ~하면 된다": "就行 = cukup ~",
 "요청 사항에 \"젓가락 필요 없음\"이라고 돼 있는데, 정말 필요 없으세요?": "Di catatan permintaan tertulis \"tidak perlu sumpit\", apa benar tidak perlu?",
 "备注 = 요청 사항": "备注 = catatan permintaan",
-"네? 저는 \"안 맵게\"라고 쓰려던 건데요!": "Hah? Aku mau menulis \"tidak pedas\"!"
+"네? 저는 \"안 맵게\"라고 쓰려던 건데요!": "Hah? Aku mau menulis \"tidak pedas\"!",
+"想写 = 쓰려고 하다": "想写 = berniat menulis",
+"그럼 좀 매울 수도 있어요…… 젓가락은 한 벌 넣어 드렸어요.": "Kalau begitu bisa agak pedas...... sumpitnya sudah saya masukkan satu pasang.",
+"双 = 벌(젓가락 세는 말)": "双 = pasang (penggolong sumpit)",
+"감사해요! 다음엔 제대로 쓸게요.": "Terima kasih! Lain kali saya tulis dengan benar.",
+"好好 = 제대로": "好好 = dengan benar",
+"천만에요, 좋은 평가 잊지 마세요～": "Sama-sama, jangan lupa beri ulasan bagus~"
 }

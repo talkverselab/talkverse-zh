@@ -1,10 +1,4 @@
 {
-"단숨에": "dalam satu tarikan napas",
-"확립하다": "menetapkan · mengukuhkan",
-"술고래·주정뱅이": "pemabuk berat",
-"북극": "Kutub Utara",
-"섣달그믐": "malam Tahun Baru Imlek",
-"박람회": "pameran besar · ekspo",
 "처벌·징계하다": "menghukum · sanksi disiplin",
 "장수하다·오래 살다": "panjang umur",
 "연이어·계속해서": "berturut-turut",
@@ -195,7 +189,7 @@
 "저는 Mark입니다, 당신은요?": "Aku Mark, kalau kamu?",
 "어기조사 呢 (되묻기)": "Partikel akhir 呢 (bertanya balik)",
 "저는 샤오리예요, Lily라고 불러도 돼요.": "Aku Xiao Li, kamu boleh juga memanggilku Lily.",
-"자기소개 + 也…可以. Lily↔小丽 hook": "Perkenalan diri + 也…可以. Pengait Lily↔Xiao Li",
+"자기소개 + 也…可以 (~해도 된다). 영어 이름 Lily 와 중국 이름 小丽": "Perkenalan diri + 也…可以 (boleh juga ...). Nama Inggris Lily dan nama Tionghoa 小丽",
 "알고 지내고 싶어요, 괜찮을까요?": "Aku ingin berkenalan denganmu, boleh?",
 "想 의지 + 吗 의문": "想 (keinginan) + 吗 (pertanyaan)",
 "좋아요, 어느 나라 사람이에요?": "Boleh, kamu orang mana?",
@@ -243,7 +237,7 @@
 "차오양구요, 당신은요?": "Di distrik Chaoyang, kalau kamu?",
 "在 위치 + 呢 되묻기": "在 (lokasi) + 呢 (bertanya balik)",
 "사실 회사에서 베이징으로 보내서 지금 여기서 일해요, 저도 차오양 살아요!": "Sebenarnya perusahaan mengirimku ke Beijing untuk bekerja, aku juga tinggal di Chaoyang!",
-"其实 + 让 사역 — 서울 본사·베이징 파견 설정. ep1#7 '不过……' 복선 회수, hook:near 유지, ep5#9 '回韩国工作'와 자연 연결": "其实 + 让 (kausatif) — latar: kantor pusat di Seoul, penugasan ke Beijing. Menyambung petunjuk '不过……' di ep1#7, hook:near tetap, terhubung wajar dengan '回韩国工作' di ep5#9",
+"其实(사실은) + 让(~하게 하다) 사역 — 「회사가 나를 베이징으로 출근하게 했다」": "其实 (sebenarnya) + 让 (menyuruh/membuat) kausatif — «Perusahaan menyuruh saya bekerja di Beijing»",
 "진짜 신기하다, 인연인가 봐요?": "Kebetulan sekali, mungkin jodoh?",
 "真巧 + 어기조사 吧 (추측)": "真巧 + partikel akhir 吧 (dugaan)",
 "인연이죠! 그럼 우리 한번 만날까요?": "Jodoh! Kalau begitu, kita bertemu sekali ya?",
@@ -348,5 +342,11 @@
 "买单 (계산) + 请客 (한턱내다)": "买单 (membayar tagihan) + 请客 (mentraktir)",
 "약속한 거예요, 다음엔 제가 살게요.": "Sudah janji ya, lain kali aku yang traktir.",
 "说好了 (약속했다) + 下次": "说好了 (sudah sepakat) + 下次",
-"다음이요? 그럼 다음이 있다는 거네요!": "Lain kali? Berarti masih ada lain kali!"
+"다음이요? 그럼 다음이 있다는 거네요!": "Lain kali? Berarti masih ada lain kali!",
+"还有 (또 있다) 재치": "还有 (masih ada) — kecerdikan",
+"배불러요? 우리 좀 걸어요.": "Sudah kenyang? Ayo kita jalan-jalan sebentar.",
+"吃饱了 + 走走 (동사 중첩)": "吃饱了 + 走走 (pengulangan kata kerja)",
+"좋아요, 오늘 달이 진짜 예쁘네요.": "Boleh, bulan malam ini cantik sekali.",
+"月亮 낭만 마무리": "月亮 — penutup yang romantis",
+"가족 ①": "Keluarga ①"
 }

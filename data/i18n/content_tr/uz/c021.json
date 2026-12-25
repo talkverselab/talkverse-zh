@@ -1,10 +1,4 @@
 {
-"단숨에": "bir nafasda",
-"확립하다": "o‘rnatmoq · mustahkamlamoq",
-"술고래·주정뱅이": "ichkilikbozlik",
-"북극": "Shimoliy qutb",
-"섣달그믐": "Yangi yil arafasi",
-"박람회": "ko‘rgazma-yarmarka",
 "처벌·징계하다": "intizomiy jazo bermoq",
 "장수하다·오래 살다": "uzoq umr ko‘rmoq",
 "연이어·계속해서": "ketma-ket",
@@ -195,7 +189,7 @@
 "저는 Mark입니다, 당신은요?": "Men Markman, siz-chi?",
 "어기조사 呢 (되묻기)": "yuklama 呢 (savolni qaytarish)",
 "저는 샤오리예요, Lily라고 불러도 돼요.": "Men Xiao Li, meni Lily deb ham chaqirishingiz mumkin.",
-"자기소개 + 也…可以. Lily↔小丽 hook": "o‘zini tanishtirish + 也…可以. Lily↔Xiao Li hook",
+"자기소개 + 也…可以 (~해도 된다). 영어 이름 Lily 와 중국 이름 小丽": "O‘zini tanishtirish + 也…可以 (… ham mumkin). Inglizcha ism Lily va xitoycha ism 小丽",
 "알고 지내고 싶어요, 괜찮을까요?": "Tanishmoqchiman, mumkinmi?",
 "想 의지 + 吗 의문": "想 (istak) + 吗 (so‘roq)",
 "좋아요, 어느 나라 사람이에요?": "Mumkin, siz qaysi davlatdansiz?",
@@ -243,7 +237,7 @@
 "차오양구요, 당신은요?": "Chaoyang tumanida, siz-chi?",
 "在 위치 + 呢 되묻기": "在 (joy) + 呢 (qaytarib so‘rash)",
 "사실 회사에서 베이징으로 보내서 지금 여기서 일해요, 저도 차오양 살아요!": "Aslida kompaniya meni Pekinga ishlashga yubordi, men ham Chaoyangda yashayman!",
-"其实 + 让 사역 — 서울 본사·베이징 파견 설정. ep1#7 '不过……' 복선 회수, hook:near 유지, ep5#9 '回韩国工作'와 자연 연결": "其实 + 让 (ruxsat/majburlash fe’li) — Seuldagi bosh ofis · Pekinga yuborilgan holat sozlamasi. ep1#7 '不过……' ishorasining yechimi, hook:near saqlanadi, ep5#9 '回韩国工作' bilan tabiiy bog‘lanadi",
+"其实(사실은) + 让(~하게 하다) 사역 — 「회사가 나를 베이징으로 출근하게 했다」": "其实 (aslida) + 让 (qildirmoq) sababchi — «Kompaniya meni Pekinga ishlashga yubordi»",
 "진짜 신기하다, 인연인가 봐요?": "Qanday tasodif, taqdir shekilli?",
 "真巧 + 어기조사 吧 (추측)": "真巧 + yuklama 吧 (taxmin)",
 "인연이죠! 그럼 우리 한번 만날까요?": "Taqdir! Unda bir uchrashaylik-a?",
@@ -348,5 +342,11 @@
 "买单 (계산) + 请客 (한턱내다)": "买单 (hisob) + 请客 (mehmon qilmoq)",
 "약속한 거예요, 다음엔 제가 살게요.": "Kelishdik, keyingi safar men to‘layman.",
 "说好了 (약속했다) + 下次": "说好了 (kelishdik) + 下次",
-"다음이요? 그럼 다음이 있다는 거네요!": "Keyingi safar? Demak, yana keyingi safar bor ekan-da!"
+"다음이요? 그럼 다음이 있다는 거네요!": "Keyingi safar? Demak, yana keyingi safar bor ekan-da!",
+"还有 (또 있다) 재치": "还有 (yana bor) — hozirjavoblik",
+"배불러요? 우리 좀 걸어요.": "To‘ydingizmi? Ozgina sayr qilaylik.",
+"吃饱了 + 走走 (동사 중첩)": "吃饱了 + 走走 (fe’lning takrori)",
+"좋아요, 오늘 달이 진짜 예쁘네요.": "Yaxshi, bugun oy juda chiroyli.",
+"月亮 낭만 마무리": "月亮 romantik yakun",
+"가족 ①": "Oila ①"
 }

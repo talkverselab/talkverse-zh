@@ -1,5 +1,4 @@
 {
-"많은·수많은": "molti · numerosi",
 "같은·마찬가지": "lo stesso · analogo",
 "곁·주변": "accanto a sé · vicino",
 "점점 더": "sempre più",
@@ -20,7 +19,7 @@
 "화이팅!": "Forza!",
 "아끼다·성": "risparmiare · provincia",
 "바다": "mare",
-"어울리다·걸맞다": "essere adatto · corrispondere",
+"부르다·일컫다": "chiamare · definire",
 "젊다": "giovane",
 "조건": "condizione",
 "그리다·그림": "disegnare · dipinto",
@@ -148,7 +147,6 @@
 "이상": "sopra · oltre",
 "명단": "elenco di nomi",
 "승낙하다·대답하다": "acconsentire · rispondere",
-"공원": "parco",
 "빨간색": "rosso (colore)",
 "열정적이다·친절하다": "caloroso · cordiale",
 "곳곳에·도처에": "dappertutto",
@@ -348,5 +346,7 @@
 "명칭": "denominazione · nome",
 "점수·분수": "punteggio · voto",
 "손을 들다": "alzare la mano",
-"복습하다": "ripassare"
+"복습하다": "ripassare",
+"수업 시간·교실": "in classe · aula (durante la lezione)",
+"출국하다": "andare all'estero"
 }

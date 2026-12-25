@@ -1,9 +1,4 @@
 {
-"부사 真 (감탄 강조)": "Adverbio 真 (énfasis exclamativo)",
-"하하, 할머니가 들으시면 분명 좋아하실 거야.": "Jaja, seguro que a mi abuela le encantará oírlo.",
-"결과보어 到 + 부사 一定": "Complemento resultativo 到 + adverbio 一定",
-"다음엔 나 데리고 할머니 뵈러 가자.": "La próxima vez llévame a ver a tu abuela.",
-"연동문 带…去 + 청유 吧": "Verbos en serie 带…去 + invitación con 吧",
 "좋아, 할머니가 분명 맛있는 거 해 주실 거야.": "Vale, seguro que te hará algo rico.",
 "너무 좋다, 나 매운 거 제일 좋아해.": "¡Qué bien! Lo que más me gusta es el picante.",
 "그럼 마음의 준비 단단히 해 둬.": "Entonces prepárate bien mentalmente.",
@@ -31,7 +26,7 @@
 "죽 다 됐어, 뜨거우니까 조심해.": "El caldo está listo, ten cuidado que quema.",
 "형용사 好 + 了 (완성됨)": "Adjetivo 好 + 了 (ya está terminado)",
 "진짜 맛있다, 너 진짜 잘 끓인다.": "Está riquísimo, de verdad cocinas muy bien.",
-"정도보어 得 (煮得棒) — 手艺를 유지하고 싶으면 note에 어휘 주석 추가 권장": "Complemento de grado 得 (煮得棒)",
+"정도보어 得 (煮得棒: 끓이는 솜씨가 좋다)": "Complemento de grado 得 (煮得棒: cocina muy bien)",
 "다 먹고 푹 한숨 자.": "Cuando termines, duerme bien un buen rato.",
 "네가 곁에 있으니 금방 나을 것 같아.": "Contigo aquí, creo que me recupero pronto.",
 "马上就… (곧, 금방)": "马上就… («enseguida»)",
@@ -161,7 +156,7 @@
 "샤오리, 내 설명 좀 들어봐……": "Xiao Li, escucha mi explicación……",
 "겸어문 '听我+동사' (내가 ~하는 걸 듣다)": "Oración causativa «听我 + verbo» («escucharme hacer algo»)",
 "안 들어, 나 잘 거야.": "No quiero oír nada, me voy a dormir.",
-"'要…了' 임박 표현 (要…了 태그 유지, 장소 모순 해소)": "Expresión de inminencia 要…了",
+"'要…了' 임박 표현 (곧 ~하려 하다)": "Expresión de inminencia '要…了' (estar a punto de ...)",
 "샤오리, 문 좀 열어 봐, 얘기 좀 하자.": "Xiao Li, abre la puerta, hablemos.",
 "할 말 없어, 잘 자.": "No tengo nada que decir, buenas noches.",
 "알았어, 그럼 우리 이틀만 진정하고 다시 얘기하자.": "Vale, entonces calmémonos dos días y hablamos después.",
@@ -210,7 +205,7 @@
 "기억나? 우리 첫 데이트.": "¿Te acuerdas? Nuestra primera cita.",
 "서수 접두사 第 + 동량사 次": "Prefijo ordinal 第 + clasificador de acción 次",
 "너 그때 천엽을 반반 냄비에 빠뜨렸잖아.": "Esa vez se te cayó el tripa de res en la olla mixta.",
-"把자문 + 방향보어 进. 毛肚 '천엽'·鸳鸯锅 '반반 냄비' (훠궈 문화, ep2 콜백)": "Oración con 把 + complemento direccional 进. 毛肚 = «tripa de res», 鸳鸯锅 = «olla mixta de dos caldos» (cultura del hot pot, callback del ep. 2)",
+"把자문 + 방향보어 进. 毛肚 '천엽'·鸳鸯锅 '반반 냄비' (훠궈 문화)": "Oración con 把 + complemento direccional 进. 毛肚 'callos de res' · 鸳鸯锅 'olla dividida en dos' (cultura del hotpot)",
 "그날 너 눈물 나도록 웃었지.": "Ese día te reíste hasta llorar.",
 "정도보어 得 + 都 강조": "Complemento de grado 得 + énfasis con 都",
 "사흘 못 본 사이에, 너 야위었네.": "Tres días sin vernos y has adelgazado.",
@@ -348,5 +343,10 @@
 "放鸽子는 '바람맞히다'라는 유행 표현. 放+사람+鸽子 형태로 쓴다.": "放鸽子 es una expresión de moda que significa «dejar plantado». Se usa en la forma 放 + persona + 鸽子.",
 "그럼 잘됐네, 위챗 추가할까?": "Entonces qué bien, ¿nos agregamos en WeChat?",
 "正好는 '마침 잘됐다'. 加微信은 '위챗 친구 추가하다', 个를 넣으면 가벼운 어감이 된다.": "正好 significa «justo a tiempo». 加微信 es «agregar en WeChat»; con 个 suena más casual.",
-"좋아, 내가 네 큐알 찍을게.": "Vale, yo escaneo tu QR."
+"좋아, 내가 네 큐알 찍을게.": "Vale, yo escaneo tu QR.",
+"扫码는 'QR코드를 스캔하다'. 위챗 친구 추가할 때 쓰는 필수 생활 표현.": "扫码 significa «escanear el código QR». Expresión imprescindible de la vida diaria para agregar amigos en WeChat.",
+"라운지바": "Bar lounge",
+"바에서 칵테일을 든 여자가 옆자리 남자에게 말을 건다": "En un bar, una mujer con un cóctel le habla al hombre sentado a su lado",
+"네 술 맛있어 보인다.": "Tu bebida se ve rica.",
+"看起来는 '~해 보이다'. 겉모습으로 판단할 때 쓰는 대표 표현.": "看起来 significa «parece». Expresión típica para juzgar por la apariencia."
 }

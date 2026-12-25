@@ -1,6 +1,4 @@
 {
-"유효하다·효과적이다": "berkesan · efektif",
-"반대하다": "menentang",
 "작품": "karya",
 "방·실": "bilik · ruang",
 "시대": "zaman",
@@ -141,7 +139,7 @@
 "비용·요금": "kos · bayaran",
 "막다·방어하다": "menghalang · mempertahankan",
 "무대": "pentas",
-"쓰다·소비하다": "membelanjakan · menggunakan",
+"변하다·~화하다": "berubah · menjadi · -isasi",
 "현금": "wang tunai",
 "조정하다": "melaraskan",
 "설탕·사탕": "gula · gula-gula",
@@ -198,7 +196,7 @@
 "빠르다·신속히": "pantas · dengan cepat",
 "연속적이다": "berterusan · berturut-turut",
 "결승전": "perlawanan akhir",
-"굴바위(한자 부수)": "kepala tebing (radikal aksara)",
+"공장": "kilang",
 "형성되다": "terbentuk",
 "뒤·배후": "belakang · di sebalik",
 "협조하다·맞추다": "bekerjasama · menyesuaikan",
@@ -210,7 +208,7 @@
 "결합하다": "menggabungkan · gabungan",
 "그 중·가운데": "di antaranya · dalam kalangan",
 "생존하다": "bertahan hidup",
-"편안하다·너그럽다": "gemuk",
+"뚱뚱하다·살찌다": "gemuk · montok",
 "흙·토양": "tanah",
 "읽다·그리워하다": "membaca · merindui",
 "진보하다·발전": "kemajuan · maju",
@@ -250,7 +248,6 @@
 "전진하다": "maju ke hadapan",
 "맥주": "bir",
 "공표하다·발표하다": "mengumumkan · menyiarkan",
-"공장": "kilang",
 "지적하다·가리키다": "menunjukkan · menyatakan",
 "개최하다": "menganjurkan",
 "인재": "bakat · sumber manusia",
@@ -348,5 +345,8 @@
 "생방송하다": "siaran langsung",
 "왕래하다·사귀다": "berhubung · bergaul",
 "각자·저마다": "masing-masing",
-"~을 막론하고": "tanpa mengira"
+"~을 막론하고": "tanpa mengira",
+"퇴직하다·은퇴하다": "bersara",
+"개념": "konsep",
+"창작하다": "mencipta (karya) · mengarang"
 }

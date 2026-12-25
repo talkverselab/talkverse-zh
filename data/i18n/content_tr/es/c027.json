@@ -1,9 +1,4 @@
 {
-"扫码는 'QR코드를 스캔하다'. 위챗 친구 추가할 때 쓰는 필수 생활 표현.": "扫码 significa «escanear el código QR». Expresión imprescindible de la vida diaria para agregar amigos en WeChat.",
-"라운지바": "Bar lounge",
-"바에서 칵테일을 든 여자가 옆자리 남자에게 말을 건다": "En un bar, una mujer con un cóctel le habla al hombre sentado a su lado",
-"네 술 맛있어 보인다.": "Tu bebida se ve rica.",
-"看起来는 '~해 보이다'. 겉모습으로 판단할 때 쓰는 대표 표현.": "看起来 significa «parece». Expresión típica para juzgar por la apariencia.",
 "그래? 한 모금 마셔 볼래?": "¿Sí? ¿Quieres probar un sorbito?",
 "尝은 '맛보다'. 一口는 '한 입, 한 모금'으로 口가 양사로 쓰였다.": "尝 es «probar». 一口 es «un bocado, un sorbo», con 口 como clasificador.",
 "그럼 사양 안 할게.": "Entonces no me hago la tímida.",
@@ -36,7 +31,6 @@
 "其实은 '사실은'이라며 속마음을 꺼낼 때 쓴다. 是가 想 앞에서 어감을 강조한다.": "其实 es «en realidad», para sacar lo que uno siente. 是 antes de 想 refuerza el tono.",
 "하하, 그럼 같이 한잔하자.": "Jaja, entonces tomemos una copa juntos.",
 "吧는 제안을 부드럽게 만드는 어기조사. 那는 '그럼'으로 화제를 잇는다.": "吧 es una partícula que suaviza la sugerencia. 那 es «entonces», conecta con el tema.",
-"카페": "Cafetería",
 "카페 옆 테이블 남자의 노트북을 핑계로 여자가 말을 건다": "Una mujer le habla al hombre de la mesa de al lado con la excusa de su laptop",
 "노트북 스티커 진짜 귀엽다.": "Los stickers de tu laptop son lindísimos.",
 "贴纸는 '스티커'. 好+형용사로 감탄하며 자연스럽게 말문을 연다.": "贴纸 es «sticker». 好 + adjetivo: exclamación para abrir la conversación con naturalidad.",
@@ -348,5 +342,11 @@
 "세 번째야! 네가 쏴!": "¡Es la tercera vez! ¡Tú invitas!",
 "请客 = 한턱내다": "请客 = invitar",
 "한 번 더! 진짜 마지막!": "¡Una más! ¡De verdad la última!",
-"再来一次 = 한 번 더": "再来一次 = una vez más"
+"再来一次 = 한 번 더": "再来一次 = una vez más",
+"좋아…… 가위바위보!": "Vale…… ¡piedra, papel o tijera!",
+"好吧 = 좋아(마지못해)": "好吧 = vale (de mala gana)",
+"또 졌다! 하하, 내 돈 다 날아갔네……": "¡Perdí otra vez! Jaja, se me fue todo el dinero……",
+"我的钱 = 내 돈": "我的钱 = mi dinero",
+"너 매번 보 냈잖아, 일부러지?": "Cada vez sacaste papel, ¿lo hiciste a propósito, verdad?",
+"其实 = 사실": "其实 = en realidad"
 }

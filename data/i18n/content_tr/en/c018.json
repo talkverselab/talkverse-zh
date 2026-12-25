@@ -1,6 +1,4 @@
 {
-"연구제작하다·개발하다": "develop (a product) · research and produce",
-"돌리다·회전하다": "turn · rotate",
 "유달리·특별히": "especially · particularly",
 "뗄 수 없다·필수적이다": "cannot do without",
 "~로 분류되다": "list as · classify as",
@@ -9,7 +7,7 @@
 "4급 17 (801~850)": "Level 4, set 17 (801~850)",
 "흔들리다·동요하다": "waver · shake",
 "체조": "gymnastics",
-"아저씨·거만한 사람": "uncle · arrogant person",
+"할아버지(어르신)·큰아버지": "grandpa (respectful for an elderly man) · uncle (father's elder brother)",
 "간식·군것질": "snack",
 "접시": "plate · dish",
 "칭찬하다·표창하다": "praise · commend",
@@ -319,7 +317,7 @@
 "물다": "bite",
 "소재지·위치": "location · where it is",
 "대출(하다)": "loan",
-"끼다": "thin · slim",
+"마르다·여위다": "thin · skinny",
 "자물쇠·잠그다": "lock",
 "해치다·해로움": "harm · harmful",
 "세우다·서다": "stand · establish",
@@ -348,5 +346,7 @@
 "한마디로": "in a word",
 "자살하다": "commit suicide",
 "책임자": "person in charge",
-"꽂다·끼우다": "insert · stick in"
+"꽂다·끼우다": "insert · stick in",
+"상세하다·자세하다": "detailed",
+"단서·실마리": "clue · lead"
 }

@@ -1,10 +1,4 @@
 {
-"~的时候 = ~할 때": "~的时候 = quando ~",
-"……어느 게 제일 괜찮아?": "...Qual é a melhor?",
-"最 = 가장": "最 = o mais",
-"오늘 좀 보고 싶어서": "Hoje fiquei com um pouco de saudade",
-"하루 종일 연락이 없던 학습자에게 小雨가 먼저 말을 걸고, 보고 싶었다고 털어놓는다.": "Xiao Yu, que passou o dia sem notícias suas, puxa conversa primeiro e confessa que sentiu sua falta.",
-"난 ~인 줄 알았어": "Eu achava que ~",
 "내 짐작이 틀렸음을 알았을 때": "Quando você percebe que seu palpite estava errado",
 "네가 좀 보고 싶어": "Estou com um pouco de saudade de você",
 "보고 싶은 마음을 살짝 내비칠 때": "Para deixar escapar de leve a saudade",
@@ -348,5 +342,11 @@
 "就行 = ~하면 된다": "就行 = basta ~",
 "요청 사항에 \"젓가락 필요 없음\"이라고 돼 있는데, 정말 필요 없으세요?": "Na observação está \"não precisa de pauzinhos\". Não precisa mesmo?",
 "备注 = 요청 사항": "备注 = observação",
-"네? 저는 \"안 맵게\"라고 쓰려던 건데요!": "Hã? Eu queria escrever \"sem pimenta\"!"
+"네? 저는 \"안 맵게\"라고 쓰려던 건데요!": "Hã? Eu queria escrever \"sem pimenta\"!",
+"想写 = 쓰려고 하다": "想写 = querer escrever",
+"그럼 좀 매울 수도 있어요…… 젓가락은 한 벌 넣어 드렸어요.": "Então pode ser que esteja um pouco picante... coloquei um par de pauzinhos.",
+"双 = 벌(젓가락 세는 말)": "双 = par (classificador de pauzinhos)",
+"감사해요! 다음엔 제대로 쓸게요.": "Valeu! Da próxima vez escrevo direito.",
+"好好 = 제대로": "好好 = direito, com cuidado",
+"천만에요, 좋은 평가 잊지 마세요～": "De nada, não esqueça da boa avaliação～"
 }

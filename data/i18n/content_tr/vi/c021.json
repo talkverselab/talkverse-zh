@@ -1,10 +1,4 @@
 {
-"단숨에": "một hơi · một mạch",
-"확립하다": "xác lập · thiết lập",
-"술고래·주정뱅이": "con sâu rượu · người nghiện rượu",
-"북극": "Bắc Cực",
-"섣달그믐": "đêm giao thừa",
-"박람회": "hội chợ triển lãm",
 "처벌·징계하다": "xử lý kỷ luật · xử phạt",
 "장수하다·오래 살다": "sống lâu · trường thọ",
 "연이어·계속해서": "liên tiếp · nối tiếp",
@@ -195,7 +189,7 @@
 "저는 Mark입니다, 당신은요?": "Mình là Mark, còn cậu?",
 "어기조사 呢 (되묻기)": "trợ từ ngữ khí 呢 (hỏi lại)",
 "저는 샤오리예요, Lily라고 불러도 돼요.": "Mình là Xiao Li, gọi mình là Lily cũng được.",
-"자기소개 + 也…可以. Lily↔小丽 hook": "Tự giới thiệu + 也…可以. hook Lily↔Xiao Li",
+"자기소개 + 也…可以 (~해도 된다). 영어 이름 Lily 와 중국 이름 小丽": "tự giới thiệu + 也…可以 (~ cũng được). Tên tiếng Anh Lily và tên Trung Quốc 小丽",
 "알고 지내고 싶어요, 괜찮을까요?": "Mình muốn làm quen với cậu, được không?",
 "想 의지 + 吗 의문": "想 (ý muốn) + 吗 (nghi vấn)",
 "좋아요, 어느 나라 사람이에요?": "Được chứ, cậu là người nước nào?",
@@ -243,7 +237,7 @@
 "차오양구요, 당신은요?": "Ở quận Triều Dương, còn cậu?",
 "在 위치 + 呢 되묻기": "在 vị trí + 呢 hỏi lại",
 "사실 회사에서 베이징으로 보내서 지금 여기서 일해요, 저도 차오양 살아요!": "Thật ra công ty cử mình sang Bắc Kinh làm việc, bây giờ mình cũng ở Triều Dương!",
-"其实 + 让 사역 — 서울 본사·베이징 파견 설정. ep1#7 '不过……' 복선 회수, hook:near 유지, ep5#9 '回韩国工作'와 자연 연결": "其实 + 让 sai khiến — thiết lập: trụ sở ở Seoul, được cử sang Bắc Kinh. thu hồi phục bút '不过……' ở ep1#7, giữ hook:near, nối tự nhiên với '回韩国工作' ở ep5#9",
+"其实(사실은) + 让(~하게 하다) 사역 — 「회사가 나를 베이징으로 출근하게 했다」": "其实(thật ra) + 让(bắt/khiến ~) cấu trúc sai khiến — 「công ty cho tôi đến Bắc Kinh làm việc」",
 "진짜 신기하다, 인연인가 봐요?": "Trùng hợp thật đó, chắc là duyên phận nhỉ?",
 "真巧 + 어기조사 吧 (추측)": "真巧 + trợ từ ngữ khí 吧 (phỏng đoán)",
 "인연이죠! 그럼 우리 한번 만날까요?": "Là duyên phận đó! Vậy mình gặp nhau một lần nhé?",
@@ -348,5 +342,11 @@
 "买单 (계산) + 请客 (한턱내다)": "买单 (thanh toán) + 请客 (đãi)",
 "약속한 거예요, 다음엔 제가 살게요.": "Hứa rồi nhé, lần sau mình mời.",
 "说好了 (약속했다) + 下次": "说好了 (đã hẹn) + 下次",
-"다음이요? 그럼 다음이 있다는 거네요!": "Lần sau hả? Vậy là còn có lần sau nữa!"
+"다음이요? 그럼 다음이 있다는 거네요!": "Lần sau hả? Vậy là còn có lần sau nữa!",
+"还有 (또 있다) 재치": "还有 (còn nữa) dí dỏm",
+"배불러요? 우리 좀 걸어요.": "Cậu no chưa? Mình đi dạo một chút nhé.",
+"吃饱了 + 走走 (동사 중첩)": "吃饱了 + 走走 (lặp động từ)",
+"좋아요, 오늘 달이 진짜 예쁘네요.": "Được đó, hôm nay trăng đẹp thật.",
+"月亮 낭만 마무리": "月亮 kết thúc lãng mạn",
+"가족 ①": "Gia đình ①"
 }

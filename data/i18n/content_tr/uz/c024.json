@@ -1,9 +1,4 @@
 {
-"커피 ①": "Qahva ①",
-"한여름 카페에서 아이스 아메리카노파 Mark와 핫 라떼파 小丽의 커피 취향 논쟁": "Yoz o‘rtasida kafeda muzli amerikano tarafdori Mark va issiq latte tarafdori Xiao Li ning qahva didi bahsi",
-"나와서 커피 마시자, 내가 살게.": "Chiqib qahva ichaylik, men to‘layman.",
-"방향보어 出来 + 我请 (내가 쏜다)": "yo‘nalish to‘ldiruvchisi 出来 + 我请 (men ziyofat beraman)",
-"좋아, 나 핫 라떼 시켜줘.": "Mayli, menga issiq latte buyurtma qilib ber.",
 "给+대상+동사 (~에게 시켜주다)": "给+ob’ekt+fe’l (... uchun buyurtma qilib bermoq)",
 "이렇게 더운 날에 뜨거운 걸 마신다고?": "Shunday issiq kunda issiq narsa ichasanmi?",
 "这么+형용사 + 형용사+的 명사화": "这么+sifat + sifat+的 otlashishi",
@@ -348,5 +343,10 @@
 "무슨 소리야! 이게 최고의 선물이지.": "Nima deyapsan! Bu eng yaxshi sovg‘a-ku.",
 "반문 표현 怎么会 '그럴 리가'": "qaytarma ibora 怎么会 'qanday qilib bo‘lsin'",
 "겨울에 이거 하면 안 추울 거야.": "Qishda buni taqsang sovuq bo‘lmaydi.",
-"변화의 了 (不冷了), 부사 就": "o‘zgarish 了 (不冷了), ravish 就"
+"변화의 了 (不冷了), 부사 就": "o‘zgarish 了 (不冷了), ravish 就",
+"계속 하고 다닐게.": "Doim taqib yuraman.",
+"지속의 着 + 확신의 会…的": "davomiylik 着 + ishonch bildiruvchi 会…的",
+"우리 매일 이렇게 행복했으면 좋겠어.": "Har kuni shunday baxtli bo‘lsak edi.",
+"每…都 '매(번)마다 모두'": "每…都 'har safar hammasi'",
+"나도 바라, 계속 이렇게 행복했으면.": "Men ham shuni istayman, doim shunday baxtli bo‘lsak."
 }

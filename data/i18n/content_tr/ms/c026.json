@@ -1,9 +1,4 @@
 {
-"부사 真 (감탄 강조)": "Kata keterangan 真 (penegasan seruan)",
-"하하, 할머니가 들으시면 분명 좋아하실 거야.": "Haha, kalau nenek dengar mesti dia suka.",
-"결과보어 到 + 부사 一定": "Pelengkap hasil 到 + kata keterangan 一定",
-"다음엔 나 데리고 할머니 뵈러 가자.": "Lain kali bawa aku jumpa nenek.",
-"연동문 带…去 + 청유 吧": "Ayat gabungan 带…去 + ajakan 吧",
 "좋아, 할머니가 분명 맛있는 거 해 주실 거야.": "Okey, nenek pasti masakkan benda sedap untuk kau.",
 "너무 좋다, 나 매운 거 제일 좋아해.": "Bagus, aku paling suka makan pedas.",
 "그럼 마음의 준비 단단히 해 둬.": "Kalau begitu kau kena bersedia mental betul-betul tau.",
@@ -31,7 +26,7 @@
 "죽 다 됐어, 뜨거우니까 조심해.": "Bubur dah siap, hati-hati panas.",
 "형용사 好 + 了 (완성됨)": "Kata sifat 好 + 了 (sudah siap)",
 "진짜 맛있다, 너 진짜 잘 끓인다.": "Sedap betul, bubur kau memang hebat.",
-"정도보어 得 (煮得棒) — 手艺를 유지하고 싶으면 note에 어휘 주석 추가 권장": "Pelengkap darjah 得 (煮得棒) — kalau mahu menekankan kemahiran masak (手艺), disyorkan menambah catatan perbendaharaan kata",
+"정도보어 得 (煮得棒: 끓이는 솜씨가 좋다)": "Pelengkap darjah 得 (煮得棒: pandai memasak)",
 "다 먹고 푹 한숨 자.": "Habiskan lepas tu tidurlah nyenyak.",
 "네가 곁에 있으니 금방 나을 것 같아.": "Dengan kau di sisi, aku rasa macam akan sembuh tak lama lagi.",
 "马上就… (곧, 금방)": "马上就… (tak lama lagi)",
@@ -161,7 +156,7 @@
 "샤오리, 내 설명 좀 들어봐……": "Xiao Li, dengar penjelasan aku……",
 "겸어문 '听我+동사' (내가 ~하는 걸 듣다)": "Ayat berpusat '听我+kata kerja' (mendengar aku ...)",
 "안 들어, 나 잘 거야.": "Tak nak dengar, aku nak tidur.",
-"'要…了' 임박 표현 (要…了 태그 유지, 장소 모순 해소)": "Ungkapan 要…了 'akan ...' (label 要…了 dikekalkan, percanggahan tempat diselesaikan)",
+"'要…了' 임박 표현 (곧 ~하려 하다)": "Ungkapan hampir berlaku '要…了' (akan ...)",
 "샤오리, 문 좀 열어 봐, 얘기 좀 하자.": "Xiao Li, bukalah pintu, jom bercakap elok-elok.",
 "할 말 없어, 잘 자.": "Tak ada apa nak cakap, selamat malam.",
 "알았어, 그럼 우리 이틀만 진정하고 다시 얘기하자.": "Okey, kalau begitu kita bertenang dua hari lepas tu cakap semula.",
@@ -210,7 +205,7 @@
 "기억나? 우리 첫 데이트.": "Kau ingat tak? Temu janji pertama kita.",
 "서수 접두사 第 + 동량사 次": "Awalan tertib 第 + penjodoh bilangan kekerapan 次",
 "너 그때 천엽을 반반 냄비에 빠뜨렸잖아.": "Waktu tu kau jatuhkan perut lembu ke dalam periuk dua rasa.",
-"把자문 + 방향보어 进. 毛肚 '천엽'·鸳鸯锅 '반반 냄비' (훠궈 문화, ep2 콜백)": "Ayat 把 + pelengkap arah 进. 毛肚 'perut lembu (tripe)' · 鸳鸯锅 'periuk dua rasa' (budaya steamboat, callback ep2)",
+"把자문 + 방향보어 进. 毛肚 '천엽'·鸳鸯锅 '반반 냄비' (훠궈 문화)": "Ayat 把 + pelengkap arah 进. 毛肚 'perut lembu' · 鸳鸯锅 'periuk dua kuah' (budaya hotpot)",
 "그날 너 눈물 나도록 웃었지.": "Hari tu kau ketawa sampai keluar air mata.",
 "정도보어 得 + 都 강조": "Pelengkap darjah 得 + 都 penekanan",
 "사흘 못 본 사이에, 너 야위었네.": "Tiga hari tak jumpa, kau dah kurus.",
@@ -348,5 +343,10 @@
 "放鸽子는 '바람맞히다'라는 유행 표현. 放+사람+鸽子 형태로 쓴다.": "放鸽子 ialah ungkapan trendi 'mungkir janji'. Digunakan dalam bentuk 放+orang+鸽子.",
 "그럼 잘됐네, 위챗 추가할까?": "Kalau begitu kebetulan bagus, nak tambah WeChat?",
 "正好는 '마침 잘됐다'. 加微信은 '위챗 친구 추가하다', 个를 넣으면 가벼운 어감이 된다.": "正好 'kebetulan bagus'. 加微信 'tambah kawan WeChat', menyelitkan 个 memberi nada ringan.",
-"좋아, 내가 네 큐알 찍을게.": "Okey, saya imbas kod QR awak."
+"좋아, 내가 네 큐알 찍을게.": "Okey, saya imbas kod QR awak.",
+"扫码는 'QR코드를 스캔하다'. 위챗 친구 추가할 때 쓰는 필수 생활 표현.": "扫码 bermaksud 'mengimbas kod QR'. Ungkapan harian penting apabila menambah kawan WeChat.",
+"라운지바": "Bar lounge",
+"바에서 칵테일을 든 여자가 옆자리 남자에게 말을 건다": "Seorang perempuan yang memegang koktel di bar menegur lelaki di sebelahnya",
+"네 술 맛있어 보인다.": "Minuman awak nampak sedap.",
+"看起来는 '~해 보이다'. 겉모습으로 판단할 때 쓰는 대표 표현.": "看起来 bermaksud 'nampak ...'. Ungkapan utama apabila menilai daripada rupa luar."
 }

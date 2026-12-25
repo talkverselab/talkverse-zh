@@ -1,9 +1,4 @@
 {
-"부사 真 (감탄 강조)": "Adverb 真 (Ausruf betonen)",
-"하하, 할머니가 들으시면 분명 좋아하실 거야.": "Haha, wenn Oma das hört, freut sie sich bestimmt.",
-"결과보어 到 + 부사 一定": "Resultativkomplement 到 + Adverb 一定",
-"다음엔 나 데리고 할머니 뵈러 가자.": "Nimm mich beim nächsten Mal mit, Oma besuchen.",
-"연동문 带…去 + 청유 吧": "Verbreihe 带…去 + Aufforderung 吧",
 "좋아, 할머니가 분명 맛있는 거 해 주실 거야.": "Gut, Oma kocht dir bestimmt etwas Leckeres.",
 "너무 좋다, 나 매운 거 제일 좋아해.": "Wie schön, ich mag Scharfes am liebsten.",
 "그럼 마음의 준비 단단히 해 둬.": "Dann mach dich auf etwas gefasst.",
@@ -31,7 +26,7 @@
 "죽 다 됐어, 뜨거우니까 조심해.": "Der Brei ist fertig, pass auf, er ist heiß.",
 "형용사 好 + 了 (완성됨)": "Adjektiv 好 + 了 (fertig geworden)",
 "진짜 맛있다, 너 진짜 잘 끓인다.": "Richtig lecker, du kochst wirklich gut.",
-"정도보어 得 (煮得棒) — 手艺를 유지하고 싶으면 note에 어휘 주석 추가 권장": "Gradkomplement 得 (煮得棒) — wenn man 手艺 (Kochkunst) beibehalten will, wird empfohlen, im Note eine Vokabelanmerkung zu ergänzen",
+"정도보어 得 (煮得棒: 끓이는 솜씨가 좋다)": "Gradkomplement 得 (煮得棒: kocht richtig gut)",
 "다 먹고 푹 한숨 자.": "Iss auf und schlaf dich richtig aus.",
 "네가 곁에 있으니 금방 나을 것 같아.": "Mit dir an meiner Seite werde ich wohl bald gesund.",
 "马上就… (곧, 금방)": "马上就… („gleich, bald“)",
@@ -161,7 +156,7 @@
 "샤오리, 내 설명 좀 들어봐……": "Xiao Li, hör dir meine Erklärung an……",
 "겸어문 '听我+동사' (내가 ~하는 걸 듣다)": "Pivot-Satz „听我 + Verb“ (hören, wie ich ...)",
 "안 들어, 나 잘 거야.": "Ich höre nicht zu, ich gehe schlafen.",
-"'要…了' 임박 표현 (要…了 태그 유지, 장소 모순 해소)": "„要…了“ Ausdruck für unmittelbar Bevorstehendes (Tag 要…了 beibehalten, Ortswiderspruch aufgelöst)",
+"'要…了' 임박 표현 (곧 ~하려 하다)": "Ausdruck für unmittelbar Bevorstehendes '要…了' (gleich ... werden)",
 "샤오리, 문 좀 열어 봐, 얘기 좀 하자.": "Xiao Li, mach bitte die Tür auf, lass uns reden.",
 "할 말 없어, 잘 자.": "Ich habe nichts zu sagen, gute Nacht.",
 "알았어, 그럼 우리 이틀만 진정하고 다시 얘기하자.": "Okay, dann beruhigen wir uns zwei Tage und reden danach noch mal.",
@@ -210,7 +205,7 @@
 "기억나? 우리 첫 데이트.": "Erinnerst du dich? An unser erstes Date.",
 "서수 접두사 第 + 동량사 次": "Ordnungszahlpräfix 第 + Handlungszähleinheitswort 次",
 "너 그때 천엽을 반반 냄비에 빠뜨렸잖아.": "Damals hast du den Rinderpansen in den Yin-Yang-Topf fallen lassen.",
-"把자문 + 방향보어 进. 毛肚 '천엽'·鸳鸯锅 '반반 냄비' (훠궈 문화, ep2 콜백)": "BA-Konstruktion + Richtungskomplement 进. 毛肚 „Rinderpansen“ · 鸳鸯锅 „Yin-Yang-Topf“ (Hot-Pot-Kultur, Callback auf ep2)",
+"把자문 + 방향보어 进. 毛肚 '천엽'·鸳鸯锅 '반반 냄비' (훠궈 문화)": "把-Satz + Richtungskomplement 进. 毛肚 'Rinderkutteln' · 鸳鸯锅 'geteilter Topf mit zwei Brühen' (Hotpot-Kultur)",
 "그날 너 눈물 나도록 웃었지.": "An dem Tag hast du Tränen gelacht.",
 "정도보어 得 + 都 강조": "Gradkomplement 得 + Betonung mit 都",
 "사흘 못 본 사이에, 너 야위었네.": "In den drei Tagen, die wir uns nicht gesehen haben, bist du dünner geworden.",
@@ -348,5 +343,10 @@
 "放鸽子는 '바람맞히다'라는 유행 표현. 放+사람+鸽子 형태로 쓴다.": "放鸽子 ist ein Trendausdruck für „jemanden versetzen“. Es wird in der Form 放 + Person + 鸽子 benutzt.",
 "그럼 잘됐네, 위챗 추가할까?": "Dann passt es ja, soll ich dich auf WeChat hinzufügen?",
 "正好는 '마침 잘됐다'. 加微信은 '위챗 친구 추가하다', 个를 넣으면 가벼운 어감이 된다.": "正好 heißt „gerade passend“. 加微信 heißt „jemanden auf WeChat hinzufügen“; mit eingeschobenem 个 klingt es lockerer.",
-"좋아, 내가 네 큐알 찍을게.": "Gern, ich scanne deinen QR-Code."
+"좋아, 내가 네 큐알 찍을게.": "Gern, ich scanne deinen QR-Code.",
+"扫码는 'QR코드를 스캔하다'. 위챗 친구 추가할 때 쓰는 필수 생활 표현.": "扫码 heißt „einen QR-Code scannen“. Unverzichtbarer Alltagsausdruck beim Hinzufügen von WeChat-Freunden.",
+"라운지바": "Lounge-Bar",
+"바에서 칵테일을 든 여자가 옆자리 남자에게 말을 건다": "Eine Frau mit einem Cocktail in der Hand spricht an der Bar den Mann auf dem Nachbarplatz an",
+"네 술 맛있어 보인다.": "Dein Drink sieht lecker aus.",
+"看起来는 '~해 보이다'. 겉모습으로 판단할 때 쓰는 대표 표현.": "看起来 heißt „aussehen wie“. Typischer Ausdruck, wenn man nach dem Äußeren urteilt."
 }

@@ -1,10 +1,4 @@
 {
-"단숨에": "in one breath · at one go",
-"확립하다": "establish · affirm",
-"술고래·주정뱅이": "drunkard · heavy drinker",
-"북극": "North Pole · arctic",
-"섣달그믐": "New Year's Eve",
-"박람회": "exposition · expo",
 "처벌·징계하다": "punish · discipline",
 "장수하다·오래 살다": "live long · longevity",
 "연이어·계속해서": "in succession · continuously",
@@ -195,7 +189,7 @@
 "저는 Mark입니다, 당신은요?": "I'm Mark, and you?",
 "어기조사 呢 (되묻기)": "Particle 呢 (asking back)",
 "저는 샤오리예요, Lily라고 불러도 돼요.": "I'm Xiao Li, you can call me Lily.",
-"자기소개 + 也…可以. Lily↔小丽 hook": "Self-introduction + 也…可以. Lily↔小丽 hook",
+"자기소개 + 也…可以 (~해도 된다). 영어 이름 Lily 와 중국 이름 小丽": "Self-introduction + 也…可以 (it's fine to ...). English name Lily and Chinese name 小丽",
 "알고 지내고 싶어요, 괜찮을까요?": "I'd like to get to know you, is that okay?",
 "想 의지 + 吗 의문": "想 (desire) + 吗 (question)",
 "좋아요, 어느 나라 사람이에요?": "Sure, where are you from?",
@@ -243,7 +237,7 @@
 "차오양구요, 당신은요?": "Chaoyang District. What about you?",
 "在 위치 + 呢 되묻기": "在 (location) + 呢 (asking back)",
 "사실 회사에서 베이징으로 보내서 지금 여기서 일해요, 저도 차오양 살아요!": "Actually, my company sent me to Beijing for work, and I also live in Chaoyang!",
-"其实 + 让 사역 — 서울 본사·베이징 파견 설정. ep1#7 '不过……' 복선 회수, hook:near 유지, ep5#9 '回韩国工作'와 자연 연결": "其实 (actually) + 让 causative: sets up Seoul HQ and Beijing posting. Pays off the '不过……' foreshadowing in ep1 #7, keeps hook:near, and naturally links to '回韩国工作' in ep5 #9",
+"其实(사실은) + 让(~하게 하다) 사역 — 「회사가 나를 베이징으로 출근하게 했다」": "其实 (actually) + 让 (make/let someone do) causative — \"The company had me come to work in Beijing\"",
 "진짜 신기하다, 인연인가 봐요?": "Wow, what a coincidence, is it fate?",
 "真巧 + 어기조사 吧 (추측)": "真巧 (what a coincidence) + Particle 吧 (guess)",
 "인연이죠! 그럼 우리 한번 만날까요?": "It's fate! Then shall we meet up?",
@@ -348,5 +342,11 @@
 "买单 (계산) + 请客 (한턱내다)": "买单 (pay the bill) + 请客 (treat someone)",
 "약속한 거예요, 다음엔 제가 살게요.": "We agreed, next time I'll pay.",
 "说好了 (약속했다) + 下次": "说好了 (agreed) + 下次 (next time)",
-"다음이요? 그럼 다음이 있다는 거네요!": "Next time? So there's going to be a next time!"
+"다음이요? 그럼 다음이 있다는 거네요!": "Next time? So there's going to be a next time!",
+"还有 (또 있다) 재치": "还有 (there's still) witty remark",
+"배불러요? 우리 좀 걸어요.": "Are you full? Let's go for a walk.",
+"吃饱了 + 走走 (동사 중첩)": "吃饱了 (full) + 走走 (take a walk, verb reduplication)",
+"좋아요, 오늘 달이 진짜 예쁘네요.": "Okay, the moon is really pretty tonight.",
+"月亮 낭만 마무리": "月亮 (moon) romantic closing",
+"가족 ①": "Family ①"
 }

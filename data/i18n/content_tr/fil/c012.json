@@ -1,5 +1,4 @@
 {
-"많은·수많은": "marami · napakarami",
 "같은·마찬가지": "pareho · gayundin",
 "곁·주변": "tabi · paligid",
 "점점 더": "lalong ~",
@@ -20,7 +19,7 @@
 "화이팅!": "Laban! (pampalakas-loob)",
 "아끼다·성": "magtipid · probinsya",
 "바다": "dagat",
-"어울리다·걸맞다": "angkop · bagay",
+"부르다·일컫다": "tumawag · tawaging",
 "젊다": "bata pa",
 "조건": "kondisyon",
 "그리다·그림": "iguhit · larawan",
@@ -148,7 +147,6 @@
 "이상": "mahigit · sa itaas",
 "명단": "listahan ng mga pangalan",
 "승낙하다·대답하다": "pumayag · sumagot",
-"공원": "parke",
 "빨간색": "pula",
 "열정적이다·친절하다": "masigla · magiliw",
 "곳곳에·도처에": "kahit saan",
@@ -348,5 +346,7 @@
 "명칭": "pangalan",
 "점수·분수": "marka · puntos",
 "손을 들다": "magtaas ng kamay",
-"복습하다": "mag-review"
+"복습하다": "mag-review",
+"수업 시간·교실": "oras ng klase · silid-aralan",
+"출국하다": "umalis ng bansa"
 }

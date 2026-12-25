@@ -1,9 +1,4 @@
 {
-"扫码는 'QR코드를 스캔하다'. 위챗 친구 추가할 때 쓰는 필수 생활 표현.": "扫码 heißt „einen QR-Code scannen“. Unverzichtbarer Alltagsausdruck beim Hinzufügen von WeChat-Freunden.",
-"라운지바": "Lounge-Bar",
-"바에서 칵테일을 든 여자가 옆자리 남자에게 말을 건다": "Eine Frau mit einem Cocktail in der Hand spricht an der Bar den Mann auf dem Nachbarplatz an",
-"네 술 맛있어 보인다.": "Dein Drink sieht lecker aus.",
-"看起来는 '~해 보이다'. 겉모습으로 판단할 때 쓰는 대표 표현.": "看起来 heißt „aussehen wie“. Typischer Ausdruck, wenn man nach dem Äußeren urteilt.",
 "그래? 한 모금 마셔 볼래?": "Ja? Willst du einen Schluck probieren?",
 "尝은 '맛보다'. 一口는 '한 입, 한 모금'으로 口가 양사로 쓰였다.": "尝 heißt „probieren“. 一口 heißt „ein Bissen, ein Schluck“, dabei wird 口 als Zähleinheitswort benutzt.",
 "그럼 사양 안 할게.": "Dann zier ich mich nicht.",
@@ -36,7 +31,6 @@
 "其实은 '사실은'이라며 속마음을 꺼낼 때 쓴다. 是가 想 앞에서 어감을 강조한다.": "其实 benutzt man, wenn man etwas Inneres offenbart: „eigentlich“. 是 vor 想 betont den Tonfall.",
 "하하, 그럼 같이 한잔하자.": "Haha, dann trinken wir was zusammen.",
 "吧는 제안을 부드럽게 만드는 어기조사. 那는 '그럼'으로 화제를 잇는다.": "吧 ist eine Modalpartikel, die einen Vorschlag weicher macht. 那 knüpft mit „dann“ ans Thema an.",
-"카페": "Café",
 "카페 옆 테이블 남자의 노트북을 핑계로 여자가 말을 건다": "Eine Frau spricht einen Mann am Nebentisch eines Cafés wegen seines Laptops an",
 "노트북 스티커 진짜 귀엽다.": "Die Sticker auf deinem Laptop sind richtig süß.",
 "贴纸는 '스티커'. 好+형용사로 감탄하며 자연스럽게 말문을 연다.": "贴纸 heißt „Sticker“. Mit 好 + Adjektiv als Ausruf kommt man natürlich ins Gespräch.",
@@ -348,5 +342,11 @@
 "세 번째야! 네가 쏴!": "Das ist das dritte Mal! Du zahlst!",
 "请客 = 한턱내다": "请客 = jemanden einladen",
 "한 번 더! 진짜 마지막!": "Noch einmal! Wirklich das letzte Mal!",
-"再来一次 = 한 번 더": "再来一次 = noch einmal"
+"再来一次 = 한 번 더": "再来一次 = noch einmal",
+"좋아…… 가위바위보!": "Na gut … Schere, Stein, Papier!",
+"好吧 = 좋아(마지못해)": "好吧 = okay (widerwillig)",
+"또 졌다! 하하, 내 돈 다 날아갔네……": "Schon wieder verloren! Haha, mein ganzes Geld ist weg …",
+"我的钱 = 내 돈": "我的钱 = mein Geld",
+"너 매번 보 냈잖아, 일부러지?": "Du hast jedes Mal Papier genommen, das war Absicht, oder?",
+"其实 = 사실": "其实 = eigentlich"
 }

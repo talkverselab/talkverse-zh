@@ -1,10 +1,4 @@
 {
-"단숨에": "in één adem",
-"확립하다": "vestigen · vaststellen",
-"술고래·주정뱅이": "zuiplap · dronkaard",
-"북극": "Noordpool",
-"섣달그믐": "oudejaarsavond",
-"박람회": "beurs · expositie",
 "처벌·징계하다": "bestraffen · disciplinair straffen",
 "장수하다·오래 살다": "lang leven · een hoge leeftijd bereiken",
 "연이어·계속해서": "achter elkaar · onafgebroken",
@@ -195,7 +189,7 @@
 "저는 Mark입니다, 당신은요?": "Ik ben Mark, en jij?",
 "어기조사 呢 (되묻기)": "slotpartikel 呢 (de vraag terugkaatsen)",
 "저는 샤오리예요, Lily라고 불러도 돼요.": "Ik ben Xiao Li, je mag me ook Lily noemen.",
-"자기소개 + 也…可以. Lily↔小丽 hook": "zelfintroductie + 也…可以. Lily↔小丽 hook",
+"자기소개 + 也…可以 (~해도 된다). 영어 이름 Lily 와 중국 이름 小丽": "jezelf voorstellen + 也…可以 (~ mag ook). Engelse naam Lily en Chinese naam 小丽",
 "알고 지내고 싶어요, 괜찮을까요?": "Ik zou je graag leren kennen, is dat goed?",
 "想 의지 + 吗 의문": "想 (wens) + 吗 (vraag)",
 "좋아요, 어느 나라 사람이에요?": "Natuurlijk, uit welk land kom je?",
@@ -243,7 +237,7 @@
 "차오양구요, 당신은요?": "In het district Chaoyang, en jij?",
 "在 위치 + 呢 되묻기": "在 (plaats) + 呢 (terugvragen)",
 "사실 회사에서 베이징으로 보내서 지금 여기서 일해요, 저도 차오양 살아요!": "Eigenlijk heeft mijn bedrijf me naar Peking gestuurd om hier te werken, ik woon ook in Chaoyang!",
-"其实 + 让 사역 — 서울 본사·베이징 파견 설정. ep1#7 '不过……' 복선 회수, hook:near 유지, ep5#9 '回韩国工作'와 자연 연결": "其实 + 让 (veroorzakend) — situatie: hoofdkantoor in Seoul, uitgezonden naar Peking. Haalt de hint '不过……' van ep1 #7 terug, hook:near blijft, sluit natuurlijk aan op '回韩国工作' van ep5 #9",
+"其实(사실은) + 让(~하게 하다) 사역 — 「회사가 나를 베이징으로 출근하게 했다」": "其实(eigenlijk) + 让(laten ~) causatief — 「het bedrijf liet mij in Beijing komen werken」",
 "진짜 신기하다, 인연인가 봐요?": "Wat toevallig, zou het toeval of het lot zijn?",
 "真巧 + 어기조사 吧 (추측)": "真巧 + slotpartikel 吧 (vermoeden)",
 "인연이죠! 그럼 우리 한번 만날까요?": "Het is het lot! Zullen we dan een keer afspreken?",
@@ -348,5 +342,11 @@
 "买单 (계산) + 请客 (한턱내다)": "买单 (afrekenen) + 请客 (trakteren)",
 "약속한 거예요, 다음엔 제가 살게요.": "Afgesproken, de volgende keer trakteer ik.",
 "说好了 (약속했다) + 下次": "说好了 (afgesproken) + 下次",
-"다음이요? 그럼 다음이 있다는 거네요!": "De volgende keer? Dus er komt een volgende keer!"
+"다음이요? 그럼 다음이 있다는 거네요!": "De volgende keer? Dus er komt een volgende keer!",
+"还有 (또 있다) 재치": "还有 (er is nog) geestige zet",
+"배불러요? 우리 좀 걸어요.": "Ben je verzadigd? Laten we even gaan wandelen.",
+"吃饱了 + 走走 (동사 중첩)": "吃饱了 + 走走 (werkwoordverdubbeling)",
+"좋아요, 오늘 달이 진짜 예쁘네요.": "Goed, de maan is vandaag echt mooi.",
+"月亮 낭만 마무리": "月亮 romantische afsluiting",
+"가족 ①": "Familie ①"
 }

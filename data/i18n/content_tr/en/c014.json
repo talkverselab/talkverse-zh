@@ -1,6 +1,4 @@
 {
-"유효하다·효과적이다": "valid · effective",
-"반대하다": "oppose",
 "작품": "work · production",
 "방·실": "room",
 "시대": "era",
@@ -141,7 +139,7 @@
 "비용·요금": "fee · cost",
 "막다·방어하다": "prevent · defend",
 "무대": "stage",
-"쓰다·소비하다": "-ize · change",
+"변하다·~화하다": "change · turn into · -ize",
 "현금": "cash",
 "조정하다": "adjust",
 "설탕·사탕": "sugar · candy",
@@ -198,7 +196,7 @@
 "빠르다·신속히": "quickly · rapidly",
 "연속적이다": "continuous",
 "결승전": "final match",
-"굴바위(한자 부수)": "factory · radical",
+"공장": "factory",
 "형성되다": "form · take shape",
 "뒤·배후": "behind · back",
 "협조하다·맞추다": "cooperate · coordinate",
@@ -210,7 +208,7 @@
 "결합하다": "combine",
 "그 중·가운데": "among · in the midst",
 "생존하다": "survive · exist",
-"편안하다·너그럽다": "plump · comfortable",
+"뚱뚱하다·살찌다": "fat · plump",
 "흙·토양": "soil",
 "읽다·그리워하다": "read aloud · miss",
 "진보하다·발전": "progress · advance",
@@ -250,7 +248,6 @@
 "전진하다": "move forward · advance",
 "맥주": "beer",
 "공표하다·발표하다": "announce · publish",
-"공장": "factory",
 "지적하다·가리키다": "point out · indicate",
 "개최하다": "hold · host",
 "인재": "talent · qualified people",
@@ -348,5 +345,8 @@
 "생방송하다": "broadcast live",
 "왕래하다·사귀다": "interact · associate",
 "각자·저마다": "each · respectively",
-"~을 막론하고": "regardless of"
+"~을 막론하고": "regardless of",
+"퇴직하다·은퇴하다": "retire",
+"개념": "concept",
+"창작하다": "create · produce works"
 }

@@ -1,5 +1,4 @@
 {
-"많은·수많은": "ko‘plab · juda ko‘p",
 "같은·마찬가지": "xuddi shunday",
 "곁·주변": "yonida · atrofida",
 "점점 더": "tobora · borgan sari",
@@ -20,7 +19,7 @@
 "화이팅!": "Olg‘a! · Qani, qani!",
 "아끼다·성": "tejamoq · viloyat",
 "바다": "dengiz",
-"어울리다·걸맞다": "mos kelmoq · munosib bo‘lmoq",
+"부르다·일컫다": "chaqirmoq · deb atalmoq",
 "젊다": "yosh",
 "조건": "shart · sharoit",
 "그리다·그림": "chizmoq · rasm",
@@ -148,7 +147,6 @@
 "이상": "yuqorida · undan ortiq",
 "명단": "ro‘yxat",
 "승낙하다·대답하다": "rozi bo‘lmoq · javob bermoq",
-"공원": "park",
 "빨간색": "qizil rang",
 "열정적이다·친절하다": "samimiy · g‘ayratli",
 "곳곳에·도처에": "hamma yerda",
@@ -348,5 +346,7 @@
 "명칭": "nom",
 "점수·분수": "ball · kasr",
 "손을 들다": "qo‘l ko‘tarmoq",
-"복습하다": "takrorlamoq"
+"복습하다": "takrorlamoq",
+"수업 시간·교실": "dars paytida · sinf xonasi",
+"출국하다": "chet elga chiqmoq"
 }

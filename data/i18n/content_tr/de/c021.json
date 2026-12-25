@@ -1,10 +1,4 @@
 {
-"단숨에": "in einem Zug · ohne abzusetzen",
-"확립하다": "festlegen · etablieren",
-"술고래·주정뱅이": "Trunkenbold",
-"북극": "Nordpol",
-"섣달그믐": "Silvester (Vorabend des Frühlingsfests)",
-"박람회": "Messe · Ausstellung",
 "처벌·징계하다": "Disziplinarstrafe · bestrafen",
 "장수하다·오래 살다": "ein langes Leben haben",
 "연이어·계속해서": "nacheinander · hintereinander",
@@ -195,7 +189,7 @@
 "저는 Mark입니다, 당신은요?": "Ich heiße Mark, und du?",
 "어기조사 呢 (되묻기)": "Modalpartikel 呢 (Gegenfrage)",
 "저는 샤오리예요, Lily라고 불러도 돼요.": "Ich heiße Xiao Li, du kannst mich auch Lily nennen.",
-"자기소개 + 也…可以. Lily↔小丽 hook": "Selbstvorstellung + 也…可以. Hook Lily↔Xiao Li",
+"자기소개 + 也…可以 (~해도 된다). 영어 이름 Lily 와 중국 이름 小丽": "Selbstvorstellung + 也…可以 (… ist auch in Ordnung). Englischer Name Lily und chinesischer Name 小丽",
 "알고 지내고 싶어요, 괜찮을까요?": "Ich würde dich gern kennenlernen, ist das okay?",
 "想 의지 + 吗 의문": "想 Wunsch + 吗 Frage",
 "좋아요, 어느 나라 사람이에요?": "Klar, aus welchem Land kommst du?",
@@ -243,7 +237,7 @@
 "차오양구요, 당신은요?": "Im Bezirk Chaoyang, und du?",
 "在 위치 + 呢 되묻기": "在 Ort + 呢 Gegenfrage",
 "사실 회사에서 베이징으로 보내서 지금 여기서 일해요, 저도 차오양 살아요!": "Eigentlich hat mich meine Firma nach Peking geschickt, und jetzt arbeite ich hier. Ich wohne auch in Chaoyang!",
-"其实 + 让 사역 — 서울 본사·베이징 파견 설정. ep1#7 '不过……' 복선 회수, hook:near 유지, ep5#9 '回韩国工作'와 자연 연결": "其实 + 让 Kausativ — Setting: Zentrale in Seoul, Entsendung nach Peking. Löst die Andeutung 不过…… aus ep1#7 ein, hook:near bleibt, knüpft natürlich an ep5#9 „回韩国工作“ an",
+"其实(사실은) + 让(~하게 하다) 사역 — 「회사가 나를 베이징으로 출근하게 했다」": "其实 (eigentlich) + 让 (lassen/veranlassen) Kausativ — „Die Firma ließ mich in Peking arbeiten“",
 "진짜 신기하다, 인연인가 봐요?": "So ein Zufall, ist das Schicksal?",
 "真巧 + 어기조사 吧 (추측)": "真巧 + Modalpartikel 吧 (Vermutung)",
 "인연이죠! 그럼 우리 한번 만날까요?": "Das ist Schicksal! Dann treffen wir uns doch mal?",
@@ -348,5 +342,11 @@
 "买单 (계산) + 请客 (한턱내다)": "买单 (bezahlen) + 请客 (einladen)",
 "약속한 거예요, 다음엔 제가 살게요.": "Abgemacht, beim nächsten Mal lade ich dich ein.",
 "说好了 (약속했다) + 下次": "说好了 (abgemacht) + 下次",
-"다음이요? 그럼 다음이 있다는 거네요!": "Beim nächsten Mal? Also gibt es ein nächstes Mal!"
+"다음이요? 그럼 다음이 있다는 거네요!": "Beim nächsten Mal? Also gibt es ein nächstes Mal!",
+"还有 (또 있다) 재치": "还有 (es gibt noch mehr) Schlagfertigkeit",
+"배불러요? 우리 좀 걸어요.": "Bist du satt? Lass uns ein bisschen spazieren gehen.",
+"吃饱了 + 走走 (동사 중첩)": "吃饱了 + 走走 (Verbverdopplung)",
+"좋아요, 오늘 달이 진짜 예쁘네요.": "Gern, der Mond ist heute wirklich schön.",
+"月亮 낭만 마무리": "月亮 romantischer Abschluss",
+"가족 ①": "Familie ①"
 }

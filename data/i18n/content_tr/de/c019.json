@@ -1,6 +1,4 @@
 {
-"상세하다·자세하다": "ausführlich · detailliert",
-"단서·실마리": "Hinweis · Anhaltspunkt",
 "냄새나다·구리다": "stinkend · übel riechend",
 "위법하다·불법이다": "rechtswidrig · illegal",
 "5급 05 (201~250)": "Stufe 5 · 05 (201~250)",
@@ -36,7 +34,6 @@
 "보답하다·보상": "Gegenleistung · Vergeltung",
 "드러내다·보여주다": "zeigen · präsentieren",
 "단계·부분": "Glied · Abschnitt",
-"식당": "Restaurant",
 "위반하다": "verstoßen gegen",
 "활력·생기": "Lebenskraft · Vitalität",
 "위탁하다·맡기다": "beauftragen · anvertrauen",
@@ -132,7 +129,7 @@
 "뽑다·빼다": "herausziehen · rupfen",
 "찾다·구하다": "suchen · erstreben",
 "장식하다·꾸미다": "schmücken · dekorieren",
-"샤브샤브 탕(국물류)": "Topf · Wok",
+"솥·냄비": "Topf · Pfanne",
 "로비": "Eingangshalle · Lobby",
 "못생기다·추하다": "hässlich",
 "인내심·참을성": "Geduld",
@@ -167,7 +164,6 @@
 "성격·성질": "Temperament · Laune",
 "오르다·상승하다": "steigen · ansteigen",
 "(양사) 톤": "(Zähleinheitswort) Tonne",
-"엄호 (부수)": "Radikal 广 (Schutzdach)",
 "상황·정황": "Lage · Umstände",
 "기숙사": "Wohnheim",
 "합병하다·합치다": "zusammenlegen · fusionieren",
@@ -193,7 +189,6 @@
 "불리하다": "ungünstig · nachteilig",
 "새다·빠뜨리다": "lecken · auslassen",
 "지금·이 순간": "jetzt · in diesem Augenblick",
-"칸 (군주 칭호)": "Schweiß",
 "앞으로": "vorwärts · nach vorn",
 "장면·광경": "Szene · Anblick",
 "갑자기·순식간에": "auf einmal · plötzlich",
@@ -348,5 +343,10 @@
 "현재의·기존의": "bestehend · vorhanden",
 "감자": "Kartoffel",
 "시범을 보이다·본보기": "vorführen · Vorbild",
-"엄격하다·엄하다": "streng · hart"
+"엄격하다·엄하다": "streng · hart",
+"전시하다·전시회": "ausstellen · Ausstellung",
+"처벌하다": "bestrafen",
+"운행하다·주행하다": "fahren · verkehren",
+"거실": "Wohnzimmer",
+"음식·식생활": "Ernährung · Essgewohnheiten"
 }

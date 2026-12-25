@@ -1,9 +1,4 @@
 {
-"커피 ①": "Cà phê ①",
-"한여름 카페에서 아이스 아메리카노파 Mark와 핫 라떼파 小丽의 커피 취향 논쟁": "Giữa mùa hè ở quán cà phê, Mark phe Americano đá và Xiao Li phe latte nóng tranh luận về gu cà phê",
-"나와서 커피 마시자, 내가 살게.": "Ra ngoài uống cà phê đi, anh mời.",
-"방향보어 出来 + 我请 (내가 쏜다)": "bổ ngữ xu hướng 出来 + 我请 (anh mời)",
-"좋아, 나 핫 라떼 시켜줘.": "Được đó, gọi cho em một ly latte nóng nhé.",
 "给+대상+동사 (~에게 시켜주다)": "给 + đối tượng + động từ (gọi giúp ai)",
 "이렇게 더운 날에 뜨거운 걸 마신다고?": "Ngày nóng thế này mà uống đồ nóng á?",
 "这么+형용사 + 형용사+的 명사화": "这么 + tính từ + tính từ + 的 danh từ hóa",
@@ -348,5 +343,10 @@
 "무슨 소리야! 이게 최고의 선물이지.": "Nói gì vậy! Đây là món quà tuyệt nhất.",
 "반문 표현 怎么会 '그럴 리가'": "Cách phản vấn 怎么会 'làm gì có chuyện đó'",
 "겨울에 이거 하면 안 추울 거야.": "Mùa đông quàng vào là không lạnh nữa.",
-"변화의 了 (不冷了), 부사 就": "Chỉ sự thay đổi 了 (不冷了), phó từ 就"
+"변화의 了 (不冷了), 부사 就": "Chỉ sự thay đổi 了 (不冷了), phó từ 就",
+"계속 하고 다닐게.": "Em sẽ luôn đeo nó.",
+"지속의 着 + 확신의 会…的": "着 chỉ sự kéo dài + 会…的 chỉ sự chắc chắn",
+"우리 매일 이렇게 행복했으면 좋겠어.": "Mong rằng ngày nào mình cũng hạnh phúc thế này.",
+"每…都 '매(번)마다 모두'": "每…都 'mỗi ~ đều'",
+"나도 바라, 계속 이렇게 행복했으면.": "Anh cũng mong vậy, cứ mãi hạnh phúc thế này."
 }

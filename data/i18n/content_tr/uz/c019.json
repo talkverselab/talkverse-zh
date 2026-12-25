@@ -1,6 +1,4 @@
 {
-"상세하다·자세하다": "batafsil",
-"단서·실마리": "iz · ishora",
 "냄새나다·구리다": "sassiq · hidli",
 "위법하다·불법이다": "qonunni buzmoq · noqonuniy",
 "5급 05 (201~250)": "(5-daraja · 05 (201~250))",
@@ -36,7 +34,6 @@
 "보답하다·보상": "qaytarmoq · mukofot",
 "드러내다·보여주다": "namoyon qilmoq",
 "단계·부분": "bo‘g‘in · bosqich",
-"식당": "restoran",
 "위반하다": "buzmoq",
 "활력·생기": "hayotiylik · g‘ayrat",
 "위탁하다·맡기다": "ishonib topshirmoq",
@@ -132,7 +129,7 @@
 "뽑다·빼다": "sug‘urib olmoq",
 "찾다·구하다": "izlamoq",
 "장식하다·꾸미다": "bezamoq",
-"샤브샤브 탕(국물류)": "qozon · qaynatma idish (hotpot)",
+"솥·냄비": "qozon · kastryulka",
 "로비": "zal · lobbi",
 "못생기다·추하다": "xunuk",
 "인내심·참을성": "sabr-toqat",
@@ -167,7 +164,6 @@
 "성격·성질": "fe’l-atvor · jahl",
 "오르다·상승하다": "ko‘tarilmoq · oshmoq",
 "(양사) 톤": "(sanoq so‘zi) tonna",
-"엄호 (부수)": "keng (iyeroglif kaliti)",
 "상황·정황": "holat",
 "기숙사": "yotoqxona",
 "합병하다·합치다": "birlashtirmoq",
@@ -193,7 +189,6 @@
 "불리하다": "noqulay · zararli",
 "새다·빠뜨리다": "oqmoq · tushirib qoldirmoq",
 "지금·이 순간": "hozir · shu lahza",
-"칸 (군주 칭호)": "xon (hukmdor unvoni)",
 "앞으로": "oldinga",
 "장면·광경": "manzara · sahna",
 "갑자기·순식간에": "birdan · bir zumda",
@@ -348,5 +343,10 @@
 "현재의·기존의": "hozirgi · mavjud",
 "감자": "kartoshka",
 "시범을 보이다·본보기": "namuna ko‘rsatmoq",
-"엄격하다·엄하다": "qattiqqo‘l"
+"엄격하다·엄하다": "qattiqqo‘l",
+"전시하다·전시회": "ko‘rgazma · ko‘rgazmaga qo‘ymoq",
+"처벌하다": "jazolamoq",
+"운행하다·주행하다": "yurmoq (transport)",
+"거실": "mehmonxona (uyda)",
+"음식·식생활": "ovqatlanish · taomlar"
 }

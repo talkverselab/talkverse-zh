@@ -1,9 +1,4 @@
 {
-"전시하다·전시회": "ipakita · eksibisyon",
-"처벌하다": "parusahan",
-"운행하다·주행하다": "umandar · tumakbo (sasakyan)",
-"거실": "sala",
-"음식·식생활": "pagkain · gawi sa pagkain",
 "발걸음": "hakbang",
 "흐르다·유동하다": "dumaloy · gumalaw",
 "외부·바깥세상": "labas · panlabas na mundo",
@@ -155,7 +150,6 @@
 "구상하다·상상하다": "mag-isip · pangarapin",
 "(감탄사) 아이고·이런": "aba · naku (padamdam)",
 "돈을 벌다": "kumita ng pera",
-"계단을 오르다": "umakyat sa hagdan · pumulot",
 "온화하다·부드럽다": "mahinahon · banayad",
 "광경·모습": "tanawin · eksena",
 "간섭하다·개입하다": "makialam · makialam sa",
@@ -248,7 +242,7 @@
 "만들어내다·제조하다": "gawin · likhain",
 "증정하다·선사하다": "iregalo · ibigay",
 "아까워하다·아쉬워하다": "ayaw humiwalay · panghinayangan",
-"무대 매너·품격": "dating sa entablado · presensya",
+"태풍": "bagyo (typhoon)",
 "맡아 처리하다·주관하다": "mag-asikaso · mag-organisa",
 "잘 해내다": "magawa nang maayos",
 "그리하여·따라서": "kaya naman · samakatuwid",
@@ -328,7 +322,7 @@
 "소감·느낌": "saloobin · kuro-kuro",
 "제창하다·권장하다": "isulong · irekomenda",
 "보답하다": "suklian ang utang na loob",
-"다두(원대 수도, 베이징)": "Dadu (kabisera ng dinastiyang Yuan, ang Beijing)",
+"대부분·대체로": "karamihan · sa pangkalahatan",
 "남북": "hilaga at timog",
 "소시지": "sausage",
 "요식업·음식": "pagkain at inumin (industriya ng restawran)",
@@ -348,5 +342,11 @@
 "추진하다·실시하다": "ipatupad · isulong",
 "풍작": "masaganang ani",
 "수산물": "produktong pantubig · lamang-dagat",
-"겁이 많다": "duwag"
+"겁이 많다": "duwag",
+"단숨에": "sa isang hinga",
+"확립하다": "itatag · magtatag nang matatag",
+"술고래·주정뱅이": "lasenggo",
+"북극": "Hilagang Polo",
+"섣달그믐": "bisperas ng Bagong Taon ng mga Tsino",
+"박람회": "ekspo"
 }

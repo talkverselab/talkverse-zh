@@ -1,6 +1,4 @@
 {
-"유효하다·효과적이다": "eficaz · válido",
-"반대하다": "oponerse",
 "작품": "obra",
 "방·실": "habitación",
 "시대": "época",
@@ -141,7 +139,7 @@
 "비용·요금": "gasto, tarifa",
 "막다·방어하다": "prevenir · defender",
 "무대": "escenario",
-"쓰다·소비하다": "gastar",
+"변하다·~화하다": "cambiar · convertirse en · -izar",
 "현금": "dinero en efectivo",
 "조정하다": "ajustar",
 "설탕·사탕": "azúcar · caramelo",
@@ -198,7 +196,7 @@
 "빠르다·신속히": "rápido",
 "연속적이다": "continuo",
 "결승전": "final (competición)",
-"굴바위(한자 부수)": "acantilado (radical)",
+"공장": "fábrica",
 "형성되다": "formarse",
 "뒤·배후": "detrás, a la espalda",
 "협조하다·맞추다": "coordinarse",
@@ -210,7 +208,7 @@
 "결합하다": "combinar",
 "그 중·가운데": "entre ellos",
 "생존하다": "sobrevivir",
-"편안하다·너그럽다": "gordo · holgado",
+"뚱뚱하다·살찌다": "gordo · rechoncho",
 "흙·토양": "tierra, suelo",
 "읽다·그리워하다": "leer en voz alta · echar de menos",
 "진보하다·발전": "progresar · progreso",
@@ -250,7 +248,6 @@
 "전진하다": "avanzar",
 "맥주": "cerveza",
 "공표하다·발표하다": "publicar",
-"공장": "fábrica",
 "지적하다·가리키다": "señalar",
 "개최하다": "organizar",
 "인재": "persona de talento",
@@ -348,5 +345,8 @@
 "생방송하다": "emitir en directo",
 "왕래하다·사귀다": "relacionarse",
 "각자·저마다": "cada cual",
-"~을 막론하고": "sin importar"
+"~을 막론하고": "sin importar",
+"퇴직하다·은퇴하다": "jubilarse",
+"개념": "concepto",
+"창작하다": "crear (obra)"
 }

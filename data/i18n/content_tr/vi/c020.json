@@ -1,9 +1,4 @@
 {
-"전시하다·전시회": "triển lãm · trưng bày",
-"처벌하다": "xử phạt",
-"운행하다·주행하다": "chạy (xe) · lưu thông",
-"거실": "phòng khách",
-"음식·식생활": "ăn uống · chế độ ăn",
 "발걸음": "bước chân",
 "흐르다·유동하다": "chảy · lưu động",
 "외부·바깥세상": "bên ngoài · thế giới bên ngoài",
@@ -155,7 +150,6 @@
 "구상하다·상상하다": "hình dung · giả định",
 "(감탄사) 아이고·이런": "ôi · chà (thán từ)",
 "돈을 벌다": "kiếm tiền",
-"계단을 오르다": "nhặt · lên (bậc thang)",
 "온화하다·부드럽다": "ôn hòa · dịu dàng",
 "광경·모습": "cảnh tượng · quang cảnh",
 "간섭하다·개입하다": "can thiệp",
@@ -328,7 +322,7 @@
 "소감·느낌": "cảm tưởng · cảm nghĩ",
 "제창하다·권장하다": "đề xướng · khuyến khích",
 "보답하다": "đền đáp",
-"다두(원대 수도, 베이징)": "Đại Đô (kinh đô thời Nguyên, tức Bắc Kinh ngày nay)",
+"대부분·대체로": "phần lớn · nhìn chung",
 "남북": "nam bắc",
 "소시지": "xúc xích",
 "요식업·음식": "ăn uống · ngành ẩm thực",
@@ -348,5 +342,11 @@
 "추진하다·실시하다": "thúc đẩy thực hiện · triển khai",
 "풍작": "được mùa",
 "수산물": "thủy sản",
-"겁이 많다": "nhát gan"
+"겁이 많다": "nhát gan",
+"단숨에": "một hơi · một mạch",
+"확립하다": "xác lập · thiết lập",
+"술고래·주정뱅이": "con sâu rượu · người nghiện rượu",
+"북극": "Bắc Cực",
+"섣달그믐": "đêm giao thừa",
+"박람회": "hội chợ triển lãm"
 }

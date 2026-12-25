@@ -1,9 +1,4 @@
 {
-"扫码는 'QR코드를 스캔하다'. 위챗 친구 추가할 때 쓰는 필수 생활 표현.": "扫码 betekent 'een QR-code scannen'. Onmisbare alledaagse uitdrukking voor het toevoegen van WeChat-vrienden.",
-"라운지바": "Loungebar",
-"바에서 칵테일을 든 여자가 옆자리 남자에게 말을 건다": "In een bar spreekt een vrouw met een cocktail de man naast haar aan",
-"네 술 맛있어 보인다.": "Jouw drankje ziet er lekker uit.",
-"看起来는 '~해 보이다'. 겉모습으로 판단할 때 쓰는 대표 표현.": "看起来 betekent 'eruitzien als ~'. Een typische uitdrukking om op basis van het uiterlijk te oordelen.",
 "그래? 한 모금 마셔 볼래?": "Echt? Wil je een slokje proeven?",
 "尝은 '맛보다'. 一口는 '한 입, 한 모금'으로 口가 양사로 쓰였다.": "尝 betekent 'proeven'. 一口 is 'een slok', waarbij 口 als maatwoord dient.",
 "그럼 사양 안 할게.": "Dan houd ik me niet in.",
@@ -36,7 +31,6 @@
 "其实은 '사실은'이라며 속마음을 꺼낼 때 쓴다. 是가 想 앞에서 어감을 강조한다.": "其实 betekent 'eigenlijk' en gebruik je om je ware gevoel te onthullen. 是 voor 想 versterkt de toon.",
 "하하, 그럼 같이 한잔하자.": "Haha, laten we dan samen iets drinken.",
 "吧는 제안을 부드럽게 만드는 어기조사. 那는 '그럼'으로 화제를 잇는다.": "吧 is het slotpartikel dat een voorstel verzacht. 那 betekent 'dan' en verbindt het onderwerp.",
-"카페": "Café",
 "카페 옆 테이블 남자의 노트북을 핑계로 여자가 말을 건다": "Met de laptop van de man aan de tafel naast haar als excuus spreekt de vrouw hem aan",
 "노트북 스티커 진짜 귀엽다.": "Je laptopstickers zijn zo schattig.",
 "贴纸는 '스티커'. 好+형용사로 감탄하며 자연스럽게 말문을 연다.": "贴纸 betekent 'sticker'. Met 好+bijvoeglijk naamwoord roep je iets uit en begin je op natuurlijke wijze een gesprek.",
@@ -348,5 +342,11 @@
 "세 번째야! 네가 쏴!": "Al drie keer! Jij trakteert!",
 "请客 = 한턱내다": "请客 = trakteren",
 "한 번 더! 진짜 마지막!": "Nog een keer! Echt de laatste!",
-"再来一次 = 한 번 더": "再来一次 = nog een keer"
+"再来一次 = 한 번 더": "再来一次 = nog een keer",
+"좋아…… 가위바위보!": "Vooruit dan... steen, papier, schaar!",
+"好吧 = 좋아(마지못해)": "好吧 = vooruit (met tegenzin)",
+"또 졌다! 하하, 내 돈 다 날아갔네……": "Weer verloren! Haha, al mijn geld is weg...",
+"我的钱 = 내 돈": "我的钱 = mijn geld",
+"너 매번 보 냈잖아, 일부러지?": "Jij gooide elke keer papier, hè? Expres zeker?",
+"其实 = 사실": "其实 = eigenlijk"
 }

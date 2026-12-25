@@ -1,9 +1,4 @@
 {
-"커피 ①": "Café ①",
-"한여름 카페에서 아이스 아메리카노파 Mark와 핫 라떼파 小丽의 커피 취향 논쟁": "Numa cafeteria em pleno verão, debate de gosto entre Mark, do time do americano gelado, e Xiao Li, do time do latte quente",
-"나와서 커피 마시자, 내가 살게.": "Vem tomar um café, eu pago.",
-"방향보어 出来 + 我请 (내가 쏜다)": "complemento direcional 出来 + 我请 (eu pago)",
-"좋아, 나 핫 라떼 시켜줘.": "Vamos, pede um latte quente para mim.",
 "给+대상+동사 (~에게 시켜주다)": "给+alvo+verbo (pedir para alguém)",
 "이렇게 더운 날에 뜨거운 걸 마신다고?": "Num dia tão quente você vai tomar uma coisa quente?",
 "这么+형용사 + 형용사+的 명사화": "这么+adjetivo + adjetivo+的 substantivado",
@@ -348,5 +343,10 @@
 "무슨 소리야! 이게 최고의 선물이지.": "Imagina! Esse é o melhor presente.",
 "반문 표현 怎么会 '그럴 리가'": "Expressão retórica 怎么会 'de jeito nenhum'",
 "겨울에 이거 하면 안 추울 거야.": "No inverno, com isso você não sente frio.",
-"변화의 了 (不冷了), 부사 就": "了 de mudança (不冷了), advérbio 就"
+"변화의 了 (不冷了), 부사 就": "了 de mudança (不冷了), advérbio 就",
+"계속 하고 다닐게.": "Vou usar sempre.",
+"지속의 着 + 확신의 会…的": "着 de continuidade + certeza com 会…的",
+"우리 매일 이렇게 행복했으면 좋겠어.": "Espero que a gente seja feliz assim todos os dias.",
+"每…都 '매(번)마다 모두'": "每…都 'todo … sem exceção'",
+"나도 바라, 계속 이렇게 행복했으면.": "Eu também desejo, que a gente continue feliz assim."
 }

@@ -1,10 +1,4 @@
 {
-"좋아…… 가위바위보!": "Sige na nga... bato-bato-pik!",
-"好吧 = 좋아(마지못해)": "好吧 = sige na (pagbigyan na lang)",
-"또 졌다! 하하, 내 돈 다 날아갔네……": "Talo na naman ako! Haha, ubos na ang pera ko...",
-"我的钱 = 내 돈": "我的钱 = ang pera ko",
-"너 매번 보 냈잖아, 일부러지?": "Puro \"papel\" ang labas mo, di ba? Sinadya mo 'yan, no?",
-"其实 = 사실": "其实 = ang totoo",
 "들켰네…… 그냥 너한테 사 주고 싶었어.": "Nahuli mo ako... Gusto lang kitang ilibre.",
 "就是想 = 그냥 ~하고 싶었다": "就是想 = gusto ko lang ...",
 "노래방": "Karaoke",
@@ -278,6 +272,7 @@
 "맞아, 이제 비긴 거야, 잘 자!": "Oo, quits na tayo ngayon, good night!",
 "처음 해 보는 음성 통화": "Unang voice call",
 "타자가 귀찮아진 雨桐이 전화하자고 하자 학습자가 긴장해서 시간을 끈다.": "Napagod mag-type si Yu Tong at nagyayang mag-call, at nagpapatagal ang learner dahil kinakabahan.",
+"뭐가 무서워": "Ano'ng ikinatatakot mo",
 "겁내는 상대에게 괜찮다고 등 떠밀 때": "Kapag pinalalakas ang loob ng kausap na natatakot",
 "상대가 미안해하거나 걱정할 때 안심시키면서": "Kapag pinapakalma ang kausap na humihingi ng tawad o nag-aalala",
 "잠깐만 기다려": "Teka lang sandali",
@@ -348,5 +343,10 @@
 "사랑하는 엄마, 빨리 돈 좀 보내 줘!": "Mahal kong nanay, bilis, padalhan mo ako ng pera!",
 "나 네 엄마 아니고, 자자인데.": "Hindi ako ang nanay mo, si Jia Jia ito.",
 "아, 잘못 보냈다, 미안!": "Ay, maling napadala, pasensya na!",
-"뭐가 무서워": "Ano'ng ikinatatakot mo"
+"괜찮아, 얼마 필요한데?": "Ayos lang, magkano ang kailangan mo?",
+"장난치지 마, 너무 창피해.": "Huwag kang magbiro, nakakahiya talaga.",
+"나 벌써 단체방에 올렸어.": "Na-post ko na sa group chat.",
+"뭐? 제발 빨리 지워!": "Ano? Pakiusap, burahin mo na agad!",
+"늦었어, 걔네 다 웃고 있어.": "Huli na, tumatawa na silang lahat.",
+"프로필 사진이 바뀌었네": "Nagbago ang profile picture"
 }

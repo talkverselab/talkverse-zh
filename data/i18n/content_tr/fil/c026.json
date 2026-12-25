@@ -1,9 +1,4 @@
 {
-"부사 真 (감탄 강조)": "Pang-abay na 真 (diin ng paghanga)",
-"하하, 할머니가 들으시면 분명 좋아하실 거야.": "Haha, tiyak na matutuwa si Lola kapag narinig niya iyon.",
-"결과보어 到 + 부사 一定": "Pandagdag ng resulta na 到 + pang-abay na 一定",
-"다음엔 나 데리고 할머니 뵈러 가자.": "Sa susunod, isama mo ako para makilala si Lola.",
-"연동문 带…去 + 청유 吧": "Magkakasunod na pandiwa na 带…去 + 吧 ng paanyaya",
 "좋아, 할머니가 분명 맛있는 거 해 주실 거야.": "Sige, siguradong ipagluluto ka niya ng masarap.",
 "너무 좋다, 나 매운 거 제일 좋아해.": "Mabuti iyan, ang pinakagusto kong kainin ay maanghang.",
 "그럼 마음의 준비 단단히 해 둬.": "Kung gayon, maghanda ka nang mabuti sa isip, ha.",
@@ -31,7 +26,7 @@
 "죽 다 됐어, 뜨거우니까 조심해.": "Luto na ang lugaw, mag-ingat ka, mainit.",
 "형용사 好 + 了 (완성됨)": "Pang-uring 好 + 了 (tapos na)",
 "진짜 맛있다, 너 진짜 잘 끓인다.": "Ang sarap talaga, magaling kang magluto.",
-"정도보어 得 (煮得棒) — 手艺를 유지하고 싶으면 note에 어휘 주석 추가 권장": "Pandagdag ng antas na 得 (煮得棒) — Tala ng produksyon: kung nais panatilihin ang 手艺 (husay), magdagdag ng paliwanag sa bokabularyo sa note",
+"정도보어 得 (煮得棒: 끓이는 솜씨가 좋다)": "Pandagdag ng antas na 得 (煮得棒: magaling magpakulo)",
 "다 먹고 푹 한숨 자.": "Pagkatapos mong kainin, matulog ka nang mahimbing.",
 "네가 곁에 있으니 금방 나을 것 같아.": "Basta nandiyan ka, gagaling ako agad.",
 "马上就… (곧, 금방)": "马上就… ('agad, madali')",
@@ -161,7 +156,7 @@
 "샤오리, 내 설명 좀 들어봐……": "Xiao Li, pakinggan mo ang paliwanag ko......",
 "겸어문 '听我+동사' (내가 ~하는 걸 듣다)": "Pangungusap na 兼语 na '听我+pandiwa' ('pakinggan ang ginagawa ko')",
 "안 들어, 나 잘 거야.": "Ayoko nang makinig, matutulog na ako.",
-"'要…了' 임박 표현 (要…了 태그 유지, 장소 모순 해소)": "Pagpapahayag ng nalalapit na '要…了' — Tala ng produksyon: panatilihin ang tag, inayos ang pagkakasalungat ng lokasyon",
+"'要…了' 임박 표현 (곧 ~하려 하다)": "Pahayag na malapit nang mangyari '要…了' (malapit nang ...)",
 "샤오리, 문 좀 열어 봐, 얘기 좀 하자.": "Xiao Li, buksan mo ang pinto, mag-usap tayo nang maayos.",
 "할 말 없어, 잘 자.": "Wala na akong gustong sabihin, magandang gabi.",
 "알았어, 그럼 우리 이틀만 진정하고 다시 얘기하자.": "Sige, kung gayon, kumalma muna tayo ng dalawang araw bago mag-usap ulit.",
@@ -210,7 +205,7 @@
 "기억나? 우리 첫 데이트.": "Naaalala mo ba? Ang unang date natin.",
 "서수 접두사 第 + 동량사 次": "Unlaping pang-ordinal na 第 + pantukoy na bilang ng dalas na 次",
 "너 그때 천엽을 반반 냄비에 빠뜨렸잖아.": "Naihulog mo noon ang tripe sa yuanyang hotpot.",
-"把자문 + 방향보어 进. 毛肚 '천엽'·鸳鸯锅 '반반 냄비' (훠궈 문화, ep2 콜백)": "Pangungusap na 把 + pandagdag ng direksyon na 进. 毛肚 'tripe', 鸳鸯锅 'hotpot na hati' (kulturang hotpot, callback sa ep2)",
+"把자문 + 방향보어 进. 毛肚 '천엽'·鸳鸯锅 '반반 냄비' (훠궈 문화)": "Pangungusap na 把 + pandagdag ng direksiyon na 进. 毛肚 'tripe ng baka' · 鸳鸯锅 'hating kaldero na may dalawang sabaw' (kultura ng hotpot)",
 "그날 너 눈물 나도록 웃었지.": "Noong araw na iyon, tumawa ka hanggang lumuha.",
 "정도보어 得 + 都 강조": "Pandagdag ng antas na 得 + diin ng 都",
 "사흘 못 본 사이에, 너 야위었네.": "Tatlong araw tayong hindi nagkita, pumayat ka.",
@@ -348,5 +343,10 @@
 "放鸽子는 '바람맞히다'라는 유행 표현. 放+사람+鸽子 형태로 쓴다.": "放鸽子 ay uso na pananalitang 'hindi sumipot'. Ginagamit ito bilang 放+tao+鸽子.",
 "그럼 잘됐네, 위챗 추가할까?": "Sakto naman, mag-add tayo sa WeChat?",
 "正好는 '마침 잘됐다'. 加微信은 '위챗 친구 추가하다', 个를 넣으면 가벼운 어감이 된다.": "正好 'sakto'. 加微信 'mag-add sa WeChat'; ang 个 ay nagbibigay ng magaan na himig.",
-"좋아, 내가 네 큐알 찍을게.": "Sige, i-scan ko ang QR code mo."
+"좋아, 내가 네 큐알 찍을게.": "Sige, i-scan ko ang QR code mo.",
+"扫码는 'QR코드를 스캔하다'. 위챗 친구 추가할 때 쓰는 필수 생활 표현.": "Ang 扫码 ay 'mag-scan ng QR code'. Mahalagang pananalita sa araw-araw kapag nag-a-add ng kaibigan sa WeChat.",
+"라운지바": "Lounge bar",
+"바에서 칵테일을 든 여자가 옆자리 남자에게 말을 건다": "Sa bar, kinakausap ng babaeng may hawak na cocktail ang lalaki sa katabing upuan",
+"네 술 맛있어 보인다.": "Mukhang masarap ang inumin mo.",
+"看起来는 '~해 보이다'. 겉모습으로 판단할 때 쓰는 대표 표현.": "Ang 看起来 ay 'mukhang ...'. Karaniwang pananalita kapag humuhusga batay sa hitsura."
 }

@@ -1,9 +1,4 @@
 {
-"扫码는 'QR코드를 스캔하다'. 위챗 친구 추가할 때 쓰는 필수 생활 표현.": "扫码 — ‘QR kodni skanerlash’. Weixin’da do‘st qo‘shishda ishlatiladigan hayotiy zarur ibora.",
-"라운지바": "Lounj-bar",
-"바에서 칵테일을 든 여자가 옆자리 남자에게 말을 건다": "Barda kokteyl ushlagan qiz yonidagi o‘rindiqda o‘tirgan yigit bilan gaplashadi",
-"네 술 맛있어 보인다.": "Ichimliging yaxshi ko‘rinyapti.",
-"看起来는 '~해 보이다'. 겉모습으로 판단할 때 쓰는 대표 표현.": "看起来 — ‘... bo‘lib ko‘rinadi’. Tashqi ko‘rinishga qarab baho berishning asosiy iborasi.",
 "그래? 한 모금 마셔 볼래?": "Shundaymi? Bir ho‘plab ko‘rasanmi?",
 "尝은 '맛보다'. 一口는 '한 입, 한 모금'으로 口가 양사로 쓰였다.": "尝 — ‘tatib ko‘rmoq’. 一口 — ‘bir ho‘plam, bir luqma’; bunda 口 sanoq so‘zi bo‘lib kelgan.",
 "그럼 사양 안 할게.": "Unda uyalib o‘tirmayman.",
@@ -36,7 +31,6 @@
 "其实은 '사실은'이라며 속마음을 꺼낼 때 쓴다. 是가 想 앞에서 어감을 강조한다.": "其实 — ‘aslida’; ichki niyatni aytganda ishlatiladi. 是 想 oldidan kelib ohangni kuchaytiradi.",
 "하하, 그럼 같이 한잔하자.": "Haha, unda birga bir qadah ichaylik.",
 "吧는 제안을 부드럽게 만드는 어기조사. 那는 '그럼'으로 화제를 잇는다.": "吧 — taklifni yumshatuvchi modal yuklama. 那 — ‘unda’, mavzuni bog‘laydi.",
-"카페": "Kafe",
 "카페 옆 테이블 남자의 노트북을 핑계로 여자가 말을 건다": "Qiz kafedagi yonma-yon stolda o‘tirgan yigitning noutbukini bahona qilib gaplashadi",
 "노트북 스티커 진짜 귀엽다.": "Noutbukingdagi stiker juda yoqimli ekan.",
 "贴纸는 '스티커'. 好+형용사로 감탄하며 자연스럽게 말문을 연다.": "贴纸 — ‘stiker’. 好+sifat bilan hayratlanib tabiiy suhbat boshlanadi.",
@@ -348,5 +342,11 @@
 "세 번째야! 네가 쏴!": "Uchinchi marta-ku! Sen to‘la!",
 "请客 = 한턱내다": "请客 = mehmon qilmoq",
 "한 번 더! 진짜 마지막!": "Yana bir marta! Rostdan oxirgisi!",
-"再来一次 = 한 번 더": "再来一次 = yana bir marta"
+"再来一次 = 한 번 더": "再来一次 = yana bir marta",
+"좋아…… 가위바위보!": "Mayli…… tosh-qaychi-qog‘oz!",
+"好吧 = 좋아(마지못해)": "好吧 = mayli (istamaygina)",
+"또 졌다! 하하, 내 돈 다 날아갔네……": "Yana yutqazdim! Haha, pullarim ketdi……",
+"我的钱 = 내 돈": "我的钱 = mening pulim",
+"너 매번 보 냈잖아, 일부러지?": "Sen har safar qog‘oz chiqarding, atay qildingmi?",
+"其实 = 사실": "其实 = aslida"
 }

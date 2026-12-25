@@ -1,6 +1,4 @@
 {
-"연구제작하다·개발하다": "mag-develop at gumawa · paunlarin",
-"돌리다·회전하다": "iikot · paikutin",
 "유달리·특별히": "lalo na · di-pangkaraniwan",
 "뗄 수 없다·필수적이다": "hindi mahihiwalay · kailangang-kailangan",
 "~로 분류되다": "maisama bilang · mauri bilang",
@@ -9,7 +7,7 @@
 "4급 17 (801~850)": "Antas 4 · 17 (801~850)",
 "흔들리다·동요하다": "manginig · mag-alinlangan",
 "체조": "himnastiko",
-"아저씨·거만한 사람": "tiyo (magalang) · taong mayabang",
+"할아버지(어르신)·큰아버지": "lolo (magalang na tawag sa matandang lalaki) · tiyuhin (nakatatandang kapatid ng ama)",
 "간식·군것질": "meryenda",
 "접시": "plato",
 "칭찬하다·표창하다": "purihin · bigyan ng papuri",
@@ -319,7 +317,7 @@
 "물다": "kagatin",
 "소재지·위치": "kinaroroonan",
 "대출(하다)": "pautang",
-"끼다": "payat · masikip (sa sukat ng damit)",
+"마르다·여위다": "payat · balingkinitan",
 "자물쇠·잠그다": "kandado · ikandado",
 "해치다·해로움": "saktan · pinsala",
 "세우다·서다": "tumayo · itayo",
@@ -348,5 +346,7 @@
 "한마디로": "sa madaling salita",
 "자살하다": "magpakamatay",
 "책임자": "taong namamahala",
-"꽂다·끼우다": "isingit · ipasok"
+"꽂다·끼우다": "isingit · ipasok",
+"상세하다·자세하다": "detalyado · masinsin",
+"단서·실마리": "pahiwatig · bakas"
 }

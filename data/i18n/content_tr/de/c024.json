@@ -1,9 +1,4 @@
 {
-"커피 ①": "Kaffee ①",
-"한여름 카페에서 아이스 아메리카노파 Mark와 핫 라떼파 小丽의 커피 취향 논쟁": "In einem Café im Hochsommer streiten Mark, der Eiskaffee-Fan, und Xiao Li, die Heißer-Latte-Fanin, über ihren Kaffeegeschmack",
-"나와서 커피 마시자, 내가 살게.": "Komm, wir trinken einen Kaffee, ich lade dich ein.",
-"방향보어 出来 + 我请 (내가 쏜다)": "Richtungskomplement 出来 + 我请 (ich lade dich ein)",
-"좋아, 나 핫 라떼 시켜줘.": "Gut, bestell mir einen heißen Latte.",
 "给+대상+동사 (~에게 시켜주다)": "给 + Adressat + Verb (für jemanden bestellen)",
 "이렇게 더운 날에 뜨거운 걸 마신다고?": "An so einem heißen Tag trinkst du etwas Heißes?",
 "这么+형용사 + 형용사+的 명사화": "这么 + Adjektiv + Nominalisierung mit 的",
@@ -348,5 +343,10 @@
 "무슨 소리야! 이게 최고의 선물이지.": "Was redest du da! Das ist das beste Geschenk.",
 "반문 표현 怎么会 '그럴 리가'": "Rhetorische Formulierung 怎么会 „wie könnte das sein“",
 "겨울에 이거 하면 안 추울 거야.": "Wenn du ihn im Winter trägst, frierst du nicht.",
-"변화의 了 (不冷了), 부사 就": "Veränderungs-了 (不冷了), Adverb 就"
+"변화의 了 (不冷了), 부사 就": "Veränderungs-了 (不冷了), Adverb 就",
+"계속 하고 다닐게.": "Ich werde ihn immer tragen.",
+"지속의 着 + 확신의 会…的": "Dauerpartikel 着 + 会…的 (Gewissheit)",
+"우리 매일 이렇게 행복했으면 좋겠어.": "Ich wünsche mir, dass wir jeden Tag so glücklich sind.",
+"每…都 '매(번)마다 모두'": "每…都 „jedes ... immer“",
+"나도 바라, 계속 이렇게 행복했으면.": "Das wünsche ich mir auch, dass wir immer so glücklich bleiben."
 }

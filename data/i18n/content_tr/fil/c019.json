@@ -1,6 +1,4 @@
 {
-"상세하다·자세하다": "detalyado · masinsin",
-"단서·실마리": "pahiwatig · bakas",
 "냄새나다·구리다": "mabaho",
 "위법하다·불법이다": "labag sa batas · ilegal",
 "5급 05 (201~250)": "Antas 5 · 05 (201~250)",
@@ -36,7 +34,6 @@
 "보답하다·보상": "gantihan · kabayaran",
 "드러내다·보여주다": "ipakita · ihayag",
 "단계·부분": "yugto · bahagi",
-"식당": "restawran",
 "위반하다": "lumabag",
 "활력·생기": "sigla · sigla ng buhay",
 "위탁하다·맡기다": "ipagkatiwala · atasan",
@@ -132,7 +129,7 @@
 "뽑다·빼다": "bunutin",
 "찾다·구하다": "maghanap · hangarin",
 "장식하다·꾸미다": "palamutian · pagandahin",
-"샤브샤브 탕(국물류)": "kaldero · kawali (para sa hotpot)",
+"솥·냄비": "kaldero · kawali",
 "로비": "lobby",
 "못생기다·추하다": "pangit",
 "인내심·참을성": "pasensya",
@@ -167,7 +164,6 @@
 "성격·성질": "ugali · init ng ulo",
 "오르다·상승하다": "tumaas · lumobo",
 "(양사) 톤": "(pantukoy na bilang) tonelada",
-"엄호 (부수)": "bahagi ng hanzi: \"malawak na bubungan\"",
 "상황·정황": "sitwasyon · kalagayan",
 "기숙사": "dormitoryo",
 "합병하다·합치다": "pagsamahin · magsanib",
@@ -193,7 +189,6 @@
 "불리하다": "di-kanais-nais · di-pabor",
 "새다·빠뜨리다": "tumagas · makaligtaan",
 "지금·이 순간": "sa sandaling ito",
-"칸 (군주 칭호)": "Khan (titulo ng pinuno)",
 "앞으로": "pasulong",
 "장면·광경": "eksena · tagpo",
 "갑자기·순식간에": "biglang · agad-agad",
@@ -348,5 +343,10 @@
 "현재의·기존의": "umiiral · kasalukuyan",
 "감자": "patatas",
 "시범을 보이다·본보기": "magpakita ng halimbawa · modelo",
-"엄격하다·엄하다": "mahigpit · istrikto"
+"엄격하다·엄하다": "mahigpit · istrikto",
+"전시하다·전시회": "ipakita · eksibisyon",
+"처벌하다": "parusahan",
+"운행하다·주행하다": "umandar · tumakbo (sasakyan)",
+"거실": "sala",
+"음식·식생활": "pagkain · gawi sa pagkain"
 }

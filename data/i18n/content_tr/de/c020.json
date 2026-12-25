@@ -1,9 +1,4 @@
 {
-"전시하다·전시회": "ausstellen · Ausstellung",
-"처벌하다": "bestrafen",
-"운행하다·주행하다": "fahren · verkehren",
-"거실": "Wohnzimmer",
-"음식·식생활": "Ernährung · Essgewohnheiten",
 "발걸음": "Schritt",
 "흐르다·유동하다": "fließen · beweglich sein",
 "외부·바깥세상": "Außenwelt",
@@ -155,7 +150,6 @@
 "구상하다·상상하다": "sich ausdenken · vorstellen",
 "(감탄사) 아이고·이런": "Ach · Mensch (Ausruf)",
 "돈을 벌다": "Geld verdienen",
-"계단을 오르다": "aufheben · hinaufsteigen",
 "온화하다·부드럽다": "mild · sanft",
 "광경·모습": "Anblick · Szenerie",
 "간섭하다·개입하다": "eingreifen · sich einmischen",
@@ -328,7 +322,7 @@
 "소감·느낌": "Eindruck · Gedanken",
 "제창하다·권장하다": "fördern · befürworten",
 "보답하다": "vergelten · sich revanchieren",
-"다두(원대 수도, 베이징)": "Dadu (Hauptstadt der Yuan-Zeit, Peking)",
+"대부분·대체로": "größtenteils · meistens",
 "남북": "Nord und Süd",
 "소시지": "Wurst",
 "요식업·음식": "Gastronomie",
@@ -348,5 +342,11 @@
 "추진하다·실시하다": "durchsetzen · einführen",
 "풍작": "gute Ernte",
 "수산물": "Meeresprodukte",
-"겁이 많다": "ängstlich · schreckhaft"
+"겁이 많다": "ängstlich · schreckhaft",
+"단숨에": "in einem Zug · ohne abzusetzen",
+"확립하다": "festlegen · etablieren",
+"술고래·주정뱅이": "Trunkenbold",
+"북극": "Nordpol",
+"섣달그믐": "Silvester (Vorabend des Frühlingsfests)",
+"박람회": "Messe · Ausstellung"
 }

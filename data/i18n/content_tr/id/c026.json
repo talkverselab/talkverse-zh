@@ -1,9 +1,4 @@
 {
-"부사 真 (감탄 강조)": "Kata keterangan 真 (penekan seruan)",
-"하하, 할머니가 들으시면 분명 좋아하실 거야.": "Haha, kalau nenek dengar pasti senang.",
-"결과보어 到 + 부사 一定": "Pelengkap hasil 到 + kata keterangan 一定",
-"다음엔 나 데리고 할머니 뵈러 가자.": "Lain kali ajak aku menemui nenek.",
-"연동문 带…去 + 청유 吧": "Kalimat berantai 带…去 + ajakan 吧",
 "좋아, 할머니가 분명 맛있는 거 해 주실 거야.": "Boleh, nenek pasti memasakkan yang enak.",
 "너무 좋다, 나 매운 거 제일 좋아해.": "Senang banget, aku paling suka yang pedas.",
 "그럼 마음의 준비 단단히 해 둬.": "Kalau begitu siapkan mentalmu baik-baik.",
@@ -31,7 +26,7 @@
 "죽 다 됐어, 뜨거우니까 조심해.": "Buburnya sudah jadi, hati-hati panas.",
 "형용사 好 + 了 (완성됨)": "Kata sifat 好 + 了 (selesai)",
 "진짜 맛있다, 너 진짜 잘 끓인다.": "Enak banget, kamu masaknya benar-benar jago.",
-"정도보어 得 (煮得棒) — 手艺를 유지하고 싶으면 note에 어휘 주석 추가 권장": "Pelengkap derajat 得 (煮得棒) — catatan produksi: disarankan menambah catatan kosakata di note agar 手艺 tetap dipertahankan",
+"정도보어 得 (煮得棒: 끓이는 솜씨가 좋다)": "Pelengkap derajat 得 (煮得棒: jago merebus)",
 "다 먹고 푹 한숨 자.": "Habiskan, lalu tidur nyenyak.",
 "네가 곁에 있으니 금방 나을 것 같아.": "Ada kamu di sisiku, rasanya aku akan segera sembuh.",
 "马上就… (곧, 금방)": "马上就… (segera, sebentar lagi)",
@@ -161,7 +156,7 @@
 "샤오리, 내 설명 좀 들어봐……": "Xiao Li, dengarkan penjelasanku dulu......",
 "겸어문 '听我+동사' (내가 ~하는 걸 듣다)": "Kalimat pivot '听我 + kata kerja' (mendengarkan aku ~)",
 "안 들어, 나 잘 거야.": "Tidak mau dengar, aku mau tidur.",
-"'要…了' 임박 표현 (要…了 태그 유지, 장소 모순 해소)": "Ungkapan akan segera '要…了' (catatan produksi: tag 要…了 dipertahankan, kontradiksi tempat diselesaikan)",
+"'要…了' 임박 표현 (곧 ~하려 하다)": "Ungkapan segera '要…了' (akan segera ...)",
 "샤오리, 문 좀 열어 봐, 얘기 좀 하자.": "Xiao Li, tolong buka pintunya, kita bicara.",
 "할 말 없어, 잘 자.": "Tidak ada yang mau kukatakan, selamat tidur.",
 "알았어, 그럼 우리 이틀만 진정하고 다시 얘기하자.": "Baiklah, kalau begitu kita tenangkan diri dua hari saja lalu bicara lagi.",
@@ -210,7 +205,7 @@
 "기억나? 우리 첫 데이트.": "Ingat? Kencan pertama kita.",
 "서수 접두사 第 + 동량사 次": "Awalan bilangan urut 第 + penggolong frekuensi 次",
 "너 그때 천엽을 반반 냄비에 빠뜨렸잖아.": "Waktu itu kamu menjatuhkan babat ke panci dua rasa.",
-"把자문 + 방향보어 进. 毛肚 '천엽'·鸳鸯锅 '반반 냄비' (훠궈 문화, ep2 콜백)": "Kalimat 把 + pelengkap arah 进. 毛肚 'babat' · 鸳鸯锅 'panci dua rasa' (budaya hotpot, mengacu kembali ke episode 2)",
+"把자문 + 방향보어 进. 毛肚 '천엽'·鸳鸯锅 '반반 냄비' (훠궈 문화)": "Kalimat 把 + pelengkap arah 进. 毛肚 'babat sapi' · 鸳鸯锅 'panci dua kuah' (budaya hotpot)",
 "그날 너 눈물 나도록 웃었지.": "Hari itu kamu tertawa sampai menangis.",
 "정도보어 得 + 都 강조": "Pelengkap derajat 得 + penekanan 都",
 "사흘 못 본 사이에, 너 야위었네.": "Tiga hari tidak bertemu, kamu jadi kurus.",
@@ -348,5 +343,10 @@
 "放鸽子는 '바람맞히다'라는 유행 표현. 放+사람+鸽子 형태로 쓴다.": "放鸽子 adalah ungkapan populer untuk 'ingkar janji tidak datang'. Dipakai dalam bentuk 放 + orang + 鸽子.",
 "그럼 잘됐네, 위챗 추가할까?": "Kalau begitu bagus, mau kutambahkan di WeChat?",
 "正好는 '마침 잘됐다'. 加微信은 '위챗 친구 추가하다', 个를 넣으면 가벼운 어감이 된다.": "正好 'kebetulan pas'. 加微信 'menambahkan teman WeChat', menyisipkan 个 memberi nuansa ringan.",
-"좋아, 내가 네 큐알 찍을게.": "Boleh, aku yang scan kode QR-mu."
+"좋아, 내가 네 큐알 찍을게.": "Boleh, aku yang scan kode QR-mu.",
+"扫码는 'QR코드를 스캔하다'. 위챗 친구 추가할 때 쓰는 필수 생활 표현.": "扫码 berarti 'memindai kode QR'. Ungkapan sehari-hari yang wajib dikuasai saat menambahkan teman WeChat.",
+"라운지바": "Bar lounge",
+"바에서 칵테일을 든 여자가 옆자리 남자에게 말을 건다": "Seorang perempuan yang memegang koktail di bar menyapa laki-laki di sebelahnya",
+"네 술 맛있어 보인다.": "Minumanmu kelihatannya enak.",
+"看起来는 '~해 보이다'. 겉모습으로 판단할 때 쓰는 대표 표현.": "看起来 berarti 'kelihatannya ~'. Ungkapan khas untuk menilai dari penampilan luar."
 }

@@ -1,10 +1,4 @@
 {
-"~的时候 = ~할 때": "~的时候 = ... paytda",
-"……어느 게 제일 괜찮아?": "……Qaysi biri eng yaxshi chiqibdi?",
-"最 = 가장": "最 = eng",
-"오늘 좀 보고 싶어서": "Bugun sal sog‘indim",
-"하루 종일 연락이 없던 학습자에게 小雨가 먼저 말을 걸고, 보고 싶었다고 털어놓는다.": "Kun bo‘yi xabar bermagan senga Xiao Yu birinchi bo‘lib gap boshlab, sog‘ingganini tan oladi.",
-"난 ~인 줄 알았어": "Men ... deb o‘ylagandim",
 "내 짐작이 틀렸음을 알았을 때": "Taxminim noto‘g‘ri chiqqanini bilganda",
 "네가 좀 보고 싶어": "Seni sal sog‘indim",
 "보고 싶은 마음을 살짝 내비칠 때": "Sog‘inch tuyg‘usini sekin bildirganda",
@@ -348,5 +342,11 @@
 "就行 = ~하면 된다": "就行 = ... bo‘ladi",
 "요청 사항에 \"젓가락 필요 없음\"이라고 돼 있는데, 정말 필요 없으세요?": "Iltimosnomada “cho‘p kerak emas” deb yozilgan, rostdan kerak emasmi?",
 "备注 = 요청 사항": "备注 = izoh",
-"네? 저는 \"안 맵게\"라고 쓰려던 건데요!": "Nima? Men “achchiq bo‘lmasin” deb yozmoqchi edim!"
+"네? 저는 \"안 맵게\"라고 쓰려던 건데요!": "Nima? Men “achchiq bo‘lmasin” deb yozmoqchi edim!",
+"想写 = 쓰려고 하다": "想写 = yozmoqchi bo‘lmoq",
+"그럼 좀 매울 수도 있어요…… 젓가락은 한 벌 넣어 드렸어요.": "Unda sal achchiq bo‘lishi mumkin…… cho‘pni bir juft solib qo‘ydim.",
+"双 = 벌(젓가락 세는 말)": "双 = juft (cho‘p sanoq so‘zi)",
+"감사해요! 다음엔 제대로 쓸게요.": "Rahmat! Keyingi safar to‘g‘ri yozaman.",
+"好好 = 제대로": "好好 = to‘g‘ri, yaxshilab",
+"천만에요, 좋은 평가 잊지 마세요～": "Arzimaydi, yaxshi baho berishni unutmang~"
 }

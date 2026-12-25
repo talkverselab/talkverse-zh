@@ -1,6 +1,4 @@
 {
-"상세하다·자세하다": "gedetailleerd · uitvoerig",
-"단서·실마리": "aanwijzing · spoor",
 "냄새나다·구리다": "stinkend · stinken",
 "위법하다·불법이다": "illegaal · wetsovertredend",
 "5급 05 (201~250)": "Niveau 5 · 05 (201~250)",
@@ -36,7 +34,6 @@
 "보답하다·보상": "vergelden · terugbetalen",
 "드러내다·보여주다": "tonen · laten zien",
 "단계·부분": "schakel · onderdeel",
-"식당": "restaurant",
 "위반하다": "overtreden",
 "활력·생기": "vitaliteit · levenskracht",
 "위탁하다·맡기다": "opdragen · toevertrouwen",
@@ -132,7 +129,7 @@
 "뽑다·빼다": "uittrekken · eruit trekken",
 "찾다·구하다": "zoeken · streven naar",
 "장식하다·꾸미다": "versieren · decoreren",
-"샤브샤브 탕(국물류)": "pan · hotpotpan",
+"솥·냄비": "pan · wok",
 "로비": "hal · lobby",
 "못생기다·추하다": "lelijk",
 "인내심·참을성": "geduld",
@@ -167,7 +164,6 @@
 "성격·성질": "humeur · karakter",
 "오르다·상승하다": "stijgen · omhoog gaan",
 "(양사) 톤": "(maatwoord) ton",
-"엄호 (부수)": "afdakradicaal (radicaal van een karakter)",
 "상황·정황": "situatie · omstandigheden",
 "기숙사": "studentenhuis · slaapzaal",
 "합병하다·합치다": "samenvoegen · fuseren",
@@ -193,7 +189,6 @@
 "불리하다": "ongunstig",
 "새다·빠뜨리다": "lekken · weglaten",
 "지금·이 순간": "nu · op dit moment",
-"칸 (군주 칭호)": "zweet · khan (titel van een heerser)",
 "앞으로": "vooruit",
 "장면·광경": "tafereel · gebeurtenis",
 "갑자기·순식간에": "ineens · in één keer",
@@ -348,5 +343,10 @@
 "현재의·기존의": "bestaand · huidig",
 "감자": "aardappel",
 "시범을 보이다·본보기": "voordoen · voorbeeld geven",
-"엄격하다·엄하다": "streng · hard"
+"엄격하다·엄하다": "streng · hard",
+"전시하다·전시회": "tentoonstellen · tentoonstelling",
+"처벌하다": "straffen · bestraffen",
+"운행하다·주행하다": "rijden · varen (voertuig)",
+"거실": "woonkamer",
+"음식·식생활": "voeding · eetgewoonten"
 }

@@ -1,10 +1,4 @@
 {
-"단숨에": "sa isang hinga",
-"확립하다": "itatag · magtatag nang matatag",
-"술고래·주정뱅이": "lasenggo",
-"북극": "Hilagang Polo",
-"섣달그믐": "bisperas ng Bagong Taon ng mga Tsino",
-"박람회": "ekspo",
 "처벌·징계하다": "parusa · disiplina",
 "장수하다·오래 살다": "mabuhay nang matagal",
 "연이어·계속해서": "sunud-sunod · tuloy-tuloy",
@@ -195,7 +189,7 @@
 "저는 Mark입니다, 당신은요?": "Ako si Mark, ikaw naman?",
 "어기조사 呢 (되묻기)": "Panghuling kataga 呢 (pagtatanong pabalik)",
 "저는 샤오리예요, Lily라고 불러도 돼요.": "Ako si Xiao Li, puwede mo rin akong tawaging Lily.",
-"자기소개 + 也…可以. Lily↔小丽 hook": "Pagpapakilala + 也…可以. Hook na Lily↔Xiao Li",
+"자기소개 + 也…可以 (~해도 된다). 영어 이름 Lily 와 중국 이름 小丽": "Pagpapakilala + 也…可以 (puwede rin ...). Pangalang Ingles na Lily at pangalang Tsino na 小丽",
 "알고 지내고 싶어요, 괜찮을까요?": "Gusto kitang makilala, puwede ba?",
 "想 의지 + 吗 의문": "想 (kagustuhan) + 吗 (tanong)",
 "좋아요, 어느 나라 사람이에요?": "Puwede naman, taga-saang bansa ka?",
@@ -243,7 +237,7 @@
 "차오양구요, 당신은요?": "Sa distrito ng Chaoyang, ikaw naman?",
 "在 위치 + 呢 되묻기": "在 (lugar) + 呢 (tanong pabalik)",
 "사실 회사에서 베이징으로 보내서 지금 여기서 일해요, 저도 차오양 살아요!": "Totoo niyan, pinadala ako ng kompanya sa Beijing para magtrabaho, at sa Chaoyang din ako nakatira!",
-"其实 + 让 사역 — 서울 본사·베이징 파견 설정. ep1#7 '不过……' 복선 회수, hook:near 유지, ep5#9 '回韩国工作'와 자연 연결": "其实 + 让 (pagpapagawa) — Setting: punong tanggapan sa Seoul at inatasan sa Beijing. Tinutupad ang pahiwatig ng '不过……' sa ep1#7, nananatili ang hook:near, natural na kaugnay ng '回韩国工作' sa ep5#9",
+"其实(사실은) + 让(~하게 하다) 사역 — 「회사가 나를 베이징으로 출근하게 했다」": "其实 (sa totoo lang) + 让 (pagpapagawa) sanhi — «Pinapasok ako ng kompanya para magtrabaho sa Beijing»",
 "진짜 신기하다, 인연인가 봐요?": "Ang laking pagkakataon, tadhana kaya ito?",
 "真巧 + 어기조사 吧 (추측)": "真巧 + panghuling kataga 吧 (hula)",
 "인연이죠! 그럼 우리 한번 만날까요?": "Tadhana nga! Kung gayon, magkita tayo minsan?",
@@ -348,5 +342,11 @@
 "买单 (계산) + 请客 (한턱내다)": "买单 (bill) + 请客 (manlibre)",
 "약속한 거예요, 다음엔 제가 살게요.": "Usapan na ha, sa susunod ako naman ang manlilibre.",
 "说好了 (약속했다) + 下次": "说好了 (usapan na) + 下次",
-"다음이요? 그럼 다음이 있다는 거네요!": "Sa susunod? Kung gayon, may susunod pa!"
+"다음이요? 그럼 다음이 있다는 거네요!": "Sa susunod? Kung gayon, may susunod pa!",
+"还有 (또 있다) 재치": "还有 (may susunod pa) — matalinong sagot",
+"배불러요? 우리 좀 걸어요.": "Busog ka na ba? Maglakad-lakad tayo.",
+"吃饱了 + 走走 (동사 중첩)": "吃饱了 + 走走 (pag-uulit ng pandiwa)",
+"좋아요, 오늘 달이 진짜 예쁘네요.": "Sige, ang ganda ng buwan ngayon.",
+"月亮 낭만 마무리": "Romantikong pagtatapos sa 月亮 (buwan)",
+"가족 ①": "Pamilya ①"
 }

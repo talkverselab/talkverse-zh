@@ -1,6 +1,4 @@
 {
-"(양사) 항목·가지": "item (measure word)",
-"~중 하나": "one of",
 "항목·프로젝트": "project",
 "혼자인·홀수의": "single · odd (number)",
 "아니다·비~(부정 접두어)": "not · non- (prefix)",
@@ -348,5 +346,7 @@
 "지나치다·과분하다": "excessive · overdo",
 "빽빽하다·비밀스럽다": "dense · secret",
 "오히려·도리어": "on the contrary · instead",
-"거리·길": "street"
+"거리·길": "street",
+"훈련하다·양성하다": "train · training",
+"혼자·홀로": "alone · by oneself"
 }

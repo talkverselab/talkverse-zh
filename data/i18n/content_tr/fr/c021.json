@@ -1,10 +1,4 @@
 {
-"단숨에": "d'une traite · d'un seul souffle",
-"확립하다": "établir · instaurer",
-"술고래·주정뱅이": "ivrogne · grand buveur",
-"북극": "pôle Nord",
-"섣달그믐": "réveillon du Nouvel An lunaire",
-"박람회": "exposition universelle · foire",
 "처벌·징계하다": "sanctionner · punir",
 "장수하다·오래 살다": "vivre longtemps · longévité",
 "연이어·계속해서": "coup sur coup · d'affilée",
@@ -195,7 +189,7 @@
 "저는 Mark입니다, 당신은요?": "Moi, c'est Mark, et toi?",
 "어기조사 呢 (되묻기)": "particule modale 呢 (renvoyer la question)",
 "저는 샤오리예요, Lily라고 불러도 돼요.": "Moi, c'est Xiao Li, tu peux aussi m'appeler Lily.",
-"자기소개 + 也…可以. Lily↔小丽 hook": "se présenter + 也…可以. hook Lily↔Xiao Li",
+"자기소개 + 也…可以 (~해도 된다). 영어 이름 Lily 와 중국 이름 小丽": "Se présenter + 也…可以 (ça va de ...). Prénom anglais Lily et nom chinois 小丽",
 "알고 지내고 싶어요, 괜찮을까요?": "J'aimerais faire ta connaissance, ça te va?",
 "想 의지 + 吗 의문": "想 (envie) + 吗 (question)",
 "좋아요, 어느 나라 사람이에요?": "Avec plaisir, tu viens de quel pays?",
@@ -243,7 +237,7 @@
 "차오양구요, 당신은요?": "Dans le quartier de Chaoyang, et toi?",
 "在 위치 + 呢 되묻기": "在 (lieu) + 呢 (renvoyer la question)",
 "사실 회사에서 베이징으로 보내서 지금 여기서 일해요, 저도 차오양 살아요!": "En fait, c'est mon entreprise qui m'a envoyé travailler à Pékin, et moi aussi j'habite à Chaoyang!",
-"其实 + 让 사역 — 서울 본사·베이징 파견 설정. ep1#7 '不过……' 복선 회수, hook:near 유지, ep5#9 '回韩国工作'와 자연 연결": "其实 + 让 (causatif) — cadre : siège à Séoul, envoi à Pékin. Reprend le « 不过…… » annoncé à l'ép. 1 n° 7, garde le hook:near, se raccorde naturellement au « 回韩国工作 » de l'ép. 5 n° 9",
+"其实(사실은) + 让(~하게 하다) 사역 — 「회사가 나를 베이징으로 출근하게 했다」": "其实 (en fait) + 让 (faire faire) causatif — « L'entreprise m'a fait venir travailler à Pékin »",
 "진짜 신기하다, 인연인가 봐요?": "Quelle coïncidence, c'est le destin?",
 "真巧 + 어기조사 吧 (추측)": "真巧 + particule modale 吧 (supposition)",
 "인연이죠! 그럼 우리 한번 만날까요?": "C'est le destin! Alors, on se voit?",
@@ -348,5 +342,11 @@
 "买单 (계산) + 请客 (한턱내다)": "买单 (payer l'addition) + 请客 (offrir un repas)",
 "약속한 거예요, 다음엔 제가 살게요.": "C'est promis, la prochaine fois, c'est moi qui invite.",
 "说好了 (약속했다) + 下次": "说好了 (c'est promis) + 下次",
-"다음이요? 그럼 다음이 있다는 거네요!": "La prochaine fois? Alors il y aura une prochaine fois!"
+"다음이요? 그럼 다음이 있다는 거네요!": "La prochaine fois? Alors il y aura une prochaine fois!",
+"还有 (또 있다) 재치": "还有 (il y a encore) — trait d'esprit",
+"배불러요? 우리 좀 걸어요.": "Tu as bien mangé? On va se promener un peu.",
+"吃饱了 + 走走 (동사 중첩)": "吃饱了 + 走走 (redoublement du verbe)",
+"좋아요, 오늘 달이 진짜 예쁘네요.": "D'accord, la lune est vraiment belle ce soir.",
+"月亮 낭만 마무리": "月亮 : fin romantique",
+"가족 ①": "Famille ①"
 }

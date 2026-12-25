@@ -1,6 +1,4 @@
 {
-"상세하다·자세하다": "dettagliato",
-"단서·실마리": "indizio · filo",
 "냄새나다·구리다": "puzzolente",
 "위법하다·불법이다": "illegale · violare la legge",
 "5급 05 (201~250)": "Livello 5 · 05 (201~250)",
@@ -36,7 +34,6 @@
 "보답하다·보상": "ricompensa · ricambiare",
 "드러내다·보여주다": "mostrare · far vedere",
 "단계·부분": "fase · anello (di una catena)",
-"식당": "ristorante",
 "위반하다": "violare · trasgredire",
 "활력·생기": "vitalità",
 "위탁하다·맡기다": "incaricare · affidare",
@@ -132,7 +129,7 @@
 "뽑다·빼다": "estrarre · tirare fuori",
 "찾다·구하다": "cercare · ricercare",
 "장식하다·꾸미다": "decorare · adornare",
-"샤브샤브 탕(국물류)": "pentola · hot pot",
+"솥·냄비": "pentola · wok",
 "로비": "atrio · hall",
 "못생기다·추하다": "brutto",
 "인내심·참을성": "pazienza",
@@ -167,7 +164,6 @@
 "성격·성질": "carattere · umore",
 "오르다·상승하다": "salire · aumentare (di livello)",
 "(양사) 톤": "(classificatore) tonnellata",
-"엄호 (부수)": "radicale «tettoia» (广)",
 "상황·정황": "situazione · circostanze",
 "기숙사": "dormitorio",
 "합병하다·합치다": "fondere · unire",
@@ -193,7 +189,6 @@
 "불리하다": "sfavorevole",
 "새다·빠뜨리다": "perdere · colare",
 "지금·이 순간": "in questo momento · adesso",
-"칸 (군주 칭호)": "khan (titolo sovrano)",
 "앞으로": "in avanti",
 "장면·광경": "scena · situazione",
 "갑자기·순식간에": "all'improvviso · in un colpo solo",
@@ -348,5 +343,10 @@
 "현재의·기존의": "esistente · attuale",
 "감자": "patata",
 "시범을 보이다·본보기": "dare l'esempio · modello",
-"엄격하다·엄하다": "severo · rigoroso"
+"엄격하다·엄하다": "severo · rigoroso",
+"전시하다·전시회": "esporre · mostra",
+"처벌하다": "punire",
+"운행하다·주행하다": "circolare · viaggiare (di veicoli)",
+"거실": "soggiorno",
+"음식·식생활": "alimentazione · cibo"
 }

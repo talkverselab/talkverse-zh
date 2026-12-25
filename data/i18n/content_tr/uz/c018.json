@@ -1,6 +1,4 @@
 {
-"연구제작하다·개발하다": "ishlab chiqmoq · yaratmoq",
-"돌리다·회전하다": "aylantirmoq · aylanmoq",
 "유달리·특별히": "alohida · o‘ta",
 "뗄 수 없다·필수적이다": "ajratib bo‘lmaydi · zarur",
 "~로 분류되다": "... deb ro‘yxatga kiritmoq",
@@ -9,7 +7,7 @@
 "4급 17 (801~850)": "(4-daraja · 17 (801~850))",
 "흔들리다·동요하다": "tebranmoq · ikkilanmoq",
 "체조": "gimnastika",
-"아저씨·거만한 사람": "amaki (hurmat bilan) · takabbur odam",
+"할아버지(어르신)·큰아버지": "bobo (keksa erkakka hurmat bilan murojaat) · amaki (otaning akasi)",
 "간식·군것질": "yengil tamaddi",
 "접시": "likop",
 "칭찬하다·표창하다": "maqtamoq · taqdirlamoq",
@@ -319,7 +317,7 @@
 "물다": "tishlamoq",
 "소재지·위치": "joylashgan joy",
 "대출(하다)": "kredit",
-"끼다": "ozg‘in · tor",
+"마르다·여위다": "oriq · ozg‘in",
 "자물쇠·잠그다": "qulf · qulflamoq",
 "해치다·해로움": "zarar yetkazmoq · zarar",
 "세우다·서다": "tikka turmoq · o‘rnatmoq",
@@ -348,5 +346,7 @@
 "한마디로": "bir og‘iz so‘z bilan",
 "자살하다": "o‘zini o‘ldirmoq",
 "책임자": "mas’ul shaxs",
-"꽂다·끼우다": "tiqmoq · qadamoq"
+"꽂다·끼우다": "tiqmoq · qadamoq",
+"상세하다·자세하다": "batafsil",
+"단서·실마리": "iz · ishora"
 }
