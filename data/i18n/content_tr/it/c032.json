@@ -1,5 +1,4 @@
 {
-"작은 동물: 一只猫, 一只狗": "Animali piccoli: 一只猫, 一只狗",
 "명·개": "classificatore per persone e cose",
 "사람과 그 밖의 많은 것: 一个人, 一个朋友": "Persone e molte altre cose: 一个人, 一个朋友",
 "사장님, 이 책(这个书) 주세요.": "Scusi, vorrei questo libro (这个书).",
@@ -348,5 +347,6 @@
 "나 먼저 밥 먹을게! 넌 뭐 먹을래?": "Intanto mangio io! Tu cosa vuoi mangiare?",
 "네가 얌전히 기다리는 거.": "Che tu aspetti da bravo.",
 "乖乖 = 얌전히": "乖乖 = da bravo",
-"기차 출발 오 분 전": "Cinque minuti alla partenza del treno"
+"기차 출발 오 분 전": "Cinque minuti alla partenza del treno",
+"기차가 곧 떠나는데 학습자는 아직 역에서 뛰고 있고, 먼저 탄 丽丽가 재촉한다.": "Il treno sta per partire ma tu stai ancora correndo in stazione, e Li Li, già salita, ti mette fretta."
 }

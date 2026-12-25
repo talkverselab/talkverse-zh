@@ -1,5 +1,4 @@
 {
-"문말 没 = ~했어 안 했어?": "Satzfinales 没 = „... schon ... oder nicht?“",
 "동사 중복 = 다급하거나 건성인 대답": "Verbverdopplung = hastige oder beiläufige Antwort",
 "还没…呢 = 아직 ~하지 않았다": "还没…呢 = noch nicht ...",
 "刚 = 방금 막": "刚 = gerade eben",
@@ -348,5 +347,6 @@
 "그럼 결제 기록이 있어요. 보세요, 어제 오후 세 시, 바로 이 가게예요.": "Dann habe ich einen Zahlungsnachweis. Sehen Sie, gestern Nachmittag um drei Uhr, genau in Ihrem Laden.",
 "이게 있으면 쉽죠. 특수한 경우에 해당해요. 잠시만요, 조회해 볼게요.": "Damit ist es einfach, das ist ein Sonderfall. Einen Moment bitte, ich prüfe das.",
 "다행이다. 정말 번거롭게 해 드리네요.": "Zum Glück. Ich mache Ihnen wirklich Umstände.",
-"찾았어요. 그런데 한 치수 큰 검은색은 지금 물건이 없고 회색만 있어요.": "Gefunden. Aber die schwarze Nummer größer ist momentan nicht auf Lager, es gibt nur noch Grau."
+"찾았어요. 그런데 한 치수 큰 검은색은 지금 물건이 없고 회색만 있어요.": "Gefunden. Aber die schwarze Nummer größer ist momentan nicht auf Lager, es gibt nur noch Grau.",
+"어떻게 이럴 수가. 그럼 언제쯤 물건이 들어와요?": "Wie kann das sein. Wann kommt dann wieder Ware?"
 }

@@ -21,8 +21,8 @@ A|你好，我的卡盖满了。|Nǐ hǎo, wǒ de kǎ gài mǎn le.|안녕하세
 B|我看看。一、二、三、四、五、六、七、八、九、十！十个章，送您一杯。|Wǒ kànkan. Yī, èr, sān, sì, wǔ, liù, qī, bā, jiǔ, shí! Shí ge zhāng, sòng nín yì bēi.|볼게요. 하나, 둘, 셋, 넷, 다섯, 여섯, 일곱, 여덟, 아홉, 열! 도장 열 개네요. 한 잔 드릴게요.|Let me see. One, two, three, four, five, six, seven, eight, nine, ten! Ten stamps. One drink is on us.|cheerful
 A|哇，谢谢！那我要一杯草莓汁。|Wā, xièxie! Nà wǒ yào yì bēi cǎoméi zhī.|와, 감사합니다! 그럼 딸기 주스 한 잔 주세요.|Wow, thanks! Then I'll have a strawberry juice.|cheerful
 B|可以帮您积分，您的手机号是多少？|Kěyǐ bāng nín jīfēn, nín de shǒujī hào shì duōshao?|적립해 드릴게요. 휴대폰 번호가 어떻게 되세요?|I can add your points. What's your phone number?|neutral
-A|幺三八，幺二三四，五六七八。|Yāo sān bā, yāo èr sān sì, wǔ liù qī bā.|138, 1234, 5678이에요.|138-1234-5678.|neutral
-B|好了。我的号码也给你：幺八六，八七六五，四三二幺。|Hǎo le. Wǒ de hàomǎ yě gěi nǐ: yāo bā liù, bā qī liù wǔ, sì sān èr yāo.|됐어요. 제 번호도 줄게요. 186, 8765, 4321.|Done. Here's my number, too: 186-8765-4321.|shy
+A|幺三八，二六零九，五七……|Yāo sān bā, èr liù líng jiǔ, wǔ qī…|138, 2609, 57…|138-2609-57…|neutral
+B|查到了。我的号码也给你：幺八六，四七三零，九二……后面的，等会儿告诉你。|Chádào le. Wǒ de hàomǎ yě gěi nǐ: yāo bā liù, sì qī sān líng, jiǔ èr… Hòumiàn de, děng huìr gàosu nǐ.|찾았어요. 제 번호도 줄게요. 186, 4730, 92… 나머지는 이따 알려 줄게요.|Found you. Here's my number, too: 186-4730-92… I'll tell you the rest later.|shy
 A|啊？真的吗？|Á? Zhēn de ma?|네? 정말요?|Huh? Really?|surprised
 B|嗯。我十分钟后下班。|Ǹg. Wǒ shí fēnzhōng hòu xiàbān.|네. 저 십 분 뒤에 퇴근해요.|Yeah. I get off in ten minutes.|shy'''),
  dict(id='tv_02', title='시간 읽기 필수 다이얼로그 · 오 분만!', scene='저녁, 카페 앞에서 친구 小杰를 기다리는 학습자. 메시지로 주고받는다.', register='chat',

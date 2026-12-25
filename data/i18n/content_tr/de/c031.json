@@ -213,8 +213,7 @@
 "볼게요. 하나, 둘, 셋, 넷, 다섯, 여섯, 일곱, 여덟, 아홉, 열! 도장 열 개네요. 한 잔 드릴게요.": "Ich schaue mal. Eins, zwei, drei, vier, fünf, sechs, sieben, acht, neun, zehn! Zehn Stempel, Sie bekommen eine Tasse gratis.",
 "와, 감사합니다! 그럼 딸기 주스 한 잔 주세요.": "Wow, danke! Dann möchte ich einen Erdbeersaft.",
 "적립해 드릴게요. 휴대폰 번호가 어떻게 되세요?": "Ich kann Ihnen Punkte gutschreiben. Wie ist Ihre Handynummer?",
-"138, 1234, 5678이에요.": "138, 1234, 5678.",
-"됐어요. 제 번호도 줄게요. 186, 8765, 4321.": "Fertig. Ich gebe dir auch meine Nummer: 186, 8765, 4321.",
+"찾았어요. 제 번호도 줄게요. 186, 4730, 92… 나머지는 이따 알려 줄게요.": "Ich hab's gefunden. Meine Nummer gebe ich Ihnen auch: 186, 4730, 92 … Den Rest sage ich Ihnen später.",
 "네? 정말요?": "Was? Wirklich?",
 "네. 저 십 분 뒤에 퇴근해요.": "Ja. Ich habe in zehn Minuten Feierabend.",
 "시간 읽기 필수 다이얼로그 · 오 분만!": "Dialog zur Uhrzeit · Nur fünf Minuten!",
@@ -348,5 +347,6 @@
 "길고 가는 것: 一条裤子": "Für Langes und Schmales: 一条裤子",
 "장·개": "Zählwort für flache Dinge",
 "넓고 평평한 것: 一张桌子, 一张票": "Für Breites und Flaches: 一张桌子, 一张票",
-"마리": "Zählwort für Tiere"
+"마리": "Zählwort für Tiere",
+"작은 동물: 一只猫, 一只狗": "Für kleine Tiere: 一只猫, 一只狗"
 }

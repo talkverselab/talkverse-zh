@@ -213,8 +213,7 @@
 "볼게요. 하나, 둘, 셋, 넷, 다섯, 여섯, 일곱, 여덟, 아홉, 열! 도장 열 개네요. 한 잔 드릴게요.": "Ko‘ray-chi. Bir, ikki, uch, to‘rt, besh, olti, yetti, sakkiz, to‘qqiz, o‘n! O‘nta muhr, sizga bir stakan sovg‘a.",
 "와, 감사합니다! 그럼 딸기 주스 한 잔 주세요.": "Voy, rahmat! Unda bitta qulupnay sharbati bering.",
 "적립해 드릴게요. 휴대폰 번호가 어떻게 되세요?": "Ball yozib qo‘yaman. Telefon raqamingiz nechchi?",
-"138, 1234, 5678이에요.": "138, 1234, 5678.",
-"됐어요. 제 번호도 줄게요. 186, 8765, 4321.": "Bo‘ldi. Men ham raqamimni beraman: 186, 8765, 4321.",
+"찾았어요. 제 번호도 줄게요. 186, 4730, 92… 나머지는 이따 알려 줄게요.": "Topdim. Men ham raqamimni beraman: 186, 4730, 92… Qolganini birozdan keyin aytaman.",
 "네? 정말요?": "A? Rostdanmi?",
 "네. 저 십 분 뒤에 퇴근해요.": "Ha. O‘n daqiqadan keyin ishdan chiqaman.",
 "시간 읽기 필수 다이얼로그 · 오 분만!": "Vaqtni aytish uchun asosiy dialog · Besh daqiqa!",
@@ -348,5 +347,6 @@
 "길고 가는 것: 一条裤子": "Uzun va ingichka narsalar: 一条裤子",
 "장·개": "varaq · dona",
 "넓고 평평한 것: 一张桌子, 一张票": "Keng va yassi narsalar: 一张桌子, 一张票",
-"마리": "bosh (hayvon)"
+"마리": "bosh (hayvon)",
+"작은 동물: 一只猫, 一只狗": "Kichik hayvonlar: 一只猫, 一只狗"
 }

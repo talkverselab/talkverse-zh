@@ -1,5 +1,4 @@
 {
-"문말 没 = ~했어 안 했어?": "没 en fin de phrase = « déjà fait ou pas? »",
 "동사 중복 = 다급하거나 건성인 대답": "Redoublement du verbe = réponse pressée ou distraite",
 "还没…呢 = 아직 ~하지 않았다": "还没…呢 = pas encore…",
 "刚 = 방금 막": "刚 = tout juste",
@@ -348,5 +347,6 @@
 "그럼 결제 기록이 있어요. 보세요, 어제 오후 세 시, 바로 이 가게예요.": "Alors il y a une trace du paiement. Regardez, hier à 15 h, dans ce magasin même.",
 "이게 있으면 쉽죠. 특수한 경우에 해당해요. 잠시만요, 조회해 볼게요.": "Avec ça, c'est facile. C'est un cas particulier. Un instant, je vais vérifier.",
 "다행이다. 정말 번거롭게 해 드리네요.": "Ouf. Je suis vraiment désolé(e) de vous donner du mal.",
-"찾았어요. 그런데 한 치수 큰 검은색은 지금 물건이 없고 회색만 있어요.": "Je l'ai trouvé. Mais la taille au-dessus en noir n'est plus en stock, il n'y a que du gris."
+"찾았어요. 그런데 한 치수 큰 검은색은 지금 물건이 없고 회색만 있어요.": "Je l'ai trouvé. Mais la taille au-dessus en noir n'est plus en stock, il n'y a que du gris.",
+"어떻게 이럴 수가. 그럼 언제쯤 물건이 들어와요?": "Ce n'est pas possible. Et quand est-ce que ça arrive en stock?"
 }

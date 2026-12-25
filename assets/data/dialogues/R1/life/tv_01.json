@@ -415,26 +415,31 @@
   {
    "num": 11,
    "speaker": "A",
-   "zh": "幺三八，幺二三四，五六七八。",
-   "pinyin": "Yāo sān bā, yāo èr sān sì, wǔ liù qī bā.",
-   "ko": "138, 1234, 5678이에요.",
-   "en": "138-1234-5678.",
+   "zh": "幺三八，二六零九，五七……",
+   "pinyin": "Yāo sān bā, èr liù líng jiǔ, wǔ qī…",
+   "ko": "138, 2609, 57…",
+   "en": "138-2609-57…",
    "emotion": "neutral",
    "lemmas": []
   },
   {
    "num": 12,
    "speaker": "B",
-   "zh": "好了。我的号码也给你：幺八六，八七六五，四三二幺。",
-   "pinyin": "Hǎo le. Wǒ de hàomǎ yě gěi nǐ: yāo bā liù, bā qī liù wǔ, sì sān èr yāo.",
-   "ko": "됐어요. 제 번호도 줄게요. 186, 8765, 4321.",
-   "en": "Done. Here's my number, too: 186-8765-4321.",
+   "zh": "查到了。我的号码也给你：幺八六，四七三零，九二……后面的，等会儿告诉你。",
+   "pinyin": "Chádào le. Wǒ de hàomǎ yě gěi nǐ: yāo bā liù, sì qī sān líng, jiǔ èr… Hòumiàn de, děng huìr gàosu nǐ.",
+   "ko": "찾았어요. 제 번호도 줄게요. 186, 4730, 92… 나머지는 이따 알려 줄게요.",
+   "en": "Found you. Here's my number, too: 186-4730-92… I'll tell you the rest later.",
    "emotion": "shy",
    "lemmas": [
     [
-     "好",
-     "好",
-     "hǎo"
+     "查",
+     "查",
+     "chá"
+    ],
+    [
+     "到",
+     "到",
+     "dào"
     ],
     [
      "号码",
@@ -445,6 +450,21 @@
      "也",
      "也",
      "yě"
+    ],
+    [
+     "后面",
+     "后面",
+     "hòu miàn"
+    ],
+    [
+     "等会儿",
+     "等会儿",
+     "děng huì er"
+    ],
+    [
+     "告诉",
+     "告诉",
+     "gào sù"
     ]
    ]
   },

@@ -213,8 +213,7 @@
 "볼게요. 하나, 둘, 셋, 넷, 다섯, 여섯, 일곱, 여덟, 아홉, 열! 도장 열 개네요. 한 잔 드릴게요.": "Titingnan ko po. Isa, dalawa, tatlo, apat, lima, anim, pito, walo, siyam, sampu! Sampung tatak, may libre kayong isang tasa.",
 "와, 감사합니다! 그럼 딸기 주스 한 잔 주세요.": "Wow, salamat! Kung gayon, isang strawberry juice.",
 "적립해 드릴게요. 휴대폰 번호가 어떻게 되세요?": "Puwede ko po kayong bigyan ng points. Ano po ang cellphone number ninyo?",
-"138, 1234, 5678이에요.": "138, 1234, 5678.",
-"됐어요. 제 번호도 줄게요. 186, 8765, 4321.": "Ayan, tapos na. Ibibigay ko rin ang number ko: 186, 8765, 4321.",
+"찾았어요. 제 번호도 줄게요. 186, 4730, 92… 나머지는 이따 알려 줄게요.": "Nahanap ko na po. Ibibigay ko rin po sa inyo ang number ko: 186, 4730, 92… Yung natitira, mamaya ko na po sasabihin.",
 "네? 정말요?": "Ha? Talaga?",
 "네. 저 십 분 뒤에 퇴근해요.": "Oo. Labas ko na sa trabaho pagkalipas ng sampung minuto.",
 "시간 읽기 필수 다이얼로그 · 오 분만!": "Mahalagang diyalogo sa pagbasa ng oras · Limang minuto na lang!",
@@ -348,5 +347,6 @@
 "길고 가는 것: 一条裤子": "Mahaba at makitid na bagay: 一条裤子",
 "장·개": "panukat sa mga patag na bagay · piraso",
 "넓고 평평한 것: 一张桌子, 一张票": "Malapad at patag na bagay: 一张桌子, 一张票",
-"마리": "panukat sa mga hayop"
+"마리": "panukat sa mga hayop",
+"작은 동물: 一只猫, 一只狗": "Maliliit na hayop: 一只猫, 一只狗"
 }

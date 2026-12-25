@@ -1,5 +1,4 @@
 {
-"작은 동물: 一只猫, 一只狗": "Kichik hayvonlar: 一只猫, 一只狗",
 "명·개": "nafar · dona",
 "사람과 그 밖의 많은 것: 一个人, 一个朋友": "Odamlar va boshqa koʻp narsalar: 一个人, 一个朋友",
 "사장님, 이 책(这个书) 주세요.": "Xoʻjayin, menga bu kitobni (这个书) bering.",
@@ -348,5 +347,6 @@
 "나 먼저 밥 먹을게! 넌 뭐 먹을래?": "Men avval ovqatlanaman! Sen nima yeysan?",
 "네가 얌전히 기다리는 거.": "Sen meni tinch kutishing kerak.",
 "乖乖 = 얌전히": "乖乖 = tinchgina",
-"기차 출발 오 분 전": "Poyezd jo‘nashiga besh daqiqa qoldi"
+"기차 출발 오 분 전": "Poyezd jo‘nashiga besh daqiqa qoldi",
+"기차가 곧 떠나는데 학습자는 아직 역에서 뛰고 있고, 먼저 탄 丽丽가 재촉한다.": "Poyezd tez orada ketadi, sen hali vokzalda yugurib yuribsan, avval chiqqan Li Li esa shoshiltiradi."
 }

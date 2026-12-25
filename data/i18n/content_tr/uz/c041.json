@@ -1,5 +1,4 @@
 {
-"一件事=한 가지 일, 要=해야 하다": "一件事 = bitta ish, 要 = ... kerak",
 "都告诉=전부 알려주다": "都告诉 = hammasini aytmoq",
 "누가 너 어떤 여자랑 있는 거 봤대.": "Birov seni qandaydir qiz bilan ko‘ribdi.",
 "有人看见=누군가 보다": "有人看见 = kimdir ko‘rdi",
@@ -348,5 +347,6 @@
 "百|백": "yuz",
 "白天|낮": "kunduz",
 "面包|빵": "non",
-"杯子|컵": "piyola"
+"杯子|컵": "piyola",
+"中文|중국어": "xitoy tili"
 }

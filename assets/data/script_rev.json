@@ -76,7 +76,7 @@
 "dialogues/R1/life/r1_life_n29.json": "c337862c6d1a",
 "dialogues/R1/life/r1_life_n30.json": "fd654eaddaed",
 "dialogues/R1/life/r1_life_n31.json": "8f887e36d15d",
-"dialogues/R1/life/tv_01.json": "4ecbf54d2d8e",
+"dialogues/R1/life/tv_01.json": "9740b4ecc453",
 "dialogues/R1/life/tv_02.json": "3786075bdc9d",
 "dialogues/R1/life/tv_03.json": "130fd6cb4e97",
 "dialogues/R1/life/tv_04.json": "7230072f0d91",
@@ -370,5 +370,5 @@
 "sentences/zh_l0_sentences.json": "e9d1c1059256",
 "topics/topics_zh.json": "6ad5866ec92d"
 },
-"rev": 36
+"rev": 37
 }

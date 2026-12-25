@@ -1,5 +1,4 @@
 {
-"문말 没 = ~했어 안 했어?": "Gap oxiridagi 没 = ... qildingmi, qilmadingmi?",
 "동사 중복 = 다급하거나 건성인 대답": "Fe’l takrori = shoshilinch yoki yuzaki javob",
 "还没…呢 = 아직 ~하지 않았다": "还没…呢 = hali ... madi",
 "刚 = 방금 막": "刚 = hozirgina",
@@ -348,5 +347,6 @@
 "그럼 결제 기록이 있어요. 보세요, 어제 오후 세 시, 바로 이 가게예요.": "Unda menda to‘lov yozuvi bor. Qarang, kecha tushdan keyin soat uch, aynan sizning do‘koningizda.",
 "이게 있으면 쉽죠. 특수한 경우에 해당해요. 잠시만요, 조회해 볼게요.": "Buning bo‘lsa oson bo‘ladi, bu maxsus holatga kiradi. Bir daqiqa kutib turing, tekshirib ko‘ray.",
 "다행이다. 정말 번거롭게 해 드리네요.": "Yaxshi bo‘ldi. Sizni rostdan ovora qildim.",
-"찾았어요. 그런데 한 치수 큰 검은색은 지금 물건이 없고 회색만 있어요.": "Topdim. Lekin bir o‘lcham kattasining qora rangi hozir yo‘q, faqat kulrangi bor."
+"찾았어요. 그런데 한 치수 큰 검은색은 지금 물건이 없고 회색만 있어요.": "Topdim. Lekin bir o‘lcham kattasining qora rangi hozir yo‘q, faqat kulrangi bor.",
+"어떻게 이럴 수가. 그럼 언제쯤 물건이 들어와요?": "Qanday bunday bo‘ldi. Unda qachon tovar keladi?"
 }
