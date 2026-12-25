@@ -2,10 +2,11 @@ import 'dart:async';
 import 'dart:convert';
 import 'dart:io';
 
-import 'package:flutter/foundation.dart' show debugPrint;
+import 'package:flutter/foundation.dart' show debugPrint, visibleForTesting;
 import '../core/prefs.dart';
 
 import 'content_sync.dart';
+import 'dialogue_service.dart' show Lemma;
 import 'learner_prefs.dart';
 
 /// 단어 그림(talkverse.uk 공용 그림 저장소) — 일본어앱 `art_service.dart` 를 옮김(2026-11-02).
@@ -26,17 +27,15 @@ class ArtService {
 
   String _base = '';
   final Map<String, String> _byWord = {}; // word → key_512
-  final Map<int, String> _byRank = {}; // rank → key_512
   final Map<String, int> _rankByWord = {}; // word → rank
   Future<void>? _loading;
   bool get isLoaded => _byWord.isNotEmpty;
 
-  /// 단어(표제어) 또는 빈도 순위로 512px 그림 주소. 없으면 null.
-  Future<String?> urlFor(String word, {int? rank}) async {
+  /// 단어(표제어)로 512px 그림 주소 — 낱말이 꼭 같을 때만. 없으면 null.
+  /// 순위로는 찾지 않는다 — 그림 목록과 단어표의 순위가 어긋나면 남의 그림이 붙는다(2026-12-26).
+  Future<String?> urlFor(String word) async {
     await _ensure();
-    final key = _byWord[word] ?? (rank != null ? _byRank[rank] : null);
-    if (key == null || _base.isEmpty) return null;
-    return _base.endsWith('/') ? '$_base$key' : '$_base/$key';
+    return urlForSync(word);
   }
 
   /// 이 한자를 품은 단어의 그림(한자 팝업용): 빈도 순위가 가장 높은 단어 하나. 없으면 null.
@@ -58,23 +57,76 @@ class ArtService {
     return MapEntry(bestWord, _base.endsWith('/') ? '$_base$key' : '$_base/$key');
   }
 
-  /// 문장 안에 들어 있는 그림 단어(2자 이상) 중 가장 긴 것의 그림. 새 단어·핵심 표현에 그림이 없을 때의 보조.
-  Future<MapEntry<String, String>?> urlInText(String text) async {
+  /// 문장의 낱말 중 그림이 있는 가장 긴 것(2자 이상, 길이가 같으면 그림 목록 차례) — 새 단어·핵심 표현에 그림이 없을 때의 보조.
+  /// 쪼갠 낱말([lemmas])과 꼭 같을 때만 — 글자만 겹친 것(明天下班 속의 天下, 十一点 속의 一点)은 붙이지 않는다(2026-12-26).
+  Future<MapEntry<String, String>?> urlInText(String text, List<Lemma> lemmas) async {
     await _ensure();
     if (_base.isEmpty || text.isEmpty) return null;
+    final words = wordsIn(text, lemmas, _byWord.keys);
     String? best;
     for (final w in _byWord.keys) {
-      if (w.length < 2 || !text.contains(w)) continue;
-      if (best == null || w.length > best.length) best = w;
+      if (words.contains(w) && (best == null || w.length > best.length)) best = w;
     }
     if (best == null) return null;
     final key = _byWord[best]!;
     return MapEntry(best, _base.endsWith('/') ? '$_base$key' : '$_base/$key');
   }
 
+  static final _han = RegExp(r'[\u4e00-\u9fff]+');
+
+  /// 낱말 정보가 없는 토막에서 낱말 앞뒤에 붙어도 되는 글자(대명사·조사 등) — 谢谢你, 阿姨呢.
+  static final _light = RegExp(r'^[我你他她它您们的了吗呢啊吧啦嘛是就也又小这那]*$');
+
+  /// [text] 에 낱말로 들어 있는 것 — 쪼갠 낱말 하나, 이어진 낱말을 붙인 꼴(拿+铁), 사전형(五分钟 → 分钟),
+  /// 그리고 낱말 정보가 비어 있는 토막(대개 谢谢·可是 같은 말)이 [known] 의 낱말과 가벼운 글자로만 된 것.
+  @visibleForTesting
+  static Set<String> wordsIn(String text, List<Lemma> lemmas, Iterable<String> known) {
+    final parts = <String>[], gaps = <String>[];
+    void gap(String s) {
+      for (final m in _han.allMatches(s)) {
+        parts.add(m[0]!);
+        gaps.add(m[0]!);
+      }
+    }
+
+    var p = 0;
+    for (final l in lemmas) {
+      final i = l.surface.isEmpty ? -1 : text.indexOf(l.surface, p);
+      if (i < 0) continue;
+      gap(text.substring(p, i));
+      parts.add(l.surface);
+      p = i + l.surface.length;
+    }
+    gap(text.substring(p));
+
+    final out = <String>{for (final l in lemmas) if (l.base.isNotEmpty && text.contains(l.base)) l.base};
+    for (var i = 0; i < parts.length; i++) {
+      var w = '';
+      for (var j = i; j < parts.length && j < i + 4; j++) {
+        w += parts[j];
+        if (!text.contains(w)) break; // 사이에 문장 부호가 있다
+        out.add(w);
+      }
+    }
+    for (final g in gaps) {
+      for (final w in known) {
+        final k = w.length < 2 ? -1 : g.indexOf(w);
+        if (k >= 0 && _light.hasMatch(g.substring(0, k) + g.substring(k + w.length))) out.add(w);
+      }
+    }
+    return out..removeWhere((w) => w.length < 2);
+  }
+
+  /// 시험용 — 그림 목록을 바로 넣는다.
+  @visibleForTesting
+  void setForTest(String manifest) {
+    _apply(manifest);
+    _loading = Future.value();
+  }
+
   /// 로드 없이 즉시 조회(이미 받아 둔 경우만).
-  String? urlForSync(String word, {int? rank}) {
-    final key = _byWord[word] ?? (rank != null ? _byRank[rank] : null);
+  String? urlForSync(String word) {
+    final key = _byWord[word];
     if (key == null || _base.isEmpty) return null;
     return _base.endsWith('/') ? '$_base$key' : '$_base/$key';
   }
@@ -115,7 +167,6 @@ class ArtService {
       if (base.isEmpty || items.isEmpty) return false;
       _base = base;
       _byWord.clear();
-      _byRank.clear();
       _rankByWord.clear();
       for (final it in items) {
         final m = it as Map<String, dynamic>;
@@ -125,10 +176,7 @@ class ArtService {
         if (w != null && w.isNotEmpty) _byWord[w] = key;
         final r = m['rank'];
         final rank = r is int ? r : (r is String ? int.tryParse(r) : null);
-        if (rank != null) {
-          _byRank[rank] = key;
-          if (w != null && w.isNotEmpty) _rankByWord[w] = rank;
-        }
+        if (rank != null && w != null && w.isNotEmpty) _rankByWord[w] = rank;
       }
       return _byWord.isNotEmpty;
     } catch (e) {

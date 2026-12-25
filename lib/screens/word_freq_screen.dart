@@ -222,7 +222,7 @@ class _Tile extends StatelessWidget {
             ]),
             Expanded(
               child: FutureBuilder<String?>(
-                future: ArtService.instance.urlFor(w.word, rank: w.rank),
+                future: ArtService.instance.urlFor(w.word),
                 builder: (_, snap) {
                   final url = snap.data;
                   return Center(

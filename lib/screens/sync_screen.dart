@@ -27,6 +27,7 @@ enum _Step { checking, offline, ask, loading, failed, done }
 class _SyncScreenState extends State<SyncScreen> {
   final _sync = ContentSync.instance;
   bool _left = false;
+  int _run = 0; // 몇 번째 받기인가 — 멈춘 앞 받기가 늦게 끝나며 새 받기의 화면을 바꾸지 않게
   late _Step _step = _fromSettings ? _Step.checking : _Step.ask;
   bool get _fromSettings => widget.next == null;
   bool get _nothingLeft => _sync.remaining.pics + _sync.remaining.sounds == 0;
@@ -51,9 +52,10 @@ class _SyncScreenState extends State<SyncScreen> {
   }
 
   Future<void> _start() async {
+    final run = ++_run;
     setState(() => _step = _Step.loading);
     await _sync.download();
-    if (!mounted || _left) return;
+    if (!mounted || _left || run != _run) return;
     if (_step != _Step.loading) return setState(() {}); // 멈춘 뒤 — 남은 개수를 다시 그린다
     if (_nothingLeft && !_fromSettings) return _go();
     setState(() => _step = _nothingLeft ? _Step.done : _Step.failed);

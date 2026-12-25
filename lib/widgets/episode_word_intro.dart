@@ -56,7 +56,7 @@ class EpisodeWordIntro extends StatefulWidget {
       if (rk != null && rk > 0 && rk <= l0End) continue;
       String? url;
       try {
-        url = await ArtService.instance.urlFor(b, rank: rk);
+        url = await ArtService.instance.urlFor(b);
       } catch (_) {}
       final py = (h?.pinyin ?? '').isNotEmpty ? h!.pinyin! : (read[b] ?? '');
       out.add(IntroWord(b, py, ko, url));
