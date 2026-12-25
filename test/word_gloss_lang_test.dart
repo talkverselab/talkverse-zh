@@ -57,6 +57,10 @@ void main() {
         for (final l in ls) {
           if (!(t['zh'] as String).contains(l[0] as String)) bad.add('$id ${l[0]}');
         }
+        for (final g in (t['tags'] as List? ?? const []).cast<String>().where((g) => g.startsWith('expr:'))) {
+          final cut = RegExp(r'[?？!！〜~…]');
+          if (!(t['zh'] as String).replaceAll(cut, '').contains(g.substring(5).replaceAll(cut, ''))) bad.add('$id $g');
+        }
         final x = fx[id];
         if (x != null && x['zh'] == t['zh'] && jsonEncode(x['lemmas']) != jsonEncode(ls)) bad.add('$id 손질과 다름');
       }

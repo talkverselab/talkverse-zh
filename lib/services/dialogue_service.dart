@@ -81,7 +81,9 @@ class DialogueTurn {
   List<String> get pictureWords {
     final out = <String>[...newWords];
     for (final t in tags) {
-      if (t.startsWith('expr:')) out.add(t.substring(5).replaceAll(RegExp(r'[?？!！〜~…]'), ''));
+      if (!t.startsWith('expr:')) continue;
+      final w = t.substring(5).replaceAll(RegExp(r'[?？!！〜~…]'), '');
+      if (zh.replaceAll(RegExp(r'[?？!！〜~…]'), '').contains(w)) out.add(w); // 문장을 고친 뒤 남은 옛 표현의 그림은 안 붙인다(2026-12-26)
     }
     return out;
   }
