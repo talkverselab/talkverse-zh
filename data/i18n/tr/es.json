@@ -926,6 +926,20 @@
 "구독은 계정을 지워도 해지되지 않아요. 스토어(App Store · Google Play)에서 따로 해지해 주세요.": "Eliminar la cuenta no cancela la suscripción. Cancélala por separado en la tienda (App Store · Google Play).",
 "토크버스 필수 회화": "Diálogos esenciales de Talkverse",
 "필수": "Esencial",
-"언어를 골라 주세요": "Elige un idioma"
+"언어를 골라 주세요": "Elige un idioma",
+"미리 받아 두면 그림과 소리가 기다림 없이 바로 나와요.": "Si los descargas ahora, las imágenes y los audios aparecerán al instante, sin esperas.",
+"그림 {0}장 · 소리 {1}개 · 약 {2}MB": "Imágenes: {0} · Audios: {1} · aprox. {2} MB",
+"와이파이에서 받기를 권해요.": "Recomendamos descargar con wifi.",
+"「나중에」를 고르면 받지 않고 앱을 엽니다. 프로필의 설정에서 언제든 받을 수 있어요.": "Si eliges «Más tarde», la app se abrirá sin descargar nada. Puedes hacer la descarga cuando quieras en Ajustes, dentro de Perfil.",
+"목록을 불러오지 못했어요. 인터넷 연결을 확인해 주세요.": "No se pudo cargar la lista. Comprueba tu conexión a internet.",
+"그림과 소리를 모두 받았어요.": "Se han descargado todas las imágenes y los audios.",
+"그만 받기": "Detener la descarga",
+"그만 받고 앱 열기": "Detener la descarga y abrir la app",
+"{0}개를 받지 못했어요.": "No se pudieron descargar: {0}.",
+"다시 받기": "Volver a descargar",
+"앱 열기": "Abrir la app",
+"그림과 소리를 받는 중": "Descargando imágenes y audios",
+"그림과 소리 내려받기": "Descargar imágenes y audios",
+"아직 받지 않은 것을 이어 받아요": "Se descargará solo lo que falta"
 }
 }

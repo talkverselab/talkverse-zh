@@ -9,6 +9,7 @@ import 'font_licenses_screen.dart';
 import 'login_screen.dart';
 import 'paywall_screen.dart';
 import 'about_screen.dart';
+import 'sync_screen.dart';
 
 import '../core/pane.dart';
 import '../core/theme.dart';
@@ -18,6 +19,7 @@ import '../data/account.dart';
 import '../data/entitlement.dart';
 import '../data/purchase.dart';
 import '../widgets/legal_links.dart';
+import '../services/content_sync.dart';
 import '../services/ko_reading.dart';
 import '../services/learner_prefs.dart';
 import '../widgets/achievement_desk.dart';
@@ -40,6 +42,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
   void initState() {
     super.initState();
     KoReadingPrefs.show.addListener(_refresh);
+    ContentSync.instance.progress.addListener(_syncChanged);
     PackageInfo.fromPlatform().then((i) {
       if (mounted) setState(() => _version = '${i.version} (${i.buildNumber})');
     }).catchError((_) {});
@@ -48,11 +51,26 @@ class _ProfileScreenState extends State<ProfileScreen> {
   @override
   void dispose() {
     KoReadingPrefs.show.removeListener(_refresh);
+    ContentSync.instance.progress.removeListener(_syncChanged);
     super.dispose();
   }
 
   void _refresh() {
     if (mounted) setState(() {});
+  }
+
+  /// 내려받기가 끝나거나 멈췄을 때만 다시 그린다(받는 동안은 파일마다 알림이 온다).
+  void _syncChanged() {
+    if (!ContentSync.instance.progress.value.running) _refresh();
+  }
+
+  /// 내려받기 줄의 설명 — 남은 개수·크기. 목록을 아직 모르면(인터넷 없음 등) 안내만.
+  String get _syncSubtitle {
+    final p = ContentSync.instance.progress.value;
+    if (p.phase == 'done') return tr('그림과 소리를 모두 받았어요.');
+    final r = ContentSync.instance.remaining;
+    if (p.phase != 'download' || r.pics + r.sounds == 0) return tr('아직 받지 않은 것을 이어 받아요');
+    return trf('그림 {0}장 · 소리 {1}개 · 약 {2}MB', [r.pics, r.sounds, r.mb]);
   }
 
   Future<void> _editName() async {
@@ -171,6 +189,12 @@ class _ProfileScreenState extends State<ProfileScreen> {
             title: tr('읽기 보조(병음·독음)'),
             subtitle: KoReadingPrefs.show.value ? tr('표시 — 탭하면 숨김') : tr('숨김(기본) — 탭하면 표시'),
             onTap: () => KoReadingPrefs.toggleWithHint(context),
+          ),
+          _SettingItem(
+            icon: Icons.download_outlined,
+            title: tr('그림과 소리 내려받기'),
+            subtitle: _syncSubtitle,
+            onTap: () => openPane(context, (_) => const SyncScreen()),
           ),
         ],
       ),

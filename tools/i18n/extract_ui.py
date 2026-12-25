@@ -18,6 +18,9 @@ ROOT = Path(__file__).resolve().parents[2]
 HAN = re.compile('[가-힣]')
 CALL = re.compile(r"""\btrf?\(\s*(?:'((?:[^'\\\n]|\\.)*)'|"((?:[^"\\\n]|\\.)*)")""")
 
+# 지금 코드에는 없지만 이미 나간 빌드가 쓰는 문구 — 새 묶음을 받은 옛 앱에서 한국어로 비치지 않게 남긴다
+LEGACY = ['Wi-Fi 가 아니면 데이터 요금이 들 수 있어요.', '멈추고 앱 열기']  # 12-25 이전 내려받기 화면
+
 
 def unesc(s):
     return re.sub(r'\\(.)', lambda m: {'n': '\n', 't': '\t'}.get(m.group(1), m.group(1)), s)
@@ -35,6 +38,8 @@ def main():
             if HAN.search(k) and '$' not in k and k not in keys:
                 keys.append(k)
     used = set(keys)
+    keys += [k for k in LEGACY if k not in used]
+    used |= set(LEGACY)
     for k in builtin['en']:
         if k not in used and HAN.search(k):
             keys.append(k)
