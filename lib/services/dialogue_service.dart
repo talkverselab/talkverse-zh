@@ -296,11 +296,13 @@ class DialogueService {
     final prefs = await Prefs.getInstance();
     _level = prefs.getString(_prefLevel) ?? 'R1';
     _lastOpened = prefs.getString(_prefLast);
+    await ScriptSync.instance.init();
+    final before = ScriptSync.instance.rev;
     await _readAll();
     _loaded = true;
     // 서버에 더 새 원고가 있으면 뒤에서 받아 다시 읽는다(없거나 실패하면 그대로) — 2026-11-18, docs/CONTENT_SYNC.md 원고 받기
     unawaited(ScriptSync.instance.refresh().then((changed) async {
-      if (!changed) return;
+      if (!changed && ScriptSync.instance.rev == before) return; // 읽는 사이에 받기가 끝났을 수도 있다
       await _readAll();
       revision.value++;
     }));

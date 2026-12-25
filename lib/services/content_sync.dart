@@ -47,6 +47,9 @@ class ContentSync {
   static const _prefAudio = 'art_audio_manifest_v1';
   static const _concurrency = 6;
 
+  /// 켤 때 그림 목록을 기다리는 시간(전에는 10초).
+  static const startupWait = Duration(seconds: 5);
+
   final ValueNotifier<SyncProgress> progress = ValueNotifier(const SyncProgress('idle', 0, 0, false));
   Directory? _dir;
   final Map<String, String> _index = {}; // 키(?v 뺀 것) → v
@@ -94,8 +97,9 @@ class ContentSync {
 
   Future<bool> _fetchManifests(Prefs prefs) async {
     try {
-      final w = await _get(wordsManifestUrl);
-      final s = await _get(sceneManifestUrl);
+      // 셋을 함께 받는다(차례로 받으면 그만큼 시작이 늦다)
+      final audio = _get(audioManifestUrl).then<String?>((v) => v, onError: (Object _) => null);
+      final (w, s) = await (_get(wordsManifestUrl), _get(sceneManifestUrl)).wait;
       if (w == null || s == null) return false;
       _wanted.clear();
       final wj = json.decode(w) as Map<String, dynamic>;
@@ -108,7 +112,7 @@ class ContentSync {
       await prefs.setString(_prefScene, s);
       // 회화 음성(mp4) — 매니페스트가 없거나 실패해도 그림 동기화는 그대로
       try {
-        final a = await _get(audioManifestUrl);
+        final a = await audio;
         if (a != null && _applyAudio(a)) {
           await prefs.setString(_prefAudio, a);
         } else {
@@ -275,7 +279,7 @@ class ContentSync {
       req.headers.set(HttpHeaders.userAgentHeader, 'talkverse-zh/0.1');
       final res = await req.close().timeout(const Duration(seconds: 12));
       if (res.statusCode != 200) return null;
-      return await res.transform(utf8.decoder).join();
+      return await res.transform(utf8.decoder).join().timeout(const Duration(seconds: 30));
     } finally {
       client.close(force: true);
     }

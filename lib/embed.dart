@@ -1,6 +1,7 @@
 import 'screens/ui_lang_select_screen.dart';
 import 'dart:async';
 
+import 'package:flutter/foundation.dart' show ValueListenable;
 import 'package:flutter/material.dart';
 import 'package:package_info_plus/package_info_plus.dart';
 
@@ -15,6 +16,7 @@ import 'data/entitlement.dart';
 import 'data/purchase.dart';
 import 'review/review_service.dart';
 import 'review/review_ui.dart' show ReviewText;
+import 'screens/boot_screen.dart';
 import 'screens/main_screen.dart';
 import 'screens/sync_screen.dart';
 import 'services/achievement_service.dart';
@@ -42,7 +44,9 @@ export 'data/purchase.dart' show Purchase;
 
 late final AppDatabase appDb;
 bool _inited = false;
-bool _syncFirst = false;
+
+/// 켤 때 뒤에서 하는 일의 결과 — null 이면 아직 하는 중(시작 화면), 끝나면 내려받기 화면을 띄울지(2026-12-25).
+final ValueNotifier<bool?> _startup = ValueNotifier(null);
 
 /// 「다른 언어 배우기」 — 통합 앱이 넘긴 콜백(없으면 메뉴를 안 보인다).
 VoidCallback? switchLanguage;
@@ -62,7 +66,6 @@ Future<void> embedInit({bool standalone = false}) async {
       debugPrint('embedInit step failed: $e');
     }
   }
-  await step(() => SeedLoader(appDb).seedIfNeeded());
   await step(KoReadingPrefs.load);
   await step(AppLangPrefs.load);
   await step(ReviewService.instance.load); // 라이트너 복습 기록
@@ -101,20 +104,38 @@ Future<void> embedInit({bool standalone = false}) async {
     Plan('all_1y', 12, 79000, listKrw: 112900, bundle: true),
     Plan('all_life', 0, 329000, listKrw: 469000, bundle: true),
   ]));
+  // 시간이 걸리는 일은 기다리지 않는다 — 시작 화면을 먼저 그리고 뒤에서 한다(2026-12-25)
+  unawaited(_startupWork(step).then((sync) => _startup.value = sync));
+}
+
+/// 낱말 저장·서버 원고·그림 목록을 함께 한다. 하나가 실패하거나 늦어도 앱은 열린다. 돌려주는 값 = 내려받기 화면을 띄울지.
+Future<bool> _startupWork(Future<void> Function(Future<void> Function()) step) async {
   // 회화 원고는 켤 때마다 무조건 서버 판을 확인해 받는다 — 그림·음성 내려받기(선택·「나중에」)와 따로(사용자 지시 2026-11-17·18, 일본어앱과 같음).
   // 느린 망에서는 startupWait 까지만 기다리고 앱을 연다(받기는 뒤에서 이어지고, 끝나면 회화 목록을 다시 읽는다).
-  try {
-    await ScriptSync.instance.refresh().timeout(ScriptSync.startupWait);
-  } catch (_) {}
+  Future<void> script() async {
+    try {
+      await ScriptSync.instance.refresh().timeout(ScriptSync.startupWait);
+    } catch (_) {}
+  }
+
   // 그림(장면 컷·단어 그림)·회화 음성 기기 내려받기: 버전이 다르면 로딩 화면에서 받고 시작(2026-11-04). 태블릿(짧은 변 600 이상)은 큰 컷.
-  // 그림 목록을 끝없이 기다리지 않는다 — 10초가 넘으면 내려받기 화면 없이 연다(외부 리뷰 12-13)
-  _syncFirst = await ContentSync.instance.init(large: _isLargeScreen(), female: LearnerPrefs.isFemale).timeout(const Duration(seconds: 10), onTimeout: () => false).catchError((_) => false);
+  // 그림 목록이 startupWait 안에 안 오면 내려받기 화면 없이 연다 — 그림은 그때그때 네트워크로 보이고, 내려받기는 다음에 켤 때 묻는다.
+  Future<bool> art() async {
+    try {
+      return await ContentSync.instance.init(large: _isLargeScreen(), female: LearnerPrefs.isFemale).timeout(ContentSync.startupWait);
+    } catch (_) {
+      return false;
+    }
+  }
+
+  final (_, _, sync) = await (step(() => SeedLoader(appDb).seedIfNeeded()), script(), art()).wait;
   // 한자 공용 DB(발음부·외우는 방법·GIF·쓰기 범위) — 화면을 막지 않고 뒤에서 받는다.
   unawaited(
     SharedHanjaService.instance.syncIfStale().then((changed) {
       if (changed) HanziInfoService.instance.refreshShared();
     }),
   );
+  return sync;
 }
 
 bool _isLargeScreen() {
@@ -129,12 +150,13 @@ bool _isLargeScreen() {
 /// runApp 에 넘기는 위젯(통합 앱은 이 언어 화면으로). [onSwitchLanguage] 가 있으면 프로필 설정 맨 위에 「다른 언어 배우기」.
 Widget embedApp({VoidCallback? onSwitchLanguage}) {
   switchLanguage = onSwitchLanguage;
-  return ChineseUniverseApp(syncFirst: _syncFirst);
+  return ChineseUniverseApp(startup: _startup);
 }
 
 class ChineseUniverseApp extends StatelessWidget {
-  final bool syncFirst;
-  const ChineseUniverseApp({super.key, this.syncFirst = false});
+  /// 켤 때 할 일의 결과(null = 하는 중 → 시작 화면). 안 넘기면 바로 홈.
+  final ValueListenable<bool?>? startup;
+  const ChineseUniverseApp({super.key, this.startup});
 
   @override
   Widget build(BuildContext context) {
@@ -155,7 +177,16 @@ class ChineseUniverseApp extends StatelessWidget {
           builder: PlatformUi.clampTextScale,
           // 처음 켤 때: 내용 내려받기 → 화면 언어 고르기 → 홈(전 언어 공통 순서, 12-08). 언어를 고르면 앱이 그 언어로 다시 뜨는데
           // 내려받기 화면은 이미 지났으므로 바로 홈으로 간다.
-          home: syncFirst && !syncScreenPassed ? const SyncScreen(next: _LangGate()) : const _LangGate(),
+          home: startup == null
+              ? const _LangGate()
+              : ValueListenableBuilder<bool?>(
+                  valueListenable: startup!,
+                  builder: (_, sync, _) => sync == null
+                      ? const BootScreen()
+                      : sync && !syncScreenPassed
+                          ? const SyncScreen(next: _LangGate())
+                          : const _LangGate(),
+                ),
         );
       },
     );

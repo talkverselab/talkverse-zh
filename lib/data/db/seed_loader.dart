@@ -84,7 +84,7 @@ class SeedLoader {
       final Map<String, dynamic> data;
       try {
         final raw = await rootBundle
-            .loadString('assets/data/dialogues/north/$level.json');
+            .loadString(assetPath('assets/data/dialogues/north/$level.json'));
         data = json.decode(raw) as Map<String, dynamic>;
       } catch (_) {
         continue;
