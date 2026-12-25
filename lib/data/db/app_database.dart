@@ -104,6 +104,15 @@ class UserMemos extends Table {
   DateTimeColumn get createdAt => dateTime().withDefault(currentDateAndTime)();
 }
 
+/// 자료를 다시 채워도 바뀌지 않는 문장 이름(단계/편/턴 번호). turns.id 는 다시 채울 때마다 새로 매겨지므로 학습 기록의 열쇠로 쓰지 않는다.
+extension TurnKey on TurnRow {
+  // this 를 빼면 num 이 자료형 이름으로 읽힌다
+  String get key => '$level/$episodeId/${this.num}';
+
+  /// 말하기 연습 최고 단계(1~3)를 적는 Prefs 키.
+  String get speakBestKey => 'speak_best_$key';
+}
+
 // ─── Database ───────────────────────────────────────────────────────────────
 
 @DriftDatabase(tables: [
@@ -118,6 +127,9 @@ class UserMemos extends Table {
 ])
 class AppDatabase extends _$AppDatabase {
   AppDatabase() : super(_openConnection());
+
+  /// 시험용 — 메모리 DB 등을 바로 넘긴다.
+  AppDatabase.forTesting(super.e);
 
   @override
   int get schemaVersion => 1;

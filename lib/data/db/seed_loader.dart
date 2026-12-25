@@ -19,13 +19,17 @@ class SeedLoader {
 
   Future<void> seedIfNeeded() async {
     final prefs = await Prefs.getInstance();
+    await _moveSpeakBest(prefs); // 턴 id 가 새로 매겨지기 전에
     final bundled = await bundledVersion();
     if (prefs.getInt(_kDbVersion) == bundled) return;
 
-    await _seedHanzi();
-    await db.delete(db.words).go(); // 순위가 기본키라 덮어쓰기만으로는 빠진 단어가 남는다
-    await _seedWords();
-    await _seedTurns();
+    // 한 묶음 — 중간에 앱이 꺼지면 통째로 되돌아가 학습 기록이 남는다
+    await db.transaction(() async {
+      await _seedHanzi();
+      await db.delete(db.words).go(); // 순위가 기본키라 덮어쓰기만으로는 빠진 단어가 남는다
+      await _seedWords();
+      await _seedTurns();
+    });
 
     await prefs.setInt(_kDbVersion, bundled);
   }
@@ -114,10 +118,47 @@ class SeedLoader {
       }
     }
     if (batch.isNotEmpty) {
-      // 재시딩: 이전 버전 턴·진행 기록 제거 후 삽입 (turnId 재발급)
+      // 턴 id 가 새로 매겨지므로 학습 기록을 단계·편·턴 번호로 기억했다가 새 id 에 되붙인다
+      final saved = await _snapshotProgress();
       await db.delete(db.userProgress).go();
       await db.delete(db.turns).go();
       await db.batch((b) => b.insertAll(db.turns, batch));
+      await _restoreProgress(saved);
+    }
+  }
+
+  Future<Map<String, UserProgressRow>> _snapshotProgress() async {
+    final byId = {for (final t in await db.select(db.turns).get()) t.id: t};
+    return {
+      for (final p in await db.select(db.userProgress).get())
+        if (byId[p.turnId] != null) byId[p.turnId]!.key: p,
+    };
+  }
+
+  Future<void> _restoreProgress(Map<String, UserProgressRow> saved) async {
+    if (saved.isEmpty) return;
+    final rows = [
+      for (final t in await db.select(db.turns).get())
+        if (saved[t.key] != null) saved[t.key]!.copyWith(turnId: t.id), // 없어진 턴의 기록은 버린다
+    ];
+    await db.batch((b) => b.insertAll(db.userProgress, rows));
+  }
+
+  /// 말하기 연습 최고 단계: 옛 키(`speak_best_<턴 id>`)를 단계·편·턴 번호 키로 옮긴다(2026-12-26). 옛 키가 없으면 아무 일도 하지 않는다.
+  Future<void> _moveSpeakBest(Prefs prefs) async {
+    final old = {
+      for (final k in prefs.getKeys())
+        if (RegExp(r'^speak_best_\d+$').hasMatch(k)) k,
+    };
+    if (old.isEmpty) return;
+    for (final t in await db.select(db.turns).get()) {
+      final k = 'speak_best_${t.id}';
+      if (!old.contains(k)) continue;
+      final v = prefs.getInt(k) ?? 0;
+      if (v > (prefs.getInt(t.speakBestKey) ?? 0)) await prefs.setInt(t.speakBestKey, v);
+    }
+    for (final k in old) {
+      await prefs.remove(k);
     }
   }
 

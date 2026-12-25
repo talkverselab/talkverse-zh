@@ -21,7 +21,6 @@ const _kLimits = [10, 5, 2]; // 단계별 제한 초
 const _kBatch = 4; // 한 번에 테스트하는 문장 수
 const _kStagePref = 'speak_stage';
 const _kShowHint = 'speak_show_hint';
-const _kBestPrefix = 'speak_best_';
 
 /// 말하기 연습 목록 — 학습한 회화(에피소드 화면에서 체크한 턴이 있는 회화)를 보여주고,
 /// 탭하면 바로 테스트가 시작된다.
@@ -78,7 +77,7 @@ class _SpeakingPracticeScreenState extends State<SpeakingPracticeScreen> {
       if (_anyLearned && learned.isEmpty) continue;
       final use = _anyLearned ? learned : ep;
       final p3 = use
-          .where((t) => (_prefs!.getInt('$_kBestPrefix${t.id}') ?? 0) >= 3)
+          .where((t) => (_prefs!.getInt(t.speakBestKey) ?? 0) >= 3)
           .length;
       entries.add(_EpisodeEntry(meta, use, ep.length, p3));
     }
@@ -449,10 +448,10 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen>
     _results[_index] = passed;
     _heardBy[_index] = _heard;
     if (passed) {
-      final id = _cur.id;
+      final key = _cur.speakBestKey;
       final stageDone = widget.stage + 1;
-      if ((_prefs?.getInt('$_kBestPrefix$id') ?? 0) < stageDone) {
-        _prefs?.setInt('$_kBestPrefix$id', stageDone);
+      if ((_prefs?.getInt(key) ?? 0) < stageDone) {
+        _prefs?.setInt(key, stageDone);
       }
     }
     setState(() => _phase = _Phase.shown);
