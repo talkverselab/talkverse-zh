@@ -25,6 +25,8 @@ void main() {
 
   test('화면 언어마다: 그 말로 친 뜻으로 朋友 를 찾고, 한자·병음·한국어로도 찾는다', () async {
     await svc.ensureLoaded();
+    expect(svc.search('放鸽子').isNotEmpty || svc.searchSentencesByMeaning('위챗').isNotEmpty, isTrue);
+    expect(svc.sentenceCount, greaterThan(850), reason: '옛 회화 L2~L4 문장도 찾기에 들어간다');
     final sw = Stopwatch()..start();
     expect(find('朋友').first, '朋友');
     expect(find('pengyou'), contains('朋友'));

@@ -126,7 +126,7 @@ class ChunkIndexService {
         } catch (_) {
           continue;
         }
-        final episodes = (data['episodes'] as List?) ?? [];
+        final episodes = (data['episodes'] as List?) ?? (data['dialogues'] as List?) ?? []; // L2~L4 는 dialogues 아래에 있다
         for (final ep in episodes) {
           final turns = ((ep as Map)['turns'] as List?) ?? [];
           for (final t in turns) {
