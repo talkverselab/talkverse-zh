@@ -1,4 +1,5 @@
 {
+"别 는 금지.": "别 es prohibición.",
 "遍 는 처음부터 끝까지 한 번.": "遍 es una vez de principio a fin.",
 "都…过了 는 이미 했다.": "都…过了 es \"ya se hizo\".",
 "才 는 비로소, 陪 는 함께.": "才 es \"apenas entonces\", 陪 es \"acompañar\".",
@@ -314,7 +315,7 @@
 "想家는 ‘집을 그리워하다’.": "想家 es \"extrañar el hogar\".",
 "有时候은 ‘가끔’, 特别是는 ‘특히’.": "有时候 es \"a veces\", 特别是 es \"sobre todo\".",
 "…的时候는 ‘~할 때’, 呢는 되묻기.": "…的时候 es \"cuando ~\", 呢 devuelve la pregunta.",
-"自己는 ‘직접’, 会做은 ‘할 줄 안다’.": "自己 es \"uno mismo\", 会做 es \"saber hacer\".",
+"自己는 ‘직접’, 会做은 ‘할 줄 안다’. 韩国泡菜는 김치(한국 정부가 정한 이름은 辛奇).": "自己 es “uno mismo” y 会做 es “saber hacer”. 韩国泡菜 es el kimchi (el nombre oficial fijado por el gobierno coreano es 辛奇).",
 "会…的는 수식, 最帅는 ‘제일 멋있다’.": "会…的 es modificador, 最帅 es \"el más guapo\".",
 "给你做은 ‘~해 주다’.": "给你做 es \"hacer algo para ti\".",
 "都은 ‘모두’, 在은 위치.": "都 es \"todos\", 在 es ubicación.",
@@ -347,6 +348,5 @@
 "真有意思=정말 재미있다": "真有意思 = es muy divertido",
 "맞다, 우리 가족 사진 보여줄게.": "Ah, te muestro una foto de mi familia.",
 "给你看=너에게 보여주다": "给你看 = mostrarte",
-"물어볼 거 하나 더 있어.": "Tengo otra cosa que preguntarte.",
-"一件事=한 가지 일, 要=해야 하다": "一件事 = un asunto, 要 = deber"
+"물어볼 거 하나 더 있어.": "Tengo otra cosa que preguntarte."
 }

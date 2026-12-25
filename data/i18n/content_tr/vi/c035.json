@@ -1,4 +1,6 @@
 {
+"너 내일 일찍 일어나서 기차 타야 하잖아.": "Mai cậu phải dậy sớm đi tàu mà.",
+"괜찮아, 너랑 얘기하는 건 안 피곤해.": "Không sao, nói chuyện với cậu không mệt.",
 "…네가 그렇게 말하면 나 더 못 자잖아.": "...Cậu nói thế thì mình càng không ngủ được.",
 "그럼 전화하자, 타자 치기 너무 느려.": "Vậy gọi điện đi, gõ chữ chậm quá.",
 "좋아, 근데 여기 신호가 안 좋으니까 네가 걸어.": "Được, nhưng ở đây sóng yếu nên cậu gọi đi.",
@@ -346,7 +348,5 @@
 "말 돌리지 마. 내 친구 딸도 스물다섯인데……": "Đừng đánh trống lảng. Con gái bạn dì cũng hai mươi lăm tuổi...",
 "换话题 = 화제를 바꾸다": "换话题 = đổi chủ đề",
 "이모, 저 만두 몇 개 더 빚으러 갈게요!": "Dì ơi, con đi gói thêm mấy cái sủi cảo nữa ạ!",
-"再去 = 또 가다": "再去 = lại đi",
-"문말 没 = ~했어 안 했어?": "Cuối câu 没 = đã ~ chưa?",
-"동사 중복 = 다급하거나 건성인 대답": "Lặp động từ = đáp lời vội vàng hay qua loa"
+"再去 = 또 가다": "再去 = lại đi"
 }

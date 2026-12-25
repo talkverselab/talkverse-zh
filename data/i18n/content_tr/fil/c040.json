@@ -1,4 +1,5 @@
 {
+"别 는 금지.": "Ang 别 ay pagbabawal.",
 "遍 는 처음부터 끝까지 한 번.": "Ang 遍 ay isang beses mula simula hanggang wakas.",
 "都…过了 는 이미 했다.": "Ang 都…过了 ay \"nagawa na\".",
 "才 는 비로소, 陪 는 함께.": "Ang 才 ay \"saka lang\", ang 陪 ay \"samahan\".",
@@ -314,7 +315,7 @@
 "想家는 ‘집을 그리워하다’.": "Ang 想家 ay \"ma-miss ang tahanan\".",
 "有时候은 ‘가끔’, 特别是는 ‘특히’.": "Ang 有时候 ay \"paminsan-minsan\", ang 特别是 ay \"lalo na\".",
 "…的时候는 ‘~할 때’, 呢는 되묻기.": "Ang …的时候 ay \"kapag ~\", ang 呢 ay pagbabalik ng tanong.",
-"自己는 ‘직접’, 会做은 ‘할 줄 안다’.": "Ang 自己 ay \"mismo\", ang 会做 ay \"marunong gumawa\".",
+"自己는 ‘직접’, 会做은 ‘할 줄 안다’. 韩国泡菜는 김치(한국 정부가 정한 이름은 辛奇).": "Ang 自己 ay “sa sarili mismo”, at ang 会做 ay “marunong gumawa”. Ang 韩国泡菜 ay kimchi (ang opisyal na pangalang itinakda ng pamahalaan ng Korea ay 辛奇).",
 "会…的는 수식, 最帅는 ‘제일 멋있다’.": "Ang 会…的 ay pang-uri, ang 最帅 ay \"pinakagwapo\".",
 "给你做은 ‘~해 주다’.": "Ang 给你做 ay \"gawin para sa iyo\".",
 "都은 ‘모두’, 在은 위치.": "Ang 都 ay \"lahat\", ang 在 ay lokasyon.",
@@ -347,6 +348,5 @@
 "真有意思=정말 재미있다": "真有意思=talagang nakakatuwa",
 "맞다, 우리 가족 사진 보여줄게.": "Oo nga, ipapakita ko sa iyo ang larawan ng pamilya ko.",
 "给你看=너에게 보여주다": "给你看=ipakita sa iyo",
-"물어볼 거 하나 더 있어.": "May isa pa akong itatanong.",
-"一件事=한 가지 일, 要=해야 하다": "一件事=isang bagay, 要=kailangan"
+"물어볼 거 하나 더 있어.": "May isa pa akong itatanong."
 }

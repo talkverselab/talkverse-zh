@@ -1,4 +1,6 @@
 {
+"어떻게 이럴 수가. 그럼 언제쯤 물건이 들어와요?": "Sao lại thế được. Vậy khi nào có hàng về?",
+"일주일쯤 뒤예요. 들어오면 최대한 빨리 연락드릴게요. 괜찮으세요?": "Khoảng một tuần nữa. Có hàng tôi sẽ liên lạc sớm nhất. Quý khách thấy sao?",
 "네, 그럼 검은색 기다릴게요. 전화번호 남길게요.": "Vâng, vậy tôi đợi màu đen. Tôi để lại số điện thoại.",
 "네. 이번 영수증은 꼭 잘 챙겨 두세요.": "Vâng. Lần này quý khách nhớ giữ hóa đơn cẩn thận nhé.",
 "그럼요 그럼요. 집에 가자마자 벽에 붙여 놓을게요. 감사합니다!": "Nhất định nhất định. Về đến nhà tôi dán lên tường luôn. Cảm ơn!",
@@ -108,7 +110,6 @@
 "长得像 = 닮았다": "长得像 = trông giống",
 "其实 = 사실, 过 = 경험": "其实 = thật ra, 过 = từng (kinh nghiệm)",
 "说什么了 = 뭐라고 했나": "说什么了 = đã nói gì",
-"能 = 할 수 있다": "能 = có thể",
 "会…的 = 확신, 证明给…看 = 증명해 보이다": "会…的 = chắc chắn, 证明给…看 = chứng minh cho ~ xem",
 "嗯 = 응, 相信 = 믿다": "嗯 = ừ, 相信 = tin",
 "回 = 답장하다": "回 = trả lời (tin nhắn)",
@@ -347,6 +348,5 @@
 "식기 전에 먹어": "Ăn khi còn nóng",
 "따뜻한 음식을 얼른 먹으라고 권할 때": "Khi giục ăn ngay món ăn nóng",
 "그냥 해 보는 말이다": "Chỉ nói cho có",
-"진심이 아니라 말뿐일 때": "Khi không thật lòng mà chỉ nói miệng",
-"이게 나 망치자는 거지 뭐야": "Thế này là muốn hại em còn gì"
+"진심이 아니라 말뿐일 때": "Khi không thật lòng mà chỉ nói miệng"
 }

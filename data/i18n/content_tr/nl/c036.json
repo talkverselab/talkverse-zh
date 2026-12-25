@@ -1,4 +1,6 @@
 {
+"문말 没 = ~했어 안 했어?": "zinsfinaal 没 = ~ of niet?",
+"동사 중복 = 다급하거나 건성인 대답": "werkwoordverdubbeling = een haastig of nonchalant antwoord",
 "还没…呢 = 아직 ~하지 않았다": "还没…呢 = nog niet ~",
 "刚 = 방금 막": "刚 = net",
 "都…啦 = 벌써 ~라고 강조": "都…啦 = benadrukt dat iets al ~ is",
@@ -346,7 +348,5 @@
 "그럼 결제 기록이 있어요. 보세요, 어제 오후 세 시, 바로 이 가게예요.": "Dan heb ik een betaalbewijs. Kijk, gisteren om drie uur 's middags, precies in deze winkel.",
 "이게 있으면 쉽죠. 특수한 경우에 해당해요. 잠시만요, 조회해 볼게요.": "Daarmee is het makkelijk. Het valt onder een uitzonderingsgeval. Een momentje, ik zoek het op.",
 "다행이다. 정말 번거롭게 해 드리네요.": "Gelukkig. Sorry voor het ongemak.",
-"찾았어요. 그런데 한 치수 큰 검은색은 지금 물건이 없고 회색만 있어요.": "Gevonden. Maar de zwarte in een maat groter is nu niet op voorraad, alleen de grijze.",
-"어떻게 이럴 수가. 그럼 언제쯤 물건이 들어와요?": "Dat kan niet waar zijn. Wanneer komt er dan weer voorraad?",
-"일주일쯤 뒤예요. 들어오면 최대한 빨리 연락드릴게요. 괜찮으세요?": "Over ongeveer een week. Zodra hij binnen is, bel ik u zo snel mogelijk. Is dat goed?"
+"찾았어요. 그런데 한 치수 큰 검은색은 지금 물건이 없고 회색만 있어요.": "Gevonden. Maar de zwarte in een maat groter is nu niet op voorraad, alleen de grijze."
 }

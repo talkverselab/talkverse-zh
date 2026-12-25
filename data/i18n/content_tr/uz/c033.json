@@ -1,4 +1,6 @@
 {
+"기차가 곧 떠나는데 학습자는 아직 역에서 뛰고 있고, 먼저 탄 丽丽가 재촉한다.": "Poyezd tez orada ketadi, sen hali vokzalda yugurib yuribsan, avval chiqqan Li Li esa shoshiltiradi.",
+"빨리": "Tezroq",
 "상대를 재촉할 때": "Suhbatdoshni shoshiltirganda",
 "힘들어 죽겠어": "Charchab o‘ldim",
 "몹시 지쳤을 때": "Juda charchaganda",
@@ -169,12 +171,12 @@
 "吹吹 = 후후 불다": "吹吹 = puflab qo‘ymoq",
 "건배의 나라": "Qadah ko‘tarish mamlakati",
 "샤오리 집 저녁 식사. 샤오리 아빠가 학습자에게 자꾸 잔을 든다.": "Xiao Li’ning uyidagi kechki ovqat. Xiao Li’ning otasi senga tinmay qadah ko‘taradi.",
-"우리 아빠 또 건배했어, 다 마셔야 돼.": "Otam yana qadah ko‘tardi, ichib tugatishing kerak.",
-"干杯 = 잔을 비우다, 得 = ~해야 한다": "干杯 = qadahni bo‘shatmoq, 得 = ... kerak",
+"우리 아빠 또 건배했어, 넌 차 마셔도 돼.": "Dadam yana qadahni bo‘shatdi, sen choy ichsang ham bo‘ladi.",
+"干杯 = 잔을 비우다, 也行 = ~해도 된다": "干杯 = qadahni oxirigacha ichmoq, 也行 = ~sa ham bo‘ladi",
 "또 한 잔? 나 곧 쓰러져.": "Yana bir qadahmi? Men tez orada yiqilib tushaman.",
 "快~了 = 곧 ~한다": "快~了 = tez orada ...",
-"한 잔 또 한 잔, 멈추질 않아.": "Bir qadah, yana bir qadah, to‘xtamayapti.",
-"接 = 잇다": "接 = ulamoq",
+"다 안 마셔도 돼, 한 모금이면 돼.": "Hammasini ichish shart emas, bir ho‘plam yetadi.",
+"一口 = 한 모금": "一口 = bir ho‘plam",
 "벌써 다섯 잔, 머리 핑 돌아.": "Allaqachon beshta qadah, boshim aylanyapti.",
 "晕 = 어지럽다": "晕 = boshi aylanmoq",
 "우리 아빠가 너 엄청 좋아해, 계속 잔 올리잖아.": "Otam seni juda yaxshi ko‘radi, doim senga qadah uzatyapti.",
@@ -346,7 +348,5 @@
 "생각하기도 싫은 일을 물어 왔을 때": "O‘ylagisi ham kelmaydigan narsani so‘raganda",
 "해 보자, 덤벼": "Qani ko‘raylik, kel",
 "내기나 도전을 받아들일 때": "Garov yoki sinovni qabul qilganda",
-"내일 시험인데, 준비 다 했어?": "Ertaga imtihon-ku, tayyormisan?",
-"말도 마, 아직 시작도 안 했어.": "Gapirma, hali boshlamadim ham.",
-"그럼 잘됐네, 나도야.": "Unda yaxshi, men ham."
+"내일 시험인데, 준비 다 했어?": "Ertaga imtihon-ku, tayyormisan?"
 }

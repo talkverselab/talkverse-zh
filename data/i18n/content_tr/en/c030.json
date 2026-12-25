@@ -1,4 +1,6 @@
 {
+"하루 종일 연락이 없던 학습자에게 小雨가 먼저 말을 걸고, 보고 싶었다고 털어놓는다.": "After a whole day of silence from you, 小雨 messages first and admits to missing you.",
+"난 ~인 줄 알았어": "I thought ~",
 "내 짐작이 틀렸음을 알았을 때": "When you find out your guess was wrong",
 "네가 좀 보고 싶어": "I kind of miss you",
 "보고 싶은 마음을 살짝 내비칠 때": "When shyly letting on that you miss someone",
@@ -157,7 +159,6 @@
 "好吃 = 맛있다": "好吃 = tasty",
 "셀프 계산대": "Self-checkout",
 "마트 셀프 계산대. 기계가 자꾸 삑 소리를 내고, 점원이 다가온다.": "Supermarket self-checkout. The machine keeps beeping, and a clerk comes over.",
-"기계가 또 울리네요, 다 하셨어요?": "The machine is beeping again. Did you finish?",
 "弄好 = 다 하다": "弄好 = finish",
 "계속 울려요, 저도 모르겠어요.": "It keeps beeping, I don't know either.",
 "볼게요. 몇 개 찍으셨어요?": "Let me see. How many did you scan?",
@@ -214,8 +215,8 @@
 "아, 그건 우리 엄마가 부친 거야. 무겁지?": "Oh, that's one my mom sent. Heavy, right?",
 "寄 = 부치다": "寄 = send by mail",
 "엄청 무거워! 안에 뭐야?": "So heavy! What's inside?",
-"김치, 김치 열 근(5킬로).": "Kimchi, ten jin (5 kg) of kimchi.",
-"斤 = 근(500g)": "斤 = jin (500 g)",
+"김치야, 열 근(5킬로)!": "Kimchi, ten jin (5 kg)!",
+"韩国泡菜 = 김치(한국 정부가 정한 이름은 辛奇), 斤 = 근(500g)": "韩国泡菜 = kimchi (the official name chosen by the Korean government is 辛奇), 斤 = jin (500 g)",
 "열 근? 그럼 나 자주 먹으러 올게.": "Ten jin? Then I'll come over to eat it often.",
 "常 = 자주": "常 = often",
 "좋아, 들어다 주면 반 나눠 줄게.": "Okay, if you carry it up, I'll share half with you.",
@@ -347,6 +348,5 @@
 "그럼 좀 매울 수도 있어요…… 젓가락은 한 벌 넣어 드렸어요.": "Then it might be a bit spicy… I put in one pair of chopsticks for you.",
 "双 = 벌(젓가락 세는 말)": "双 = pair (measure word for chopsticks)",
 "감사해요! 다음엔 제대로 쓸게요.": "Thank you! Next time I'll write it properly.",
-"好好 = 제대로": "好好 = properly",
-"천만에요, 좋은 평가 잊지 마세요～": "You're welcome, don't forget to leave a good review～"
+"好好 = 제대로": "好好 = properly"
 }

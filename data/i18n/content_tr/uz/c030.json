@@ -1,4 +1,6 @@
 {
+"하루 종일 연락이 없던 학습자에게 小雨가 먼저 말을 걸고, 보고 싶었다고 털어놓는다.": "Kun bo‘yi xabar bermagan senga Xiao Yu birinchi bo‘lib gap boshlab, sog‘ingganini tan oladi.",
+"난 ~인 줄 알았어": "Men ... deb o‘ylagandim",
 "내 짐작이 틀렸음을 알았을 때": "Taxminim noto‘g‘ri chiqqanini bilganda",
 "네가 좀 보고 싶어": "Seni sal sog‘indim",
 "보고 싶은 마음을 살짝 내비칠 때": "Sog‘inch tuyg‘usini sekin bildirganda",
@@ -157,7 +159,6 @@
 "好吃 = 맛있다": "好吃 = mazali",
 "셀프 계산대": "O‘zi-o‘zi hisoblash kassasi",
 "마트 셀프 계산대. 기계가 자꾸 삑 소리를 내고, 점원이 다가온다.": "Do‘kondagi o‘zi-o‘zi hisoblash kassasi. Mashina tez-tez pichirlaydi va sotuvchi yaqinlashadi.",
-"기계가 또 울리네요, 다 하셨어요?": "Mashina yana ovoz chiqardi, tugatdingizmi?",
 "弄好 = 다 하다": "弄好 = tugatmoq",
 "계속 울려요, 저도 모르겠어요.": "Doim ovoz chiqaryapti, men ham bilmayapman.",
 "볼게요. 몇 개 찍으셨어요?": "Qarab ko‘ray. Nechta skanerladingiz?",
@@ -214,8 +215,8 @@
 "아, 그건 우리 엄마가 부친 거야. 무겁지?": "A, u onam yuborgan. Og‘irmi?",
 "寄 = 부치다": "寄 = pochta bilan yubormoq",
 "엄청 무거워! 안에 뭐야?": "Juda og‘ir! Ichida nima bor?",
-"김치, 김치 열 근(5킬로).": "Kimchi, o‘n jin (5 kg) kimchi.",
-"斤 = 근(500g)": "斤 = jin (500 g)",
+"김치야, 열 근(5킬로)!": "Kimchi, o‘n jin (5 kilo)!",
+"韩国泡菜 = 김치(한국 정부가 정한 이름은 辛奇), 斤 = 근(500g)": "韩国泡菜 = kimchi (Koreya hukumati belgilagan nomi — 辛奇), 斤 = jin (500 g)",
 "열 근? 그럼 나 자주 먹으러 올게.": "O‘n jinmi? Unda men tez-tez yegani kelaman.",
 "常 = 자주": "常 = tez-tez",
 "좋아, 들어다 주면 반 나눠 줄게.": "Mayli, ko‘tarib chiqsang, yarmini beraman.",
@@ -347,6 +348,5 @@
 "그럼 좀 매울 수도 있어요…… 젓가락은 한 벌 넣어 드렸어요.": "Unda sal achchiq bo‘lishi mumkin…… cho‘pni bir juft solib qo‘ydim.",
 "双 = 벌(젓가락 세는 말)": "双 = juft (cho‘p sanoq so‘zi)",
 "감사해요! 다음엔 제대로 쓸게요.": "Rahmat! Keyingi safar to‘g‘ri yozaman.",
-"好好 = 제대로": "好好 = to‘g‘ri, yaxshilab",
-"천만에요, 좋은 평가 잊지 마세요～": "Arzimaydi, yaxshi baho berishni unutmang~"
+"好好 = 제대로": "好好 = to‘g‘ri, yaxshilab"
 }

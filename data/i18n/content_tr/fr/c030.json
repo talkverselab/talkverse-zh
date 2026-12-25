@@ -1,4 +1,6 @@
 {
+"하루 종일 연락이 없던 학습자에게 小雨가 먼저 말을 걸고, 보고 싶었다고 털어놓는다.": "Tu n'as pas donné signe de vie de la journée, alors Xiao Yu t'écrit la première et avoue que tu lui as manqué.",
+"난 ~인 줄 알았어": "Je croyais que…",
 "내 짐작이 틀렸음을 알았을 때": "Quand on découvre que notre supposition était fausse",
 "네가 좀 보고 싶어": "Tu me manques un peu",
 "보고 싶은 마음을 살짝 내비칠 때": "Pour laisser entendre discrètement qu'on pense à l'autre",
@@ -157,7 +159,6 @@
 "好吃 = 맛있다": "好吃 = délicieux",
 "셀프 계산대": "La caisse en libre-service",
 "마트 셀프 계산대. 기계가 자꾸 삑 소리를 내고, 점원이 다가온다.": "Caisse en libre-service d'un supermarché. La machine n'arrête pas de biper, et un employé s'approche.",
-"기계가 또 울리네요, 다 하셨어요?": "La machine sonne encore, vous avez fini?",
 "弄好 = 다 하다": "弄好 = avoir fini",
 "계속 울려요, 저도 모르겠어요.": "Elle sonne tout le temps, je ne sais pas non plus.",
 "볼게요. 몇 개 찍으셨어요?": "Je regarde. Vous avez scanné combien d'articles?",
@@ -214,8 +215,8 @@
 "아, 그건 우리 엄마가 부친 거야. 무겁지?": "Ah, c'est ma mère qui l'a envoyé. Il est lourd, non?",
 "寄 = 부치다": "寄 = envoyer (par la poste)",
 "엄청 무거워! 안에 뭐야?": "Il est super lourd! Qu'est-ce qu'il y a dedans?",
-"김치, 김치 열 근(5킬로).": "Du kimchi, dix jin (5 kg) de kimchi.",
-"斤 = 근(500g)": "斤 = jin (500 g)",
+"김치야, 열 근(5킬로)!": "Du kimchi, dix jin (5 kilos) !",
+"韩国泡菜 = 김치(한국 정부가 정한 이름은 辛奇), 斤 = 근(500g)": "韩国泡菜 = kimchi (nom officiel choisi par le gouvernement coréen : 辛奇), 斤 = jin (500 g)",
 "열 근? 그럼 나 자주 먹으러 올게.": "Dix jin? Alors je viendrai souvent en manger.",
 "常 = 자주": "常 = souvent",
 "좋아, 들어다 주면 반 나눠 줄게.": "D'accord, si tu m'aides à le monter, je t'en donne la moitié.",
@@ -347,6 +348,5 @@
 "그럼 좀 매울 수도 있어요…… 젓가락은 한 벌 넣어 드렸어요.": "Alors ce sera peut-être un peu pimenté… J'ai mis une paire de baguettes.",
 "双 = 벌(젓가락 세는 말)": "双 = paire (classificateur des baguettes)",
 "감사해요! 다음엔 제대로 쓸게요.": "Merci! La prochaine fois, j'écrirai correctement.",
-"好好 = 제대로": "好好 = correctement",
-"천만에요, 좋은 평가 잊지 마세요～": "De rien, n'oubliez pas la bonne note~"
+"好好 = 제대로": "好好 = correctement"
 }

@@ -1,4 +1,6 @@
 {
+"어떻게 이럴 수가. 그럼 언제쯤 물건이 들어와요?": "Qanday bunday bo‘ldi. Unda qachon tovar keladi?",
+"일주일쯤 뒤예요. 들어오면 최대한 빨리 연락드릴게요. 괜찮으세요?": "Taxminan bir haftadan keyin. Kelganda imkon qadar tezroq aloqaga chiqaman. Bo‘ladimi?",
 "네, 그럼 검은색 기다릴게요. 전화번호 남길게요.": "Mayli, unda qorasini kutaman. Telefon raqamimni qoldiraman.",
 "네. 이번 영수증은 꼭 잘 챙겨 두세요.": "Xo‘p. Bu safar chekni albatta yaxshilab saqlab qo‘ying.",
 "그럼요 그럼요. 집에 가자마자 벽에 붙여 놓을게요. 감사합니다!": "Albatta, albatta. Uyga borishim bilan devorga yopishtirib qo‘yaman. Rahmat!",
@@ -108,7 +110,6 @@
 "长得像 = 닮았다": "长得像 = o‘xshaydi",
 "其实 = 사실, 过 = 경험": "其实 = aslida, 过 = tajriba",
 "说什么了 = 뭐라고 했나": "说什么了 = nima deb aytgan",
-"能 = 할 수 있다": "能 = ... oladi",
 "会…的 = 확신, 证明给…看 = 증명해 보이다": "会…的 = ishonch, 证明给…看 = ... ga isbotlab ko‘rsatmoq",
 "嗯 = 응, 相信 = 믿다": "嗯 = ha, 相信 = ishonmoq",
 "回 = 답장하다": "回 = javob yozmoq",
@@ -347,6 +348,5 @@
 "식기 전에 먹어": "Sovimasdan yegin",
 "따뜻한 음식을 얼른 먹으라고 권할 때": "Iliq ovqatni tezroq yeyishga taklif qilganda",
 "그냥 해 보는 말이다": "Shunchaki aytilgan gap",
-"진심이 아니라 말뿐일 때": "Chin dildan emas, faqat gap bo‘lganda",
-"이게 나 망치자는 거지 뭐야": "Bu meni xonavayron qilish-ku"
+"진심이 아니라 말뿐일 때": "Chin dildan emas, faqat gap bo‘lganda"
 }

@@ -1,4 +1,6 @@
 {
+"하루 종일 연락이 없던 학습자에게 小雨가 먼저 말을 걸고, 보고 싶었다고 털어놓는다.": "Xiao Yu spreekt jou, van wie ze de hele dag niets heeft gehoord, als eerste aan en bekent dat ze je gemist heeft.",
+"난 ~인 줄 알았어": "Ik dacht dat ~",
 "내 짐작이 틀렸음을 알았을 때": "Wanneer je merkt dat je gok verkeerd was",
 "네가 좀 보고 싶어": "Ik mis je een beetje",
 "보고 싶은 마음을 살짝 내비칠 때": "Wanneer je voorzichtig laat merken dat je iemand mist",
@@ -157,7 +159,6 @@
 "好吃 = 맛있다": "好吃 = lekker",
 "셀프 계산대": "De zelfscankassa",
 "마트 셀프 계산대. 기계가 자꾸 삑 소리를 내고, 점원이 다가온다.": "Zelfscankassa in de supermarkt. De machine blijft piepen en een medewerker komt erbij.",
-"기계가 또 울리네요, 다 하셨어요?": "De machine piept weer, bent u klaar?",
 "弄好 = 다 하다": "弄好 = klaar zijn met iets",
 "계속 울려요, 저도 모르겠어요.": "Hij blijft piepen, ik weet het ook niet.",
 "볼게요. 몇 개 찍으셨어요?": "Ik kijk even. Hoeveel heeft u gescand?",
@@ -214,8 +215,8 @@
 "아, 그건 우리 엄마가 부친 거야. 무겁지?": "Oh, die heeft mijn moeder opgestuurd. Hij is zwaar, hè?",
 "寄 = 부치다": "寄 = opsturen",
 "엄청 무거워! 안에 뭐야?": "Enorm zwaar! Wat zit erin?",
-"김치, 김치 열 근(5킬로).": "Kimchi, tien jin (5 kilo) kimchi.",
-"斤 = 근(500g)": "斤 = jin (500 g)",
+"김치야, 열 근(5킬로)!": "Kimchi, tien jin (5 kilo)!",
+"韩国泡菜 = 김치(한국 정부가 정한 이름은 辛奇), 斤 = 근(500g)": "韩国泡菜 = kimchi (de officiële naam van de Koreaanse overheid is 辛奇), 斤 = jin (500 g)",
 "열 근? 그럼 나 자주 먹으러 올게.": "Tien jin? Dan kom ik vaak bij je eten.",
 "常 = 자주": "常 = vaak",
 "좋아, 들어다 주면 반 나눠 줄게.": "Goed, als je hem naar boven draagt, deel ik de helft met je.",
@@ -347,6 +348,5 @@
 "그럼 좀 매울 수도 있어요…… 젓가락은 한 벌 넣어 드렸어요.": "Dan is het misschien een beetje pittig... Ik heb één paar stokjes bijgedaan.",
 "双 = 벌(젓가락 세는 말)": "双 = paar (maatwoord voor eetstokjes)",
 "감사해요! 다음엔 제대로 쓸게요.": "Bedankt! De volgende keer schrijf ik het goed.",
-"好好 = 제대로": "好好 = goed · degelijk",
-"천만에요, 좋은 평가 잊지 마세요～": "Graag gedaan, vergeet de goede beoordeling niet~"
+"好好 = 제대로": "好好 = goed · degelijk"
 }

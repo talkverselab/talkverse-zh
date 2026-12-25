@@ -1,4 +1,5 @@
 {
+"别 는 금지.": "别 is een verbod.",
 "遍 는 처음부터 끝까지 한 번.": "遍 betekent \"van begin tot eind één keer\".",
 "都…过了 는 이미 했다.": "都…过了 betekent \"al gedaan hebben\".",
 "才 는 비로소, 陪 는 함께.": "才 betekent \"pas dan\", 陪 betekent \"vergezellen\".",
@@ -314,7 +315,7 @@
 "想家는 ‘집을 그리워하다’.": "想家 betekent \"heimwee hebben\".",
 "有时候은 ‘가끔’, 特别是는 ‘특히’.": "有时候 betekent \"soms\", 特别是 betekent \"vooral\".",
 "…的时候는 ‘~할 때’, 呢는 되묻기.": "…的时候 betekent \"als ~\", 呢 is terugvragen.",
-"自己는 ‘직접’, 会做은 ‘할 줄 안다’.": "自己 betekent \"zelf\", 会做 betekent \"kunnen maken\".",
+"自己는 ‘직접’, 会做은 ‘할 줄 안다’. 韩国泡菜는 김치(한국 정부가 정한 이름은 辛奇).": "自己 is ‘zelf’, 会做 is ‘kunnen maken’. 韩国泡菜 is kimchi (de officiële naam van de Koreaanse overheid is 辛奇).",
 "会…的는 수식, 最帅는 ‘제일 멋있다’.": "会…的 is een bepaling, 最帅 betekent \"het knapst\".",
 "给你做은 ‘~해 주다’.": "给你做 betekent \"voor jou ~ maken\".",
 "都은 ‘모두’, 在은 위치.": "都 betekent \"allemaal\", 在 is een locatie.",
@@ -347,6 +348,5 @@
 "真有意思=정말 재미있다": "真有意思=echt interessant",
 "맞다, 우리 가족 사진 보여줄게.": "Oh ja, ik laat je foto's van mijn familie zien.",
 "给你看=너에게 보여주다": "给你看=het aan jou laten zien",
-"물어볼 거 하나 더 있어.": "Ik heb nog één ding te vragen.",
-"一件事=한 가지 일, 要=해야 하다": "一件事=één zaak, 要=moeten"
+"물어볼 거 하나 더 있어.": "Ik heb nog één ding te vragen."
 }

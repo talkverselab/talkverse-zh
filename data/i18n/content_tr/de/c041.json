@@ -1,4 +1,5 @@
 {
+"一件事=한 가지 일, 要=해야 하다": "一件事=eine Sache, 要=müssen",
 "都告诉=전부 알려주다": "都告诉=alles sagen",
 "누가 너 어떤 여자랑 있는 거 봤대.": "Jemand hat dich mit einer Frau gesehen.",
 "有人看见=누군가 보다": "有人看见=jemand sieht",
@@ -347,6 +348,5 @@
 "百|백": "hundert",
 "白天|낮": "Tag",
 "面包|빵": "Brot",
-"杯子|컵": "Becher · Tasse",
-"中文|중국어": "Chinesisch"
+"杯子|컵": "Becher · Tasse"
 }

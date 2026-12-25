@@ -1,4 +1,5 @@
 {
+"아직 멀었다고 장난스럽게 격려할 때": "Kapag biro na hinihikayat ang kausap na malayo pa ang lalakbayin",
 "자치, 너 맨날 맞는 사람이 없다고 하잖아. 대체 어떤 사람이 좋은데?": "Zi Chi, lagi mong sinasabing walang bagay sa iyo. Ano ba talaga ang gusto mong tao?",
 "나 눈 안 높아. 사람 좋고 말만 잘 통하면 돼. 평생이 걸린 일이니까.": "Hindi ako mapili. Basta mabait at magkasundo kami sa usapan. Habambuhay itong usapin.",
 "그렇게 간단해? 그럼 지난번 그 남자는 왜 안 됐는데?": "Ganoon kasimple? Kung gayon, bakit hindi pumasa ang lalaki noong nakaraan?",
@@ -59,8 +60,8 @@
 "친한 사이에 군말을 끊을 때": "Kapag pinuputol ang walang kuwentang salita sa malapit na kaibigan",
 "{name}, 우리 둘이 제일 친한 친구 맞지?": "{name}, tayong dalawa ang pinakamalapit na magkaibigan, di ba?",
 "네가 그 말 꺼내면 꼭 안 좋은 일이더라. 말해, 얼마 빌려 달라고?": "Kapag sinabi mo 'yan, siguradong may masamang mangyayari. Sabihin mo na, magkano ang hihiramin mo?",
-"딱 오백만. 제발 부탁이야. 다음 주 월요일에 월급 나오면 바로 갚을게.": "Limang daan lang. Pakiusap. Pagdating ng sweldo sa Lunes ng susunod na linggo, babayaran ko agad.",
-"지난번 삼백도 겨우 일부만 갚았거든. 까먹은 거 아니야?": "Noong nakaraang tatlong daan, kaunti lang ang naibalik mo. Hindi mo ba nakalimutan?",
+"딱 오백 위안만. 제발 부탁이야. 다음 주 월요일에 월급 나오면 바로 갚을게.": "Limang daang yuan lang. Sige na, pakiusap. Babayaran kita agad pagsuweldo ko sa susunod na Lunes.",
+"지난번 삼백 위안도 겨우 일부만 갚았거든. 까먹은 거 아니야?": "Yung tatlong daang yuan noong nakaraan, bahagi pa lang ang nababayaran mo. Nakalimutan mo na ba?",
 "안 까먹었어. 휴대폰에 다 적어 놨어. 한 푼도 안 떼먹을게.": "Hindi ko nakalimutan. Nakasulat lahat sa telepono ko. Hindi ko babawasan kahit isang sentimo.",
 "네 월급은 대체 다 어디다 쓴 거야? 월말밖에 안 됐는데 한 푼도 없다니.": "Saan mo ba ginastos ang sweldo mo? Katapusan pa lang ng buwan pero wala ka nang natira.",
 "이번 달에 내 동생 생일이었거든. 큰맘 먹고 새 휴대폰을 사 줬어.": "Ngayong buwan ang kaarawan ng kapatid ko. Pinagbigyan ko nang buong loob at binilhan ko siya ng bagong telepono.",
@@ -128,7 +129,7 @@
 "교수님이 수업 때 이거 다 나올 수 있다고 하셨어.": "Sabi ng propesor sa klase, puwedeng lumabas lahat ito.",
 "이게 어디 요점이야. 그냥 책 한 권 전체잖아? 박사도 다 못 보겠다.": "Ito ba ang pangunahing punto? Buong libro ito! Kahit doktor, hindi mauubos ito.",
 "그래서 볼 거야 말 거야? 안 볼 거면 돌려줘, 바보야.": "Kaya babasahin mo ba o hindi? Kung hindi mo babasahin, ibalik mo, tanga.",
-"볼게 볼게! 넌 나의 신이야. 시험 끝나면 일주일 동안 커피 살게.": "Babasahin ko, babasahin ko! Diyos kita. Pagkatapos ng exam, bibilhan kita ng kape sa loob ng isang linggo.",
+"볼게 볼게! 네가 날 살렸다. 시험 끝나면 일주일 동안 커피 살게.": "Titingnan ko, titingnan ko! Ikaw ang tagapagligtas ko. Pagkatapos ng exam, ililibre kita ng kape nang isang linggo.",
 "그 말 네가 한 거다. 자, 4장부터 시작해. 모르는 건 같이 얘기해 보고.": "Ikaw ang nagsabi niyan. Heto, magsimula ka sa kabanata 4. Kapag may hindi ka alam, pag-usapan natin.",
 "너처럼 똑똑한 사람이 있으니까 나 아직 살아날 가망이 있는 것 같아.": "Dahil may matalinong tulad mo, parang may pag-asa pa akong makaligtas.",
 "시험 끝나자마자 답 맞춰 보자는 친구": "Kaibigang nagyayaya na i-check agad ang mga sagot pagkatapos ng exam",
@@ -200,8 +201,8 @@
 "조건을 다짐받을 때": "Kapag sinisigurong sinusunod ang kondisyon",
 "한 말은 지킨다": "Tinutupad ko ang sinabi ko",
 "약속을 꼭 지키겠다고 장담할 때": "Kapag buong tiwalang nangangakong tutuparin ang pangako",
-"잔소리 마": "Huwag kang magsermon",
-"친한 사이에 군말 말라고 할 때": "Kapag pinipigilan ang kausap sa malapit na pagkakaibigan sa walang kuwentang salita",
+"내가 맡을게, 내 몫이야": "Ako na ang bahala, sagot ko na",
+"남은 것이나 계산을 내가 맡겠다고 할 때": "Kapag sinasabing ikaw na ang bahala sa natira o sa bayarin",
 "{name}, 퇴근했네. 가자, 한잔하러.": "{name}, tapos ka na sa trabaho. Tara, inom tayo.",
 "선배, 오늘은 안 돼요. 내일 아침 일찍 회의가 있어서요.": "Kuya Wang, hindi puwede ngayon. May meeting po ako nang maaga bukas ng umaga.",
 "딱 한 잔만. 마시고 바로 집에 가면 되지. 너한테 지장 없게 할게.": "Isang baso lang. Pagkatapos, umuwi ka na agad. Hindi kita aabalahin.",
@@ -216,7 +217,7 @@
 "네 병이요? 딱 한 잔이라고 하지 않았어요? 또 거짓말하시네.": "Apat na bote? Hindi ba isang baso lang ang sabi ninyo? Nagsisinungaling na naman kayo.",
 "한 사람에 두 병씩, 잔에 따라서 천천히 마시면 그것도 한 잔이지.": "Dalawang bote bawat tao, isasalin sa baso at dahan-dahang iinumin, isang baso pa rin iyon.",
 "선배, 그 말 형수님이 들으면 믿으시겠어요?": "Kuya Wang, kapag narinig iyan ng misis ninyo, maniniwala ba siya?",
-"그 사람은 신경도 안 써. 잔소리 말고 일단 이 잔부터 비우고 얘기해.": "Wala siyang pakialam. Huwag kang magsermon, ubusin mo muna ang baso mo bago tayo mag-usap.",
+"알았어 알았어, 그럼 한 병만 따자. 남으면 내가 마실게.": "Sige na, sige na, magbukas na lang tayo ng isang bote. Kapag may natira, ako na ang uubos.",
 "네, 건배! 내일 회의 때 제가 졸면 선배가 꼭 깨워 주세요.": "Sige po, cheers! Bukas sa meeting, kapag nakatulog ako, siguradong gisingin ninyo ako.",
 "이사한 동료가 빈손으로 오라는 집들이": "Housewarming kung saan sinabing walang dalhin ang katrabahong lumipat",
 "회사 휴게실에서 막 이사한 동료 쉐메이가 학습자를 토요일 집들이에 부른다.": "Sa pahingahan ng opisina, inaanyayahan ka ng kasamahan mong si Xue Mei, na kalilipat lang ng bahay, sa housewarming niya sa Sabado.",
@@ -347,6 +348,5 @@
 "了 는 완료, 真的 는 강조.": "Ang 了 ay pagkatapos ng kilos, ang 真的 ay pagdiriin.",
 "跟 는 ~와, 是…的 생략.": "Ang 跟 ay \"kasama ang ~\", pinaikli ang 是…的.",
 "문장 반복은 떼쓰기.": "Ang pag-uulit ng pangungusap ay pagpupumilit.",
-"好啦 는 달래기, 嘛 는 애교.": "Ang 好啦 ay pang-aamo, ang 嘛 ay paglalambing.",
-"别 는 금지.": "Ang 别 ay pagbabawal."
+"好啦 는 달래기, 嘛 는 애교.": "Ang 好啦 ay pang-aamo, ang 嘛 ay paglalambing."
 }

@@ -1,4 +1,6 @@
 {
+"기차가 곧 떠나는데 학습자는 아직 역에서 뛰고 있고, 먼저 탄 丽丽가 재촉한다.": "El tren está por salir y el aprendiz todavía corre en la estación; Lili, que ya subió, lo apura.",
+"빨리": "Rápido",
 "상대를 재촉할 때": "Para apurar a alguien",
 "힘들어 죽겠어": "Estoy muerto de cansancio",
 "몹시 지쳤을 때": "Cuando estás agotado",
@@ -169,12 +171,12 @@
 "吹吹 = 후후 불다": "吹吹 = soplar",
 "건배의 나라": "El país de los brindis",
 "샤오리 집 저녁 식사. 샤오리 아빠가 학습자에게 자꾸 잔을 든다.": "Cena en casa de Xiao Li. El papá de Xiao Li le levanta la copa al aprendiz una y otra vez.",
-"우리 아빠 또 건배했어, 다 마셔야 돼.": "Mi papá brindó otra vez, tienes que tomártela toda.",
-"干杯 = 잔을 비우다, 得 = ~해야 한다": "干杯 = brindis (beber hasta el fondo), 得 = tener que",
+"우리 아빠 또 건배했어, 넌 차 마셔도 돼.": "Mi papá ya brindó otra vez; tú puedes tomar té.",
+"干杯 = 잔을 비우다, 也行 = ~해도 된다": "干杯 = vaciar la copa, 也行 = también está bien ~",
 "또 한 잔? 나 곧 쓰러져.": "¿Otra copa más? Ya me voy a caer.",
 "快~了 = 곧 ~한다": "快~了 = a punto de ~",
-"한 잔 또 한 잔, 멈추질 않아.": "Una copa y otra, no paran.",
-"接 = 잇다": "接 = continuar",
+"다 안 마셔도 돼, 한 모금이면 돼.": "No hace falta que te lo tomes todo, con un sorbo basta.",
+"一口 = 한 모금": "一口 = un sorbo",
 "벌써 다섯 잔, 머리 핑 돌아.": "Ya van cinco copas, la cabeza me da vueltas.",
 "晕 = 어지럽다": "晕 = mareado",
 "우리 아빠가 너 엄청 좋아해, 계속 잔 올리잖아.": "Mi papá te quiere mucho, no deja de brindarte.",
@@ -346,7 +348,5 @@
 "생각하기도 싫은 일을 물어 왔을 때": "Cuando te preguntan algo en lo que no quieres ni pensar",
 "해 보자, 덤벼": "Vamos a hacerlo, adelante",
 "내기나 도전을 받아들일 때": "Cuando aceptas una apuesta o un desafío",
-"내일 시험인데, 준비 다 했어?": "El examen es mañana, ¿ya estás preparado?",
-"말도 마, 아직 시작도 안 했어.": "Ni me lo menciones, todavía no he empezado.",
-"그럼 잘됐네, 나도야.": "Pues qué bien, yo tampoco."
+"내일 시험인데, 준비 다 했어?": "El examen es mañana, ¿ya estás preparado?"
 }

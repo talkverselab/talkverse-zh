@@ -13,6 +13,7 @@
 "그럼 한국 음식 먹고 싶을 땐요?": "Unda koreys taomini yegingiz kelganda-chi?",
 "的时候 (~할 때) + 呢": "的时候 (... paytda) + 呢",
 "직접 해요! 김치찌개 할 줄 알아요.": "O‘zim pishiraman! Kimchi sho‘rvasini pishirishni bilaman.",
+"自己 + 会做 · 韩国泡菜 = 김치(한국 정부가 정한 이름은 辛奇)": "自己 + 会做 · 韩国泡菜 = kimchi (Koreya hukumati belgilagan nomi — 辛奇)",
 "가족 ②": "Oila ②",
 "와, 요리하는 남자가 제일 멋있어요!": "Voy, ovqat pishira oladigan yigit eng zo‘r!",
 "会…的+명사 수식 + 最帅": "会…的 + ot ta’rifi + 最帅",
@@ -72,8 +73,8 @@
 "其实 + 过 경험": "其实 + 过 (tajriba)",
 "정말요? 뭐라고 하셨어요?": "Rostdanmi? Nima dedi?",
 "说什么了 완료 의문": "说什么了 (o‘tgan zamon so‘rog‘i)",
-"'외국인은 믿을 수 있니?'라고 물으셨어요.": "U «Chet ellikka ishonsa bo‘ladimi?» deb so‘radi.",
-"能 + 相信 — 앞서 나온 '我相信你(너를 믿어)'와 이어짐": "能 + 相信 — oldingi '我相信你 (senga ishonaman)' bilan bog‘lanadi",
+"'그 사람이 너한테 잘해 주니?'라고 물으셨어요.": "U: “U senga yaxshi munosabatda bo‘ladimi?” deb so‘radi.",
+"对…好 = …에게 잘해 주다": "对…好 = …ga yaxshi munosabatda bo‘lmoq",
 "제가 증명해 보일 거예요.": "Men uning oldida isbotlayman.",
 "会…的 (확신) + 证明给…看": "会…的 (ishonch) + 证明给…看",
 "응, 믿어요.": "Ha, sizga ishonaman.",
@@ -347,6 +348,5 @@
 "공원 데이트 날 갑자기 닥친 황사와 비, 집콕으로 계획 변경": "Park uchrashuvi kuni to‘satdan kelgan changli bo‘ron va yomg‘ir, reja uyda o‘tirishga o‘zgardi",
 "오늘 공원 갈까?": "Bugun parkka boramizmi?",
 "청유 吧 (~하자/할까?)": "taklif yuklamasi 吧 (... qilaylik · ... qilamizmi?)",
-"창밖 봤어?": "Derazadan tashqariga qaradingmi?",
-"了吗 의문문 (~했어?)": "了吗 so‘roq gapi (... qildingmi?)"
+"창밖 봤어?": "Derazadan tashqariga qaradingmi?"
 }

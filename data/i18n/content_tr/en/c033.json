@@ -1,4 +1,6 @@
 {
+"기차가 곧 떠나는데 학습자는 아직 역에서 뛰고 있고, 먼저 탄 丽丽가 재촉한다.": "The train is about to leave, you are still running through the station, and 丽丽, already on board, urges you on.",
+"빨리": "Hurry",
 "상대를 재촉할 때": "When rushing someone",
 "힘들어 죽겠어": "I'm exhausted",
 "몹시 지쳤을 때": "When you're worn out",
@@ -169,12 +171,12 @@
 "吹吹 = 후후 불다": "吹吹 = blow on it",
 "건배의 나라": "Land of toasts",
 "샤오리 집 저녁 식사. 샤오리 아빠가 학습자에게 자꾸 잔을 든다.": "Dinner at Xiao Li's house. Xiao Li's dad keeps pushing his glass toward you.",
-"우리 아빠 또 건배했어, 다 마셔야 돼.": "My dad toasted again, you have to finish yours.",
-"干杯 = 잔을 비우다, 得 = ~해야 한다": "干杯 = cheers (empty the glass), 得 = have to",
+"우리 아빠 또 건배했어, 넌 차 마셔도 돼.": "My dad's making another toast. You can just drink tea.",
+"干杯 = 잔을 비우다, 也行 = ~해도 된다": "干杯 = to empty one's glass · make a toast, 也行 = … is fine too",
 "또 한 잔? 나 곧 쓰러져.": "Another one? I'm about to collapse.",
 "快~了 = 곧 ~한다": "快~了 = about to ~",
-"한 잔 또 한 잔, 멈추질 않아.": "One glass after another, I can't stop.",
-"接 = 잇다": "接 = keep on (following)",
+"다 안 마셔도 돼, 한 모금이면 돼.": "You don't have to finish it, just a sip is fine.",
+"一口 = 한 모금": "一口 = a sip · a mouthful",
 "벌써 다섯 잔, 머리 핑 돌아.": "Already five glasses, my head is spinning.",
 "晕 = 어지럽다": "晕 = dizzy",
 "우리 아빠가 너 엄청 좋아해, 계속 잔 올리잖아.": "My dad really likes you, he keeps offering you drinks.",
@@ -346,7 +348,5 @@
 "생각하기도 싫은 일을 물어 왔을 때": "When asked about something you don't even want to think about",
 "해 보자, 덤벼": "Bring it on",
 "내기나 도전을 받아들일 때": "When accepting a bet or challenge",
-"내일 시험인데, 준비 다 했어?": "The exam's tomorrow, are you ready?",
-"말도 마, 아직 시작도 안 했어.": "Don't even ask, I haven't started yet.",
-"그럼 잘됐네, 나도야.": "Oh good, neither have I."
+"내일 시험인데, 준비 다 했어?": "The exam's tomorrow, are you ready?"
 }

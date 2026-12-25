@@ -1,4 +1,6 @@
 {
+"기차가 곧 떠나는데 학습자는 아직 역에서 뛰고 있고, 먼저 탄 丽丽가 재촉한다.": "Le train va partir, et tu cours encore dans la gare ; Li Li, déjà montée, te presse.",
+"빨리": "Vite",
 "상대를 재촉할 때": "Pour presser quelqu'un",
 "힘들어 죽겠어": "Je suis crevé(e)",
 "몹시 지쳤을 때": "Quand on est très épuisé",
@@ -169,12 +171,12 @@
 "吹吹 = 후후 불다": "吹吹 = souffler dessus",
 "건배의 나라": "Le pays des toasts",
 "샤오리 집 저녁 식사. 샤오리 아빠가 학습자에게 자꾸 잔을 든다.": "Dîner chez Xiao Li. Le père de Xiao Li lève sans cesse son verre avec toi.",
-"우리 아빠 또 건배했어, 다 마셔야 돼.": "Mon père a encore porté un toast, il faut finir ton verre.",
-"干杯 = 잔을 비우다, 得 = ~해야 한다": "干杯 = vider son verre, 得 = devoir",
+"우리 아빠 또 건배했어, 넌 차 마셔도 돼.": "Mon père a encore fait cul sec. Toi, tu peux boire du thé.",
+"干杯 = 잔을 비우다, 也行 = ~해도 된다": "干杯 = vider son verre, 也行 = ça va aussi · on peut aussi",
 "또 한 잔? 나 곧 쓰러져.": "Encore un verre? Je vais bientôt tomber.",
 "快~了 = 곧 ~한다": "快~了 = bientôt",
-"한 잔 또 한 잔, 멈추질 않아.": "Un verre, puis un autre, ça n'arrête pas.",
-"接 = 잇다": "接 = enchaîner",
+"다 안 마셔도 돼, 한 모금이면 돼.": "Pas besoin de tout boire, une gorgée suffit.",
+"一口 = 한 모금": "一口 = une gorgée",
 "벌써 다섯 잔, 머리 핑 돌아.": "Déjà cinq verres, la tête me tourne.",
 "晕 = 어지럽다": "晕 = étourdi",
 "우리 아빠가 너 엄청 좋아해, 계속 잔 올리잖아.": "Mon père t'aime beaucoup, il n'arrête pas de t'offrir à boire.",
@@ -346,7 +348,5 @@
 "생각하기도 싫은 일을 물어 왔을 때": "Quand on te pose une question à laquelle tu n'as pas envie de penser",
 "해 보자, 덤벼": "Allez, viens",
 "내기나 도전을 받아들일 때": "Pour accepter un pari ou un défi",
-"내일 시험인데, 준비 다 했어?": "L'examen est demain, tu as tout révisé?",
-"말도 마, 아직 시작도 안 했어.": "N'en parle pas, je n'ai même pas commencé.",
-"그럼 잘됐네, 나도야.": "Alors tant mieux, moi non plus."
+"내일 시험인데, 준비 다 했어?": "L'examen est demain, tu as tout révisé?"
 }

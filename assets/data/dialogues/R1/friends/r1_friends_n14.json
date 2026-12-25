@@ -154,9 +154,9 @@
   {
    "num": 4,
    "speaker": "B",
-   "zh": "那就叫你小猪吧。",
-   "pinyin": "Nà jiù jiào nǐ Xiǎozhū ba.",
-   "ko": "그럼 널 ‘꼬마 돼지’라고 부르자.",
+   "zh": "那就叫你小猫吧。",
+   "pinyin": "Nà jiù jiào nǐ Xiǎomāo ba.",
+   "ko": "그럼 널 ‘아기 고양이’라고 부르자.",
    "emotion": "teasing",
    "lemmas": [
     [
@@ -180,9 +180,9 @@
      "xiǎo"
     ],
     [
-     "猪",
-     "猪",
-     "zhū"
+     "猫",
+     "猫",
+     "māo"
     ]
    ]
   },

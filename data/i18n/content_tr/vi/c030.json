@@ -1,4 +1,6 @@
 {
+"하루 종일 연락이 없던 학습자에게 小雨가 먼저 말을 걸고, 보고 싶었다고 털어놓는다.": "Xiao Yu chủ động nhắn cho bạn, người cả ngày không liên lạc, và thú nhận là đã nhớ bạn.",
+"난 ~인 줄 알았어": "Mình cứ tưởng là ~",
 "내 짐작이 틀렸음을 알았을 때": "Khi nhận ra mình đoán sai",
 "네가 좀 보고 싶어": "Mình hơi nhớ cậu",
 "보고 싶은 마음을 살짝 내비칠 때": "Khi khẽ để lộ nỗi nhớ",
@@ -157,7 +159,6 @@
 "好吃 = 맛있다": "好吃 = ngon",
 "셀프 계산대": "Quầy tự thanh toán",
 "마트 셀프 계산대. 기계가 자꾸 삑 소리를 내고, 점원이 다가온다.": "Quầy tự thanh toán ở siêu thị. Máy cứ kêu bíp liên tục, nhân viên bước tới.",
-"기계가 또 울리네요, 다 하셨어요?": "Máy lại kêu nữa rồi, chị xong chưa ạ?",
 "弄好 = 다 하다": "弄好 = làm xong",
 "계속 울려요, 저도 모르겠어요.": "Nó cứ kêu mãi, tôi cũng không biết nữa.",
 "볼게요. 몇 개 찍으셨어요?": "Để tôi xem. Chị đã quét mấy món rồi ạ?",
@@ -214,8 +215,8 @@
 "아, 그건 우리 엄마가 부친 거야. 무겁지?": "À, cái đó mẹ mình gửi. Nặng đúng không?",
 "寄 = 부치다": "寄 = gửi (qua bưu điện)",
 "엄청 무거워! 안에 뭐야?": "Nặng kinh khủng! Bên trong là gì thế?",
-"김치, 김치 열 근(5킬로).": "Kim chi, mười cân (5 kg).",
-"斤 = 근(500g)": "斤 = cân (500 g)",
+"김치야, 열 근(5킬로)!": "Kim chi Hàn Quốc, mười cân (5 kg)!",
+"韩国泡菜 = 김치(한국 정부가 정한 이름은 辛奇), 斤 = 근(500g)": "韩国泡菜 = kim chi (tên chính thức do chính phủ Hàn Quốc đặt là 辛奇), 斤 = cân Trung Quốc (500g)",
 "열 근? 그럼 나 자주 먹으러 올게.": "Mười cân á? Vậy mình sẽ hay qua ăn.",
 "常 = 자주": "常 = thường xuyên",
 "좋아, 들어다 주면 반 나눠 줄게.": "Được, cậu khiêng lên giúp thì mình chia một nửa.",
@@ -347,6 +348,5 @@
 "그럼 좀 매울 수도 있어요…… 젓가락은 한 벌 넣어 드렸어요.": "Vậy có thể hơi cay đấy ạ... tôi đã cho kèm một đôi đũa rồi.",
 "双 = 벌(젓가락 세는 말)": "双 = đôi (lượng từ cho đũa)",
 "감사해요! 다음엔 제대로 쓸게요.": "Cảm ơn anh! Lần sau em sẽ viết cho đàng hoàng.",
-"好好 = 제대로": "好好 = cho đàng hoàng",
-"천만에요, 좋은 평가 잊지 마세요～": "Không có gì ạ, đừng quên đánh giá tốt nhé~"
+"好好 = 제대로": "好好 = cho đàng hoàng"
 }

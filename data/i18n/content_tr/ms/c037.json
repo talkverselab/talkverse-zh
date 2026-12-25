@@ -1,4 +1,6 @@
 {
+"어떻게 이럴 수가. 그럼 언제쯤 물건이 들어와요?": "Macam mana boleh jadi macam ni. Kalau macam tu bila stok masuk?",
+"일주일쯤 뒤예요. 들어오면 최대한 빨리 연락드릴게요. 괜찮으세요?": "Dalam seminggu. Bila masuk saya akan hubungi secepat mungkin. Boleh?",
 "네, 그럼 검은색 기다릴게요. 전화번호 남길게요.": "Boleh, kalau macam tu saya tunggu yang hitam. Saya tinggalkan nombor telefon.",
 "네. 이번 영수증은 꼭 잘 챙겨 두세요.": "Baik. Resit kali ini pastikan simpan baik-baik.",
 "그럼요 그럼요. 집에 가자마자 벽에 붙여 놓을게요. 감사합니다!": "Pasti pasti. Sebaik sahaja pulang saya tampal di dinding. Terima kasih!",
@@ -108,7 +110,6 @@
 "长得像 = 닮았다": "长得像 = nampak seiras",
 "其实 = 사실, 过 = 경험": "其实 = sebenarnya, 过 = pengalaman",
 "说什么了 = 뭐라고 했나": "说什么了 = cakap apa",
-"能 = 할 수 있다": "能 = boleh",
 "会…的 = 확신, 证明给…看 = 증명해 보이다": "会…的 = keyakinan, 证明给…看 = membuktikan kepada ~",
 "嗯 = 응, 相信 = 믿다": "嗯 = ya, 相信 = percaya",
 "回 = 답장하다": "回 = balas",
@@ -347,6 +348,5 @@
 "식기 전에 먹어": "Makan sebelum sejuk",
 "따뜻한 음식을 얼른 먹으라고 권할 때": "Apabila mempelawa orang makan makanan panas dengan segera",
 "그냥 해 보는 말이다": "Cuma cakap saja",
-"진심이 아니라 말뿐일 때": "Apabila bukan serius tetapi sekadar kata-kata",
-"이게 나 망치자는 거지 뭐야": "Ini nak rosakkan saya saja"
+"진심이 아니라 말뿐일 때": "Apabila bukan serius tetapi sekadar kata-kata"
 }

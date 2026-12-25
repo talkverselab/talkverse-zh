@@ -631,9 +631,9 @@
   {
    "num": 12,
    "speaker": "A",
-   "zh": "看看看！你就是我的神，考完请你喝一个星期的咖啡。",
-   "pinyin": "Kàn kàn kàn! Nǐ jiùshì wǒ de shén, kǎo wán qǐng nǐ hē yí ge xīngqī de kāfēi.",
-   "ko": "볼게 볼게! 넌 나의 신이야. 시험 끝나면 일주일 동안 커피 살게.",
+   "zh": "看看看！你就是我的救星，考完请你喝一个星期的咖啡。",
+   "pinyin": "Kàn kàn kàn! Nǐ jiùshì wǒ de jiùxīng, kǎo wán qǐng nǐ hē yí ge xīngqī de kāfēi.",
+   "ko": "볼게 볼게! 네가 날 살렸다. 시험 끝나면 일주일 동안 커피 살게.",
    "emotion": "flustered",
    "lemmas": [
     [
@@ -652,9 +652,14 @@
      "jiù shì"
     ],
     [
-     "神",
-     "神",
-     "shén"
+     "救",
+     "救",
+     "jiù"
+    ],
+    [
+     "星",
+     "星",
+     "xīng"
     ],
     [
      "考",

@@ -1,4 +1,5 @@
 {
+"아직 멀었다고 장난스럽게 격려할 때": "Khi động viên đùa rằng còn lâu mới tới",
 "자치, 너 맨날 맞는 사람이 없다고 하잖아. 대체 어떤 사람이 좋은데?": "Jia Qi, ngày nào cậu cũng bảo không có ai hợp. Rốt cuộc cậu thích kiểu người nào?",
 "나 눈 안 높아. 사람 좋고 말만 잘 통하면 돼. 평생이 걸린 일이니까.": "Mình không kén chọn. Chỉ cần người tốt, nói chuyện hợp là được. Vì đó là chuyện cả đời mà.",
 "그렇게 간단해? 그럼 지난번 그 남자는 왜 안 됐는데?": "Đơn giản vậy sao? Vậy người đàn ông lần trước sao không được?",
@@ -59,8 +60,8 @@
 "친한 사이에 군말을 끊을 때": "Khi cắt lời lằng nhằng giữa người thân thiết",
 "{name}, 우리 둘이 제일 친한 친구 맞지?": "{name}, hai đứa mình là bạn thân nhất đúng không?",
 "네가 그 말 꺼내면 꼭 안 좋은 일이더라. 말해, 얼마 빌려 달라고?": "Hễ cậu nói câu đó là thế nào cũng có chuyện chẳng hay. Nói đi, cậu muốn mượn bao nhiêu?",
-"딱 오백만. 제발 부탁이야. 다음 주 월요일에 월급 나오면 바로 갚을게.": "Đúng năm trăm thôi. Mình xin cậu đấy. Thứ Hai tuần sau lương về mình trả ngay.",
-"지난번 삼백도 겨우 일부만 갚았거든. 까먹은 거 아니야?": "Lần trước ba trăm cậu cũng mới trả một phần. Cậu quên rồi à?",
+"딱 오백 위안만. 제발 부탁이야. 다음 주 월요일에 월급 나오면 바로 갚을게.": "Năm trăm tệ thôi, xin cậu đấy. Thứ Hai tuần sau có lương là tớ trả ngay.",
+"지난번 삼백 위안도 겨우 일부만 갚았거든. 까먹은 거 아니야?": "Ba trăm tệ lần trước cậu mới trả được một phần, có phải cậu quên rồi không?",
 "안 까먹었어. 휴대폰에 다 적어 놨어. 한 푼도 안 떼먹을게.": "Không quên. Mình ghi hết vào điện thoại rồi. Mình sẽ không quỵt một đồng.",
 "네 월급은 대체 다 어디다 쓴 거야? 월말밖에 안 됐는데 한 푼도 없다니.": "Lương cậu rốt cuộc tiêu hết vào đâu? Mới cuối tháng mà không còn một đồng.",
 "이번 달에 내 동생 생일이었거든. 큰맘 먹고 새 휴대폰을 사 줬어.": "Tháng này là sinh nhật em mình. Mình quyết tâm mua cho nó chiếc điện thoại mới.",
@@ -128,7 +129,7 @@
 "교수님이 수업 때 이거 다 나올 수 있다고 하셨어.": "Thầy bảo trong giờ là tất cả cái này đều có thể ra thi.",
 "이게 어디 요점이야. 그냥 책 한 권 전체잖아? 박사도 다 못 보겠다.": "Đây mà là trọng điểm à. Đây là nguyên cả một cuốn sách mà? Tiến sĩ cũng không xem hết.",
 "그래서 볼 거야 말 거야? 안 볼 거면 돌려줘, 바보야.": "Vậy cậu xem hay không? Không xem thì trả lại cho mình, đồ ngốc.",
-"볼게 볼게! 넌 나의 신이야. 시험 끝나면 일주일 동안 커피 살게.": "Xem xem! Cậu là thần của mình. Thi xong mình mời cà phê một tuần.",
+"볼게 볼게! 네가 날 살렸다. 시험 끝나면 일주일 동안 커피 살게.": "Xem xem xem! Cậu đúng là cứu tinh của tớ. Thi xong tớ mời cậu cà phê cả tuần.",
 "그 말 네가 한 거다. 자, 4장부터 시작해. 모르는 건 같이 얘기해 보고.": "Câu đó cậu nói đấy nhé. Nào, bắt đầu từ chương 4. Chỗ nào không hiểu thì cùng bàn.",
 "너처럼 똑똑한 사람이 있으니까 나 아직 살아날 가망이 있는 것 같아.": "Có người thông minh như cậu nên mình thấy vẫn còn hy vọng cứu được.",
 "시험 끝나자마자 답 맞춰 보자는 친구": "Bạn muốn đối đáp án ngay sau khi thi xong",
@@ -200,8 +201,8 @@
 "조건을 다짐받을 때": "Khi chốt điều kiện",
 "한 말은 지킨다": "Đã nói là giữ lời",
 "약속을 꼭 지키겠다고 장담할 때": "Khi cam đoan nhất định giữ lời hứa",
-"잔소리 마": "Đừng lải nhải",
-"친한 사이에 군말 말라고 할 때": "Khi bảo người thân thiết đừng lằng nhằng",
+"내가 맡을게, 내 몫이야": "Để tôi lo · tính cho tôi",
+"남은 것이나 계산을 내가 맡겠다고 할 때": "Dùng khi nhận lo phần còn lại hoặc nhận trả tiền",
 "{name}, 퇴근했네. 가자, 한잔하러.": "{name}, tan làm rồi nhỉ. Đi, đi làm một ly.",
 "선배, 오늘은 안 돼요. 내일 아침 일찍 회의가 있어서요.": "Anh Wang ơi, hôm nay không được. Sáng mai em có cuộc họp sớm.",
 "딱 한 잔만. 마시고 바로 집에 가면 되지. 너한테 지장 없게 할게.": "Chỉ một ly thôi. Uống xong về nhà ngay. Anh không để ảnh hưởng đến em.",
@@ -216,7 +217,7 @@
 "네 병이요? 딱 한 잔이라고 하지 않았어요? 또 거짓말하시네.": "Bốn chai ạ? Anh bảo một ly mà. Lại nói dối nữa.",
 "한 사람에 두 병씩, 잔에 따라서 천천히 마시면 그것도 한 잔이지.": "Mỗi người hai chai, rót vào ly uống từ từ thì cũng là một ly.",
 "선배, 그 말 형수님이 들으면 믿으시겠어요?": "Anh Wang, câu đó chị nhà mà nghe thì có tin không ạ?",
-"그 사람은 신경도 안 써. 잔소리 말고 일단 이 잔부터 비우고 얘기해.": "Cô ấy chẳng quan tâm đâu. Đừng lải nhải, cạn ly này trước rồi nói.",
+"알았어 알았어, 그럼 한 병만 따자. 남으면 내가 마실게.": "Được rồi được rồi, vậy mở một chai thôi, uống không hết thì để tớ lo.",
 "네, 건배! 내일 회의 때 제가 졸면 선배가 꼭 깨워 주세요.": "Vâng, cạn ly! Mai họp mà em ngủ gật thì anh nhất định đánh thức em nhé.",
 "이사한 동료가 빈손으로 오라는 집들이": "Buổi tân gia đồng nghiệp mới chuyển nhà bảo đến tay không",
 "회사 휴게실에서 막 이사한 동료 쉐메이가 학습자를 토요일 집들이에 부른다.": "Ở phòng nghỉ công ty, đồng nghiệp Xue Mei vừa chuyển nhà mời bạn đến tiệc tân gia thứ Bảy.",
@@ -347,6 +348,5 @@
 "了 는 완료, 真的 는 강조.": "了 là hoàn thành, 真的 là nhấn mạnh.",
 "跟 는 ~와, 是…的 생략.": "跟 là \"với\", lược bỏ 是…的.",
 "문장 반복은 떼쓰기.": "Lặp lại câu là mè nheo.",
-"好啦 는 달래기, 嘛 는 애교.": "好啦 là dỗ dành, 嘛 là làm nũng.",
-"别 는 금지.": "别 là cấm đoán."
+"好啦 는 달래기, 嘛 는 애교.": "好啦 là dỗ dành, 嘛 là làm nũng."
 }

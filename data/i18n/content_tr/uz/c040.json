@@ -1,4 +1,5 @@
 {
+"别 는 금지.": "别 — taqiq.",
 "遍 는 처음부터 끝까지 한 번.": "遍 — boshidan oxirigacha bir marta.",
 "都…过了 는 이미 했다.": "都…过了 — allaqachon qilingan.",
 "才 는 비로소, 陪 는 함께.": "才 — shundagina, 陪 — birga bo‘lmoq.",
@@ -314,7 +315,7 @@
 "想家는 ‘집을 그리워하다’.": "想家 — ‘uyni sog‘inmoq’.",
 "有时候은 ‘가끔’, 特别是는 ‘특히’.": "有时候 — ‘ba’zan’, 特别是 — ‘ayniqsa’.",
 "…的时候는 ‘~할 때’, 呢는 되묻기.": "…的时候 — ‘... paytda’, 呢 — qayta so‘rash.",
-"自己는 ‘직접’, 会做은 ‘할 줄 안다’.": "自己 — ‘o‘zi’, 会做 — ‘qila oladi’.",
+"自己는 ‘직접’, 会做은 ‘할 줄 안다’. 韩国泡菜는 김치(한국 정부가 정한 이름은 辛奇).": "自己 — “o‘zi”, 会做 — “tayyorlashni biladi”. 韩国泡菜 — kimchi (Koreya hukumati belgilagan nomi — 辛奇).",
 "会…的는 수식, 最帅는 ‘제일 멋있다’.": "会…的 — aniqlovchi, 最帅 — ‘eng kelishgan’.",
 "给你做은 ‘~해 주다’.": "给你做 — ‘senga qilib bermoq’.",
 "都은 ‘모두’, 在은 위치.": "都 — ‘hammasi’, 在 — joylashuv.",
@@ -347,6 +348,5 @@
 "真有意思=정말 재미있다": "真有意思 = rostdan qiziqarli",
 "맞다, 우리 가족 사진 보여줄게.": "Ha, oilamning suratini ko‘rsataman.",
 "给你看=너에게 보여주다": "给你看 = senga ko‘rsatmoq",
-"물어볼 거 하나 더 있어.": "Yana bitta so‘rayman.",
-"一件事=한 가지 일, 要=해야 하다": "一件事 = bitta ish, 要 = ... kerak"
+"물어볼 거 하나 더 있어.": "Yana bitta so‘rayman."
 }

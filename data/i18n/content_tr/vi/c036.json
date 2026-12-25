@@ -1,4 +1,6 @@
 {
+"문말 没 = ~했어 안 했어?": "Cuối câu 没 = đã ~ chưa?",
+"동사 중복 = 다급하거나 건성인 대답": "Lặp động từ = đáp lời vội vàng hay qua loa",
 "还没…呢 = 아직 ~하지 않았다": "还没…呢 = vẫn chưa ~",
 "刚 = 방금 막": "刚 = vừa mới",
 "都…啦 = 벌써 ~라고 강조": "都…啦 = nhấn mạnh \"đã ~ rồi\"",
@@ -346,7 +348,5 @@
 "그럼 결제 기록이 있어요. 보세요, 어제 오후 세 시, 바로 이 가게예요.": "Vậy có lịch sử thanh toán. Mời xem, ba giờ chiều hôm qua, đúng cửa hàng này.",
 "이게 있으면 쉽죠. 특수한 경우에 해당해요. 잠시만요, 조회해 볼게요.": "Có cái này thì dễ rồi. Thuộc trường hợp đặc biệt. Chờ một chút, tôi tra cứu.",
 "다행이다. 정말 번거롭게 해 드리네요.": "May quá. Thật làm phiền quá.",
-"찾았어요. 그런데 한 치수 큰 검은색은 지금 물건이 없고 회색만 있어요.": "Tìm thấy rồi. Nhưng cỡ lớn hơn màu đen hiện hết hàng, chỉ còn màu xám.",
-"어떻게 이럴 수가. 그럼 언제쯤 물건이 들어와요?": "Sao lại thế được. Vậy khi nào có hàng về?",
-"일주일쯤 뒤예요. 들어오면 최대한 빨리 연락드릴게요. 괜찮으세요?": "Khoảng một tuần nữa. Có hàng tôi sẽ liên lạc sớm nhất. Quý khách thấy sao?"
+"찾았어요. 그런데 한 치수 큰 검은색은 지금 물건이 없고 회색만 있어요.": "Tìm thấy rồi. Nhưng cỡ lớn hơn màu đen hiện hết hàng, chỉ còn màu xám."
 }

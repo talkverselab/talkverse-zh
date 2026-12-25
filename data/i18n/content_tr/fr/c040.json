@@ -1,4 +1,5 @@
 {
+"别 는 금지.": "别 : interdiction",
 "遍 는 처음부터 끝까지 한 번.": "遍 : une fois du début à la fin",
 "都…过了 는 이미 했다.": "都…过了 : déjà fait",
 "才 는 비로소, 陪 는 함께.": "才 : seulement alors, 陪 : accompagner",
@@ -314,7 +315,7 @@
 "想家는 ‘집을 그리워하다’.": "想家 : avoir le mal du pays",
 "有时候은 ‘가끔’, 特别是는 ‘특히’.": "有时候 : parfois, 特别是 : surtout",
 "…的时候는 ‘~할 때’, 呢는 되묻기.": "…的时候 : quand…, 呢 : renvoyer la question",
-"自己는 ‘직접’, 会做은 ‘할 줄 안다’.": "自己 : soi-même, 会做 : savoir faire",
+"自己는 ‘직접’, 会做은 ‘할 줄 안다’. 韩国泡菜는 김치(한국 정부가 정한 이름은 辛奇).": "自己 signifie « soi-même », 会做 « savoir faire ». 韩国泡菜 désigne le kimchi (nom officiel choisi par le gouvernement coréen : 辛奇).",
 "会…的는 수식, 最帅는 ‘제일 멋있다’.": "会…的 : forme qualificative, 最帅 : le plus beau",
 "给你做은 ‘~해 주다’.": "给你做 : faire pour toi",
 "都은 ‘모두’, 在은 위치.": "都 : tous, 在 : être à",
@@ -347,6 +348,5 @@
 "真有意思=정말 재미있다": "真有意思 = vraiment intéressant",
 "맞다, 우리 가족 사진 보여줄게.": "Ah oui, je te montre une photo de ma famille.",
 "给你看=너에게 보여주다": "给你看 = te montrer",
-"물어볼 거 하나 더 있어.": "J'ai encore une chose à te demander.",
-"一件事=한 가지 일, 要=해야 하다": "一件事 = une chose, 要 = devoir"
+"물어볼 거 하나 더 있어.": "J'ai encore une chose à te demander."
 }

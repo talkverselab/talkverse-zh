@@ -1,4 +1,6 @@
 {
+"기차가 곧 떠나는데 학습자는 아직 역에서 뛰고 있고, 먼저 탄 丽丽가 재촉한다.": "Tàu sắp chạy, bạn vẫn đang chạy ở ga, còn Li Li lên trước giục.",
+"빨리": "Nhanh lên",
 "상대를 재촉할 때": "Khi giục người khác",
 "힘들어 죽겠어": "Mệt chết mất",
 "몹시 지쳤을 때": "Khi kiệt sức",
@@ -169,12 +171,12 @@
 "吹吹 = 후후 불다": "吹吹 = thổi thổi",
 "건배의 나라": "Đất nước của cạn ly",
 "샤오리 집 저녁 식사. 샤오리 아빠가 학습자에게 자꾸 잔을 든다.": "Bữa tối ở nhà Xiao Li. Bố Xiao Li cứ nâng ly với bạn.",
-"우리 아빠 또 건배했어, 다 마셔야 돼.": "Bố mình lại cạn ly rồi, cậu phải uống hết.",
-"干杯 = 잔을 비우다, 得 = ~해야 한다": "干杯 = cạn ly, 得 = phải ~",
+"우리 아빠 또 건배했어, 넌 차 마셔도 돼.": "Bố tớ lại cạn ly rồi, cậu uống trà cũng được.",
+"干杯 = 잔을 비우다, 也行 = ~해도 된다": "干杯 = cạn ly, 也行 = … cũng được",
 "또 한 잔? 나 곧 쓰러져.": "Lại một ly nữa? Mình sắp gục rồi.",
 "快~了 = 곧 ~한다": "快~了 = sắp ~",
-"한 잔 또 한 잔, 멈추질 않아.": "Ly này đến ly khác, không dừng lại.",
-"接 = 잇다": "接 = nối tiếp",
+"다 안 마셔도 돼, 한 모금이면 돼.": "Không cần uống hết, uống một ngụm là được.",
+"一口 = 한 모금": "一口 = một ngụm",
 "벌써 다섯 잔, 머리 핑 돌아.": "Đã năm ly rồi, đầu mình quay cuồng.",
 "晕 = 어지럽다": "晕 = chóng mặt",
 "우리 아빠가 너 엄청 좋아해, 계속 잔 올리잖아.": "Bố mình quý cậu lắm, cứ kính rượu mãi.",
@@ -346,7 +348,5 @@
 "생각하기도 싫은 일을 물어 왔을 때": "Khi bị hỏi chuyện không muốn nghĩ tới",
 "해 보자, 덤벼": "Thử xem, nhào vô",
 "내기나 도전을 받아들일 때": "Khi nhận lời cá cược hay thử thách",
-"내일 시험인데, 준비 다 했어?": "Mai thi rồi, cậu chuẩn bị xong chưa?",
-"말도 마, 아직 시작도 안 했어.": "Đừng hỏi, mình còn chưa bắt đầu.",
-"그럼 잘됐네, 나도야.": "Vậy thì tốt, mình cũng vậy."
+"내일 시험인데, 준비 다 했어?": "Mai thi rồi, cậu chuẩn bị xong chưa?"
 }

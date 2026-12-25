@@ -1,4 +1,6 @@
 {
+"기차가 곧 떠나는데 학습자는 아직 역에서 뛰고 있고, 먼저 탄 丽丽가 재촉한다.": "Kereta segera berangkat tapi si pelajar masih berlari di stasiun, dan Li Li yang sudah naik lebih dulu mendesaknya.",
+"빨리": "Cepat",
 "상대를 재촉할 때": "Saat mendesak lawan bicara",
 "힘들어 죽겠어": "Capek banget",
 "몹시 지쳤을 때": "Saat sangat lelah",
@@ -169,12 +171,12 @@
 "吹吹 = 후후 불다": "吹吹 = meniup-niup",
 "건배의 나라": "Negeri bersulang",
 "샤오리 집 저녁 식사. 샤오리 아빠가 학습자에게 자꾸 잔을 든다.": "Makan malam di rumah Xiao Li. Ayah Xiao Li terus mengangkat gelas untuk si pelajar.",
-"우리 아빠 또 건배했어, 다 마셔야 돼.": "Ayahku bersulang lagi, harus habis diminum.",
-"干杯 = 잔을 비우다, 得 = ~해야 한다": "干杯 = menghabiskan gelas, 得 = harus ~",
+"우리 아빠 또 건배했어, 넌 차 마셔도 돼.": "Ayahku bersulang lagi, kamu minum teh saja juga boleh.",
+"干杯 = 잔을 비우다, 也行 = ~해도 된다": "干杯 = bersulang · minum sampai habis, 也行 = juga boleh",
 "또 한 잔? 나 곧 쓰러져.": "Segelas lagi? Aku sebentar lagi tumbang.",
 "快~了 = 곧 ~한다": "快~了 = sebentar lagi ~",
-"한 잔 또 한 잔, 멈추질 않아.": "Segelas lalu segelas lagi, tidak berhenti-berhenti.",
-"接 = 잇다": "接 = menyambung",
+"다 안 마셔도 돼, 한 모금이면 돼.": "Nggak usah dihabiskan, seteguk saja cukup.",
+"一口 = 한 모금": "一口 = seteguk",
 "벌써 다섯 잔, 머리 핑 돌아.": "Sudah lima gelas, kepalaku pusing berputar.",
 "晕 = 어지럽다": "晕 = pusing",
 "우리 아빠가 너 엄청 좋아해, 계속 잔 올리잖아.": "Ayahku suka banget padamu, makanya terus menawarkan gelas.",
@@ -346,7 +348,5 @@
 "생각하기도 싫은 일을 물어 왔을 때": "Saat ditanya hal yang tidak ingin dipikirkan",
 "해 보자, 덤벼": "Ayo coba, majulah",
 "내기나 도전을 받아들일 때": "Saat menerima taruhan atau tantangan",
-"내일 시험인데, 준비 다 했어?": "Besok ujian, sudah siap semua?",
-"말도 마, 아직 시작도 안 했어.": "Jangan tanya, belum mulai sama sekali.",
-"그럼 잘됐네, 나도야.": "Kalau begitu bagus, aku juga."
+"내일 시험인데, 준비 다 했어?": "Besok ujian, sudah siap semua?"
 }

@@ -1194,10 +1194,10 @@
     {
      "num": 8,
      "speaker": "A",
-     "zh": "自己做！我会做泡菜汤。",
-     "pinyin": "Zìjǐ zuò! Wǒ huì zuò pàocài tāng.",
+     "zh": "自己做！我会做韩国泡菜汤。",
+     "pinyin": "Zìjǐ zuò! Wǒ huì zuò Hánguó pàocài tāng.",
      "ko": "직접 해요! 김치찌개 할 줄 알아요.",
-     "note": "自己 + 会做",
+     "note": "自己 + 会做 · 韩国泡菜 = 김치(한국 정부가 정한 이름은 辛奇)",
      "tags": [
       "hobby",
       "function:会"
@@ -1590,10 +1590,10 @@
     {
      "num": 6,
      "speaker": "B",
-     "zh": "她问：外国人能相信吗？",
-     "pinyin": "Tā wèn: wàiguó rén néng xiāngxìn ma?",
-     "ko": "'외국인은 믿을 수 있니?'라고 물으셨어요.",
-     "note": "能 + 相信 — 앞서 나온 '我相信你(너를 믿어)'와 이어짐",
+     "zh": "她问：他对你好不好？",
+     "pinyin": "Tā wèn: tā duì nǐ hǎo bu hǎo?",
+     "ko": "'그 사람이 너한테 잘해 주니?'라고 물으셨어요.",
+     "note": "对…好 = …에게 잘해 주다",
      "tags": [
       "family",
       "hook:worry"

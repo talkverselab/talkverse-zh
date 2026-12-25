@@ -1,4 +1,5 @@
 {
+"别 는 금지.": "别 adalah larangan.",
 "遍 는 처음부터 끝까지 한 번.": "遍 berarti satu kali dari awal sampai akhir.",
 "都…过了 는 이미 했다.": "都…过了 berarti sudah dilakukan.",
 "才 는 비로소, 陪 는 함께.": "才 berarti baru, 陪 berarti menemani.",
@@ -314,7 +315,7 @@
 "想家는 ‘집을 그리워하다’.": "想家 berarti \"rindu rumah\".",
 "有时候은 ‘가끔’, 特别是는 ‘특히’.": "有时候 berarti \"kadang-kadang\", 特别是 berarti \"terutama\".",
 "…的时候는 ‘~할 때’, 呢는 되묻기.": "…的时候 berarti \"ketika ~\", 呢 adalah pertanyaan balik.",
-"自己는 ‘직접’, 会做은 ‘할 줄 안다’.": "自己 berarti \"sendiri\", 会做 berarti \"bisa membuat\".",
+"自己는 ‘직접’, 会做은 ‘할 줄 안다’. 韩国泡菜는 김치(한국 정부가 정한 이름은 辛奇).": "自己 berarti “sendiri”, 会做 berarti “bisa membuat”. 韩国泡菜 adalah kimchi (nama resmi yang ditetapkan pemerintah Korea: 辛奇).",
 "会…的는 수식, 最帅는 ‘제일 멋있다’.": "会…的 adalah penerang, 最帅 berarti \"paling keren\".",
 "给你做은 ‘~해 주다’.": "给你做 berarti \"membuatkan untukmu\".",
 "都은 ‘모두’, 在은 위치.": "都 berarti \"semuanya\", 在 adalah lokasi.",
@@ -347,6 +348,5 @@
 "真有意思=정말 재미있다": "真有意思=benar-benar menarik",
 "맞다, 우리 가족 사진 보여줄게.": "Oh ya, aku tunjukkan foto keluargaku.",
 "给你看=너에게 보여주다": "给你看=menunjukkan kepadamu",
-"물어볼 거 하나 더 있어.": "Masih ada satu hal yang ingin kutanyakan.",
-"一件事=한 가지 일, 要=해야 하다": "一件事=satu hal, 要=harus"
+"물어볼 거 하나 더 있어.": "Masih ada satu hal yang ingin kutanyakan."
 }

@@ -1,4 +1,6 @@
 {
+"너 내일 일찍 일어나서 기차 타야 하잖아.": "Domani devi alzarti presto per prendere il treno.",
+"괜찮아, 너랑 얘기하는 건 안 피곤해.": "Non importa, parlare con te non stanca.",
 "…네가 그렇게 말하면 나 더 못 자잖아.": "...Se lo dici così, non riuscirò a dormire ancora di più.",
 "그럼 전화하자, 타자 치기 너무 느려.": "Allora telefoniamoci, scrivere è troppo lento.",
 "좋아, 근데 여기 신호가 안 좋으니까 네가 걸어.": "Va bene, ma qui il segnale è debole, chiama tu.",
@@ -346,7 +348,5 @@
 "말 돌리지 마. 내 친구 딸도 스물다섯인데……": "Non cambiare discorso. Anche la figlia di una mia amica ha venticinque anni...",
 "换话题 = 화제를 바꾸다": "换话题 = cambiare argomento",
 "이모, 저 만두 몇 개 더 빚으러 갈게요!": "Zia, vado a farne ancora qualcuno!",
-"再去 = 또 가다": "再去 = andare ancora",
-"문말 没 = ~했어 안 했어?": "没 a fine frase = «l'hai fatto o no?»",
-"동사 중복 = 다급하거나 건성인 대답": "Verbo ripetuto = risposta frettolosa o distratta"
+"再去 = 또 가다": "再去 = andare ancora"
 }
