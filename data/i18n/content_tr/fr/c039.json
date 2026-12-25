@@ -1,4 +1,7 @@
 {
+"상대의 속마음을 뒤늦게 알았을 때": "Quand on comprend après coup ce que pense l'autre",
+"상대의 호의를 받아들일 때": "Pour accepter la gentillesse de l'autre",
+"쓰치, 우리 벌써 세 시간째 돌아다녔어. 나 다리 부러질 것 같아.": "Si Qi, ça fait déjà trois heures qu'on tourne. J'ai l'impression que mes jambes vont casser.",
 "마지막으로 한 군데만 더. 딱 한 군데, 약속할게.": "Un dernier endroit, un seul, promis.",
 "그 말 한 시간 전에도 했거든. 나 그냥 바닥에 주저앉고 싶어.": "Tu as déjà dit ça il y a une heure. J'ai envie de m'asseoir par terre, tout simplement.",
 "이번엔 진짜야. 이 치마 두 벌 봐 봐. 어느 게 예뻐?": "Cette fois c'est vrai. Regarde ces deux jupes. Laquelle est la plus jolie?",
@@ -152,7 +155,6 @@
 "说什么了 = 뭐라고 했나": "说什么了 = qu'est-ce qui a été dit?",
 "会…的 = 확신, 证明给…看 = 증명해 보이다": "会…的 = certitude, 证明给…看 = prouver à…",
 "嗯 = 응, 相信 = 믿다": "嗯 = oui, 相信 = croire",
-"回 = 답장하다": "回 = répondre",
 "没电了 = 방전됐다": "没电了 = la batterie est à plat",
 "一整天都 = 하루 종일 다": "一整天都 = toute la journée",
 "加班 = 야근, 到…晚 = ~까지 늦게": "加班 = heures supplémentaires, 到…晚 = jusque tard",
@@ -346,7 +348,5 @@
 "지난번엔 늦잠, 지지난번엔 휴대폰 배터리, 이번엔 또 차가 막혔다고.": "La dernière fois, c'était la grasse matinée, l'avant-dernière, la batterie du téléphone, et cette fois, encore les embouteillages.",
 "이번엔 진짜야! 차 안에서 속이 타 죽는 줄 알았어. 나도 어쩔 수가 없었다니까.": "Cette fois, c'est vrai! Dans la voiture, je bouillais. Je te dis que je n'y pouvais rien.",
 "넌 매번 이유가 있잖아. 이젠 내가 다 외울 지경이야.": "Toi, tu as toujours une raison. Maintenant, je les connais toutes par cœur.",
-"내가 잘못했어. 다음엔 꼭 삼십 분 일찍 차 몰고 나올게.": "C'est ma faute. La prochaine fois, je pars sûrement trente minutes plus tôt en voiture.",
-"그 말 지난달에도 했어. 토씨 하나 안 바꾸고.": "Tu l'as déjà dit le mois dernier. Sans changer un seul mot.",
-"그럼 어떻게 할지 네가 말해. 시키는 대로 다 할게.": "Alors dis-moi ce qu'on fait. Je ferai tout ce que tu diras."
+"내가 잘못했어. 다음엔 꼭 삼십 분 일찍 차 몰고 나올게.": "C'est ma faute. La prochaine fois, je pars sûrement trente minutes plus tôt en voiture."
 }

@@ -1,4 +1,6 @@
 {
+"죄송해요, 그냥 한번 여쭤본 거예요.": "Sorry, I was just asking.",
+"농담이에요. 하루에 한 잔은 마셔도 돼요. 토요일 아침 아홉 시, 늦지 말고요.": "I'm teasing you. You can have one cup a day. Saturday at nine a.m., don't be late.",
 "잘됐다! 정말 감사합니다. 꼭 시간 맞춰 올게요!": "Great! Thank you so much. I'll definitely be on time!",
 "谁 + 呢 는 그럼 누가?": "谁 + 呢 = then who will ~?",
 "原来 는 알고 보니.": "原来 = it turns out.",
@@ -346,7 +348,5 @@
 "안심해요, 다 여자친구… 아니, ‘여자인 친구’예요.": "Don't worry, they're all women… no, female friends.",
 "女朋友는 여자친구, 女的朋友는 여자인 친구.": "女朋友 = girlfriend; 女的朋友 = female friend",
 "太…了는 감탄.": "太…了 = so ~ (exclamation)",
-"{name}, 가족이 몇 명이에요?": "{name}, how many people are in your family?",
-"几口人은 가족 수 묻기, 口는 가족 양사.": "几口人 = how many family members?; 口 = classifier for family members",
-"和은 나열 연결.": "和 = and (listing)"
+"{name}, 가족이 몇 명이에요?": "{name}, how many people are in your family?"
 }

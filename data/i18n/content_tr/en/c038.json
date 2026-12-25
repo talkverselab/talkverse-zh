@@ -1,4 +1,8 @@
 {
+"너랑 걷는 거면 40분도 안 길어.": "If I'm walking with you, forty minutes isn't long.",
+"……的话 = ~라면": "……的话 = if ~",
+"계산 전쟁": "Bill battle",
+"서로 내겠다고 싸우다 둘 다 결제해 버린다.": "They both insist on paying, and both end up paying.",
 "여기요, 계산이요! 제가 낼게요.": "Waiter, the check please! I'll pay.",
 "买单 = 계산하다": "买单 = pay the bill",
 "내려놔! 오늘은 내가 살게.": "Put it down! Today I'm treating.",
@@ -78,7 +82,6 @@
 "别提了 = 말도 꺼내지 마": "别提了 = don't even mention it",
 "先 = 우선, 到 = ~까지": "先 = for now; 到 = until",
 "住 = 단단히 유지하다": "住 = hold steady",
-"别 = ~하지 마": "别 = don't",
 "还是……的 = 역시 ~하긴 하다": "还是……的 = still ~ after all",
 "谁……了 = 반어 (부정)": "谁……了 = rhetorical denial",
 "你爱吃的 = 네가 좋아하는": "你爱吃的 = the one you love to eat",
@@ -345,8 +348,5 @@
 "좀 더 생각해 볼게": "Let me think a bit more",
 "바로 결정을 못 내릴 때": "When you can't decide right away",
 "뭐든 다 하겠다": "I'd do anything",
-"한 가지만 들어주면 다 좋다고 할 때": "Saying anything is fine if just one thing is granted",
-"상대의 속마음을 뒤늦게 알았을 때": "When belatedly learning what someone really thought",
-"상대의 호의를 받아들일 때": "When accepting someone's kindness",
-"쓰치, 우리 벌써 세 시간째 돌아다녔어. 나 다리 부러질 것 같아.": "Siqi, we've been walking around for three hours. My legs are about to break."
+"한 가지만 들어주면 다 좋다고 할 때": "Saying anything is fine if just one thing is granted"
 }

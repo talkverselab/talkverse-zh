@@ -1,4 +1,6 @@
 {
+"几口人은 가족 수 묻기, 口는 가족 양사.": "Ang 几口人 ay nagtatanong ng dami ng miyembro ng pamilya, ang 口 ay pantukoy na bilang ng pamilya.",
+"和은 나열 연결.": "Ang 和 ay pang-ugnay sa paglilista.",
 "多大은 나이 묻기.": "Ang 多大 ay nagtatanong ng edad.",
 "岁은 나이, 上大学은 ‘대학 다니다’.": "Ang 岁 ay edad, ang 上大学 ay \"mag-aral sa kolehiyo\".",
 "想家는 ‘집을 그리워하다’.": "Ang 想家 ay \"ma-miss ang tahanan\".",
@@ -346,7 +348,5 @@
 "‘约’는 ‘약속 잡다’": "Ang \"约\" ay \"magtakda ng lakad\"",
 "‘也’로 공통점 지적": "Itinuturo ang pagkakapareho gamit ang \"也\"",
 "‘好几’ + ‘遍’ 동량사": "Ang \"好几\" + \"遍\" ay pantukoy na bilang ng kilos",
-"‘看过’ 경험": "Ang \"看过\" ay karanasan",
-"‘结局’ + ‘都’ 강조": "Ang \"结局\" + \"都\" ay diin",
-"‘首’ 양사": "Ang \"首\" ay pantukoy na bilang ng kanta"
+"‘看过’ 경험": "Ang \"看过\" ay karanasan"
 }

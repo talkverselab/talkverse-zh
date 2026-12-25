@@ -1,4 +1,8 @@
 {
+"왜 제대로 안 보고 나갔어? 그 머리 하고는.": "¿Por qué saliste sin mirar bien? Con esa cabeza que tienes.",
+"너무 보고 싶어서 제대로 못 봤어.": "Tenía tantas ganas de verte que no leí bien.",
+"…거기 꼼짝 말고 있어, 이십 분이면 가.": "…No te muevas de ahí, en veinte minutos llego.",
+"진짜? 그럼 내일 밥은?": "¿En serio? Entonces, ¿y la comida de mañana?",
 "내일도 먹어야지, 오늘 건 네가 사는 거고.": "Mañana también hay que comer, y la de hoy la pagas tú.",
 "두 끼 다 너를 볼 수 있으니 내가 이득이네.": "Podré verte en las dos comidas, así que salí ganando.",
 "고백하려는데 말이 꼬여서 날씨와 밥 얘기만 함": "Al confesarse se le enredaron las palabras y solo habló del clima y de la comida",
@@ -344,9 +348,5 @@
 "그럼 힘들잖아. 내가 자전거 끌게, 같이 걷자.": "Entonces te cansarías tú. Yo empujo la bicicleta y caminamos juntos.",
 "推 = 밀다, 끌다": "推 = empujar",
 "3킬로 걸으면 40분 걸리는데.": "Caminando 3 kilómetros se tardan 40 minutos.",
-"要 = (시간이) 걸리다": "要 = tardar (tiempo)",
-"너랑 걷는 거면 40분도 안 길어.": "Si es caminando contigo, ni 40 minutos son largos.",
-"……的话 = ~라면": "……的话 = si ~",
-"계산 전쟁": "La guerra de pagar la cuenta",
-"서로 내겠다고 싸우다 둘 다 결제해 버린다.": "Los dos pelean por pagar y terminan pagando ambos."
+"要 = (시간이) 걸리다": "要 = tardar (tiempo)"
 }

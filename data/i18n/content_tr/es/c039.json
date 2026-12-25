@@ -1,4 +1,7 @@
 {
+"상대의 속마음을 뒤늦게 알았을 때": "Cuando te enteras tarde de lo que el otro realmente sentía",
+"상대의 호의를 받아들일 때": "Cuando aceptas la amabilidad del otro",
+"쓰치, 우리 벌써 세 시간째 돌아다녔어. 나 다리 부러질 것 같아.": "Siqi, ya llevamos tres horas dando vueltas. Siento que se me van a romper las piernas.",
 "마지막으로 한 군데만 더. 딱 한 군데, 약속할게.": "Solo un lugar más, el último. Te lo prometo.",
 "그 말 한 시간 전에도 했거든. 나 그냥 바닥에 주저앉고 싶어.": "Eso también lo dijiste hace una hora. Ya quiero sentarme en el suelo.",
 "이번엔 진짜야. 이 치마 두 벌 봐 봐. 어느 게 예뻐?": "Esta vez es en serio. Mira estas dos faldas. ¿Cuál es más bonita?",
@@ -152,7 +155,6 @@
 "说什么了 = 뭐라고 했나": "说什么了 = qué dijo",
 "会…的 = 확신, 证明给…看 = 증명해 보이다": "会…的 = certeza, 证明给…看 = demostrarle a ~",
 "嗯 = 응, 相信 = 믿다": "嗯 = sí, 相信 = creer",
-"回 = 답장하다": "回 = responder",
 "没电了 = 방전됐다": "没电了 = sin batería",
 "一整天都 = 하루 종일 다": "一整天都 = todo el día",
 "加班 = 야근, 到…晚 = ~까지 늦게": "加班 = horas extra, 到…晚 = hasta tarde",
@@ -346,7 +348,5 @@
 "지난번엔 늦잠, 지지난번엔 휴대폰 배터리, 이번엔 또 차가 막혔다고.": "La vez pasada fue que te quedaste dormido, la anterior la batería del teléfono, y ahora otra vez el tráfico.",
 "이번엔 진짜야! 차 안에서 속이 타 죽는 줄 알았어. 나도 어쩔 수가 없었다니까.": "¡Esta vez es verdad! Dentro del auto casi me muero de la desesperación. No pude evitarlo.",
 "넌 매번 이유가 있잖아. 이젠 내가 다 외울 지경이야.": "Siempre tienes una razón. Ya casi me las sé de memoria.",
-"내가 잘못했어. 다음엔 꼭 삼십 분 일찍 차 몰고 나올게.": "Fue mi culpa. La próxima vez saldré en el auto treinta minutos antes sin falta.",
-"그 말 지난달에도 했어. 토씨 하나 안 바꾸고.": "Eso también lo dijiste el mes pasado. Sin cambiar ni una palabra.",
-"그럼 어떻게 할지 네가 말해. 시키는 대로 다 할게.": "Entonces dime tú qué hago. Haré todo lo que me digas."
+"내가 잘못했어. 다음엔 꼭 삼십 분 일찍 차 몰고 나올게.": "Fue mi culpa. La próxima vez saldré en el auto treinta minutos antes sin falta."
 }

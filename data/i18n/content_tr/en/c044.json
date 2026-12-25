@@ -1,4 +1,6 @@
 {
+"‘结局’ + ‘都’ 강조": "‘结局’ + ‘都’ emphasis: I watched it, and I cried at the ending.",
+"‘首’ 양사": "‘首’ classifier: Which of his songs do you like best?",
 "‘帅哥’ + ‘帮我+동사’": "‘帅哥’ + ‘帮我 + verb’: Handsome, could you take a picture for me?",
 "‘拍得’ 정도보어": "‘拍得’ degree complement: You take pictures really well, are you a photographer?",
 "‘看的’ 관형 + ‘超’": "‘看的’ attributive + ‘超’: I totally love the book you're reading.",
@@ -135,6 +137,9 @@
 "史|역사": "history",
 "身|몸": "body",
 "星|별": "star",
+"单词|단어": "word",
+"葱|파": "green onion",
+"舌头|혀": "tongue",
 "市场|시장": "market",
 "桥|다리": "bridge",
 "距离|거리": "distance",
@@ -152,9 +157,6 @@
 "押|누를 압": "pledge · detain",
 "豫|미리 예": "beforehand · in advance",
 "厘|다스릴 리": "one-hundredth · li (unit)",
-"单词|단어": "word",
-"葱|파": "green onion",
-"舌头|혀": "tongue",
 "恭喜|축하하다": "to congratulate",
 "周到|세심하다·꼼꼼하다": "thoughtful · thorough",
 "一个|한번 ~해 보다": "to give ~ a try",
@@ -346,7 +348,5 @@
 "要|~해야 한다": "must · have to",
 "见|(동사 뒤) 들리다·보이다": "(after a verb) hear · see",
 "觉|잠": "sleep",
-"让|양보하다·봐주다": "yield · go easy on",
-"该|~의 차례이다": "be someone's turn",
-"说明|나타내다·증명하다": "show · prove"
+"让|양보하다·봐주다": "yield · go easy on"
 }

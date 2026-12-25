@@ -1,4 +1,7 @@
 {
+"상대의 속마음을 뒤늦게 알았을 때": "Suhbatdoshning ichki fikrini kech bilib qolganda",
+"상대의 호의를 받아들일 때": "Suhbatdoshning mehribonligini qabul qilganda",
+"쓰치, 우리 벌써 세 시간째 돌아다녔어. 나 다리 부러질 것 같아.": "Si Qi, biz allaqachon uch soat aylandik. Oyoqlarim sinay deydi.",
 "마지막으로 한 군데만 더. 딱 한 군데, 약속할게.": "Oxirgi bir do‘kon, faqat bitta, va’da beraman.",
 "그 말 한 시간 전에도 했거든. 나 그냥 바닥에 주저앉고 싶어.": "Bu gapni bir soat oldin ham aytgan eding. Men shunchaki yerga o‘tirib qolgim kelyapti.",
 "이번엔 진짜야. 이 치마 두 벌 봐 봐. 어느 게 예뻐?": "Bu safar rost. Mana bu ikkita etakka qara. Qaysi biri chiroyli?",
@@ -152,7 +155,6 @@
 "说什么了 = 뭐라고 했나": "说什么了 = nima deb aytgan",
 "会…的 = 확신, 证明给…看 = 증명해 보이다": "会…的 = ishonch, 证明给…看 = ... ga isbotlab ko‘rsatmoq",
 "嗯 = 응, 相信 = 믿다": "嗯 = ha, 相信 = ishonmoq",
-"回 = 답장하다": "回 = javob yozmoq",
 "没电了 = 방전됐다": "没电了 = batareya tugadi",
 "一整天都 = 하루 종일 다": "一整天都 = butun kun hammasi",
 "加班 = 야근, 到…晚 = ~까지 늦게": "加班 = ortiqcha ishlamoq, 到…晚 = ... gacha kech",
@@ -346,7 +348,5 @@
 "지난번엔 늦잠, 지지난번엔 휴대폰 배터리, 이번엔 또 차가 막혔다고.": "O‘tgan safar kech uyg‘ongan eding, undan oldingi safar telefon batareyasi, bu safar yana tirbandlik.",
 "이번엔 진짜야! 차 안에서 속이 타 죽는 줄 알았어. 나도 어쩔 수가 없었다니까.": "Bu safar rost! Mashinada o‘tirib, hovliqib o‘layozdim. Men ham iloj topolmadim-ku.",
 "넌 매번 이유가 있잖아. 이젠 내가 다 외울 지경이야.": "Sening har safar bahonang bor. Endi men hammasini yodlab oldim.",
-"내가 잘못했어. 다음엔 꼭 삼십 분 일찍 차 몰고 나올게.": "Men xato qildim. Keyingi safar albatta o‘ttiz daqiqa oldin mashinada chiqaman.",
-"그 말 지난달에도 했어. 토씨 하나 안 바꾸고.": "Bu gapni o‘tgan oy ham aytgan eding. Bitta so‘zini ham o‘zgartirmasdan.",
-"그럼 어떻게 할지 네가 말해. 시키는 대로 다 할게.": "Unda nima qilishni o‘zing ayt. Nima desang shuni qilaman."
+"내가 잘못했어. 다음엔 꼭 삼십 분 일찍 차 몰고 나올게.": "Men xato qildim. Keyingi safar albatta o‘ttiz daqiqa oldin mashinada chiqaman."
 }

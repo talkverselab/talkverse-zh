@@ -1,4 +1,8 @@
 {
+"너랑 걷는 거면 40분도 안 길어.": "Camminare con te, nemmeno 40 minuti sono lunghi.",
+"……的话 = ~라면": "……的话 = se ~",
+"계산 전쟁": "La guerra del conto",
+"서로 내겠다고 싸우다 둘 다 결제해 버린다.": "Ognuno insiste per pagare e alla fine pagate entrambi.",
 "여기요, 계산이요! 제가 낼게요.": "Scusi, il conto! Pago io.",
 "买单 = 계산하다": "买单 = pagare il conto",
 "내려놔! 오늘은 내가 살게.": "Mettilo giù! Oggi offro io.",
@@ -78,7 +82,6 @@
 "别提了 = 말도 꺼내지 마": "别提了 = non parlarmene",
 "先 = 우선, 到 = ~까지": "先 = prima, 到 = fino a",
 "住 = 단단히 유지하다": "住 = tenere saldamente",
-"别 = ~하지 마": "别 = non ~",
 "还是……的 = 역시 ~하긴 하다": "还是……的 = comunque ~",
 "谁……了 = 반어 (부정)": "谁……了 = domanda retorica (negazione)",
 "你爱吃的 = 네가 좋아하는": "你爱吃的 = quello che ti piace mangiare",
@@ -345,8 +348,5 @@
 "좀 더 생각해 볼게": "Ci penso ancora un po'",
 "바로 결정을 못 내릴 때": "Quando non riesci a decidere subito",
 "뭐든 다 하겠다": "Farò qualsiasi cosa",
-"한 가지만 들어주면 다 좋다고 할 때": "Quando dici che va bene tutto se esaudisci un solo desiderio",
-"상대의 속마음을 뒤늦게 알았을 때": "Quando scopri troppo tardi cosa pensa davvero l'altro",
-"상대의 호의를 받아들일 때": "Quando accetti la gentilezza dell'altro",
-"쓰치, 우리 벌써 세 시간째 돌아다녔어. 나 다리 부러질 것 같아.": "Si Qi, siamo in giro da tre ore. Mi sembra che mi si spezzino le gambe."
+"한 가지만 들어주면 다 좋다고 할 때": "Quando dici che va bene tutto se esaudisci un solo desiderio"
 }

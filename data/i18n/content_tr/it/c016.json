@@ -185,6 +185,7 @@
 "기업": "azienda · impresa",
 "추구하다": "perseguire · inseguire",
 "벗다·벗어나다": "togliersi · liberarsi",
+"긴장을 풀다·늦추다": "rilassarsi · allentare",
 "저지하다·막다": "impedire · fermare",
 "남편(구어)": "marito (colloquiale)",
 "자원": "risorse",
@@ -220,6 +221,7 @@
 "재산": "patrimonio · proprietà",
 "찌르다·가시": "pungere · spina",
 "공사·공학": "progetto · opere (ingegneria)",
+"기름지다·살찌다·헐렁하다": "grasso · largo (di vestiti)",
 "렌즈·장면": "obiettivo · inquadratura",
 "실시하다·시행하다": "attuare · mettere in atto",
 "축축하다·젖다": "umido · bagnato",
@@ -346,7 +348,5 @@
 "모자": "cappello",
 "부담·짐": "peso · fardello",
 "이기다·극복하다": "sconfiggere · prevalere su",
-"지나치다·과분하다": "eccessivo · esagerato",
-"긴장을 풀다·늦추다": "rilassarsi · allentare",
-"기름지다·살찌다·헐렁하다": "grasso · largo (di vestiti)"
+"지나치다·과분하다": "eccessivo · esagerato"
 }

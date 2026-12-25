@@ -1,4 +1,6 @@
 {
+"‘结局’ + ‘都’ 강조": "‘结局’ + ‘都’ para ênfase",
+"‘首’ 양사": "‘首’ é classificador de músicas",
 "‘帅哥’ + ‘帮我+동사’": "‘帅哥’ + ‘帮我 + verbo’",
 "‘拍得’ 정도보어": "‘拍得’ é complemento de grau",
 "‘看的’ 관형 + ‘超’": "‘看的’ é modificador + ‘超’",
@@ -135,6 +137,9 @@
 "史|역사": "história",
 "身|몸": "corpo",
 "星|별": "estrela",
+"单词|단어": "palavra",
+"葱|파": "cebolinha",
+"舌头|혀": "língua",
 "市场|시장": "mercado",
 "桥|다리": "ponte",
 "距离|거리": "distância",
@@ -152,9 +157,6 @@
 "押|누를 압": "penhorar · deter",
 "豫|미리 예": "de antemão",
 "厘|다스릴 리": "centésimo · li (unidade)",
-"单词|단어": "palavra",
-"葱|파": "cebolinha",
-"舌头|혀": "língua",
 "恭喜|축하하다": "dar os parabéns",
 "周到|세심하다·꼼꼼하다": "atencioso · cuidadoso",
 "一个|한번 ~해 보다": "fazer algo uma vez · dar uma (tentada)",
@@ -346,7 +348,5 @@
 "要|~해야 한다": "ter que ~ · dever",
 "见|(동사 뒤) 들리다·보이다": "(após verbo) conseguir ver · ouvir",
 "觉|잠": "sono",
-"让|양보하다·봐주다": "ceder · dar uma colher de chá",
-"该|~의 차례이다": "ser a vez de ~",
-"说明|나타내다·증명하다": "mostrar · provar"
+"让|양보하다·봐주다": "ceder · dar uma colher de chá"
 }

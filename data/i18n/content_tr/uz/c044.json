@@ -1,4 +1,6 @@
 {
+"‘结局’ + ‘都’ 강조": "‘结局’ + ‘都’ ta’kid",
+"‘首’ 양사": "‘首’ sanoq so‘zi",
 "‘帅哥’ + ‘帮我+동사’": "‘帅哥’ + ‘帮我+fe’l’",
 "‘拍得’ 정도보어": "‘拍得’ daraja to‘ldiruvchisi",
 "‘看的’ 관형 + ‘超’": "‘看的’ aniqlovchi + ‘超’",
@@ -135,6 +137,9 @@
 "史|역사": "tarix",
 "身|몸": "tana",
 "星|별": "yulduz",
+"单词|단어": "soʻz",
+"葱|파": "koʻk piyoz",
+"舌头|혀": "til",
 "市场|시장": "bozor",
 "桥|다리": "ko‘prik",
 "距离|거리": "masofa",
@@ -152,9 +157,6 @@
 "押|누를 압": "garovga qoʻymoq · hibsga olmoq",
 "豫|미리 예": "oldindan",
 "厘|다스릴 리": "yuzdan bir · li (birlik)",
-"单词|단어": "soʻz",
-"葱|파": "koʻk piyoz",
-"舌头|혀": "til",
 "恭喜|축하하다": "tabriklamoq",
 "周到|세심하다·꼼꼼하다": "eʼtiborli · puxta",
 "一个|한번 ~해 보다": "bir ~ib koʻrmoq",
@@ -346,7 +348,5 @@
 "要|~해야 한다": "~ish kerak",
 "见|(동사 뒤) 들리다·보이다": "(fe’ldan keyin) eshitilmoq · ko‘rinmoq",
 "觉|잠": "uyqu",
-"让|양보하다·봐주다": "yon bermoq · yo‘l bermoq",
-"该|~의 차례이다": "~ning navbati",
-"说明|나타내다·증명하다": "ko‘rsatmoq · isbotlamoq"
+"让|양보하다·봐주다": "yon bermoq · yo‘l bermoq"
 }

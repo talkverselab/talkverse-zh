@@ -1,4 +1,7 @@
 {
+"4는 곧 죽음! 8이 길한 거야!": "Số 4 là chết! Số 8 mới là may mắn!",
+"吉利 = 길하다": "吉利 = may mắn",
+"그럼 다시 8.88…… 오래 살아야 해.": "Vậy gửi lại 8,88... cậu phải sống lâu đấy.",
 "长命 = 장수하다": "长命 = sống lâu",
 "밥 먹었어?": "Ăn cơm chưa?",
 "아침마다 하오란이 「밥 먹었어?」라고 묻는다. 학습자는 매번 진지하게 메뉴를 보고한다.": "Mỗi sáng Hao Ran hỏi \"Ăn cơm chưa?\". Lần nào bạn cũng nghiêm túc báo thực đơn.",
@@ -9,6 +12,7 @@
 "ㅋㅋ, 점심도 보고해 줄래?": "Haha, trưa cũng báo cho mình chứ?",
 "报 = 보고하다": "报 = báo",
 "밥, 생선, 국, 그리고 사과🍎": "Cơm, cá, canh, và cả táo🍎",
+"还有 = 그리고": "还有 = và còn",
 "打招呼 = 인사하다": "打招呼 = chào hỏi",
 "어? 「안녕」처럼?": "Hả? Giống như \"xin chào\" à?",
 "像 = ~처럼": "像 = giống",
@@ -344,9 +348,5 @@
 "어디에 도착해? 나 집에서 아빠랑 티브이 보는데.": "Đến đâu? Mình đang ở nhà xem tivi với bố.",
 "저녁에 같이 밥 먹기로 한 거 아니었어?": "Chẳng phải hẹn tối nay ăn cơm chung sao?",
 "내가 말한 건 내일 저녁이야!": "Mình nói là tối mai!",
-"어? 나 벌써 음식 다 시켰는데.": "Hả? Mình gọi hết món rồi.",
-"왜 제대로 안 보고 나갔어? 그 머리 하고는.": "Sao cậu không xem cho đàng hoàng đã ra ngoài? Với cái đầu tóc đó nữa.",
-"너무 보고 싶어서 제대로 못 봤어.": "Mình muốn gặp cậu quá nên xem không kỹ.",
-"…거기 꼼짝 말고 있어, 이십 분이면 가.": "...Cứ đứng yên ở đó, hai mươi phút nữa mình đến.",
-"진짜? 그럼 내일 밥은?": "Thật à? Vậy bữa mai thì sao?"
+"어? 나 벌써 음식 다 시켰는데.": "Hả? Mình gọi hết món rồi."
 }

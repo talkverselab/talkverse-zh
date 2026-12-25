@@ -31,7 +31,7 @@
    "pinyin": "Shūshu, zhè tàng qù jīchǎng ma?",
    "rd": "수수, 저 탕 취 지창 마?",
    "ko": "아저씨, 이거 공항 가요?",
-   "note": "请问 = 실례지만",
+   "note": "这趟 = 이번 차편",
    "tags": [],
    "lemmas": [
     [
@@ -69,7 +69,7 @@
    "pinyin": "Jīchǎng? Bú qù, pángbiān nà tàng.",
    "rd": "지창? 부 취, 팡볜 나 탕.",
    "ko": "공항? 안 가요, 옆에 거예요.",
-   "note": "那边 = 저쪽",
+   "note": "旁边 = 옆",
    "tags": [
     "form:那边"
    ],

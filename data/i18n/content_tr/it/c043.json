@@ -1,4 +1,6 @@
 {
+"几口人은 가족 수 묻기, 口는 가족 양사.": "几口人 = chiede il numero dei familiari, 口 = classificatore per i familiari",
+"和은 나열 연결.": "和 = elenco con congiunzione",
 "多大은 나이 묻기.": "多大 = chiede l'età",
 "岁은 나이, 上大学은 ‘대학 다니다’.": "岁 = età, 上大学 = «frequentare l'università»",
 "想家는 ‘집을 그리워하다’.": "想家 = «sentire la mancanza di casa»",
@@ -346,7 +348,5 @@
 "‘约’는 ‘약속 잡다’": "‘约’ = «fissare un appuntamento»",
 "‘也’로 공통점 지적": "‘也’ per indicare un punto in comune",
 "‘好几’ + ‘遍’ 동량사": "‘好几’ + ‘遍’ classificatore di azione",
-"‘看过’ 경험": "‘看过’ esperienza",
-"‘结局’ + ‘都’ 강조": "‘结局’ + ‘都’ enfasi",
-"‘首’ 양사": "‘首’ classificatore"
+"‘看过’ 경험": "‘看过’ esperienza"
 }

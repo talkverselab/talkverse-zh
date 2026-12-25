@@ -1,4 +1,6 @@
 {
+"‘结局’ + ‘都’ 강조": "\"结局\" + \"都\" nadruk",
+"‘首’ 양사": "\"首\" maatwoord",
 "‘帅哥’ + ‘帮我+동사’": "\"帅哥\" + \"帮我+werkwoord\"",
 "‘拍得’ 정도보어": "\"拍得\" graadcomplement",
 "‘看的’ 관형 + ‘超’": "\"看的\" bepaling + \"超\"",
@@ -135,6 +137,9 @@
 "史|역사": "geschiedenis",
 "身|몸": "lichaam",
 "星|별": "ster",
+"单词|단어": "woord",
+"葱|파": "lente-ui",
+"舌头|혀": "tong",
 "市场|시장": "markt",
 "桥|다리": "brug",
 "距离|거리": "afstand",
@@ -152,9 +157,6 @@
 "押|누를 압": "verpanden · vasthouden",
 "豫|미리 예": "vooraf",
 "厘|다스릴 리": "honderdste · li (eenheid)",
-"单词|단어": "woord",
-"葱|파": "lente-ui",
-"舌头|혀": "tong",
 "恭喜|축하하다": "feliciteren",
 "周到|세심하다·꼼꼼하다": "attent · zorgvuldig",
 "一个|한번 ~해 보다": "even ~ · eens ~",
@@ -346,7 +348,5 @@
 "要|~해야 한다": "moeten ~",
 "见|(동사 뒤) 들리다·보이다": "(na werkwoord) horen · zien",
 "觉|잠": "slaap",
-"让|양보하다·봐주다": "voor laten gaan · toegeven",
-"该|~의 차례이다": "de beurt zijn aan ~",
-"说明|나타내다·증명하다": "aantonen · bewijzen"
+"让|양보하다·봐주다": "voor laten gaan · toegeven"
 }

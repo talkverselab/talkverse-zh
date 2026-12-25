@@ -1,4 +1,6 @@
 {
+"几口人은 가족 수 묻기, 口는 가족 양사.": "几口人 — oila a’zolari sonini so‘rash, 口 — oila uchun sanoq so‘zi.",
+"和은 나열 연결.": "和 — sanashni bog‘lash.",
 "多大은 나이 묻기.": "多大 — yoshni so‘rash.",
 "岁은 나이, 上大学은 ‘대학 다니다’.": "岁 — yosh, 上大学 — ‘universitetda o‘qimoq’.",
 "想家는 ‘집을 그리워하다’.": "想家 — ‘uyni sog‘inmoq’.",
@@ -346,7 +348,5 @@
 "‘约’는 ‘약속 잡다’": "‘约’ — ‘uchrashuv kelishmoq’",
 "‘也’로 공통점 지적": "‘也’ bilan umumiylikni ko‘rsatish",
 "‘好几’ + ‘遍’ 동량사": "‘好几’ + ‘遍’ fe’l hisoblagichi",
-"‘看过’ 경험": "‘看过’ tajriba",
-"‘结局’ + ‘都’ 강조": "‘结局’ + ‘都’ ta’kid",
-"‘首’ 양사": "‘首’ sanoq so‘zi"
+"‘看过’ 경험": "‘看过’ tajriba"
 }

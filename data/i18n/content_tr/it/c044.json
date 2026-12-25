@@ -1,4 +1,6 @@
 {
+"‘结局’ + ‘都’ 강조": "‘结局’ + ‘都’ enfasi",
+"‘首’ 양사": "‘首’ classificatore",
 "‘帅哥’ + ‘帮我+동사’": "‘帅哥’ + ‘帮我+verbo’",
 "‘拍得’ 정도보어": "‘拍得’ complemento di grado",
 "‘看的’ 관형 + ‘超’": "‘看的’ modificatore + ‘超’",
@@ -135,6 +137,9 @@
 "史|역사": "storia",
 "身|몸": "corpo",
 "星|별": "stella",
+"单词|단어": "parola",
+"葱|파": "cipollotto",
+"舌头|혀": "lingua",
 "市场|시장": "mercato",
 "桥|다리": "ponte",
 "距离|거리": "distanza",
@@ -152,9 +157,6 @@
 "押|누를 압": "impegnare · trattenere",
 "豫|미리 예": "in anticipo",
 "厘|다스릴 리": "centesimo · li (unità)",
-"单词|단어": "parola",
-"葱|파": "cipollotto",
-"舌头|혀": "lingua",
 "恭喜|축하하다": "congratularsi",
 "周到|세심하다·꼼꼼하다": "premuroso · accurato",
 "一个|한번 ~해 보다": "provare a ~ una volta",
@@ -346,7 +348,5 @@
 "要|~해야 한다": "dover ~",
 "见|(동사 뒤) 들리다·보이다": "(dopo un verbo) riuscire a sentire · riuscire a vedere",
 "觉|잠": "sonno · dormita",
-"让|양보하다·봐주다": "cedere · lasciar vincere",
-"该|~의 차례이다": "toccare a ~ · essere il turno di ~",
-"说明|나타내다·증명하다": "indicare · dimostrare"
+"让|양보하다·봐주다": "cedere · lasciar vincere"
 }

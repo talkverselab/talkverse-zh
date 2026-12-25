@@ -1,4 +1,7 @@
 {
+"상대의 속마음을 뒤늦게 알았을 때": "Quando scopri troppo tardi cosa pensa davvero l'altro",
+"상대의 호의를 받아들일 때": "Quando accetti la gentilezza dell'altro",
+"쓰치, 우리 벌써 세 시간째 돌아다녔어. 나 다리 부러질 것 같아.": "Si Qi, siamo in giro da tre ore. Mi sembra che mi si spezzino le gambe.",
 "마지막으로 한 군데만 더. 딱 한 군데, 약속할게.": "Ancora un solo posto, l'ultimo. Solo uno, prometto.",
 "그 말 한 시간 전에도 했거든. 나 그냥 바닥에 주저앉고 싶어.": "Anche un'ora fa dicevi così. Voglio sedermi per terra.",
 "이번엔 진짜야. 이 치마 두 벌 봐 봐. 어느 게 예뻐?": "Stavolta è vero. Guarda queste due gonne. Quale è più bella?",
@@ -152,7 +155,6 @@
 "说什么了 = 뭐라고 했나": "说什么了 = cosa ha detto",
 "会…的 = 확신, 证明给…看 = 증명해 보이다": "会…的 = certezza, 证明给…看 = dimostrare a ~",
 "嗯 = 응, 相信 = 믿다": "嗯 = sì, 相信 = credere",
-"回 = 답장하다": "回 = rispondere",
 "没电了 = 방전됐다": "没电了 = scarico",
 "一整天都 = 하루 종일 다": "一整天都 = tutto il giorno",
 "加班 = 야근, 到…晚 = ~까지 늦게": "加班 = straordinari, 到…晚 = fino a tardi",
@@ -346,7 +348,5 @@
 "지난번엔 늦잠, 지지난번엔 휴대폰 배터리, 이번엔 또 차가 막혔다고.": "L'altra volta hai dormito troppo, quella prima la batteria del telefono, e adesso il traffico.",
 "이번엔 진짜야! 차 안에서 속이 타 죽는 줄 알았어. 나도 어쩔 수가 없었다니까.": "Stavolta è vero! In macchina ero sulle spine. Non potevo davvero farci niente.",
 "넌 매번 이유가 있잖아. 이젠 내가 다 외울 지경이야.": "Hai sempre una ragione. Ormai le so tutte a memoria.",
-"내가 잘못했어. 다음엔 꼭 삼십 분 일찍 차 몰고 나올게.": "È colpa mia. La prossima volta esco in macchina di sicuro mezz'ora prima.",
-"그 말 지난달에도 했어. 토씨 하나 안 바꾸고.": "Lo hai detto anche il mese scorso. Senza cambiare una sola parola.",
-"그럼 어떻게 할지 네가 말해. 시키는 대로 다 할게.": "Allora dimmi tu cosa fare. Farò tutto quello che dici."
+"내가 잘못했어. 다음엔 꼭 삼십 분 일찍 차 몰고 나올게.": "È colpa mia. La prossima volta esco in macchina di sicuro mezz'ora prima."
 }

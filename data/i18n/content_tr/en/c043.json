@@ -1,4 +1,6 @@
 {
+"几口人은 가족 수 묻기, 口는 가족 양사.": "几口人 = how many family members?; 口 = classifier for family members",
+"和은 나열 연결.": "和 = and (listing)",
 "多大은 나이 묻기.": "多大 = how old?",
 "岁은 나이, 上大学은 ‘대학 다니다’.": "岁 = years old; 上大学 = attend university",
 "想家는 ‘집을 그리워하다’.": "想家 = miss home",
@@ -346,7 +348,5 @@
 "‘约’는 ‘약속 잡다’": "‘约’ = arrange a meetup: Then add me on WeChat, shall we meet next time?",
 "‘也’로 공통점 지적": "‘也’ pointing out a commonality: You like this book too?",
 "‘好几’ + ‘遍’ 동량사": "‘好几’ + ‘遍’ classifier: Yeah, I've read it several times.",
-"‘看过’ 경험": "‘看过’ experience: You've seen it too?",
-"‘结局’ + ‘都’ 강조": "‘结局’ + ‘都’ emphasis: I watched it, and I cried at the ending.",
-"‘首’ 양사": "‘首’ classifier: Which of his songs do you like best?"
+"‘看过’ 경험": "‘看过’ experience: You've seen it too?"
 }

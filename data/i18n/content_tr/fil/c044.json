@@ -1,4 +1,6 @@
 {
+"‘结局’ + ‘都’ 강조": "Ang \"结局\" + \"都\" ay diin",
+"‘首’ 양사": "Ang \"首\" ay pantukoy na bilang ng kanta",
 "‘帅哥’ + ‘帮我+동사’": "Ang \"帅哥\" + \"帮我+pandiwa\"",
 "‘拍得’ 정도보어": "Pantulong na antas na \"拍得\"",
 "‘看的’ 관형 + ‘超’": "Ang \"看的\" ay pang-uri + \"超\"",
@@ -135,6 +137,9 @@
 "史|역사": "kasaysayan",
 "身|몸": "katawan",
 "星|별": "bituin",
+"单词|단어": "salita",
+"葱|파": "sibuyas na mura",
+"舌头|혀": "dila",
 "市场|시장": "palengke · merkado",
 "桥|다리": "tulay",
 "距离|거리": "distansya · layo",
@@ -152,9 +157,6 @@
 "押|누를 압": "isangla · ikulong",
 "豫|미리 예": "maaga · nang pauna",
 "厘|다스릴 리": "sandaang bahagi · li (yunit)",
-"单词|단어": "salita",
-"葱|파": "sibuyas na mura",
-"舌头|혀": "dila",
 "恭喜|축하하다": "bumati (sa tagumpay o magandang balita)",
 "周到|세심하다·꼼꼼하다": "maalalahanin · masinop",
 "一个|한번 ~해 보다": "subukang ~ nang minsan",
@@ -346,7 +348,5 @@
 "要|~해야 한다": "kailangang ~ · dapat ~",
 "见|(동사 뒤) 들리다·보이다": "(pagkatapos ng pandiwa) marinig · makita",
 "觉|잠": "tulog",
-"让|양보하다·봐주다": "magparaya · magbigay-daan",
-"该|~의 차례이다": "turno na ni ~",
-"说明|나타내다·증명하다": "magpakita · magpatunay"
+"让|양보하다·봐주다": "magparaya · magbigay-daan"
 }

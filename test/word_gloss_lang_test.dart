@@ -61,6 +61,9 @@ void main() {
           final cut = RegExp(r'[?？!！〜~…]');
           if (!(t['zh'] as String).replaceAll(cut, '').contains(g.substring(5).replaceAll(cut, ''))) bad.add('$id $g');
         }
+        // 메모 「낱말 = 뜻」의 낱말이 문장에 있나(문장을 고친 뒤 남은 옛 메모 — 2026-12-26). 扎下头发 처럼 사이가 벌어진 것은 글자로 본다.
+        final m = RegExp(r'^([\u4e00-\u9fff]+) = ').firstMatch('${t['note'] ?? ''}');
+        if (m != null && m[1]!.split('').any((c) => !(t['zh'] as String).contains(c))) bad.add('$id 💡 ${t['note']}');
         final x = fx[id];
         if (x != null && x['zh'] == t['zh'] && jsonEncode(x['lemmas']) != jsonEncode(ls)) bad.add('$id 손질과 다름');
       }

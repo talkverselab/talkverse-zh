@@ -1,4 +1,6 @@
 {
+"죄송해요, 그냥 한번 여쭤본 거예요.": "Sorry, ik vroeg het gewoon.",
+"농담이에요. 하루에 한 잔은 마셔도 돼요. 토요일 아침 아홉 시, 늦지 말고요.": "Ik maak een grapje. Eén per dag mag. Zaterdagochtend negen uur, en kom niet te laat.",
 "잘됐다! 정말 감사합니다. 꼭 시간 맞춰 올게요!": "Fijn! Hartelijk bedankt. Ik kom zeker op tijd!",
 "谁 + 呢 는 그럼 누가?": "谁 + 呢 betekent \"en wie dan?\".",
 "原来 는 알고 보니.": "原来 betekent \"het blijkt dat\".",
@@ -346,7 +348,5 @@
 "안심해요, 다 여자친구… 아니, ‘여자인 친구’예요.": "Maak je geen zorgen, het is allemaal mijn vriendin... eh, een vriendin die een meisje is.",
 "女朋友는 여자친구, 女的朋友는 여자인 친구.": "女朋友 is vriendin (liefje), 女的朋友 is een vriend die een meisje is.",
 "太…了는 감탄.": "太…了 is een uitroep.",
-"{name}, 가족이 몇 명이에요?": "{name}, met hoeveel mensen is je gezin?",
-"几口人은 가족 수 묻기, 口는 가족 양사.": "几口人 vraagt naar het aantal gezinsleden, 口 is het maatwoord voor gezinnen.",
-"和은 나열 연결.": "和 verbindt een opsomming."
+"{name}, 가족이 몇 명이에요?": "{name}, met hoeveel mensen is je gezin?"
 }

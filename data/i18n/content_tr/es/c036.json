@@ -1,4 +1,7 @@
 {
+"4는 곧 죽음! 8이 길한 거야!": "¡El 4 es la muerte! ¡El 8 es el de buena suerte!",
+"吉利 = 길하다": "吉利 = de buena suerte",
+"그럼 다시 8.88…… 오래 살아야 해.": "Entonces otra vez 8,88…… para que vivas mucho.",
 "长命 = 장수하다": "长命 = larga vida",
 "밥 먹었어?": "¿Ya comiste?",
 "아침마다 하오란이 「밥 먹었어?」라고 묻는다. 학습자는 매번 진지하게 메뉴를 보고한다.": "Cada mañana Hao Ran pregunta \"¿ya comiste?\". Y cada vez el aprendiz informa el menú con toda seriedad.",
@@ -9,6 +12,7 @@
 "ㅋㅋ, 점심도 보고해 줄래?": "Jaja, ¿también me reportas el almuerzo?",
 "报 = 보고하다": "报 = reportar",
 "밥, 생선, 국, 그리고 사과🍎": "Arroz, pescado, sopa y una manzana🍎",
+"还有 = 그리고": "还有 = y además",
 "打招呼 = 인사하다": "打招呼 = saludar",
 "어? 「안녕」처럼?": "¿Eh? ¿Como decir \"hola\"?",
 "像 = ~처럼": "像 = como",
@@ -344,9 +348,5 @@
 "어디에 도착해? 나 집에서 아빠랑 티브이 보는데.": "¿Dónde llegaste? Yo estoy en casa viendo la tele con mi papá.",
 "저녁에 같이 밥 먹기로 한 거 아니었어?": "¿No habíamos quedado en cenar juntos esta noche?",
 "내가 말한 건 내일 저녁이야!": "¡Lo que dije es mañana por la noche!",
-"어? 나 벌써 음식 다 시켰는데.": "¿Eh? Yo ya pedí toda la comida.",
-"왜 제대로 안 보고 나갔어? 그 머리 하고는.": "¿Por qué saliste sin mirar bien? Con esa cabeza que tienes.",
-"너무 보고 싶어서 제대로 못 봤어.": "Tenía tantas ganas de verte que no leí bien.",
-"…거기 꼼짝 말고 있어, 이십 분이면 가.": "…No te muevas de ahí, en veinte minutos llego.",
-"진짜? 그럼 내일 밥은?": "¿En serio? Entonces, ¿y la comida de mañana?"
+"어? 나 벌써 음식 다 시켰는데.": "¿Eh? Yo ya pedí toda la comida."
 }

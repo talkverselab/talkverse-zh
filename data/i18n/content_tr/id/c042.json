@@ -1,4 +1,6 @@
 {
+"죄송해요, 그냥 한번 여쭤본 거예요.": "Maaf, saya cuma coba tanya.",
+"농담이에요. 하루에 한 잔은 마셔도 돼요. 토요일 아침 아홉 시, 늦지 말고요.": "Bercanda kok. Sehari boleh minum satu gelas. Sabtu pagi jam sembilan, jangan terlambat.",
 "잘됐다! 정말 감사합니다. 꼭 시간 맞춰 올게요!": "Syukurlah! Terima kasih banyak. Saya pasti datang tepat waktu!",
 "谁 + 呢 는 그럼 누가?": "谁 + 呢 berarti lalu siapa?",
 "原来 는 알고 보니.": "原来 berarti ternyata.",
@@ -346,7 +348,5 @@
 "안심해요, 다 여자친구… 아니, ‘여자인 친구’예요.": "Tenang saja, semuanya pacar... eh bukan, \"teman yang perempuan\".",
 "女朋友는 여자친구, 女的朋友는 여자인 친구.": "女朋友 berarti pacar perempuan, 女的朋友 berarti teman yang perempuan.",
 "太…了는 감탄.": "太…了 adalah seruan.",
-"{name}, 가족이 몇 명이에요?": "{name}, anggota keluargamu ada berapa orang?",
-"几口人은 가족 수 묻기, 口는 가족 양사.": "几口人 menanyakan jumlah anggota keluarga, 口 adalah kata penggolong keluarga.",
-"和은 나열 연결.": "和 adalah penghubung dalam daftar."
+"{name}, 가족이 몇 명이에요?": "{name}, anggota keluargamu ada berapa orang?"
 }
