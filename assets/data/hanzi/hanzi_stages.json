@@ -59,7 +59,7 @@
         {
           "char": "么",
           "meaning": "(什么의 일부) 의문 표지",
-          "pinyin_raw": "ma2"
+          "pinyin_raw": "me5"
         },
         {
           "char": "有",
@@ -74,12 +74,12 @@
         {
           "char": "个",
           "meaning": "개 (일반 양사)",
-          "pinyin_raw": "ge3"
+          "pinyin_raw": "ge4"
         },
         {
           "char": "要",
           "meaning": "원하다·~할 것이다",
-          "pinyin_raw": "yao1"
+          "pinyin_raw": "yao4"
         },
         {
           "char": "好",
@@ -94,7 +94,7 @@
         {
           "char": "吗",
           "meaning": "의문 어기조사",
-          "pinyin_raw": "ma2"
+          "pinyin_raw": "ma5"
         },
         {
           "char": "就",
@@ -114,7 +114,7 @@
         {
           "char": "那",
           "meaning": "저·저것·그러면",
-          "pinyin_raw": "Na1"
+          "pinyin_raw": "na4"
         },
         {
           "char": "会",
@@ -129,7 +129,7 @@
         {
           "char": "说",
           "meaning": "말하다",
-          "pinyin_raw": "shui4"
+          "pinyin_raw": "shuo1"
         },
         {
           "char": "人",
@@ -144,7 +144,7 @@
         {
           "char": "吧",
           "meaning": "제안·추측 어기조사",
-          "pinyin_raw": "ba1"
+          "pinyin_raw": "ba5"
         },
         {
           "char": "去",
@@ -154,7 +154,7 @@
         {
           "char": "为",
           "meaning": "~을 위하여·~이 되다",
-          "pinyin_raw": "wei2"
+          "pinyin_raw": "wei4"
         },
         {
           "char": "她",
@@ -189,17 +189,17 @@
         {
           "char": "都",
           "meaning": "모두·이미·도시",
-          "pinyin_raw": "Du1"
+          "pinyin_raw": "dou1"
         },
         {
           "char": "看",
           "meaning": "보다",
-          "pinyin_raw": "kan1"
+          "pinyin_raw": "kan4"
         },
         {
           "char": "还",
           "meaning": "아직·또한·돌려주다",
-          "pinyin_raw": "Huan2"
+          "pinyin_raw": "hai2"
         },
         {
           "char": "可",
@@ -239,7 +239,7 @@
         {
           "char": "啊",
           "meaning": "감탄·확인 어기조사",
-          "pinyin_raw": "a1"
+          "pinyin_raw": "a5"
         },
         {
           "char": "得",
@@ -254,7 +254,7 @@
         {
           "char": "过",
           "meaning": "지나다·경험 표지",
-          "pinyin_raw": "Guo1"
+          "pinyin_raw": "guo4"
         },
         {
           "char": "事",
@@ -269,7 +269,7 @@
         {
           "char": "上",
           "meaning": "위·올라가다",
-          "pinyin_raw": "shang3"
+          "pinyin_raw": "shang4"
         },
         {
           "char": "把",
@@ -314,7 +314,7 @@
         {
           "char": "只",
           "meaning": "단지·~만 (양사)",
-          "pinyin_raw": "zhi1"
+          "pinyin_raw": "zhi3"
         }
       ]
     },
@@ -404,7 +404,7 @@
         {
           "char": "着",
           "meaning": "~하고 있다 (지속·진행)",
-          "pinyin_raw": "zhao1"
+          "pinyin_raw": "zhe5"
         },
         {
           "char": "再",
@@ -464,12 +464,12 @@
         {
           "char": "听",
           "meaning": "듣다",
-          "pinyin_raw": "yin3"
+          "pinyin_raw": "ting1"
         },
         {
           "char": "子",
           "meaning": "아들·접미사",
-          "pinyin_raw": "zi3"
+          "pinyin_raw": "zi5"
         },
         {
           "char": "等",
@@ -569,7 +569,7 @@
         {
           "char": "觉",
           "meaning": "느끼다·깨닫다",
-          "pinyin_raw": "jiao4"
+          "pinyin_raw": "jue2"
         },
         {
           "char": "哪",
@@ -654,7 +654,7 @@
         {
           "char": "地",
           "meaning": "땅·~게 (부사 표지)",
-          "pinyin_raw": "de5"
+          "pinyin_raw": "di4"
         },
         {
           "char": "才",
@@ -679,7 +679,7 @@
         {
           "char": "打",
           "meaning": "때리다·치다·전화하다",
-          "pinyin_raw": "da2"
+          "pinyin_raw": "da3"
         },
         {
           "char": "应",
@@ -744,7 +744,7 @@
         {
           "char": "干",
           "meaning": "마르다·하다·줄기",
-          "pinyin_raw": "gan1"
+          "pinyin_raw": "gan4"
         },
         {
           "char": "错",
@@ -784,7 +784,7 @@
         {
           "char": "行",
           "meaning": "가다·되다·줄",
-          "pinyin_raw": "hang2"
+          "pinyin_raw": "xing2"
         },
         {
           "char": "题",
@@ -824,7 +824,7 @@
         {
           "char": "哦",
           "meaning": "아하 (이해) 어기조사",
-          "pinyin_raw": "e2"
+          "pinyin_raw": "o4"
         },
         {
           "char": "始",
@@ -924,7 +924,7 @@
         {
           "char": "更",
           "meaning": "더욱·다시",
-          "pinyin_raw": "geng1"
+          "pinyin_raw": "geng4"
         },
         {
           "char": "希",
@@ -1044,7 +1044,7 @@
         {
           "char": "呀",
           "meaning": "감탄·강조 어기조사",
-          "pinyin_raw": "ya1"
+          "pinyin_raw": "ya5"
         },
         {
           "char": "两",
@@ -1084,7 +1084,7 @@
         {
           "char": "啦",
           "meaning": "어기조사 (완료·강조)",
-          "pinyin_raw": "la1"
+          "pinyin_raw": "la5"
         },
         {
           "char": "嘛",

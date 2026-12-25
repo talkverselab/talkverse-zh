@@ -1,4 +1,7 @@
 {
+"(양사) 항목·가지": "(sanoq so‘zi) band · punkt",
+"밑·바닥·끝": "tag · asos · oxir",
+"~중 하나": "... dan biri",
 "항목·프로젝트": "loyiha",
 "혼자인·홀수의": "yolg‘iz · toq",
 "아니다·비~(부정 접두어)": "emas · no- (inkor old qo‘shimcha)",
@@ -65,7 +68,7 @@
 "데이터": "ma’lumotlar",
 "신청하다": "ariza bermoq",
 "안전하다·평안하다": "xotirjam · xavfsiz",
-"가두다·우리": "doira · to‘siq",
+"동그라미·바퀴": "doira · aylana",
 "안정적이다": "barqaror",
 "거대하다": "ulkan",
 "땅·토지": "yer",
@@ -77,7 +80,7 @@
 "뽑다·꺼내다": "tortib olmoq · chiqarmoq",
 "상상하다": "tasavvur qilmoq",
 "교수": "professor",
-"매력적이다·끌어당기다": "jalb qilmoq",
+"끌어당기다·매료하다": "oʻziga tortmoq · maftun qilmoq",
 "꼭대기·정상": "cho‘qqi · tepa",
 "~한 이상 (접속사)": "... ekan (bog‘lovchi)",
 "물건·상품": "tovar",
@@ -322,7 +325,7 @@
 "시다": "nordon",
 "침묵하다·말이 없다": "jim bo‘lmoq",
 "독특하다": "o‘ziga xos",
-"부러지다·꺾다": "sindirmoq · bukmoq",
+"꺾다·접다": "sindirmoq · buklamoq",
 "벗어나다·떨쳐내다": "qutulmoq · xalos bo‘lmoq",
 "부부·배우자": "er-xotin",
 "재산·부": "boylik",
@@ -345,8 +348,5 @@
 "이기다·극복하다": "yengmoq",
 "지나치다·과분하다": "haddan oshgan",
 "빽빽하다·비밀스럽다": "zich · maxfiy",
-"오히려·도리어": "aksincha · qaytanga",
-"거리·길": "ko‘cha",
-"훈련하다·양성하다": "o‘qitmoq · tayyorlamoq",
-"혼자·홀로": "yolg‘iz o‘zi"
+"오히려·도리어": "aksincha · qaytanga"
 }

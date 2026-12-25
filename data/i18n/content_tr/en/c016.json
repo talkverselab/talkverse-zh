@@ -1,4 +1,7 @@
 {
+"(양사) 항목·가지": "item (measure word)",
+"밑·바닥·끝": "bottom · base · end",
+"~중 하나": "one of",
 "항목·프로젝트": "project",
 "혼자인·홀수의": "single · odd (number)",
 "아니다·비~(부정 접두어)": "not · non- (prefix)",
@@ -65,7 +68,7 @@
 "데이터": "data",
 "신청하다": "apply",
 "안전하다·평안하다": "safe · peaceful",
-"가두다·우리": "circle · to enclose · pen",
+"동그라미·바퀴": "circle · lap",
 "안정적이다": "stable",
 "거대하다": "huge · enormous",
 "땅·토지": "land",
@@ -77,7 +80,7 @@
 "뽑다·꺼내다": "draw · pull out",
 "상상하다": "imagine",
 "교수": "professor",
-"매력적이다·끌어당기다": "attract",
+"끌어당기다·매료하다": "to attract · to fascinate",
 "꼭대기·정상": "top · summit",
 "~한 이상 (접속사)": "since · given that",
 "물건·상품": "goods · merchandise",
@@ -322,7 +325,7 @@
 "시다": "sour",
 "침묵하다·말이 없다": "silent · keep silent",
 "독특하다": "unique",
-"부러지다·꺾다": "break · fold",
+"꺾다·접다": "to snap · to fold",
 "벗어나다·떨쳐내다": "get rid of · break free from",
 "부부·배우자": "husband and wife",
 "재산·부": "wealth · riches",
@@ -345,8 +348,5 @@
 "이기다·극복하다": "overcome · defeat",
 "지나치다·과분하다": "excessive · overdo",
 "빽빽하다·비밀스럽다": "dense · secret",
-"오히려·도리어": "on the contrary · instead",
-"거리·길": "street",
-"훈련하다·양성하다": "train · training",
-"혼자·홀로": "alone · by oneself"
+"오히려·도리어": "on the contrary · instead"
 }

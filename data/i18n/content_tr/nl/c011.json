@@ -1,4 +1,6 @@
 {
+"움직이다": "bewegen",
+"1급 05 (201~250)": "Niveau 1 · 05 (201~250)",
 "무겁다": "zwaar",
 "접미사(사람·사물)·씨앗": "achtervoegsel (mensen · dingen) · zaad",
 "멀다": "ver",
@@ -110,7 +112,7 @@
 "괜찮다": "geeft niet",
 "1급 09 (401~450)": "Niveau 1 · 09 (401~450)",
 "영·0": "nul · 0",
-"실례하겠습니다.": "Pardon.",
+"말씀 좀 여쭐게요": "mag ik u iets vragen",
 "도서관": "bibliotheek",
 "농담하다": "een grapje maken",
 "날짜": "datum",
@@ -197,6 +199,7 @@
 "~할 때·~로서": "wanneer · als",
 "~을 향해": "naar · richting",
 "생각하다·여기다": "denken · vinden",
+"가지고 가다·띠": "meenemen · band",
 "(양사) 분·자리": "(maatwoord) persoon (beleefd) · plek",
 "발견하다": "ontdekken",
 "반드시·꼭": "beslist · zeker",
@@ -316,7 +319,7 @@
 "은행": "bank",
 "이야기": "verhaal",
 "공기·기체·화내다": "lucht · gas · boos worden",
-"넘어지다·거꾸로": "omvallen · omgekeerd",
+"넘어지다·쓰러지다": "omvallen · neervallen",
 "원래·알고 보니": "oorspronkelijk · het blijkt dat",
 "빨갛다·붉다": "rood",
 "환영하다": "welkom heten",
@@ -345,8 +348,5 @@
 "낮다": "laag",
 "프로그램·방송": "programma · uitzending",
 "건강하다": "gezond",
-"작용·역할": "werking · rol",
-"가득하다": "vol",
-"설명하다": "uitleggen",
-"많은·수많은": "veel · talrijk"
+"작용·역할": "werking · rol"
 }

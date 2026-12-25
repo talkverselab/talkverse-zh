@@ -1,4 +1,7 @@
 {
+"꽂다·끼우다": "inserire · infilare",
+"상세하다·자세하다": "dettagliato",
+"단서·실마리": "indizio · filo",
 "냄새나다·구리다": "puzzolente",
 "위법하다·불법이다": "illegale · violare la legge",
 "5급 05 (201~250)": "Livello 5 · 05 (201~250)",
@@ -119,7 +122,7 @@
 "고문·컨설턴트": "consulente",
 "조수·보조": "assistente",
 "분리하다·헤어지다": "separare · separarsi",
-"부채·부치다": "ventaglio · sventolare",
+"부채질하다": "sventolare · fare aria",
 "이윤·이익": "profitto",
 "소중히 여기다": "apprezzare · tenere caro",
 "없애다·해소하다": "eliminare · dissipare",
@@ -345,8 +348,5 @@
 "시범을 보이다·본보기": "dare l'esempio · modello",
 "엄격하다·엄하다": "severo · rigoroso",
 "전시하다·전시회": "esporre · mostra",
-"처벌하다": "punire",
-"운행하다·주행하다": "circolare · viaggiare (di veicoli)",
-"거실": "soggiorno",
-"음식·식생활": "alimentazione · cibo"
+"처벌하다": "punire"
 }

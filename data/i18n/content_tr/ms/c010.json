@@ -249,10 +249,11 @@
 "위·오르다": "atas · naik",
 "아직·또한": "masih · juga",
 "~하고 있다 (동태 조사)": "sedang ... (partikel keadaan)",
-"여기요.": "Ini dia. (menyerahkan sesuatu)",
+"주다·~에게": "memberi · kepada",
 "없다·~하지 않았다": "tiada · tidak ada",
 "그·저": "itu",
 "~하자·~이지? (어기 조사)": "partikel (jom · kan)",
+"(시각) 시·점·조금": "pukul · titik · sedikit",
 "~한 적 있다·지나다": "pernah · lalu",
 "~하지 않았다 (부정)": "tidak (penafian)",
 "~부터·~로부터": "dari",
@@ -315,6 +316,7 @@
 "전화": "telefon",
 "여자의": "perempuan",
 "보내다·선물하다": "menghantar · menghadiahkan",
+"나누다·(시간) 분": "membahagikan · minit",
 "웃다": "ketawa",
 "1급 04 (151~200)": "Tahap 1 – 04 (151~200)",
 "해·날": "hari · matahari",
@@ -346,7 +348,5 @@
 "늦다·저녁": "lewat · malam",
 "다섯·5": "lima · 5",
 "선생님·씨(남자)": "encik · tuan",
-"남자의": "lelaki",
-"움직이다": "bergerak",
-"1급 05 (201~250)": "Tahap 1 – 05 (201~250)"
+"남자의": "lelaki"
 }

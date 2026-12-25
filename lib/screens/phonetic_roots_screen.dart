@@ -49,7 +49,7 @@ class _PhoneticRootsScreenState extends State<PhoneticRootsScreen> {
       final root = _roots.where((r) => r.root == focus).firstOrNull ??
           PhoneticRootInfo(
               root: focus,
-              pinyin: LexiconService.instance.lookup(focus)?.pinyin ?? '',
+              pinyin: LexiconService.instance.charPinyin(focus) ?? '',
               count: HanziInfoService.instance.charsSharing(focus).length);
       WidgetsBinding.instance.addPostFrameCallback(
           (_) => _openFamily(root, highlight: widget.fromChar ?? ''));

@@ -1,4 +1,7 @@
 {
+"연착하다·지연되다": "retrasarse",
+"연구제작하다·개발하다": "desarrollar, fabricar",
+"돌리다·회전하다": "girar",
 "유달리·특별히": "especialmente",
 "뗄 수 없다·필수적이다": "imprescindible",
 "~로 분류되다": "clasificarse como",
@@ -256,7 +259,7 @@
 "시동을 걸다·개시하다": "arrancar, poner en marcha",
 "나이": "edad",
 "아쉽다·안타깝다": "lástima",
-"구르다·꺼지다(속어)": "rodar · ¡lárgate! (jerga)",
+"구르다·굴리다": "rodar · hacer rodar",
 "회상하다·추억": "recordar · recuerdo",
 "도망치다": "huir",
 "타격을 주다·공격하다": "golpear, atacar",
@@ -287,7 +290,7 @@
 "부서지다·산산조각 나다": "hacerse añicos",
 "평생·일생": "toda la vida",
 "전 세계": "el mundo entero",
-"견해·화법": "manera de decirlo, versión",
+"말하는 방식·견해": "forma de decirlo · opinión",
 "논평하다·댓글": "comentar · comentario",
 "물질": "materia",
 "숨다·피하다": "esconderse",
@@ -345,8 +348,5 @@
 "거래가 성사되다": "cerrar un trato",
 "한마디로": "en una palabra",
 "자살하다": "suicidarse",
-"책임자": "responsable",
-"꽂다·끼우다": "insertar, enchufar",
-"상세하다·자세하다": "detallado",
-"단서·실마리": "pista"
+"책임자": "responsable"
 }

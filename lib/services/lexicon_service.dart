@@ -20,6 +20,7 @@ class LexiconService {
   static final LexiconService instance = LexiconService._();
 
   final Map<String, LexEntry> _bySimp = {};
+  final Map<String, String> _charPinyin = {}; // 글자 자료의 읽기(글자를 배우는 화면용)
   Future<void>? _loading;
 
   Future<void> ensureLoaded() => _loading ??= _load();
@@ -35,11 +36,13 @@ class LexiconService {
             final raw = c['pinyin_raw'] as String?;
             final mean = c['meaning'] as String?;
             if (raw == null || raw.isEmpty) continue;
-            _bySimp.putIfAbsent(ch, () => LexEntry(simp: ch, pinyin: PinyinUtil.toTonedPinyin(raw), meanings: [if (mean != null && mean.isNotEmpty) mean]));
+            final py = _charPinyin.putIfAbsent(ch, () => PinyinUtil.toTonedPinyin(raw));
+            _bySimp.putIfAbsent(ch, () => LexEntry(simp: ch, pinyin: py, meanings: [if (mean != null && mean.isNotEmpty) mean]));
           }
         }
       } catch (_) {}
     }
+    final inWordbook = <String>{};
     try {
       final j = jsonDecode(await rootBundle.loadString(assetPath('assets/data/vocab/hsk_words.json'))) as Map<String, dynamic>;
       for (final t in j['themes'] as List) {
@@ -47,28 +50,38 @@ class LexiconService {
           for (final w in (s as Map)['words'] as List) {
             final zh = w['zh'] as String;
             final ko = w['ko'] as String?;
-            final had = _bySimp[zh];
-            if (had != null && ko != null && ko.isNotEmpty && !had.meanings.contains(ko)) {
-              // 한 글자 낱말(的·是·与…) — 글자 자료의 훈음(「더불 여」)보다 낱말 뜻을 앞에 둔다. 병음은 글자 자료 것 그대로(2026-12-08)
-              _bySimp[zh] = LexEntry(simp: zh, pinyin: had.pinyin, meanings: [ko, ...had.meanings]);
-            } else {
-              _bySimp.putIfAbsent(zh, () => LexEntry(simp: zh, pinyin: (w['rd'] as String?) ?? '', meanings: [if (ko != null) ko]));
-            }
+            if (!inWordbook.add(zh)) continue; // 두 급에 겹쳐 나오면 앞 급의 것
+            _addWord(zh, (w['rd'] as String?) ?? '', ko);
           }
         }
       }
     } catch (_) {}
-    // 회화 레마 보충 단어(단어장 미수록분, uk 세션 2026-11-04) — 레마 칩이 회색으로 남지 않게.
+    // 보충 단어(단어장 미수록분) — 회화 레마(uk 세션 2026-11-04)와 절벽 단어 가운데 뜻이 비었던 것(2026-12-26).
     try {
       final j = jsonDecode(await rootBundle.loadString(assetPath('assets/data/vocab/conv_extra.json'))) as Map<String, dynamic>;
       for (final w in j['words'] as List) {
         final zh = (w as Map)['zh'] as String;
-        _bySimp.putIfAbsent(zh, () => LexEntry(simp: zh, pinyin: (w['pinyin'] as String?) ?? '', meanings: [if (w['ko'] != null) w['ko'] as String]));
+        if (!inWordbook.contains(zh)) _addWord(zh, (w['pinyin'] as String?) ?? '', w['ko'] as String?);
       }
     } catch (_) {}
   }
 
+  /// 한 글자 낱말(的·是·与…)은 글자 자료의 훈음(「더불 여」)보다 낱말 뜻을 앞에 두고, 읽기도 그 뜻의 것을 쓴다(倒 dǎo 넘어지다, 2026-12-26).
+  void _addWord(String zh, String pinyin, String? ko) {
+    final old = _bySimp[zh];
+    final word = [if (ko != null && ko.isNotEmpty) ko];
+    if (old != null && word.isEmpty) return;
+    _bySimp[zh] = LexEntry(
+      simp: zh,
+      pinyin: pinyin.isNotEmpty ? pinyin : (old?.pinyin ?? ''),
+      meanings: [...word, for (final m in old?.meanings ?? const <String>[]) if (!word.contains(m)) m],
+    );
+  }
+
   LexEntry? lookup(String simp) => _bySimp[simp];
+
+  /// 글자 하나의 대표 읽기 — 낱말 뜻에 묶인 읽기(落 là)가 아니라 글자 자료의 것(落 luò). 없으면 낱말 읽기.
+  String? charPinyin(String ch) => _charPinyin[ch] ?? _bySimp[ch]?.pinyin;
 
   int get size => _bySimp.length;
 

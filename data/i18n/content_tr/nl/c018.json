@@ -1,4 +1,7 @@
 {
+"연착하다·지연되다": "vertraging hebben",
+"연구제작하다·개발하다": "ontwikkelen · uitvinden",
+"돌리다·회전하다": "draaien · ronddraaien",
 "유달리·특별히": "bijzonder · extra",
 "뗄 수 없다·필수적이다": "niet zonder kunnen · onmisbaar",
 "~로 분류되다": "rekenen tot · indelen onder",
@@ -256,7 +259,7 @@
 "시동을 걸다·개시하다": "opstarten · beginnen",
 "나이": "leeftijd",
 "아쉽다·안타깝다": "jammer",
-"구르다·꺼지다(속어)": "rollen · verdwijnen (grof)",
+"구르다·굴리다": "rollen · laten rollen",
 "회상하다·추억": "terugdenken · herinnering",
 "도망치다": "ontsnappen · vluchten",
 "타격을 주다·공격하다": "een klap geven · aanvallen",
@@ -287,7 +290,7 @@
 "부서지다·산산조각 나다": "kapotgaan · in stukken",
 "평생·일생": "heel het leven",
 "전 세계": "de hele wereld",
-"견해·화법": "bewering · uitdrukkingswijze",
+"말하는 방식·견해": "manier van zeggen · opvatting",
 "논평하다·댓글": "commentaar geven · reactie",
 "물질": "stof · materie",
 "숨다·피하다": "zich verstoppen · ontwijken",
@@ -345,8 +348,5 @@
 "거래가 성사되다": "een deal sluiten",
 "한마디로": "in één woord",
 "자살하다": "zelfmoord plegen",
-"책임자": "verantwoordelijke",
-"꽂다·끼우다": "insteken · tussenvoegen",
-"상세하다·자세하다": "gedetailleerd · uitvoerig",
-"단서·실마리": "aanwijzing · spoor"
+"책임자": "verantwoordelijke"
 }

@@ -1,4 +1,7 @@
 {
+"거리·길": "rue",
+"훈련하다·양성하다": "former · entraîner",
+"혼자·홀로": "seul · tout seul",
 "확대하다": "agrandir · élargir",
 "큰형·맏형": "grand frère · frère aîné",
 "이 외에·그밖에": "en outre · à part cela",
@@ -10,7 +13,7 @@
 "만약·만일": "si · supposons que",
 "햇볕에 말리다·볕을 쬐다": "faire sécher au soleil · s'exposer au soleil",
 "줄이다·빼다": "diminuer · soustraire",
-"관방·공식적인": "officiel",
+"공식적인·정부 측": "officiel · côté gouvernemental",
 "이끌다·인도하다": "guider · conduire",
 "항공편": "vol (avion)",
 "데이트·약속": "rendez-vous",
@@ -227,7 +230,7 @@
 "전원": "alimentation électrique",
 "시찰하다·고찰하다": "inspecter · enquêter sur place",
 "신화": "mythe",
-"드물다·적다": "rare · peu nombreux",
+"신선하다·산뜻하다": "frais",
 "시끌벅적하다·활기차다": "animé · vivant",
 "기회·호기": "occasion · opportunité",
 "우산": "parapluie",
@@ -345,8 +348,5 @@
 "점차·단계적으로": "peu à peu · par étapes",
 "상식": "culture générale · bon sens",
 "알 수 있다·명백하다": "on voit que · il est évident que",
-"식당·구내식당": "cantine · restaurant d'entreprise",
-"연착하다·지연되다": "avoir du retard",
-"연구제작하다·개발하다": "développer · mettre au point",
-"돌리다·회전하다": "tourner · pivoter"
+"식당·구내식당": "cantine · restaurant d'entreprise"
 }

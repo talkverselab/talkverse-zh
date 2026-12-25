@@ -1,4 +1,6 @@
 {
+"움직이다": "muoversi",
+"1급 05 (201~250)": "Livello 1 · 05 (201~250)",
 "무겁다": "pesante",
 "접미사(사람·사물)·씨앗": "suffisso (persone · cose) · seme",
 "멀다": "lontano",
@@ -110,7 +112,7 @@
 "괜찮다": "non importa",
 "1급 09 (401~450)": "Livello 1 · 09 (401~450)",
 "영·0": "zero · 0",
-"실례하겠습니다.": "Scusi, una domanda.",
+"말씀 좀 여쭐게요": "scusi, posso chiedere…?",
 "도서관": "biblioteca",
 "농담하다": "scherzare",
 "날짜": "data",
@@ -197,6 +199,7 @@
 "~할 때·~로서": "quando · come",
 "~을 향해": "verso",
 "생각하다·여기다": "pensare · ritenere",
+"가지고 가다·띠": "portare con sé · cintura, nastro",
 "(양사) 분·자리": "(classificatore) persona (onorifico) · posto",
 "발견하다": "scoprire",
 "반드시·꼭": "senz'altro · di sicuro",
@@ -316,7 +319,7 @@
 "은행": "banca",
 "이야기": "storia",
 "공기·기체·화내다": "aria · gas · arrabbiarsi",
-"넘어지다·거꾸로": "cadere · al contrario",
+"넘어지다·쓰러지다": "cadere · crollare",
 "원래·알고 보니": "in origine · a quanto pare",
 "빨갛다·붉다": "rosso",
 "환영하다": "dare il benvenuto",
@@ -345,8 +348,5 @@
 "낮다": "basso",
 "프로그램·방송": "programma · trasmissione",
 "건강하다": "sano",
-"작용·역할": "effetto · ruolo",
-"가득하다": "pieno",
-"설명하다": "spiegare",
-"많은·수많은": "molti · numerosi"
+"작용·역할": "effetto · ruolo"
 }

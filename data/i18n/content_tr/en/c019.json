@@ -1,4 +1,7 @@
 {
+"꽂다·끼우다": "insert · stick in",
+"상세하다·자세하다": "detailed",
+"단서·실마리": "clue · lead",
 "냄새나다·구리다": "smelly · stinky",
 "위법하다·불법이다": "illegal · violate the law",
 "5급 05 (201~250)": "Level 5, set 05 (201~250)",
@@ -119,7 +122,7 @@
 "고문·컨설턴트": "advisor · consultant",
 "조수·보조": "assistant",
 "분리하다·헤어지다": "separate · split up",
-"부채·부치다": "fan · slap",
+"부채질하다": "to fan",
 "이윤·이익": "profit",
 "소중히 여기다": "treasure · cherish",
 "없애다·해소하다": "eliminate · remove",
@@ -345,8 +348,5 @@
 "시범을 보이다·본보기": "demonstrate · demonstration",
 "엄격하다·엄하다": "stern · severe",
 "전시하다·전시회": "exhibition",
-"처벌하다": "punish · penalty",
-"운행하다·주행하다": "drive · travel (a vehicle)",
-"거실": "living room",
-"음식·식생활": "diet · food and drink"
+"처벌하다": "punish · penalty"
 }

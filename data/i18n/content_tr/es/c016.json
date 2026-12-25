@@ -1,4 +1,7 @@
 {
+"(양사) 항목·가지": "(clasificador) punto, asunto",
+"밑·바닥·끝": "fondo · base · final",
+"~중 하나": "uno de",
 "항목·프로젝트": "proyecto · punto",
 "혼자인·홀수의": "solo · impar",
 "아니다·비~(부정 접두어)": "no · prefijo de negación",
@@ -65,7 +68,7 @@
 "데이터": "datos",
 "신청하다": "solicitar",
 "안전하다·평안하다": "seguro, en paz",
-"가두다·우리": "encerrar · círculo, corral",
+"동그라미·바퀴": "círculo · aro",
 "안정적이다": "estable",
 "거대하다": "enorme",
 "땅·토지": "tierra, terreno",
@@ -77,7 +80,7 @@
 "뽑다·꺼내다": "sacar, extraer",
 "상상하다": "imaginar",
 "교수": "catedrático",
-"매력적이다·끌어당기다": "atraer · atractivo",
+"끌어당기다·매료하다": "atraer · cautivar",
 "꼭대기·정상": "cima",
 "~한 이상 (접속사)": "ya que",
 "물건·상품": "mercancía",
@@ -322,7 +325,7 @@
 "시다": "ácido",
 "침묵하다·말이 없다": "callar",
 "독특하다": "singular, único",
-"부러지다·꺾다": "romper, doblar",
+"꺾다·접다": "romper · doblar",
 "벗어나다·떨쳐내다": "librarse de",
 "부부·배우자": "matrimonio, cónyuges",
 "재산·부": "riqueza",
@@ -345,8 +348,5 @@
 "이기다·극복하다": "vencer",
 "지나치다·과분하다": "excesivo",
 "빽빽하다·비밀스럽다": "denso · secreto",
-"오히려·도리어": "al contrario",
-"거리·길": "calle",
-"훈련하다·양성하다": "capacitar, formar",
-"혼자·홀로": "a solas"
+"오히려·도리어": "al contrario"
 }

@@ -1,4 +1,7 @@
 {
+"~에 따라 (개사)": "mengikut",
+"유효하다·효과적이다": "berkesan · efektif",
+"반대하다": "menentang",
 "작품": "karya",
 "방·실": "bilik · ruang",
 "시대": "zaman",
@@ -64,7 +67,7 @@
 "잡지": "majalah",
 "정지하다·멈추다": "berhenti · menghentikan",
 "구체적이다": "konkrit · khusus",
-"(양사) 홉 (부피 단위)": "(penjodoh bilangan) he (unit isi padu)",
+"합치다·맞다": "menggabungkan · sesuai",
 "배우": "pelakon",
 "주위·주변": "sekeliling · persekitaran",
 "이상하다·기이하다": "pelik · ganjil",
@@ -115,7 +118,7 @@
 "전세계·글로벌": "seluruh dunia · global",
 "오르다·승진하다": "naik · dinaikkan pangkat",
 "경영하다·운영하다": "mengurus · menjalankan",
-"곤란하다·지치다": "sukar · letih",
+"졸리다·지치다": "mengantuk · letih",
 "처음·초기의": "mula-mula · awal",
 "구성원·~하는 사람": "ahli · orang yang ...",
 "즉시·곧바로": "serta-merta · segera",
@@ -345,8 +348,5 @@
 "생방송하다": "siaran langsung",
 "왕래하다·사귀다": "berhubung · bergaul",
 "각자·저마다": "masing-masing",
-"~을 막론하고": "tanpa mengira",
-"퇴직하다·은퇴하다": "bersara",
-"개념": "konsep",
-"창작하다": "mencipta (karya) · mengarang"
+"~을 막론하고": "tanpa mengira"
 }

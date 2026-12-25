@@ -1,4 +1,7 @@
 {
+"운행하다·주행하다": "rijden · varen (voertuig)",
+"거실": "woonkamer",
+"음식·식생활": "voeding · eetgewoonten",
 "발걸음": "voetstap · pas",
 "흐르다·유동하다": "stromen · circuleren",
 "외부·바깥세상": "buitenwereld",
@@ -148,7 +151,7 @@
 "~을 가하다(문어)": "toepassen · uitoefenen (schrijftaal)",
 "끊임없이·쉬지 않고": "onophoudelijk · zonder te stoppen",
 "구상하다·상상하다": "zich voorstellen · bedenken",
-"(감탄사) 아이고·이런": "(uitroep) ach · hè",
+"기침하다": "hoesten",
 "돈을 벌다": "geld verdienen",
 "온화하다·부드럽다": "zacht · vriendelijk",
 "광경·모습": "tafereel · aanblik",
@@ -345,8 +348,5 @@
 "겁이 많다": "bang · laf",
 "단숨에": "in één adem",
 "확립하다": "vestigen · vaststellen",
-"술고래·주정뱅이": "zuiplap · dronkaard",
-"북극": "Noordpool",
-"섣달그믐": "oudejaarsavond",
-"박람회": "beurs · expositie"
+"술고래·주정뱅이": "zuiplap · dronkaard"
 }

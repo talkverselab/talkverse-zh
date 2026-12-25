@@ -1,4 +1,7 @@
 {
+"~에 따라 (개사)": "según",
+"유효하다·효과적이다": "eficaz · válido",
+"반대하다": "oponerse",
 "작품": "obra",
 "방·실": "habitación",
 "시대": "época",
@@ -64,7 +67,7 @@
 "잡지": "revista",
 "정지하다·멈추다": "detener · parar",
 "구체적이다": "concreto",
-"(양사) 홉 (부피 단위)": "ge (medida de capacidad)",
+"합치다·맞다": "juntar · ajustarse",
 "배우": "actor",
 "주위·주변": "alrededor",
 "이상하다·기이하다": "extraño",
@@ -115,7 +118,7 @@
 "전세계·글로벌": "mundial, global",
 "오르다·승진하다": "subir · ascender",
 "경영하다·운영하다": "gestionar (un negocio)",
-"곤란하다·지치다": "en apuros · cansado",
+"졸리다·지치다": "tener sueño · estar agotado",
 "처음·초기의": "inicial",
 "구성원·~하는 사람": "miembro · persona que…",
 "즉시·곧바로": "de inmediato",
@@ -345,8 +348,5 @@
 "생방송하다": "emitir en directo",
 "왕래하다·사귀다": "relacionarse",
 "각자·저마다": "cada cual",
-"~을 막론하고": "sin importar",
-"퇴직하다·은퇴하다": "jubilarse",
-"개념": "concepto",
-"창작하다": "crear (obra)"
+"~을 막론하고": "sin importar"
 }

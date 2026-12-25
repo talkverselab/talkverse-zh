@@ -1,4 +1,7 @@
 {
+"거리·길": "kalye · lansangan",
+"훈련하다·양성하다": "magsanay · sanayin",
+"혼자·홀로": "mag-isa",
 "확대하다": "palawakin",
 "큰형·맏형": "nakatatandang kapatid na lalaki",
 "이 외에·그밖에": "maliban dito · bukod dito",
@@ -10,7 +13,7 @@
 "만약·만일": "kung sakali · kung",
 "햇볕에 말리다·볕을 쬐다": "magbabad sa araw · initin sa araw",
 "줄이다·빼다": "bawasan · ibawas",
-"관방·공식적인": "opisyal (mula sa awtoridad)",
+"공식적인·정부 측": "opisyal · mula sa pamahalaan",
 "이끌다·인도하다": "gabayan · akayin",
 "항공편": "biyahe ng eroplano",
 "데이트·약속": "date · usapan ng pagkikita",
@@ -227,7 +230,7 @@
 "전원": "pinagmumulan ng kuryente",
 "시찰하다·고찰하다": "suriin · mag-inspeksyon",
 "신화": "mito",
-"드물다·적다": "bihira · kaunti",
+"신선하다·산뜻하다": "sariwa · presko",
 "시끌벅적하다·활기차다": "masigla · maingay at masaya",
 "기회·호기": "pagkakataon · oportunidad",
 "우산": "payong",
@@ -345,8 +348,5 @@
 "점차·단계적으로": "unti-unti · hakbang-hakbang",
 "상식": "karaniwang kaalaman",
 "알 수 있다·명백하다": "kitang-kita · nakikita",
-"식당·구내식당": "kantina",
-"연착하다·지연되다": "maantala · mahuli",
-"연구제작하다·개발하다": "mag-develop at gumawa · paunlarin",
-"돌리다·회전하다": "iikot · paikutin"
+"식당·구내식당": "kantina"
 }

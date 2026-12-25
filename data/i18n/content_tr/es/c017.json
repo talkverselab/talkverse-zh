@@ -1,4 +1,7 @@
 {
+"거리·길": "calle",
+"훈련하다·양성하다": "capacitar, formar",
+"혼자·홀로": "a solas",
 "확대하다": "ampliar",
 "큰형·맏형": "hermano mayor",
 "이 외에·그밖에": "además de esto",
@@ -10,7 +13,7 @@
 "만약·만일": "si, en caso de que",
 "햇볕에 말리다·볕을 쬐다": "secar al sol · tomar el sol",
 "줄이다·빼다": "reducir · restar",
-"관방·공식적인": "oficial",
+"공식적인·정부 측": "oficial · del gobierno",
 "이끌다·인도하다": "guiar",
 "항공편": "vuelo",
 "데이트·약속": "cita",
@@ -227,7 +230,7 @@
 "전원": "fuente de alimentación",
 "시찰하다·고찰하다": "inspeccionar, estudiar",
 "신화": "mito",
-"드물다·적다": "escaso · fresco",
+"신선하다·산뜻하다": "fresco · refrescante",
 "시끌벅적하다·활기차다": "animado, bullicioso",
 "기회·호기": "oportunidad",
 "우산": "paraguas",
@@ -345,8 +348,5 @@
 "점차·단계적으로": "paso a paso",
 "상식": "sentido común",
 "알 수 있다·명백하다": "de ahí se ve",
-"식당·구내식당": "comedor",
-"연착하다·지연되다": "retrasarse",
-"연구제작하다·개발하다": "desarrollar, fabricar",
-"돌리다·회전하다": "girar"
+"식당·구내식당": "comedor"
 }

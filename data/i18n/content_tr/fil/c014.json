@@ -1,4 +1,7 @@
 {
+"~에 따라 (개사)": "ayon sa ~ (pang-ukol)",
+"유효하다·효과적이다": "epektibo · mabisa",
+"반대하다": "tumutol",
 "작품": "akda · likha",
 "방·실": "silid",
 "시대": "panahon · kapanahunan",
@@ -64,7 +67,7 @@
 "잡지": "magasin",
 "정지하다·멈추다": "huminto · tumigil",
 "구체적이다": "tiyak · konkreto",
-"(양사) 홉 (부피 단위)": "(pantukoy na bilang) ge (yunit ng dami)",
+"합치다·맞다": "pagsamahin · tumugma",
 "배우": "aktor",
 "주위·주변": "paligid",
 "이상하다·기이하다": "kakaiba · kataka-taka",
@@ -115,7 +118,7 @@
 "전세계·글로벌": "pandaigdig · global",
 "오르다·승진하다": "umakyat · ma-promote",
 "경영하다·운영하다": "mamahala · patakbuhin",
-"곤란하다·지치다": "mahirap · pagod",
+"졸리다·지치다": "inaantok · pagod",
 "처음·초기의": "una · simula",
 "구성원·~하는 사람": "miyembro · taong ginagawa ang ...",
 "즉시·곧바로": "agad · kaagad",
@@ -345,8 +348,5 @@
 "생방송하다": "mag-live broadcast",
 "왕래하다·사귀다": "makipag-ugnayan · makipagkaibigan",
 "각자·저마다": "bawat isa · kanya-kanya",
-"~을 막론하고": "kahit ano pa man",
-"퇴직하다·은퇴하다": "magretiro",
-"개념": "konsepto",
-"창작하다": "lumikha · sumulat"
+"~을 막론하고": "kahit ano pa man"
 }

@@ -1,4 +1,7 @@
 {
+"가득하다": "vol",
+"설명하다": "uitleggen",
+"많은·수많은": "veel · talrijk",
 "같은·마찬가지": "dezelfde · eveneens",
 "곁·주변": "naast je · om je heen",
 "점점 더": "steeds meer",
@@ -95,7 +98,7 @@
 "일생·평생": "heel het leven",
 "돌보다·보살피다": "zorgen voor",
 "급하다·조급하다": "haastig · ongeduldig",
-"아파요!": "Au! (het doet pijn)",
+"아프다": "pijn doen",
 "태도": "houding",
 "숫자": "cijfer",
 "선물": "cadeau",
@@ -184,7 +187,7 @@
 "견해·생각": "mening",
 "안심하다": "gerust zijn · zich geen zorgen maken",
 "호수": "meer (water)",
-"딱 좋아요.": "Precies goed.",
+"딱 맞다·마침": "precies goed · toevallig net",
 "뜰·기관": "binnenplaats · instelling",
 "이치·도리": "logica · reden",
 "킬로미터": "kilometer",
@@ -345,8 +348,5 @@
 "중년": "middelbare leeftijd",
 "명칭": "naam",
 "점수·분수": "cijfer · punten",
-"손을 들다": "de hand opsteken",
-"복습하다": "herhalen (leerstof)",
-"수업 시간·교실": "klaslokaal · lestijd",
-"출국하다": "naar het buitenland gaan"
+"손을 들다": "de hand opsteken"
 }

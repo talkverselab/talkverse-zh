@@ -22,6 +22,11 @@ SKIP = {'rd', 'rd_n', 'rd_f', 'read', 'reading', '_meta', 'lemmas', 'tags', 'x',
 CTX = ('zh', 'hanzi', 'char', 'word', 'text', 'simp', 'q', 'a', 'example', 'ex')
 AREAS = ['sentences', 'grammar', 'tone_drill', 'topics', 'hanzi', 'vocab', 'freq', 'curriculum', 'dialogues']
 CHUNK = 350
+# 한국어 뜻의 글자가 다른 낱말과 같아 그 낱말의 번역이 나오던 것(桥 다리 → leg, 市场 시장 → mayor) — 「낱말|뜻」 열쇠로 갈라 싣는다(2026-12-26).
+# 새 낱말을 넣을 때 같은 뜻 글자가 이미 다른 말로 쓰이면 여기에 더한다.
+SPLIT = [('市场', '시장'), ('桥', '다리'), ('距离', '거리'), ('苦', '쓰다'), ('票价', '가격'),
+         ('窗', '창 창'), ('瓶', '병 병'), ('限', '한할 한'), ('敲', '두드릴 고'), ('挣', '다툴 쟁'), ('倡', '부를 창'), ('份', '나눌 분'),
+         ('返', '돌이킬 반'), ('辑', '모을 집'), ('押', '누를 압'), ('豫', '미리 예'), ('厘', '다스릴 리')]
 
 
 def walk(o, out):
@@ -90,6 +95,9 @@ def main():
             if len(ko.strip()) == 1 or ko in ui:
                 k = f'{zh}|{ko}'
                 if k not in wseen: wseen.add(k); wk.append({'ko': k, 'zh': zh})
+    for zh, ko in SPLIT:
+        k = f'{zh}|{ko}'
+        if k not in wseen: wseen.add(k); wk.append({'ko': k, 'zh': zh})
     (dst / 'word_keys.json').write_text(json.dumps(wk, ensure_ascii=False, indent=0) + '\n', encoding='utf-8')
     rows_all += wk
     print(f'word_keys: {len(wk)}줄(낱말|뜻 열쇠)')

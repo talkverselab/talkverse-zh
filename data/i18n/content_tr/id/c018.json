@@ -1,4 +1,7 @@
 {
+"연착하다·지연되다": "terlambat (kendaraan)",
+"연구제작하다·개발하다": "meneliti dan membuat · mengembangkan",
+"돌리다·회전하다": "memutar · berputar",
 "유달리·특별히": "terutama · luar biasa",
 "뗄 수 없다·필수적이다": "tidak terpisahkan · mutlak perlu",
 "~로 분류되다": "digolongkan sebagai",
@@ -256,7 +259,7 @@
 "시동을 걸다·개시하다": "menghidupkan · memulai",
 "나이": "usia",
 "아쉽다·안타깝다": "sayang sekali",
-"구르다·꺼지다(속어)": "menggelinding · pergi sana (kasar)",
+"구르다·굴리다": "berguling · menggulingkan",
 "회상하다·추억": "mengenang · kenangan",
 "도망치다": "melarikan diri",
 "타격을 주다·공격하다": "memukul · menyerang",
@@ -287,7 +290,7 @@
 "부서지다·산산조각 나다": "hancur · pecah berkeping-keping",
 "평생·일생": "seumur hidup",
 "전 세계": "seluruh dunia",
-"견해·화법": "pendapat · cara menyebut",
+"말하는 방식·견해": "cara mengatakan · pendapat",
 "논평하다·댓글": "mengomentari · komentar",
 "물질": "zat · benda",
 "숨다·피하다": "bersembunyi · menghindar",
@@ -345,8 +348,5 @@
 "거래가 성사되다": "transaksi berhasil",
 "한마디로": "singkatnya · dalam satu kalimat",
 "자살하다": "bunuh diri",
-"책임자": "penanggung jawab",
-"꽂다·끼우다": "menancapkan · menyisipkan",
-"상세하다·자세하다": "terperinci · rinci",
-"단서·실마리": "petunjuk · benang merah"
+"책임자": "penanggung jawab"
 }

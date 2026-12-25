@@ -249,10 +249,11 @@
 "위·오르다": "em cima · subir",
 "아직·또한": "ainda · também",
 "~하고 있다 (동태 조사)": "(partícula de continuidade)",
-"여기요.": "dar · para · Tome.",
+"주다·~에게": "dar · a/para (alguém)",
 "없다·~하지 않았다": "não ter · não fez",
 "그·저": "aquele · esse",
 "~하자·~이지? (어기 조사)": "(partícula de sugestão ou suposição)",
+"(시각) 시·점·조금": "(horário) hora · ponto · um pouco",
 "~한 적 있다·지나다": "(partícula de experiência) · passar",
 "~하지 않았다 (부정)": "não (negação do passado)",
 "~부터·~로부터": "desde · de",
@@ -315,6 +316,7 @@
 "전화": "telefone",
 "여자의": "de mulher · feminino",
 "보내다·선물하다": "enviar · dar de presente",
+"나누다·(시간) 분": "dividir · (tempo) minuto",
 "웃다": "rir",
 "1급 04 (151~200)": "Nível 1 · 04 (151~200)",
 "해·날": "dia · sol",
@@ -346,7 +348,5 @@
 "늦다·저녁": "tarde · noite",
 "다섯·5": "cinco · 5",
 "선생님·씨(남자)": "senhor · Sr.",
-"남자의": "de homem · masculino",
-"움직이다": "mover",
-"1급 05 (201~250)": "Nível 1 · 05 (201~250)"
+"남자의": "de homem · masculino"
 }

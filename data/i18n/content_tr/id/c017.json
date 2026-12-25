@@ -1,4 +1,7 @@
 {
+"거리·길": "jalan · jalan raya",
+"훈련하다·양성하다": "melatih · membina",
+"혼자·홀로": "sendirian",
 "확대하다": "memperluas",
 "큰형·맏형": "kakak sulung",
 "이 외에·그밖에": "selain itu",
@@ -10,7 +13,7 @@
 "만약·만일": "seandainya",
 "햇볕에 말리다·볕을 쬐다": "menjemur · berjemur",
 "줄이다·빼다": "mengurangi",
-"관방·공식적인": "resmi (dari pihak berwenang)",
+"공식적인·정부 측": "resmi · pihak pemerintah",
 "이끌다·인도하다": "membimbing · mengarahkan",
 "항공편": "penerbangan",
 "데이트·약속": "kencan · janji temu",
@@ -227,7 +230,7 @@
 "전원": "sumber listrik",
 "시찰하다·고찰하다": "meninjau · mengkaji",
 "신화": "mitos",
-"드물다·적다": "jarang · sedikit",
+"신선하다·산뜻하다": "segar",
 "시끌벅적하다·활기차다": "ramai · meriah",
 "기회·호기": "peluang",
 "우산": "payung",
@@ -345,8 +348,5 @@
 "점차·단계적으로": "sedikit demi sedikit",
 "상식": "pengetahuan umum",
 "알 수 있다·명백하다": "terlihat jelas · dapat diketahui",
-"식당·구내식당": "kantin",
-"연착하다·지연되다": "terlambat (kendaraan)",
-"연구제작하다·개발하다": "meneliti dan membuat · mengembangkan",
-"돌리다·회전하다": "memutar · berputar"
+"식당·구내식당": "kantin"
 }

@@ -1,4 +1,7 @@
 {
+"퇴직하다·은퇴하다": "aposentar-se",
+"개념": "conceito",
+"창작하다": "criar (obra) · escrever",
 "듣자 하니·~라고 한다": "dizem que · segundo se diz",
 "자신·자체": "si mesmo · em si",
 "온종일": "o dia inteiro",
@@ -324,7 +327,7 @@
 "~전에 (시간)": "antes de (tempo)",
 "~할 수 없다": "não ser possível",
 "~에 대하여 (전치사)": "em relação a (preposição)",
-"거처하다·곳": "lugar · local",
+"곳·부서": "lugar · departamento",
 "정부": "governo",
 "일찍이·이전에 (부사)": "já · outrora (advérbio)",
 "체계·시스템": "sistema",
@@ -345,8 +348,5 @@
 "보아하니·~인 듯하다": "pelo visto · parece que",
 "심각하다": "grave · sério",
 "포함하다": "incluir",
-"법률": "lei · direito",
-"(양사) 항목·가지": "(classificador) item · tipo",
-"밑·바닥·끝": "fundo · base · fim",
-"~중 하나": "um dos …"
+"법률": "lei · direito"
 }

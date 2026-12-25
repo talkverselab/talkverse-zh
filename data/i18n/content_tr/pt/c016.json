@@ -1,4 +1,7 @@
 {
+"(양사) 항목·가지": "(classificador) item · tipo",
+"밑·바닥·끝": "fundo · base · fim",
+"~중 하나": "um dos …",
 "항목·프로젝트": "item · projeto",
 "혼자인·홀수의": "único · ímpar",
 "아니다·비~(부정 접두어)": "não · des- (prefixo de negação)",
@@ -65,7 +68,7 @@
 "데이터": "dados",
 "신청하다": "solicitar · requerer",
 "안전하다·평안하다": "seguro · tranquilo",
-"가두다·우리": "cercar · cercado",
+"동그라미·바퀴": "círculo · volta",
 "안정적이다": "estável",
 "거대하다": "enorme",
 "땅·토지": "terra · terreno",
@@ -77,7 +80,7 @@
 "뽑다·꺼내다": "tirar · puxar",
 "상상하다": "imaginar",
 "교수": "professor universitário",
-"매력적이다·끌어당기다": "atrair · encantar",
+"끌어당기다·매료하다": "atrair · cativar",
 "꼭대기·정상": "topo · cume",
 "~한 이상 (접속사)": "já que (conjunção)",
 "물건·상품": "mercadoria · produto",
@@ -322,7 +325,7 @@
 "시다": "azedo",
 "침묵하다·말이 없다": "ficar em silêncio",
 "독특하다": "único · peculiar",
-"부러지다·꺾다": "quebrar · dobrar",
+"꺾다·접다": "quebrar · dobrar",
 "벗어나다·떨쳐내다": "livrar-se · desvencilhar-se",
 "부부·배우자": "casal · cônjuges",
 "재산·부": "riqueza",
@@ -345,8 +348,5 @@
 "이기다·극복하다": "vencer · superar",
 "지나치다·과분하다": "exagerado · excessivo",
 "빽빽하다·비밀스럽다": "denso · secreto",
-"오히려·도리어": "pelo contrário · ao invés disso",
-"거리·길": "rua",
-"훈련하다·양성하다": "treinar · capacitar",
-"혼자·홀로": "sozinho · por conta própria"
+"오히려·도리어": "pelo contrário · ao invés disso"
 }

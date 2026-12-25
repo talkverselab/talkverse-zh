@@ -1,4 +1,6 @@
 {
+"움직이다": "gumalaw",
+"1급 05 (201~250)": "Antas 1 · 05 (201~250)",
 "무겁다": "mabigat",
 "접미사(사람·사물)·씨앗": "panlapi (tao · bagay) · binhi",
 "멀다": "malayo",
@@ -110,7 +112,7 @@
 "괜찮다": "Okay lang",
 "1급 09 (401~450)": "Antas 1 · 09 (401~450)",
 "영·0": "sero · 0",
-"실례하겠습니다.": "Excuse me.",
+"말씀 좀 여쭐게요": "Magtatanong lang po",
 "도서관": "library",
 "농담하다": "magbiro",
 "날짜": "petsa",
@@ -197,6 +199,7 @@
 "~할 때·~로서": "kapag · bilang",
 "~을 향해": "patungo sa",
 "생각하다·여기다": "isipin · ituring",
+"가지고 가다·띠": "magdala · sinturon",
 "(양사) 분·자리": "(classifier) tao · puwesto",
 "발견하다": "madiskubre",
 "반드시·꼭": "tiyak · talagang",
@@ -316,7 +319,7 @@
 "은행": "bangko",
 "이야기": "kuwento",
 "공기·기체·화내다": "hangin · gas · galit",
-"넘어지다·거꾸로": "matumba · baligtad",
+"넘어지다·쓰러지다": "matumba · bumagsak",
 "원래·알고 보니": "pala · orihinal",
 "빨갛다·붉다": "pula",
 "환영하다": "maligayang pagdating",
@@ -345,8 +348,5 @@
 "낮다": "mababa",
 "프로그램·방송": "programa",
 "건강하다": "malusog",
-"작용·역할": "epekto · papel",
-"가득하다": "puno",
-"설명하다": "ipaliwanag",
-"많은·수많은": "marami · napakarami"
+"작용·역할": "epekto · papel"
 }

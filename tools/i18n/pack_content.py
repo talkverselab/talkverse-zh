@@ -37,6 +37,7 @@ def main():
             for ko, tr in json.loads(p.read_text(encoding='utf-8')).items():
                 if ko in ui or len(ko.strip()) == 1: continue  # 한 음절 = 한국 한자음(소리) — 옮기지 않는다
                 if not tr: empty += 1; continue
+                if '|' in ko and '{' not in ko: tr = tr.removeprefix(ko.split('|', 1)[0] + '|').strip()   # 「公司|회사」 → 「公司|company」로 온 번역에서 낱말을 뗀다
                 if HAN.search(tr): han += 1; continue
                 if phs(ko) != phs(tr): ph += 1; continue
                 s[ko] = tr

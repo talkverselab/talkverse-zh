@@ -1,4 +1,7 @@
 {
+"거리·길": "street",
+"훈련하다·양성하다": "train · training",
+"혼자·홀로": "alone · by oneself",
 "확대하다": "expand",
 "큰형·맏형": "eldest brother",
 "이 외에·그밖에": "besides · in addition",
@@ -10,7 +13,7 @@
 "만약·만일": "if · suppose",
 "햇볕에 말리다·볕을 쬐다": "dry in the sun · bask",
 "줄이다·빼다": "subtract · reduce",
-"관방·공식적인": "official",
+"공식적인·정부 측": "official · of the government",
 "이끌다·인도하다": "guide · lead",
 "항공편": "flight",
 "데이트·약속": "date · appointment",
@@ -227,7 +230,7 @@
 "전원": "power supply",
 "시찰하다·고찰하다": "inspect · observe",
 "신화": "myth · mythology",
-"드물다·적다": "rare · few",
+"신선하다·산뜻하다": "fresh",
 "시끌벅적하다·활기차다": "lively · bustling",
 "기회·호기": "opportunity",
 "우산": "umbrella",
@@ -345,8 +348,5 @@
 "점차·단계적으로": "step by step · gradually",
 "상식": "common sense",
 "알 수 있다·명백하다": "evident · it is clear",
-"식당·구내식당": "canteen · cafeteria",
-"연착하다·지연되다": "be delayed (transport)",
-"연구제작하다·개발하다": "develop (a product) · research and produce",
-"돌리다·회전하다": "turn · rotate"
+"식당·구내식당": "canteen · cafeteria"
 }

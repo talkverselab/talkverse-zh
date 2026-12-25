@@ -1,4 +1,7 @@
 {
+"운행하다·주행하다": "fahren · verkehren",
+"거실": "Wohnzimmer",
+"음식·식생활": "Ernährung · Essgewohnheiten",
 "발걸음": "Schritt",
 "흐르다·유동하다": "fließen · beweglich sein",
 "외부·바깥세상": "Außenwelt",
@@ -148,7 +151,7 @@
 "~을 가하다(문어)": "vornehmen · zufügen (förmlich)",
 "끊임없이·쉬지 않고": "ununterbrochen",
 "구상하다·상상하다": "sich ausdenken · vorstellen",
-"(감탄사) 아이고·이런": "Ach · Mensch (Ausruf)",
+"기침하다": "husten",
 "돈을 벌다": "Geld verdienen",
 "온화하다·부드럽다": "mild · sanft",
 "광경·모습": "Anblick · Szenerie",
@@ -345,8 +348,5 @@
 "겁이 많다": "ängstlich · schreckhaft",
 "단숨에": "in einem Zug · ohne abzusetzen",
 "확립하다": "festlegen · etablieren",
-"술고래·주정뱅이": "Trunkenbold",
-"북극": "Nordpol",
-"섣달그믐": "Silvester (Vorabend des Frühlingsfests)",
-"박람회": "Messe · Ausstellung"
+"술고래·주정뱅이": "Trunkenbold"
 }

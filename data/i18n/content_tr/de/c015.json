@@ -1,4 +1,7 @@
 {
+"퇴직하다·은퇴하다": "in den Ruhestand gehen",
+"개념": "Begriff · Konzept",
+"창작하다": "schöpferisch tätig sein · verfassen",
 "듣자 하니·~라고 한다": "wie man hört · angeblich",
 "자신·자체": "selbst · an sich",
 "온종일": "den ganzen Tag",
@@ -324,7 +327,7 @@
 "~전에 (시간)": "vor · davor (Zeit)",
 "~할 수 없다": "nicht können · keine Möglichkeit haben",
 "~에 대하여 (전치사)": "was ... betrifft · gegenüber (Präposition)",
-"거처하다·곳": "Ort · wohnen",
+"곳·부서": "Ort · Abteilung",
 "정부": "Regierung",
 "일찍이·이전에 (부사)": "einst · früher (Adverb)",
 "체계·시스템": "System",
@@ -345,8 +348,5 @@
 "보아하니·~인 듯하다": "wie es aussieht · anscheinend",
 "심각하다": "ernst · schwerwiegend",
 "포함하다": "einschließen · umfassen",
-"법률": "Gesetz · Recht",
-"(양사) 항목·가지": "(Zähleinheitswort) Posten · Punkt",
-"밑·바닥·끝": "Boden · Grund · Ende",
-"~중 하나": "einer von"
+"법률": "Gesetz · Recht"
 }

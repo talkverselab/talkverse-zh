@@ -1,4 +1,7 @@
 {
+"가득하다": "full",
+"설명하다": "explain",
+"많은·수많은": "many · numerous",
 "같은·마찬가지": "same · likewise",
 "곁·주변": "side · close by",
 "점점 더": "more and more",
@@ -95,7 +98,7 @@
 "일생·평생": "lifetime",
 "돌보다·보살피다": "look after · take care of",
 "급하다·조급하다": "anxious · hurry",
-"아파요!": "it hurts!",
+"아프다": "to hurt · sore",
 "태도": "attitude",
 "숫자": "number · figure",
 "선물": "gift",
@@ -184,7 +187,7 @@
 "견해·생각": "opinion · view",
 "안심하다": "feel relieved",
 "호수": "lake",
-"딱 좋아요.": "just right.",
+"딱 맞다·마침": "just right · as it happens",
 "뜰·기관": "courtyard · institution",
 "이치·도리": "reason · principle",
 "킬로미터": "kilometer",
@@ -345,8 +348,5 @@
 "중년": "middle-aged",
 "명칭": "name · title",
 "점수·분수": "score · fraction",
-"손을 들다": "raise one's hand",
-"복습하다": "review · revise",
-"수업 시간·교실": "classroom · class",
-"출국하다": "leave the country"
+"손을 들다": "raise one's hand"
 }

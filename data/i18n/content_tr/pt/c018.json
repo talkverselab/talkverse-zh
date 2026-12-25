@@ -1,4 +1,7 @@
 {
+"연착하다·지연되다": "atrasar (transporte)",
+"연구제작하다·개발하다": "desenvolver (produto) · pesquisar e fabricar",
+"돌리다·회전하다": "girar · rodar",
 "유달리·특별히": "especialmente · particularmente",
 "뗄 수 없다·필수적이다": "ser indispensável · não poder viver sem",
 "~로 분류되다": "ser classificado como",
@@ -256,7 +259,7 @@
 "시동을 걸다·개시하다": "dar partida · iniciar",
 "나이": "idade",
 "아쉽다·안타깝다": "que pena · lamentável",
-"구르다·꺼지다(속어)": "rolar · sumir (gíria)",
+"구르다·굴리다": "rolar · fazer rolar",
 "회상하다·추억": "recordar · lembranças",
 "도망치다": "fugir",
 "타격을 주다·공격하다": "golpear · atacar",
@@ -287,7 +290,7 @@
 "부서지다·산산조각 나다": "quebrado · em pedaços",
 "평생·일생": "a vida toda",
 "전 세계": "o mundo inteiro",
-"견해·화법": "versão (de um relato) · maneira de dizer",
+"말하는 방식·견해": "modo de dizer · opinião",
 "논평하다·댓글": "comentar · comentário",
 "물질": "matéria · substância",
 "숨다·피하다": "esconder-se · evitar",
@@ -345,8 +348,5 @@
 "거래가 성사되다": "fechar negócio",
 "한마디로": "em uma palavra",
 "자살하다": "suicidar-se",
-"책임자": "responsável · encarregado",
-"꽂다·끼우다": "inserir · enfiar",
-"상세하다·자세하다": "detalhado · minucioso",
-"단서·실마리": "pista · indício"
+"책임자": "responsável · encarregado"
 }

@@ -1,4 +1,7 @@
 {
+"꽂다·끼우다": "insteken · tussenvoegen",
+"상세하다·자세하다": "gedetailleerd · uitvoerig",
+"단서·실마리": "aanwijzing · spoor",
 "냄새나다·구리다": "stinkend · stinken",
 "위법하다·불법이다": "illegaal · wetsovertredend",
 "5급 05 (201~250)": "Niveau 5 · 05 (201~250)",
@@ -119,7 +122,7 @@
 "고문·컨설턴트": "adviseur",
 "조수·보조": "assistent",
 "분리하다·헤어지다": "scheiden · afscheid nemen",
-"부채·부치다": "waaier · waaieren",
+"부채질하다": "waaieren",
 "이윤·이익": "winst",
 "소중히 여기다": "waarderen · koesteren",
 "없애다·해소하다": "wegnemen · uit de weg ruimen",
@@ -345,8 +348,5 @@
 "시범을 보이다·본보기": "voordoen · voorbeeld geven",
 "엄격하다·엄하다": "streng · hard",
 "전시하다·전시회": "tentoonstellen · tentoonstelling",
-"처벌하다": "straffen · bestraffen",
-"운행하다·주행하다": "rijden · varen (voertuig)",
-"거실": "woonkamer",
-"음식·식생활": "voeding · eetgewoonten"
+"처벌하다": "straffen · bestraffen"
 }

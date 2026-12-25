@@ -1,4 +1,7 @@
 {
+"가득하다": "puno",
+"설명하다": "ipaliwanag",
+"많은·수많은": "marami · napakarami",
 "같은·마찬가지": "pareho · gayundin",
 "곁·주변": "tabi · paligid",
 "점점 더": "lalong ~",
@@ -95,7 +98,7 @@
 "일생·평생": "buong buhay",
 "돌보다·보살피다": "alagaan",
 "급하다·조급하다": "apurahan · balisa",
-"아파요!": "masakit",
+"아프다": "masakit",
 "태도": "asal · saloobin",
 "숫자": "numero",
 "선물": "regalo",
@@ -184,7 +187,7 @@
 "견해·생각": "pananaw · opinyon",
 "안심하다": "mapanatag",
 "호수": "lawa",
-"딱 좋아요.": "Sakto lang.",
+"딱 맞다·마침": "saktong-sakto · nagkataon",
 "뜰·기관": "bakuran · institusyon",
 "이치·도리": "katwiran · dahilan",
 "킬로미터": "kilometro",
@@ -345,8 +348,5 @@
 "중년": "nasa katanghaliang-gulang",
 "명칭": "pangalan",
 "점수·분수": "marka · puntos",
-"손을 들다": "magtaas ng kamay",
-"복습하다": "mag-review",
-"수업 시간·교실": "oras ng klase · silid-aralan",
-"출국하다": "umalis ng bansa"
+"손을 들다": "magtaas ng kamay"
 }

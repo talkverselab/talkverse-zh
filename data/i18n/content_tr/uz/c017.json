@@ -1,4 +1,7 @@
 {
+"거리·길": "ko‘cha",
+"훈련하다·양성하다": "o‘qitmoq · tayyorlamoq",
+"혼자·홀로": "yolg‘iz o‘zi",
 "확대하다": "kengaytirmoq",
 "큰형·맏형": "katta aka",
 "이 외에·그밖에": "bundan tashqari",
@@ -10,7 +13,7 @@
 "만약·만일": "agar",
 "햇볕에 말리다·볕을 쬐다": "quyoshda quritmoq · quyoshda toblanmoq",
 "줄이다·빼다": "ayirmoq · kamaytirmoq",
-"관방·공식적인": "rasmiy",
+"공식적인·정부 측": "rasmiy · hukumatga oid",
 "이끌다·인도하다": "yo‘l ko‘rsatmoq",
 "항공편": "aviareys",
 "데이트·약속": "uchrashuv · va’dalashmoq",
@@ -227,7 +230,7 @@
 "전원": "elektr manbai",
 "시찰하다·고찰하다": "o‘rganmoq · tekshirib ko‘rmoq",
 "신화": "mif",
-"드물다·적다": "kam uchraydigan · yangi",
+"신선하다·산뜻하다": "yangi · tiniq, yoqimli",
 "시끌벅적하다·활기차다": "gavjum · shov-shuvli",
 "기회·호기": "imkoniyat",
 "우산": "soyabon",
@@ -345,8 +348,5 @@
 "점차·단계적으로": "bosqichma-bosqich",
 "상식": "umumiy bilim",
 "알 수 있다·명백하다": "shundan ko‘rinadiki",
-"식당·구내식당": "oshxona (ommaviy)",
-"연착하다·지연되다": "kechikmoq (transport)",
-"연구제작하다·개발하다": "ishlab chiqmoq · yaratmoq",
-"돌리다·회전하다": "aylantirmoq · aylanmoq"
+"식당·구내식당": "oshxona (ommaviy)"
 }

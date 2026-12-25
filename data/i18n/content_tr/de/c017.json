@@ -1,4 +1,7 @@
 {
+"거리·길": "Straße",
+"훈련하다·양성하다": "schulen · ausbilden",
+"혼자·홀로": "allein",
 "확대하다": "erweitern · vergrößern",
 "큰형·맏형": "großer Bruder · ältester Bruder",
 "이 외에·그밖에": "außerdem · darüber hinaus",
@@ -10,7 +13,7 @@
 "만약·만일": "falls · angenommen",
 "햇볕에 말리다·볕을 쬐다": "in der Sonne trocknen · sonnen",
 "줄이다·빼다": "verringern · abziehen",
-"관방·공식적인": "offiziell · amtlich",
+"공식적인·정부 측": "offiziell · amtlich",
 "이끌다·인도하다": "leiten · anleiten",
 "항공편": "Flug",
 "데이트·약속": "Date · Verabredung",
@@ -227,7 +230,7 @@
 "전원": "Stromquelle · Netzteil",
 "시찰하다·고찰하다": "besichtigen · untersuchen",
 "신화": "Mythos",
-"드물다·적다": "selten · wenig",
+"신선하다·산뜻하다": "frisch",
 "시끌벅적하다·활기차다": "lebhaft · belebt",
 "기회·호기": "Chance · Gelegenheit",
 "우산": "Regenschirm",
@@ -345,8 +348,5 @@
 "점차·단계적으로": "schrittweise",
 "상식": "Allgemeinwissen",
 "알 수 있다·명백하다": "wie man sieht · offensichtlich",
-"식당·구내식당": "Kantine · Mensa",
-"연착하다·지연되다": "Verspätung haben",
-"연구제작하다·개발하다": "entwickeln · herstellen (Forschung)",
-"돌리다·회전하다": "drehen · rotieren"
+"식당·구내식당": "Kantine · Mensa"
 }

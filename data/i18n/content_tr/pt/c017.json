@@ -1,4 +1,7 @@
 {
+"거리·길": "rua",
+"훈련하다·양성하다": "treinar · capacitar",
+"혼자·홀로": "sozinho · por conta própria",
 "확대하다": "ampliar · expandir",
 "큰형·맏형": "irmão mais velho",
 "이 외에·그밖에": "além disso · fora isso",
@@ -10,7 +13,7 @@
 "만약·만일": "se · caso",
 "햇볕에 말리다·볕을 쬐다": "secar ao sol · tomar sol",
 "줄이다·빼다": "reduzir · subtrair",
-"관방·공식적인": "oficial · governamental",
+"공식적인·정부 측": "oficial · do governo",
 "이끌다·인도하다": "guiar · conduzir",
 "항공편": "voo",
 "데이트·약속": "encontro (marcado) · compromisso",
@@ -227,7 +230,7 @@
 "전원": "fonte de energia · tomada",
 "시찰하다·고찰하다": "inspecionar · pesquisar no local",
 "신화": "mito",
-"드물다·적다": "raro · pouco",
+"신선하다·산뜻하다": "fresco · vivo",
 "시끌벅적하다·활기차다": "animado · movimentado",
 "기회·호기": "oportunidade",
 "우산": "guarda-chuva",
@@ -345,8 +348,5 @@
 "점차·단계적으로": "gradualmente · passo a passo",
 "상식": "conhecimento geral",
 "알 수 있다·명백하다": "pode-se ver · é evidente",
-"식당·구내식당": "refeitório · cantina",
-"연착하다·지연되다": "atrasar (transporte)",
-"연구제작하다·개발하다": "desenvolver (produto) · pesquisar e fabricar",
-"돌리다·회전하다": "girar · rodar"
+"식당·구내식당": "refeitório · cantina"
 }

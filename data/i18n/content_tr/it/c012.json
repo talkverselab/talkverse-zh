@@ -1,4 +1,7 @@
 {
+"가득하다": "pieno",
+"설명하다": "spiegare",
+"많은·수많은": "molti · numerosi",
 "같은·마찬가지": "lo stesso · analogo",
 "곁·주변": "accanto a sé · vicino",
 "점점 더": "sempre più",
@@ -95,7 +98,7 @@
 "일생·평생": "vita intera",
 "돌보다·보살피다": "prendersi cura",
 "급하다·조급하다": "urgente · impaziente",
-"아파요!": "Mi fa male!",
+"아프다": "fare male · dolere",
 "태도": "atteggiamento",
 "숫자": "numero · cifra",
 "선물": "regalo",
@@ -184,7 +187,7 @@
 "견해·생각": "opinione · parere",
 "안심하다": "stare tranquillo",
 "호수": "lago",
-"딱 좋아요.": "Proprio giusto.",
+"딱 맞다·마침": "giusto, perfetto · proprio in quel momento",
 "뜰·기관": "cortile · istituto",
 "이치·도리": "ragione · logica",
 "킬로미터": "chilometro",
@@ -345,8 +348,5 @@
 "중년": "mezza età",
 "명칭": "denominazione · nome",
 "점수·분수": "punteggio · voto",
-"손을 들다": "alzare la mano",
-"복습하다": "ripassare",
-"수업 시간·교실": "in classe · aula (durante la lezione)",
-"출국하다": "andare all'estero"
+"손을 들다": "alzare la mano"
 }

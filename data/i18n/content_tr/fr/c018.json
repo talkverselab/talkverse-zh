@@ -1,4 +1,7 @@
 {
+"연착하다·지연되다": "avoir du retard",
+"연구제작하다·개발하다": "développer · mettre au point",
+"돌리다·회전하다": "tourner · pivoter",
 "유달리·특별히": "particulièrement · exceptionnellement",
 "뗄 수 없다·필수적이다": "ne pas pouvoir se passer de · indispensable",
 "~로 분류되다": "être classé parmi",
@@ -256,7 +259,7 @@
 "시동을 걸다·개시하다": "démarrer · lancer",
 "나이": "âge",
 "아쉽다·안타깝다": "dommage · regrettable",
-"구르다·꺼지다(속어)": "rouler · dégage (familier, impoli)",
+"구르다·굴리다": "rouler · faire rouler",
 "회상하다·추억": "se remémorer · souvenir",
 "도망치다": "s'enfuir",
 "타격을 주다·공격하다": "frapper · porter un coup",
@@ -287,7 +290,7 @@
 "부서지다·산산조각 나다": "se briser · voler en éclats",
 "평생·일생": "toute une vie",
 "전 세계": "le monde entier",
-"견해·화법": "façon de dire · version",
+"말하는 방식·견해": "façon de dire · avis",
 "논평하다·댓글": "commenter · commentaire",
 "물질": "matière · substance",
 "숨다·피하다": "se cacher · éviter",
@@ -345,8 +348,5 @@
 "거래가 성사되다": "conclure une transaction",
 "한마디로": "en un mot",
 "자살하다": "se suicider",
-"책임자": "responsable · personne en charge",
-"꽂다·끼우다": "insérer · enfoncer",
-"상세하다·자세하다": "détaillé · minutieux",
-"단서·실마리": "indice · piste"
+"책임자": "responsable · personne en charge"
 }

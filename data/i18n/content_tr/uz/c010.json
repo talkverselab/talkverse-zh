@@ -249,10 +249,11 @@
 "위·오르다": "yuqori · chiqmoq",
 "아직·또한": "hali · shuningdek",
 "~하고 있다 (동태 조사)": "...yapti (davomiylik yuklamasi)",
-"여기요.": "Marhamat.",
+"주다·~에게": "bermoq · ~ga",
 "없다·~하지 않았다": "yo‘q · ...magan",
 "그·저": "u · o‘sha",
 "~하자·~이지? (어기 조사)": "... aylik · ... a? (modal yuklama)",
+"(시각) 시·점·조금": "(vaqt) soat · nuqta · biroz",
 "~한 적 있다·지나다": "... ib ko‘rgan · o‘tmoq",
 "~하지 않았다 (부정)": "...magan (inkor)",
 "~부터·~로부터": "... dan",
@@ -315,6 +316,7 @@
 "전화": "telefon",
 "여자의": "ayol · qiz",
 "보내다·선물하다": "yubormoq · sovg‘a qilmoq",
+"나누다·(시간) 분": "boʻlmoq · (vaqt) daqiqa",
 "웃다": "kulmoq",
 "1급 04 (151~200)": "(1-daraja · 04 (151~200))",
 "해·날": "kun · quyosh",
@@ -346,7 +348,5 @@
 "늦다·저녁": "kech · kechqurun",
 "다섯·5": "besh · 5",
 "선생님·씨(남자)": "janob · mister",
-"남자의": "erkak",
-"움직이다": "qimirlamoq",
-"1급 05 (201~250)": "(1-daraja · 05 (201~250))"
+"남자의": "erkak"
 }

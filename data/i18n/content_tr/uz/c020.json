@@ -1,4 +1,7 @@
 {
+"운행하다·주행하다": "yurmoq (transport)",
+"거실": "mehmonxona (uyda)",
+"음식·식생활": "ovqatlanish · taomlar",
 "발걸음": "qadam",
 "흐르다·유동하다": "oqmoq · harakatlanmoq",
 "외부·바깥세상": "tashqi dunyo",
@@ -148,7 +151,7 @@
 "~을 가하다(문어)": "... ni amalga oshirmoq (yozma uslub)",
 "끊임없이·쉬지 않고": "to‘xtovsiz",
 "구상하다·상상하다": "tasavvur qilmoq · reja",
-"(감탄사) 아이고·이런": "voy · eh (undov)",
+"기침하다": "yoʻtalmoq",
 "돈을 벌다": "pul topmoq",
 "온화하다·부드럽다": "muloyim · yumshoq",
 "광경·모습": "manzara",
@@ -345,8 +348,5 @@
 "겁이 많다": "qo‘rqoq",
 "단숨에": "bir nafasda",
 "확립하다": "o‘rnatmoq · mustahkamlamoq",
-"술고래·주정뱅이": "ichkilikbozlik",
-"북극": "Shimoliy qutb",
-"섣달그믐": "Yangi yil arafasi",
-"박람회": "ko‘rgazma-yarmarka"
+"술고래·주정뱅이": "ichkilikbozlik"
 }

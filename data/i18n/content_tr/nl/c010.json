@@ -249,10 +249,11 @@
 "위·오르다": "boven · omhoog gaan",
 "아직·또한": "nog · ook",
 "~하고 있다 (동태 조사)": "(partikel voor voortduren)",
-"여기요.": "Alsjeblieft.",
+"주다·~에게": "geven · aan",
 "없다·~하지 않았다": "geen · niet hebben",
 "그·저": "dat · die",
 "~하자·~이지? (어기 조사)": "(partikel) laten we ... · ..., hè?",
+"(시각) 시·점·조금": "uur (tijdstip) · punt · een beetje",
 "~한 적 있다·지나다": "ooit gedaan hebben · voorbijgaan",
 "~하지 않았다 (부정)": "niet (verleden)",
 "~부터·~로부터": "vanaf",
@@ -315,6 +316,7 @@
 "전화": "telefoon",
 "여자의": "vrouwelijk",
 "보내다·선물하다": "sturen · cadeau geven",
+"나누다·(시간) 분": "verdelen · minuut",
 "웃다": "lachen",
 "1급 04 (151~200)": "Niveau 1 · 04 (151~200)",
 "해·날": "zon · dag",
@@ -346,7 +348,5 @@
 "늦다·저녁": "laat · avond",
 "다섯·5": "vijf · 5",
 "선생님·씨(남자)": "meneer · heer",
-"남자의": "mannelijk",
-"움직이다": "bewegen",
-"1급 05 (201~250)": "Niveau 1 · 05 (201~250)"
+"남자의": "mannelijk"
 }

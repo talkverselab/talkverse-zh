@@ -1,4 +1,7 @@
 {
+"운행하다·주행하다": "circular (un vehículo)",
+"거실": "sala de estar",
+"음식·식생활": "comida y bebida · alimentación",
 "발걸음": "paso, pisada",
 "흐르다·유동하다": "fluir",
 "외부·바깥세상": "el exterior",
@@ -148,7 +151,7 @@
 "~을 가하다(문어)": "aplicar (formal)",
 "끊임없이·쉬지 않고": "sin parar",
 "구상하다·상상하다": "imaginar, concebir",
-"(감탄사) 아이고·이런": "(interjección) ay, vaya",
+"기침하다": "toser",
 "돈을 벌다": "ganar dinero",
 "온화하다·부드럽다": "apacible, suave",
 "광경·모습": "panorama",
@@ -345,8 +348,5 @@
 "겁이 많다": "miedoso",
 "단숨에": "de un tirón",
 "확립하다": "establecer",
-"술고래·주정뱅이": "borracho",
-"북극": "Polo Norte",
-"섣달그믐": "Nochevieja china",
-"박람회": "feria, exposición"
+"술고래·주정뱅이": "borracho"
 }

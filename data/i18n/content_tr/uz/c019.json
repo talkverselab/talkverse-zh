@@ -1,4 +1,7 @@
 {
+"꽂다·끼우다": "tiqmoq · qadamoq",
+"상세하다·자세하다": "batafsil",
+"단서·실마리": "iz · ishora",
 "냄새나다·구리다": "sassiq · hidli",
 "위법하다·불법이다": "qonunni buzmoq · noqonuniy",
 "5급 05 (201~250)": "(5-daraja · 05 (201~250))",
@@ -119,7 +122,7 @@
 "고문·컨설턴트": "maslahatchi",
 "조수·보조": "yordamchi",
 "분리하다·헤어지다": "ajralmoq",
-"부채·부치다": "yelpig‘ich · yelpimoq",
+"부채질하다": "yelpimoq",
 "이윤·이익": "foyda",
 "소중히 여기다": "qadrlamoq",
 "없애다·해소하다": "yo‘qotmoq · bartaraf etmoq",
@@ -345,8 +348,5 @@
 "시범을 보이다·본보기": "namuna ko‘rsatmoq",
 "엄격하다·엄하다": "qattiqqo‘l",
 "전시하다·전시회": "ko‘rgazma · ko‘rgazmaga qo‘ymoq",
-"처벌하다": "jazolamoq",
-"운행하다·주행하다": "yurmoq (transport)",
-"거실": "mehmonxona (uyda)",
-"음식·식생활": "ovqatlanish · taomlar"
+"처벌하다": "jazolamoq"
 }

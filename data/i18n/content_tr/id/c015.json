@@ -1,4 +1,7 @@
 {
+"퇴직하다·은퇴하다": "pensiun",
+"개념": "konsep",
+"창작하다": "mencipta · berkarya",
 "듣자 하니·~라고 한다": "katanya · konon",
 "자신·자체": "diri sendiri · itu sendiri",
 "온종일": "sehari penuh",
@@ -324,7 +327,7 @@
 "~전에 (시간)": "sebelum (waktu)",
 "~할 수 없다": "tidak bisa",
 "~에 대하여 (전치사)": "terhadap · mengenai (kata depan)",
-"거처하다·곳": "tempat · berada",
+"곳·부서": "tempat · bagian (kantor)",
 "정부": "pemerintah",
 "일찍이·이전에 (부사)": "pernah · dahulu (kata keterangan)",
 "체계·시스템": "sistem",
@@ -345,8 +348,5 @@
 "보아하니·~인 듯하다": "sepertinya · tampaknya",
 "심각하다": "serius · parah",
 "포함하다": "mencakup",
-"법률": "hukum (undang-undang)",
-"(양사) 항목·가지": "(kata satuan) butir · jenis",
-"밑·바닥·끝": "dasar · bawah · ujung",
-"~중 하나": "salah satu dari"
+"법률": "hukum (undang-undang)"
 }

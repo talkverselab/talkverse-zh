@@ -1,4 +1,6 @@
 {
+"움직이다": "move",
+"1급 05 (201~250)": "Level 1 · 05 (201–250)",
 "무겁다": "heavy",
 "접미사(사람·사물)·씨앗": "suffix (person/thing) · seed",
 "멀다": "far",
@@ -110,7 +112,7 @@
 "괜찮다": "it's okay",
 "1급 09 (401~450)": "Level 1 · 09 (401–450)",
 "영·0": "zero · 0",
-"실례하겠습니다.": "excuse me.",
+"말씀 좀 여쭐게요": "Excuse me, may I ask…",
 "도서관": "library",
 "농담하다": "joke",
 "날짜": "date",
@@ -197,6 +199,7 @@
 "~할 때·~로서": "when · as",
 "~을 향해": "toward",
 "생각하다·여기다": "think · consider",
+"가지고 가다·띠": "to bring · to take along · belt",
 "(양사) 분·자리": "(measure) person · seat",
 "발견하다": "discover",
 "반드시·꼭": "must · surely",
@@ -316,7 +319,7 @@
 "은행": "bank",
 "이야기": "story",
 "공기·기체·화내다": "air · get angry",
-"넘어지다·거꾸로": "fall over · upside-down",
+"넘어지다·쓰러지다": "to fall over · to collapse",
 "원래·알고 보니": "originally · as it turns out",
 "빨갛다·붉다": "red",
 "환영하다": "welcome",
@@ -345,8 +348,5 @@
 "낮다": "low",
 "프로그램·방송": "program · broadcast",
 "건강하다": "healthy",
-"작용·역할": "effect · role",
-"가득하다": "full",
-"설명하다": "explain",
-"많은·수많은": "many · numerous"
+"작용·역할": "effect · role"
 }

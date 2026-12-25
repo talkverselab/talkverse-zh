@@ -1,4 +1,7 @@
 {
+"~에 따라 (개사)": "volgens (voorzetsel)",
+"유효하다·효과적이다": "effectief · geldig",
+"반대하다": "tegen zijn · bezwaar maken",
 "작품": "werk · kunstwerk",
 "방·실": "kamer · lokaal",
 "시대": "tijdperk",
@@ -64,7 +67,7 @@
 "잡지": "tijdschrift",
 "정지하다·멈추다": "stoppen · ophouden",
 "구체적이다": "concreet",
-"(양사) 홉 (부피 단위)": "(maatwoord) ho (inhoudsmaat)",
+"합치다·맞다": "samenvoegen · passen",
 "배우": "acteur",
 "주위·주변": "omgeving · omstreken",
 "이상하다·기이하다": "vreemd · raar",
@@ -115,7 +118,7 @@
 "전세계·글로벌": "wereldwijd · globaal",
 "오르다·승진하다": "stijgen · promotie maken",
 "경영하다·운영하다": "exploiteren · runnen",
-"곤란하다·지치다": "in moeilijkheden · uitgeput",
+"졸리다·지치다": "slaperig · vermoeid",
 "처음·초기의": "begin · aanvankelijk",
 "구성원·~하는 사람": "lid · persoon die ~ doet",
 "즉시·곧바로": "onmiddellijk · meteen",
@@ -345,8 +348,5 @@
 "생방송하다": "live uitzenden",
 "왕래하다·사귀다": "omgaan met · contact hebben",
 "각자·저마다": "ieder voor zich",
-"~을 막론하고": "ongeacht · hoe dan ook",
-"퇴직하다·은퇴하다": "met pensioen gaan",
-"개념": "begrip · concept",
-"창작하다": "creëren · schrijven (een werk)"
+"~을 막론하고": "ongeacht · hoe dan ook"
 }

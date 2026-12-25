@@ -1,4 +1,7 @@
 {
+"복습하다": "mag-review",
+"수업 시간·교실": "oras ng klase · silid-aralan",
+"출국하다": "umalis ng bansa",
 "가을": "taglagas",
 "눈이 오다": "umuulan ng niyebe",
 "기온": "temperatura",
@@ -345,8 +348,5 @@
 "효과": "epekto",
 "상황·상태": "kalagayan",
 "(양사) 대·선반": "(classifier) makina · istante",
-"경제": "ekonomiya",
-"~에 따라 (개사)": "ayon sa ~ (pang-ukol)",
-"유효하다·효과적이다": "epektibo · mabisa",
-"반대하다": "tumutol"
+"경제": "ekonomiya"
 }

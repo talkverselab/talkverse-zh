@@ -1,4 +1,7 @@
 {
+"거리·길": "straat · weg",
+"훈련하다·양성하다": "trainen · opleiden",
+"혼자·홀로": "alleen · in z'n eentje",
 "확대하다": "uitbreiden",
 "큰형·맏형": "oudste broer · grote broer",
 "이 외에·그밖에": "daarnaast · bovendien",
@@ -10,7 +13,7 @@
 "만약·만일": "stel dat · indien",
 "햇볕에 말리다·볕을 쬐다": "in de zon drogen · zonnen",
 "줄이다·빼다": "verminderen · aftrekken",
-"관방·공식적인": "officieel · van overheidswege",
+"공식적인·정부 측": "officieel · van overheidswege",
 "이끌다·인도하다": "leiden · begeleiden",
 "항공편": "vlucht",
 "데이트·약속": "afspraakje · afspraak",
@@ -227,7 +230,7 @@
 "전원": "stroombron · stekker",
 "시찰하다·고찰하다": "inspecteren · onderzoeken",
 "신화": "mythe",
-"드물다·적다": "zeldzaam · weinig",
+"신선하다·산뜻하다": "vers · fris",
 "시끌벅적하다·활기차다": "druk · gezellig",
 "기회·호기": "kans · gelegenheid",
 "우산": "paraplu",
@@ -345,8 +348,5 @@
 "점차·단계적으로": "stap voor stap",
 "상식": "algemene kennis",
 "알 수 있다·명백하다": "zo blijkt · duidelijk",
-"식당·구내식당": "kantine",
-"연착하다·지연되다": "vertraging hebben",
-"연구제작하다·개발하다": "ontwikkelen · uitvinden",
-"돌리다·회전하다": "draaien · ronddraaien"
+"식당·구내식당": "kantine"
 }

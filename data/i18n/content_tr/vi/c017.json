@@ -1,4 +1,7 @@
 {
+"거리·길": "đường phố",
+"훈련하다·양성하다": "đào tạo · huấn luyện",
+"혼자·홀로": "một mình · tự mình",
 "확대하다": "mở rộng",
 "큰형·맏형": "anh cả",
 "이 외에·그밖에": "ngoài ra",
@@ -10,7 +13,7 @@
 "만약·만일": "giả sử · nếu như",
 "햇볕에 말리다·볕을 쬐다": "phơi nắng · phơi",
 "줄이다·빼다": "giảm · trừ",
-"관방·공식적인": "chính thức · của chính quyền",
+"공식적인·정부 측": "chính thức · phía chính phủ",
 "이끌다·인도하다": "dẫn dắt · hướng dẫn",
 "항공편": "chuyến bay",
 "데이트·약속": "hẹn hò · cuộc hẹn",
@@ -227,7 +230,7 @@
 "전원": "nguồn điện",
 "시찰하다·고찰하다": "khảo sát · thị sát",
 "신화": "thần thoại",
-"드물다·적다": "ít · hiếm",
+"신선하다·산뜻하다": "tươi · tươi mới",
 "시끌벅적하다·활기차다": "náo nhiệt · sôi động",
 "기회·호기": "cơ hội · vận hội",
 "우산": "ô · dù",
@@ -345,8 +348,5 @@
 "점차·단계적으로": "từng bước · dần dần",
 "상식": "kiến thức phổ thông · thường thức",
 "알 수 있다·명백하다": "có thể thấy",
-"식당·구내식당": "nhà ăn · căng tin",
-"연착하다·지연되다": "trễ giờ · chậm chuyến",
-"연구제작하다·개발하다": "nghiên cứu chế tạo · phát triển",
-"돌리다·회전하다": "quay · xoay"
+"식당·구내식당": "nhà ăn · căng tin"
 }

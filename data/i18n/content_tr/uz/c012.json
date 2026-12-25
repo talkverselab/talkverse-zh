@@ -1,4 +1,7 @@
 {
+"가득하다": "to‘la",
+"설명하다": "tushuntirmoq",
+"많은·수많은": "ko‘plab · juda ko‘p",
 "같은·마찬가지": "xuddi shunday",
 "곁·주변": "yonida · atrofida",
 "점점 더": "tobora · borgan sari",
@@ -95,7 +98,7 @@
 "일생·평생": "butun umr",
 "돌보다·보살피다": "qaramoq · g‘amxo‘rlik qilmoq",
 "급하다·조급하다": "shoshilinch · bezovta",
-"아파요!": "Og‘riyapti!",
+"아프다": "ogʻrimoq",
 "태도": "munosabat",
 "숫자": "raqam",
 "선물": "sovg‘a",
@@ -184,7 +187,7 @@
 "견해·생각": "fikr · qarash",
 "안심하다": "xotirjam bo‘lmoq",
 "호수": "ko‘l",
-"딱 좋아요.": "Aynan o‘rniga tushdi.",
+"딱 맞다·마침": "ayni mos · ayni vaqtida",
 "뜰·기관": "hovli · muassasa",
 "이치·도리": "sabab · mantiq",
 "킬로미터": "kilometr",
@@ -345,8 +348,5 @@
 "중년": "o‘rta yosh",
 "명칭": "nom",
 "점수·분수": "ball · kasr",
-"손을 들다": "qo‘l ko‘tarmoq",
-"복습하다": "takrorlamoq",
-"수업 시간·교실": "dars paytida · sinf xonasi",
-"출국하다": "chet elga chiqmoq"
+"손을 들다": "qo‘l ko‘tarmoq"
 }

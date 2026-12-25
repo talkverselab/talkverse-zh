@@ -1,4 +1,7 @@
 {
+"운행하다·주행하다": "circuler · rouler",
+"거실": "salon · séjour",
+"음식·식생활": "alimentation · régime alimentaire",
 "발걸음": "pas · démarche",
 "흐르다·유동하다": "couler · circuler",
 "외부·바깥세상": "extérieur · monde extérieur",
@@ -148,7 +151,7 @@
 "~을 가하다(문어)": "appliquer · apporter (style soutenu)",
 "끊임없이·쉬지 않고": "sans arrêt",
 "구상하다·상상하다": "concevoir · imaginer",
-"(감탄사) 아이고·이런": "(interjection) oh là là · hélas",
+"기침하다": "tousser",
 "돈을 벌다": "gagner de l'argent",
 "온화하다·부드럽다": "doux · modéré",
 "광경·모습": "scène · tableau",
@@ -345,8 +348,5 @@
 "겁이 많다": "peureux · timide",
 "단숨에": "d'une traite · d'un seul souffle",
 "확립하다": "établir · instaurer",
-"술고래·주정뱅이": "ivrogne · grand buveur",
-"북극": "pôle Nord",
-"섣달그믐": "réveillon du Nouvel An lunaire",
-"박람회": "exposition universelle · foire"
+"술고래·주정뱅이": "ivrogne · grand buveur"
 }

@@ -1,4 +1,7 @@
 {
+"연착하다·지연되다": "be delayed (transport)",
+"연구제작하다·개발하다": "develop (a product) · research and produce",
+"돌리다·회전하다": "turn · rotate",
 "유달리·특별히": "especially · particularly",
 "뗄 수 없다·필수적이다": "cannot do without",
 "~로 분류되다": "list as · classify as",
@@ -256,7 +259,7 @@
 "시동을 걸다·개시하다": "start up · launch",
 "나이": "age",
 "아쉽다·안타깝다": "unfortunate · a pity",
-"구르다·꺼지다(속어)": "roll · get lost",
+"구르다·굴리다": "to roll",
 "회상하다·추억": "memory · recall",
 "도망치다": "flee · escape",
 "타격을 주다·공격하다": "strike · blow",
@@ -287,7 +290,7 @@
 "부서지다·산산조각 나다": "break into pieces · shattered",
 "평생·일생": "one's whole life",
 "전 세계": "the whole world",
-"견해·화법": "statement · view",
+"말하는 방식·견해": "way of saying something · view",
 "논평하다·댓글": "comment · review",
 "물질": "matter · material",
 "숨다·피하다": "hide · dodge",
@@ -345,8 +348,5 @@
 "거래가 성사되다": "make a deal · close a deal",
 "한마디로": "in a word",
 "자살하다": "commit suicide",
-"책임자": "person in charge",
-"꽂다·끼우다": "insert · stick in",
-"상세하다·자세하다": "detailed",
-"단서·실마리": "clue · lead"
+"책임자": "person in charge"
 }

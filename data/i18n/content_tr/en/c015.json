@@ -1,4 +1,7 @@
 {
+"퇴직하다·은퇴하다": "retire",
+"개념": "concept",
+"창작하다": "create · produce works",
 "듣자 하니·~라고 한다": "it is said · reportedly",
 "자신·자체": "self · itself",
 "온종일": "all day long",
@@ -324,7 +327,7 @@
 "~전에 (시간)": "before (time)",
 "~할 수 없다": "cannot · unable to",
 "~에 대하여 (전치사)": "regarding · for (preposition)",
-"거처하다·곳": "place · location",
+"곳·부서": "place · department",
 "정부": "government",
 "일찍이·이전에 (부사)": "once · before (adverb)",
 "체계·시스템": "system",
@@ -345,8 +348,5 @@
 "보아하니·~인 듯하다": "it seems · apparently",
 "심각하다": "serious",
 "포함하다": "include",
-"법률": "law",
-"(양사) 항목·가지": "item (measure word)",
-"밑·바닥·끝": "bottom · base · end",
-"~중 하나": "one of"
+"법률": "law"
 }

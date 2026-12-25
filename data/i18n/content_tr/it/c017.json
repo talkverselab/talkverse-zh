@@ -1,4 +1,7 @@
 {
+"거리·길": "via · strada",
+"훈련하다·양성하다": "formare · addestrare",
+"혼자·홀로": "da solo",
 "확대하다": "ampliare",
 "큰형·맏형": "fratello maggiore",
 "이 외에·그밖에": "oltre a ciò · inoltre",
@@ -10,7 +13,7 @@
 "만약·만일": "se · ammesso che",
 "햇볕에 말리다·볕을 쬐다": "asciugare al sole · prendere il sole",
 "줄이다·빼다": "ridurre · sottrarre",
-"관방·공식적인": "ufficiale",
+"공식적인·정부 측": "ufficiale · governativo",
 "이끌다·인도하다": "guidare · condurre",
 "항공편": "volo",
 "데이트·약속": "appuntamento",
@@ -227,7 +230,7 @@
 "전원": "alimentazione elettrica · presa di corrente",
 "시찰하다·고찰하다": "ispezionare · visitare per studio",
 "신화": "mito",
-"드물다·적다": "raro · poco",
+"신선하다·산뜻하다": "fresco · freschissimo",
 "시끌벅적하다·활기차다": "animato · vivace",
 "기회·호기": "opportunità",
 "우산": "ombrello",
@@ -345,8 +348,5 @@
 "점차·단계적으로": "gradualmente · passo dopo passo",
 "상식": "nozioni comuni · buon senso",
 "알 수 있다·명백하다": "si vede che · è evidente",
-"식당·구내식당": "mensa",
-"연착하다·지연되다": "essere in ritardo (di mezzi di trasporto)",
-"연구제작하다·개발하다": "sviluppare · mettere a punto",
-"돌리다·회전하다": "girare · ruotare"
+"식당·구내식당": "mensa"
 }

@@ -1,4 +1,6 @@
 {
+"움직이다": "moverse",
+"1급 05 (201~250)": "Nivel 1 · 05 (201~250)",
 "무겁다": "pesado",
 "접미사(사람·사물)·씨앗": "sufijo (persona o cosa) · semilla",
 "멀다": "lejos",
@@ -110,7 +112,7 @@
 "괜찮다": "no pasa nada",
 "1급 09 (401~450)": "Nivel 1 · 09 (401~450)",
 "영·0": "cero · 0",
-"실례하겠습니다.": "disculpe",
+"말씀 좀 여쭐게요": "disculpe, ¿puedo preguntarle…?",
 "도서관": "biblioteca",
 "농담하다": "bromear",
 "날짜": "fecha",
@@ -197,6 +199,7 @@
 "~할 때·~로서": "cuando · como",
 "~을 향해": "hacia",
 "생각하다·여기다": "pensar · considerar",
+"가지고 가다·띠": "llevar consigo · cinta",
 "(양사) 분·자리": "(clasificador) persona (cortés) · puesto",
 "발견하다": "descubrir",
 "반드시·꼭": "seguro · sin falta",
@@ -316,7 +319,7 @@
 "은행": "banco",
 "이야기": "historia, cuento",
 "공기·기체·화내다": "aire · gas · enfadarse",
-"넘어지다·거꾸로": "caerse · al revés",
+"넘어지다·쓰러지다": "caerse · desplomarse",
 "원래·알고 보니": "originalmente · así que era eso",
 "빨갛다·붉다": "rojo",
 "환영하다": "dar la bienvenida",
@@ -345,8 +348,5 @@
 "낮다": "bajo",
 "프로그램·방송": "programa",
 "건강하다": "saludable",
-"작용·역할": "función · efecto",
-"가득하다": "lleno",
-"설명하다": "explicar",
-"많은·수많은": "muchos"
+"작용·역할": "función · efecto"
 }

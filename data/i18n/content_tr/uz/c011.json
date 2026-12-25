@@ -1,4 +1,6 @@
 {
+"움직이다": "qimirlamoq",
+"1급 05 (201~250)": "(1-daraja · 05 (201~250))",
 "무겁다": "og‘ir",
 "접미사(사람·사물)·씨앗": "(ot qo‘shimchasi: odam · narsa) · urug‘",
 "멀다": "uzoq",
@@ -110,7 +112,7 @@
 "괜찮다": "hechqisi yo‘q",
 "1급 09 (401~450)": "(1-daraja · 09 (401~450))",
 "영·0": "nol · 0",
-"실례하겠습니다.": "Kechirasiz, so‘rasam bo‘ladimi?",
+"말씀 좀 여쭐게요": "Kechirasiz, soʻrasam maylimi",
 "도서관": "kutubxona",
 "농담하다": "hazillashmoq",
 "날짜": "sana",
@@ -197,6 +199,7 @@
 "~할 때·~로서": "... paytida · sifatida",
 "~을 향해": "... tomon",
 "생각하다·여기다": "deb hisoblamoq",
+"가지고 가다·띠": "olib bormoq · tasma",
 "(양사) 분·자리": "(sanoq so‘zi) zot · o‘rin",
 "발견하다": "kashf qilmoq · payqamoq",
 "반드시·꼭": "albatta · aniq",
@@ -316,7 +319,7 @@
 "은행": "bank",
 "이야기": "hikoya",
 "공기·기체·화내다": "havo · gaz · jahli chiqmoq",
-"넘어지다·거꾸로": "yiqilmoq · teskari",
+"넘어지다·쓰러지다": "yiqilmoq · agʻdarilmoq",
 "원래·알고 보니": "aslida · ma’lum bo‘ldiki",
 "빨갛다·붉다": "qizil",
 "환영하다": "xush kelibsiz",
@@ -345,8 +348,5 @@
 "낮다": "past",
 "프로그램·방송": "dastur · ko‘rsatuv",
 "건강하다": "sog‘lom",
-"작용·역할": "ta’sir · rol",
-"가득하다": "to‘la",
-"설명하다": "tushuntirmoq",
-"많은·수많은": "ko‘plab · juda ko‘p"
+"작용·역할": "ta’sir · rol"
 }

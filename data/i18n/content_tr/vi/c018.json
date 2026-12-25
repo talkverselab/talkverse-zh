@@ -1,4 +1,7 @@
 {
+"연착하다·지연되다": "trễ giờ · chậm chuyến",
+"연구제작하다·개발하다": "nghiên cứu chế tạo · phát triển",
+"돌리다·회전하다": "quay · xoay",
 "유달리·특별히": "đặc biệt · hết sức",
 "뗄 수 없다·필수적이다": "không thể thiếu · không rời được",
 "~로 분류되다": "được xếp vào",
@@ -256,7 +259,7 @@
 "시동을 걸다·개시하다": "khởi động · bắt đầu",
 "나이": "tuổi · độ tuổi",
 "아쉽다·안타깝다": "đáng tiếc",
-"구르다·꺼지다(속어)": "lăn · cút (tiếng lóng)",
+"구르다·굴리다": "lăn · cuộn",
 "회상하다·추억": "hồi tưởng · kỷ niệm",
 "도망치다": "chạy trốn · trốn",
 "타격을 주다·공격하다": "đả kích · tấn công",
@@ -287,7 +290,7 @@
 "부서지다·산산조각 나다": "vỡ · vỡ vụn",
 "평생·일생": "cả đời · suốt đời",
 "전 세계": "toàn thế giới",
-"견해·화법": "cách nói · quan điểm",
+"말하는 방식·견해": "cách nói · quan điểm",
 "논평하다·댓글": "bình luận",
 "물질": "vật chất",
 "숨다·피하다": "trốn · tránh",
@@ -345,8 +348,5 @@
 "거래가 성사되다": "giao dịch thành công",
 "한마디로": "nói tóm lại · một câu",
 "자살하다": "tự sát",
-"책임자": "người phụ trách",
-"꽂다·끼우다": "cắm · chèn",
-"상세하다·자세하다": "chi tiết · tỉ mỉ",
-"단서·실마리": "manh mối · đầu mối"
+"책임자": "người phụ trách"
 }

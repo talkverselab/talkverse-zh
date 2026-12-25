@@ -1,4 +1,7 @@
 {
+"연착하다·지연되다": "kechikmoq (transport)",
+"연구제작하다·개발하다": "ishlab chiqmoq · yaratmoq",
+"돌리다·회전하다": "aylantirmoq · aylanmoq",
 "유달리·특별히": "alohida · o‘ta",
 "뗄 수 없다·필수적이다": "ajratib bo‘lmaydi · zarur",
 "~로 분류되다": "... deb ro‘yxatga kiritmoq",
@@ -256,7 +259,7 @@
 "시동을 걸다·개시하다": "ishga tushirmoq",
 "나이": "yosh",
 "아쉽다·안타깝다": "afsus",
-"구르다·꺼지다(속어)": "dumalamoq · yo‘qol (so‘kish)",
+"구르다·굴리다": "dumalamoq · dumalatmoq",
 "회상하다·추억": "eslamoq · xotira",
 "도망치다": "qochmoq",
 "타격을 주다·공격하다": "zarba bermoq · urmoq",
@@ -287,7 +290,7 @@
 "부서지다·산산조각 나다": "sinmoq · parchalanmoq",
 "평생·일생": "butun umr",
 "전 세계": "butun dunyo",
-"견해·화법": "fikr · ifoda usuli",
+"말하는 방식·견해": "aytilish usuli · fikr",
 "논평하다·댓글": "sharh bermoq · izoh",
 "물질": "modda · moddiy",
 "숨다·피하다": "yashirinmoq · qochmoq",
@@ -345,8 +348,5 @@
 "거래가 성사되다": "bitim tuzilmoq",
 "한마디로": "bir og‘iz so‘z bilan",
 "자살하다": "o‘zini o‘ldirmoq",
-"책임자": "mas’ul shaxs",
-"꽂다·끼우다": "tiqmoq · qadamoq",
-"상세하다·자세하다": "batafsil",
-"단서·실마리": "iz · ishora"
+"책임자": "mas’ul shaxs"
 }

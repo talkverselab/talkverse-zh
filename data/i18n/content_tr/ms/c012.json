@@ -1,4 +1,7 @@
 {
+"가득하다": "penuh",
+"설명하다": "menerangkan",
+"많은·수많은": "banyak · pelbagai",
 "같은·마찬가지": "sama · serupa",
 "곁·주변": "di sisi · sekeliling",
 "점점 더": "semakin",
@@ -95,7 +98,7 @@
 "일생·평생": "seumur hidup",
 "돌보다·보살피다": "menjaga · menjaga",
 "급하다·조급하다": "tergesa-gesa · mendesak",
-"아파요!": "sakit!",
+"아프다": "sakit",
 "태도": "sikap",
 "숫자": "nombor · angka",
 "선물": "hadiah",
@@ -184,7 +187,7 @@
 "견해·생각": "pendapat · pandangan",
 "안심하다": "berasa lega",
 "호수": "tasik",
-"딱 좋아요.": "pas",
+"딱 맞다·마침": "tepat · kebetulan",
 "뜰·기관": "halaman · institusi",
 "이치·도리": "alasan · prinsip",
 "킬로미터": "kilometer",
@@ -345,8 +348,5 @@
 "중년": "separuh umur",
 "명칭": "nama",
 "점수·분수": "markah",
-"손을 들다": "mengangkat tangan",
-"복습하다": "mengulang kaji",
-"수업 시간·교실": "bilik darjah · waktu kelas",
-"출국하다": "pergi ke luar negara"
+"손을 들다": "mengangkat tangan"
 }

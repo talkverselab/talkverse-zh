@@ -1,5 +1,5 @@
 {
- "_meta": "회화 레마 보충 단어(단어장 미수록분, 2026-11-04 uk 세션 작성)",
+ "_meta": "회화 레마 보충 단어(단어장 미수록분, 2026-11-04 uk 세션 작성) · 절벽 단어 가운데 뜻이 비었던 것(2026-12-26)",
  "words": [
   {
    "zh": "烫",
@@ -115,7 +115,7 @@
   },
   {
    "zh": "缘分",
-   "pinyin": "yuán fēn",
+   "pinyin": "yuán fèn",
    "ko": "인연",
    "en": "fate; affinity",
    "pos": "n"
@@ -483,6 +483,3204 @@
    "ko": "인연이 있다",
    "en": "fated",
    "pos": "adj"
+  },
+  {
+   "zh": "一个",
+   "pinyin": "yī ge",
+   "ko": "한 개·하나의",
+   "en": "one · a"
+  },
+  {
+   "zh": "这个",
+   "pinyin": "zhè ge",
+   "ko": "이것·이",
+   "en": "this · this one"
+  },
+  {
+   "zh": "美国",
+   "pinyin": "měi guó",
+   "ko": "미국",
+   "en": "the United States"
+  },
+  {
+   "zh": "不是",
+   "pinyin": "bù shì",
+   "ko": "~이 아니다",
+   "en": "is not · no"
+  },
+  {
+   "zh": "日本",
+   "pinyin": "rì běn",
+   "ko": "일본",
+   "en": "Japan"
+  },
+  {
+   "zh": "不能",
+   "pinyin": "bù néng",
+   "ko": "~할 수 없다·~하면 안 된다",
+   "en": "cannot · must not"
+  },
+  {
+   "zh": "不会",
+   "pinyin": "bù huì",
+   "ko": "~할 줄 모르다·~할 리 없다",
+   "en": "can't (don't know how) · won't"
+  },
+  {
+   "zh": "香港",
+   "pinyin": "xiāng gǎng",
+   "ko": "홍콩",
+   "en": "Hong Kong"
+  },
+  {
+   "zh": "这种",
+   "pinyin": "zhè zhǒng",
+   "ko": "이런 종류의·이런",
+   "en": "this kind of"
+  },
+  {
+   "zh": "两个",
+   "pinyin": "liǎng ge",
+   "ko": "두 개·둘",
+   "en": "two (things)"
+  },
+  {
+   "zh": "表示",
+   "pinyin": "biǎo shì",
+   "ko": "나타내다·표시하다",
+   "en": "express · indicate"
+  },
+  {
+   "zh": "这是",
+   "pinyin": "zhè shì",
+   "ko": "이것은 ~이다",
+   "en": "this is"
+  },
+  {
+   "zh": "一种",
+   "pinyin": "yī zhǒng",
+   "ko": "한 종류·일종의",
+   "en": "a kind of"
+  },
+  {
+   "zh": "很多",
+   "pinyin": "hěn duō",
+   "ko": "매우 많다·많은",
+   "en": "many · a lot of"
+  },
+  {
+   "zh": "台湾",
+   "pinyin": "tái wān",
+   "ko": "타이완",
+   "en": "Taiwan"
+  },
+  {
+   "zh": "有关",
+   "pinyin": "yǒu guān",
+   "ko": "관련이 있다·~에 관한",
+   "en": "related to · concerning"
+  },
+  {
+   "zh": "委员会",
+   "pinyin": "wěi yuán huì",
+   "ko": "위원회",
+   "en": "committee"
+  },
+  {
+   "zh": "那个",
+   "pinyin": "nà ge",
+   "ko": "그것·저것",
+   "en": "that · that one"
+  },
+  {
+   "zh": "一次",
+   "pinyin": "yī cì",
+   "ko": "한 번",
+   "en": "once · one time"
+  },
+  {
+   "zh": "上海",
+   "pinyin": "shàng hǎi",
+   "ko": "상하이",
+   "en": "Shanghai"
+  },
+  {
+   "zh": "党",
+   "pinyin": "dǎng",
+   "ko": "정당·당",
+   "en": "political party"
+  },
+  {
+   "zh": "一点",
+   "pinyin": "yī diǎn",
+   "ko": "조금·약간",
+   "en": "a little · a bit"
+  },
+  {
+   "zh": "民主",
+   "pinyin": "mín zhǔ",
+   "ko": "민주·민주적이다",
+   "en": "democracy · democratic"
+  },
+  {
+   "zh": "最大",
+   "pinyin": "zuì dà",
+   "ko": "가장 크다·최대",
+   "en": "biggest · maximum"
+  },
+  {
+   "zh": "英国",
+   "pinyin": "yīng guó",
+   "ko": "영국",
+   "en": "the United Kingdom"
+  },
+  {
+   "zh": "政策",
+   "pinyin": "zhèng cè",
+   "ko": "정책",
+   "en": "policy"
+  },
+  {
+   "zh": "时期",
+   "pinyin": "shí qī",
+   "ko": "시기",
+   "en": "period"
+  },
+  {
+   "zh": "一下",
+   "pinyin": "yī xià",
+   "ko": "한번 ~해 보다·잠깐",
+   "en": "(do) briefly · a moment"
+  },
+  {
+   "zh": "副",
+   "pinyin": "fù",
+   "ko": "부(副)~·(양사) 벌·쌍",
+   "en": "vice- · (measure) pair, set"
+  },
+  {
+   "zh": "韩国",
+   "pinyin": "hán guó",
+   "ko": "한국",
+   "en": "South Korea"
+  },
+  {
+   "zh": "法国",
+   "pinyin": "fǎ guó",
+   "ko": "프랑스",
+   "en": "France"
+  },
+  {
+   "zh": "第一",
+   "pinyin": "dì yī",
+   "ko": "첫 번째·제일",
+   "en": "first · number one"
+  },
+  {
+   "zh": "亦",
+   "pinyin": "yì",
+   "ko": "또한·역시 (글말)",
+   "en": "also (written)"
+  },
+  {
+   "zh": "选举",
+   "pinyin": "xuǎn jǔ",
+   "ko": "선거·선거하다",
+   "en": "election · elect"
+  },
+  {
+   "zh": "我国",
+   "pinyin": "wǒ guó",
+   "ko": "우리나라 (중국에서 중국을 가리킴)",
+   "en": "our country (used in China for China)"
+  },
+  {
+   "zh": "欧洲",
+   "pinyin": "ōu zhōu",
+   "ko": "유럽",
+   "en": "Europe"
+  },
+  {
+   "zh": "每个",
+   "pinyin": "měi ge",
+   "ko": "매~·각각의",
+   "en": "every · each"
+  },
+  {
+   "zh": "几个",
+   "pinyin": "jǐ ge",
+   "ko": "몇 개·몇몇",
+   "en": "a few · how many"
+  },
+  {
+   "zh": "革命",
+   "pinyin": "gé mìng",
+   "ko": "혁명",
+   "en": "revolution"
+  },
+  {
+   "zh": "行政",
+   "pinyin": "xíng zhèng",
+   "ko": "행정",
+   "en": "administration"
+  },
+  {
+   "zh": "德国",
+   "pinyin": "dé guó",
+   "ko": "독일",
+   "en": "Germany"
+  },
+  {
+   "zh": "来说",
+   "pinyin": "lái shuō",
+   "ko": "~로 말하자면",
+   "en": "as far as … is concerned"
+  },
+  {
+   "zh": "这次",
+   "pinyin": "zhè cì",
+   "ko": "이번",
+   "en": "this time"
+  },
+  {
+   "zh": "最高",
+   "pinyin": "zuì gāo",
+   "ko": "가장 높다·최고",
+   "en": "highest · supreme"
+  },
+  {
+   "zh": "机关",
+   "pinyin": "jī guān",
+   "ko": "(공공) 기관",
+   "en": "government office · organ"
+  },
+  {
+   "zh": "俄罗斯",
+   "pinyin": "é luó sī",
+   "ko": "러시아",
+   "en": "Russia"
+  },
+  {
+   "zh": "一位",
+   "pinyin": "yī wèi",
+   "ko": "한 분",
+   "en": "one (person, polite)"
+  },
+  {
+   "zh": "不到",
+   "pinyin": "bù dào",
+   "ko": "~에 못 미치다·이르지 못하다",
+   "en": "less than · not reach"
+  },
+  {
+   "zh": "一天",
+   "pinyin": "yī tiān",
+   "ko": "하루",
+   "en": "one day"
+  },
+  {
+   "zh": "权力",
+   "pinyin": "quán lì",
+   "ko": "권력",
+   "en": "power · authority"
+  },
+  {
+   "zh": "看看",
+   "pinyin": "kàn kàn",
+   "ko": "한번 보다",
+   "en": "take a look"
+  },
+  {
+   "zh": "印度",
+   "pinyin": "yìn dù",
+   "ko": "인도",
+   "en": "India"
+  },
+  {
+   "zh": "想要",
+   "pinyin": "xiǎng yào",
+   "ko": "원하다·~하고 싶다",
+   "en": "want · would like"
+  },
+  {
+   "zh": "最终",
+   "pinyin": "zuì zhōng",
+   "ko": "최종의·마침내",
+   "en": "final · in the end"
+  },
+  {
+   "zh": "领域",
+   "pinyin": "lǐng yù",
+   "ko": "분야·영역",
+   "en": "field · domain"
+  },
+  {
+   "zh": "若",
+   "pinyin": "ruò",
+   "ko": "만약 (글말)",
+   "en": "if (written)"
+  },
+  {
+   "zh": "亚洲",
+   "pinyin": "yà zhōu",
+   "ko": "아시아",
+   "en": "Asia"
+  },
+  {
+   "zh": "所谓",
+   "pinyin": "suǒ wèi",
+   "ko": "이른바",
+   "en": "so-called"
+  },
+  {
+   "zh": "真是",
+   "pinyin": "zhēn shì",
+   "ko": "정말로 ~이다·정말이지",
+   "en": "really is · honestly"
+  },
+  {
+   "zh": "三个",
+   "pinyin": "sān ge",
+   "ko": "세 개·셋",
+   "en": "three (things)"
+  },
+  {
+   "zh": "军队",
+   "pinyin": "jūn duì",
+   "ko": "군대",
+   "en": "army"
+  },
+  {
+   "zh": "官员",
+   "pinyin": "guān yuán",
+   "ko": "관리·공무원",
+   "en": "official"
+  },
+  {
+   "zh": "死亡",
+   "pinyin": "sǐ wáng",
+   "ko": "사망하다·죽음",
+   "en": "death · die"
+  },
+  {
+   "zh": "军事",
+   "pinyin": "jūn shì",
+   "ko": "군사",
+   "en": "military affairs"
+  },
+  {
+   "zh": "平台",
+   "pinyin": "píng tái",
+   "ko": "플랫폼·평평한 단",
+   "en": "platform"
+  },
+  {
+   "zh": "每天",
+   "pinyin": "měi tiān",
+   "ko": "매일",
+   "en": "every day"
+  },
+  {
+   "zh": "电子",
+   "pinyin": "diàn zǐ",
+   "ko": "전자",
+   "en": "electronic · electron"
+  },
+  {
+   "zh": "一年",
+   "pinyin": "yī nián",
+   "ko": "1년",
+   "en": "one year"
+  },
+  {
+   "zh": "一条",
+   "pinyin": "yī tiáo",
+   "ko": "한 줄기·한 가지 (길거나 가는 것·소식)",
+   "en": "one (long, thin thing; piece of news)"
+  },
+  {
+   "zh": "有没有",
+   "pinyin": "yǒu méi yǒu",
+   "ko": "있나요?·~한 적 있나요?",
+   "en": "is there …? · have you …?"
+  },
+  {
+   "zh": "女孩",
+   "pinyin": "nǚ hái",
+   "ko": "여자아이",
+   "en": "girl"
+  },
+  {
+   "zh": "攻击",
+   "pinyin": "gōng jī",
+   "ko": "공격하다",
+   "en": "attack"
+  },
+  {
+   "zh": "苏联",
+   "pinyin": "sū lián",
+   "ko": "소련",
+   "en": "the Soviet Union"
+  },
+  {
+   "zh": "一名",
+   "pinyin": "yī míng",
+   "ko": "한 명",
+   "en": "one (person)"
+  },
+  {
+   "zh": "不想",
+   "pinyin": "bù xiǎng",
+   "ko": "~하고 싶지 않다",
+   "en": "don't want to"
+  },
+  {
+   "zh": "每年",
+   "pinyin": "měi nián",
+   "ko": "매년",
+   "en": "every year"
+  },
+  {
+   "zh": "第一次",
+   "pinyin": "dì yī cì",
+   "ko": "첫 번째·처음",
+   "en": "the first time"
+  },
+  {
+   "zh": "一场",
+   "pinyin": "yī chǎng",
+   "ko": "(공연·경기) 한 차례",
+   "en": "one (show, match)"
+  },
+  {
+   "zh": "不再",
+   "pinyin": "bù zài",
+   "ko": "더는 ~하지 않다",
+   "en": "no longer"
+  },
+  {
+   "zh": "加拿大",
+   "pinyin": "jiā ná dà",
+   "ko": "캐나다",
+   "en": "Canada"
+  },
+  {
+   "zh": "宪法",
+   "pinyin": "xiàn fǎ",
+   "ko": "헌법",
+   "en": "constitution"
+  },
+  {
+   "zh": "有点",
+   "pinyin": "yǒu diǎn",
+   "ko": "조금 ~하다",
+   "en": "a bit · somewhat"
+  },
+  {
+   "zh": "金融",
+   "pinyin": "jīn róng",
+   "ko": "금융",
+   "en": "finance"
+  },
+  {
+   "zh": "不了",
+   "pinyin": "bù liǎo",
+   "ko": "(동사 뒤) ~할 수 없다",
+   "en": "(after a verb) unable to"
+  },
+  {
+   "zh": "中共",
+   "pinyin": "zhōng gòng",
+   "ko": "중공 (중국 공산당의 줄임말)",
+   "en": "CPC (Communist Party of China)"
+  },
+  {
+   "zh": "同志",
+   "pinyin": "tóng zhì",
+   "ko": "동지",
+   "en": "comrade"
+  },
+  {
+   "zh": "委员",
+   "pinyin": "wěi yuán",
+   "ko": "위원",
+   "en": "committee member"
+  },
+  {
+   "zh": "宗教",
+   "pinyin": "zōng jiào",
+   "ko": "종교",
+   "en": "religion"
+  },
+  {
+   "zh": "版本",
+   "pinyin": "bǎn běn",
+   "ko": "판본·버전",
+   "en": "version · edition"
+  },
+  {
+   "zh": "允许",
+   "pinyin": "yǔn xǔ",
+   "ko": "허락하다·허용하다",
+   "en": "allow · permit"
+  },
+  {
+   "zh": "国务院",
+   "pinyin": "guó wù yuàn",
+   "ko": "국무원 (중국의 최고 행정 기관)",
+   "en": "State Council (China's cabinet)"
+  },
+  {
+   "zh": "战略",
+   "pinyin": "zhàn lüè",
+   "ko": "전략",
+   "en": "strategy"
+  },
+  {
+   "zh": "联盟",
+   "pinyin": "lián méng",
+   "ko": "연맹·동맹",
+   "en": "alliance · league"
+  },
+  {
+   "zh": "还要",
+   "pinyin": "hái yào",
+   "ko": "더 ~하려 하다·~도 해야 한다",
+   "en": "still want · also need to"
+  },
+  {
+   "zh": "体系",
+   "pinyin": "tǐ xì",
+   "ko": "체계",
+   "en": "system"
+  },
+  {
+   "zh": "协会",
+   "pinyin": "xié huì",
+   "ko": "협회",
+   "en": "association"
+  },
+  {
+   "zh": "政权",
+   "pinyin": "zhèng quán",
+   "ko": "정권",
+   "en": "regime · political power"
+  },
+  {
+   "zh": "妇女",
+   "pinyin": "fù nǚ",
+   "ko": "여성·부녀자",
+   "en": "women"
+  },
+  {
+   "zh": "监督",
+   "pinyin": "jiān dū",
+   "ko": "감독하다",
+   "en": "supervise · oversee"
+  },
+  {
+   "zh": "及其",
+   "pinyin": "jí qí",
+   "ko": "및 그(것의)",
+   "en": "and its · and their"
+  },
+  {
+   "zh": "广州",
+   "pinyin": "guǎng zhōu",
+   "ko": "광저우",
+   "en": "Guangzhou"
+  },
+  {
+   "zh": "逼",
+   "pinyin": "bī",
+   "ko": "다그치다·강요하다",
+   "en": "force · press"
+  },
+  {
+   "zh": "部队",
+   "pinyin": "bù duì",
+   "ko": "부대·군대",
+   "en": "troops · army unit"
+  },
+  {
+   "zh": "镇",
+   "pinyin": "zhèn",
+   "ko": "읍·진 (행정 구역)",
+   "en": "town"
+  },
+  {
+   "zh": "人权",
+   "pinyin": "rén quán",
+   "ko": "인권",
+   "en": "human rights"
+  },
+  {
+   "zh": "其它",
+   "pinyin": "qí tā",
+   "ko": "그 밖의 (사물)",
+   "en": "other (things)"
+  },
+  {
+   "zh": "各国",
+   "pinyin": "gè guó",
+   "ko": "각국",
+   "en": "each country · various countries"
+  },
+  {
+   "zh": "论坛",
+   "pinyin": "lùn tán",
+   "ko": "포럼·인터넷 게시판",
+   "en": "forum"
+  },
+  {
+   "zh": "共产党",
+   "pinyin": "gòng chǎn dǎng",
+   "ko": "공산당",
+   "en": "the Communist Party"
+  },
+  {
+   "zh": "危机",
+   "pinyin": "wēi jī",
+   "ko": "위기",
+   "en": "crisis"
+  },
+  {
+   "zh": "广东",
+   "pinyin": "guǎng dōng",
+   "ko": "광둥성",
+   "en": "Guangdong Province"
+  },
+  {
+   "zh": "有限公司",
+   "pinyin": "yǒu xiàn gōng sī",
+   "ko": "유한 회사",
+   "en": "limited company (Co., Ltd.)"
+  },
+  {
+   "zh": "为何",
+   "pinyin": "wèi hé",
+   "ko": "왜·어째서 (글말)",
+   "en": "why (written)"
+  },
+  {
+   "zh": "变得",
+   "pinyin": "biàn dé",
+   "ko": "~하게 변하다·~해지다",
+   "en": "become"
+  },
+  {
+   "zh": "威胁",
+   "pinyin": "wēi xié",
+   "ko": "위협하다·위협",
+   "en": "threaten · threat"
+  },
+  {
+   "zh": "州",
+   "pinyin": "zhōu",
+   "ko": "주 (행정 구역)",
+   "en": "state · prefecture"
+  },
+  {
+   "zh": "推出",
+   "pinyin": "tuī chū",
+   "ko": "출시하다·내놓다",
+   "en": "launch · bring out"
+  },
+  {
+   "zh": "朝鲜",
+   "pinyin": "cháo xiǎn",
+   "ko": "북한·조선",
+   "en": "North Korea · Joseon"
+  },
+  {
+   "zh": "统治",
+   "pinyin": "tǒng zhì",
+   "ko": "통치하다",
+   "en": "rule · govern"
+  },
+  {
+   "zh": "一家",
+   "pinyin": "yī jiā",
+   "ko": "(가게·회사) 한 곳·한 가족",
+   "en": "one (shop, company) · one family"
+  },
+  {
+   "zh": "团队",
+   "pinyin": "tuán duì",
+   "ko": "팀·단체",
+   "en": "team · group"
+  },
+  {
+   "zh": "我要",
+   "pinyin": "wǒ yào",
+   "ko": "나는 ~을 원하다·~할래",
+   "en": "I want · I will"
+  },
+  {
+   "zh": "是因为",
+   "pinyin": "shì yīn wèi",
+   "ko": "~때문이다",
+   "en": "it is because"
+  },
+  {
+   "zh": "本身",
+   "pinyin": "běn shēn",
+   "ko": "그 자체",
+   "en": "itself · in itself"
+  },
+  {
+   "zh": "这位",
+   "pinyin": "zhè wèi",
+   "ko": "이분",
+   "en": "this (person, polite)"
+  },
+  {
+   "zh": "一张",
+   "pinyin": "yī zhāng",
+   "ko": "(종이·탁자) 한 장·한 개",
+   "en": "one (sheet, table)"
+  },
+  {
+   "zh": "推荐",
+   "pinyin": "tuī jiàn",
+   "ko": "추천하다",
+   "en": "recommend"
+  },
+  {
+   "zh": "相对",
+   "pinyin": "xiāng duì",
+   "ko": "상대적으로·마주하다",
+   "en": "relatively · face each other"
+  },
+  {
+   "zh": "链接",
+   "pinyin": "liàn jiē",
+   "ko": "(인터넷) 링크",
+   "en": "link"
+  },
+  {
+   "zh": "不可",
+   "pinyin": "bù kě",
+   "ko": "~해서는 안 된다",
+   "en": "must not · cannot"
+  },
+  {
+   "zh": "书记",
+   "pinyin": "shū jì",
+   "ko": "(당) 서기",
+   "en": "(party) secretary"
+  },
+  {
+   "zh": "公众",
+   "pinyin": "gōng zhòng",
+   "ko": "대중",
+   "en": "the public"
+  },
+  {
+   "zh": "干部",
+   "pinyin": "gàn bù",
+   "ko": "간부",
+   "en": "cadre · official"
+  },
+  {
+   "zh": "民众",
+   "pinyin": "mín zhòng",
+   "ko": "민중·국민",
+   "en": "the people · the public"
+  },
+  {
+   "zh": "几天",
+   "pinyin": "jǐ tiān",
+   "ko": "며칠",
+   "en": "a few days · how many days"
+  },
+  {
+   "zh": "犯罪",
+   "pinyin": "fàn zuì",
+   "ko": "죄를 저지르다·범죄",
+   "en": "commit a crime · crime"
+  },
+  {
+   "zh": "货币",
+   "pinyin": "huò bì",
+   "ko": "화폐",
+   "en": "currency · money"
+  },
+  {
+   "zh": "不得",
+   "pinyin": "bù dé",
+   "ko": "~해서는 안 된다",
+   "en": "must not · may not"
+  },
+  {
+   "zh": "体制",
+   "pinyin": "tǐ zhì",
+   "ko": "체제",
+   "en": "system · structure"
+  },
+  {
+   "zh": "南京",
+   "pinyin": "nán jīng",
+   "ko": "난징",
+   "en": "Nanjing"
+  },
+  {
+   "zh": "很大",
+   "pinyin": "hěn dà",
+   "ko": "매우 크다",
+   "en": "very big"
+  },
+  {
+   "zh": "很快",
+   "pinyin": "hěn kuài",
+   "ko": "매우 빠르다·곧",
+   "en": "very fast · soon"
+  },
+  {
+   "zh": "我会",
+   "pinyin": "wǒ huì",
+   "ko": "나는 ~할 줄 안다·~할게",
+   "en": "I can · I will"
+  },
+  {
+   "zh": "斯",
+   "pinyin": "sī",
+   "ko": "(소리를 옮기는 글자) 스·이 (옛말)",
+   "en": "(used for the sound \"s\") · this (old)"
+  },
+  {
+   "zh": "核心",
+   "pinyin": "hé xīn",
+   "ko": "핵심",
+   "en": "core"
+  },
+  {
+   "zh": "遭",
+   "pinyin": "zāo",
+   "ko": "(나쁜 일을) 당하다",
+   "en": "suffer · meet with"
+  },
+  {
+   "zh": "中华",
+   "pinyin": "zhōng huá",
+   "ko": "중화·중국",
+   "en": "China · Chinese"
+  },
+  {
+   "zh": "因素",
+   "pinyin": "yīn sù",
+   "ko": "요소·요인",
+   "en": "factor"
+  },
+  {
+   "zh": "皆",
+   "pinyin": "jiē",
+   "ko": "모두·다 (글말)",
+   "en": "all (written)"
+  },
+  {
+   "zh": "看着",
+   "pinyin": "kàn zhe",
+   "ko": "보고 있다·보면서",
+   "en": "looking at · watching"
+  },
+  {
+   "zh": "等等",
+   "pinyin": "děng děng",
+   "ko": "기타 등등·좀 기다리다",
+   "en": "and so on · wait a moment"
+  },
+  {
+   "zh": "纽约",
+   "pinyin": "niǔ yuē",
+   "ko": "뉴욕",
+   "en": "New York"
+  },
+  {
+   "zh": "警方",
+   "pinyin": "jǐng fāng",
+   "ko": "경찰 (당국)",
+   "en": "the police"
+  },
+  {
+   "zh": "贡献",
+   "pinyin": "gòng xiàn",
+   "ko": "공헌하다·공헌",
+   "en": "contribute · contribution"
+  },
+  {
+   "zh": "那种",
+   "pinyin": "nà zhǒng",
+   "ko": "그런 종류의·그런",
+   "en": "that kind of"
+  },
+  {
+   "zh": "不好",
+   "pinyin": "bù hǎo",
+   "ko": "좋지 않다",
+   "en": "not good · bad"
+  },
+  {
+   "zh": "保障",
+   "pinyin": "bǎo zhàng",
+   "ko": "보장하다·보장",
+   "en": "guarantee · safeguard"
+  },
+  {
+   "zh": "兼",
+   "pinyin": "jiān",
+   "ko": "겸하다",
+   "en": "concurrently · double as"
+  },
+  {
+   "zh": "最佳",
+   "pinyin": "zuì jiā",
+   "ko": "가장 좋은·최적의",
+   "en": "best · optimal"
+  },
+  {
+   "zh": "生物",
+   "pinyin": "shēng wù",
+   "ko": "생물",
+   "en": "living thing · biology"
+  },
+  {
+   "zh": "英雄",
+   "pinyin": "yīng xióng",
+   "ko": "영웅",
+   "en": "hero"
+  },
+  {
+   "zh": "队伍",
+   "pinyin": "duì wǔ",
+   "ko": "대열·대오",
+   "en": "ranks · team"
+  },
+  {
+   "zh": "人人",
+   "pinyin": "rén rén",
+   "ko": "누구나·모든 사람",
+   "en": "everyone"
+  },
+  {
+   "zh": "更好",
+   "pinyin": "gèng hǎo",
+   "ko": "더 좋다",
+   "en": "better"
+  },
+  {
+   "zh": "最新",
+   "pinyin": "zuì xīn",
+   "ko": "최신의",
+   "en": "latest · newest"
+  },
+  {
+   "zh": "案件",
+   "pinyin": "àn jiàn",
+   "ko": "(법률) 사건",
+   "en": "(legal) case"
+  },
+  {
+   "zh": "一件",
+   "pinyin": "yī jiàn",
+   "ko": "(일·옷) 한 가지·한 벌",
+   "en": "one (matter, piece of clothing)"
+  },
+  {
+   "zh": "一段",
+   "pinyin": "yī duàn",
+   "ko": "한 단락·한동안",
+   "en": "one section · a period"
+  },
+  {
+   "zh": "万元",
+   "pinyin": "wàn yuán",
+   "ko": "만 위안",
+   "en": "ten thousand yuan"
+  },
+  {
+   "zh": "主义",
+   "pinyin": "zhǔ yì",
+   "ko": "주의 (~주의)",
+   "en": "-ism · doctrine"
+  },
+  {
+   "zh": "亿元",
+   "pinyin": "yì yuán",
+   "ko": "억 위안",
+   "en": "hundred million yuan"
+  },
+  {
+   "zh": "哪个",
+   "pinyin": "nǎ ge",
+   "ko": "어느 것",
+   "en": "which · which one"
+  },
+  {
+   "zh": "国民党",
+   "pinyin": "guó mín dǎng",
+   "ko": "국민당",
+   "en": "the Kuomintang"
+  },
+  {
+   "zh": "境内",
+   "pinyin": "jìng nèi",
+   "ko": "국경 안·경내",
+   "en": "within the borders"
+  },
+  {
+   "zh": "学会",
+   "pinyin": "xué huì",
+   "ko": "배워서 할 줄 알게 되다·학회",
+   "en": "learn (to do) · academic society"
+  },
+  {
+   "zh": "海外",
+   "pinyin": "hǎi wài",
+   "ko": "해외",
+   "en": "overseas"
+  },
+  {
+   "zh": "西班牙",
+   "pinyin": "xī bān yá",
+   "ko": "스페인",
+   "en": "Spain"
+  },
+  {
+   "zh": "首次",
+   "pinyin": "shǒu cì",
+   "ko": "처음으로·첫 번째",
+   "en": "for the first time · first"
+  },
+  {
+   "zh": "驻",
+   "pinyin": "zhù",
+   "ko": "주재하다·머무르다",
+   "en": "be stationed at"
+  },
+  {
+   "zh": "山东",
+   "pinyin": "shān dōng",
+   "ko": "산둥성",
+   "en": "Shandong Province"
+  },
+  {
+   "zh": "帝国",
+   "pinyin": "dì guó",
+   "ko": "제국",
+   "en": "empire"
+  },
+  {
+   "zh": "提升",
+   "pinyin": "tí shēng",
+   "ko": "끌어올리다·높이다",
+   "en": "raise · improve · promote"
+  },
+  {
+   "zh": "新加坡",
+   "pinyin": "xīn jiā pō",
+   "ko": "싱가포르",
+   "en": "Singapore"
+  },
+  {
+   "zh": "爆发",
+   "pinyin": "bào fā",
+   "ko": "폭발하다·갑자기 터지다",
+   "en": "erupt · break out"
+  },
+  {
+   "zh": "社会主义",
+   "pinyin": "shè huì zhǔ yì",
+   "ko": "사회주의",
+   "en": "socialism"
+  },
+  {
+   "zh": "第一个",
+   "pinyin": "dì yī ge",
+   "ko": "첫 번째 (것·사람)",
+   "en": "the first one"
+  },
+  {
+   "zh": "陈",
+   "pinyin": "chén",
+   "ko": "천 (성씨)·오래된",
+   "en": "Chen (surname) · old"
+  },
+  {
+   "zh": "不知",
+   "pinyin": "bù zhī",
+   "ko": "모르다 (글말)",
+   "en": "not know (written)"
+  },
+  {
+   "zh": "东京",
+   "pinyin": "dōng jīng",
+   "ko": "도쿄",
+   "en": "Tokyo"
+  },
+  {
+   "zh": "事务",
+   "pinyin": "shì wù",
+   "ko": "사무·업무",
+   "en": "affairs · work"
+  },
+  {
+   "zh": "娱乐",
+   "pinyin": "yú lè",
+   "ko": "오락·엔터테인먼트",
+   "en": "entertainment"
+  },
+  {
+   "zh": "斗争",
+   "pinyin": "dòu zhēng",
+   "ko": "투쟁·투쟁하다",
+   "en": "struggle · fight"
+  },
+  {
+   "zh": "机械",
+   "pinyin": "jī xiè",
+   "ko": "기계·기계적이다",
+   "en": "machinery · mechanical"
+  },
+  {
+   "zh": "澳门",
+   "pinyin": "ào mén",
+   "ko": "마카오",
+   "en": "Macau"
+  },
+  {
+   "zh": "给予",
+   "pinyin": "jǐ yǔ",
+   "ko": "주다 (글말)",
+   "en": "give (written)"
+  },
+  {
+   "zh": "这件",
+   "pinyin": "zhè jiàn",
+   "ko": "이 (일·옷) 한 건",
+   "en": "this (matter, piece of clothing)"
+  },
+  {
+   "zh": "非洲",
+   "pinyin": "fēi zhōu",
+   "ko": "아프리카",
+   "en": "Africa"
+  },
+  {
+   "zh": "两年",
+   "pinyin": "liǎng nián",
+   "ko": "2년",
+   "en": "two years"
+  },
+  {
+   "zh": "天津",
+   "pinyin": "tiān jīn",
+   "ko": "톈진",
+   "en": "Tianjin"
+  },
+  {
+   "zh": "武汉",
+   "pinyin": "wǔ hàn",
+   "ko": "우한",
+   "en": "Wuhan"
+  },
+  {
+   "zh": "生态",
+   "pinyin": "shēng tài",
+   "ko": "생태",
+   "en": "ecology"
+  },
+  {
+   "zh": "非法",
+   "pinyin": "fēi fǎ",
+   "ko": "불법의",
+   "en": "illegal"
+  },
+  {
+   "zh": "中华人民共和国",
+   "pinyin": "zhōng huá rén mín gòng hé guó",
+   "ko": "중화인민공화국",
+   "en": "People's Republic of China"
+  },
+  {
+   "zh": "天下",
+   "pinyin": "tiān xià",
+   "ko": "천하·온 세상",
+   "en": "the whole world · all under heaven"
+  },
+  {
+   "zh": "并非",
+   "pinyin": "bìng fēi",
+   "ko": "결코 ~이 아니다",
+   "en": "is not at all"
+  },
+  {
+   "zh": "而已",
+   "pinyin": "ér yǐ",
+   "ko": "~일 뿐이다",
+   "en": "that's all · nothing more"
+  },
+  {
+   "zh": "议员",
+   "pinyin": "yì yuán",
+   "ko": "의원 (의회)",
+   "en": "member of parliament · councillor"
+  },
+  {
+   "zh": "一项",
+   "pinyin": "yī xiàng",
+   "ko": "(항목·일) 한 가지",
+   "en": "one (item, task)"
+  },
+  {
+   "zh": "升级",
+   "pinyin": "shēng jí",
+   "ko": "업그레이드하다·한 등급 오르다",
+   "en": "upgrade · go up a level"
+  },
+  {
+   "zh": "审查",
+   "pinyin": "shěn chá",
+   "ko": "심사하다",
+   "en": "examine · review"
+  },
+  {
+   "zh": "情绪",
+   "pinyin": "qíng xù",
+   "ko": "기분·정서",
+   "en": "mood · emotion"
+  },
+  {
+   "zh": "深圳",
+   "pinyin": "shēn zhèn",
+   "ko": "선전",
+   "en": "Shenzhen"
+  },
+  {
+   "zh": "游行",
+   "pinyin": "yóu xíng",
+   "ko": "행진하다·시위하다",
+   "en": "march · parade"
+  },
+  {
+   "zh": "领导人",
+   "pinyin": "lǐng dǎo rén",
+   "ko": "지도자",
+   "en": "leader"
+  },
+  {
+   "zh": "一步",
+   "pinyin": "yī bù",
+   "ko": "한 걸음",
+   "en": "one step"
+  },
+  {
+   "zh": "国王",
+   "pinyin": "guó wáng",
+   "ko": "국왕",
+   "en": "king"
+  },
+  {
+   "zh": "实践",
+   "pinyin": "shí jiàn",
+   "ko": "실천하다·실천",
+   "en": "practice · put into practice"
+  },
+  {
+   "zh": "少女",
+   "pinyin": "shào nǚ",
+   "ko": "소녀",
+   "en": "young girl"
+  },
+  {
+   "zh": "投票",
+   "pinyin": "tóu piào",
+   "ko": "투표하다",
+   "en": "vote"
+  },
+  {
+   "zh": "放在",
+   "pinyin": "fàng zài",
+   "ko": "~에 놓다",
+   "en": "put in · put on"
+  },
+  {
+   "zh": "某些",
+   "pinyin": "mǒu xiē",
+   "ko": "어떤·몇몇",
+   "en": "certain · some"
+  },
+  {
+   "zh": "立法",
+   "pinyin": "lì fǎ",
+   "ko": "입법하다·입법",
+   "en": "legislate · legislation"
+  },
+  {
+   "zh": "自我",
+   "pinyin": "zì wǒ",
+   "ko": "자기·자아",
+   "en": "self"
+  },
+  {
+   "zh": "三年",
+   "pinyin": "sān nián",
+   "ko": "3년",
+   "en": "three years"
+  },
+  {
+   "zh": "不敢",
+   "pinyin": "bù gǎn",
+   "ko": "감히 ~하지 못하다",
+   "en": "not dare"
+  },
+  {
+   "zh": "几年",
+   "pinyin": "jǐ nián",
+   "ko": "몇 년",
+   "en": "a few years · how many years"
+  },
+  {
+   "zh": "审判",
+   "pinyin": "shěn pàn",
+   "ko": "재판하다·재판",
+   "en": "try (a case) · trial"
+  },
+  {
+   "zh": "巴黎",
+   "pinyin": "bā lí",
+   "ko": "파리 (프랑스 수도)",
+   "en": "Paris"
+  },
+  {
+   "zh": "引发",
+   "pinyin": "yǐn fā",
+   "ko": "일으키다·촉발하다",
+   "en": "trigger · spark"
+  },
+  {
+   "zh": "当局",
+   "pinyin": "dāng jú",
+   "ko": "당국",
+   "en": "the authorities"
+  },
+  {
+   "zh": "监狱",
+   "pinyin": "jiān yù",
+   "ko": "감옥·교도소",
+   "en": "prison"
+  },
+  {
+   "zh": "联邦",
+   "pinyin": "lián bāng",
+   "ko": "연방",
+   "en": "federation · federal"
+  },
+  {
+   "zh": "品牌",
+   "pinyin": "pǐn pái",
+   "ko": "브랜드",
+   "en": "brand"
+  },
+  {
+   "zh": "有个",
+   "pinyin": "yǒu ge",
+   "ko": "(어떤) ~이 하나 있다",
+   "en": "there is a · have a"
+  },
+  {
+   "zh": "预算",
+   "pinyin": "yù suàn",
+   "ko": "예산",
+   "en": "budget"
+  },
+  {
+   "zh": "一份",
+   "pinyin": "yī fèn",
+   "ko": "(서류·음식) 한 부·한 몫",
+   "en": "one (copy, portion)"
+  },
+  {
+   "zh": "一句",
+   "pinyin": "yī jù",
+   "ko": "(말) 한마디",
+   "en": "one sentence · one line"
+  },
+  {
+   "zh": "一部",
+   "pinyin": "yī bù",
+   "ko": "(영화·책·전화기) 한 편·한 대",
+   "en": "one (film, book, phone)"
+  },
+  {
+   "zh": "任何人",
+   "pinyin": "rèn hé rén",
+   "ko": "누구든지·아무나",
+   "en": "anyone"
+  },
+  {
+   "zh": "做出",
+   "pinyin": "zuò chū",
+   "ko": "(결정·행동을) 하다·만들어 내다",
+   "en": "make (a decision) · produce"
+  },
+  {
+   "zh": "协助",
+   "pinyin": "xié zhù",
+   "ko": "협조하다·돕다",
+   "en": "assist · help"
+  },
+  {
+   "zh": "四个",
+   "pinyin": "sì ge",
+   "ko": "네 개·넷",
+   "en": "four (things)"
+  },
+  {
+   "zh": "城镇",
+   "pinyin": "chéng zhèn",
+   "ko": "도시와 읍",
+   "en": "cities and towns"
+  },
+  {
+   "zh": "多个",
+   "pinyin": "duō ge",
+   "ko": "여러 개의",
+   "en": "several · multiple"
+  },
+  {
+   "zh": "家族",
+   "pinyin": "jiā zú",
+   "ko": "가문·집안",
+   "en": "clan · extended family"
+  },
+  {
+   "zh": "就算",
+   "pinyin": "jiù suàn",
+   "ko": "설령 ~하더라도",
+   "en": "even if"
+  },
+  {
+   "zh": "抗议",
+   "pinyin": "kàng yì",
+   "ko": "항의하다",
+   "en": "protest"
+  },
+  {
+   "zh": "来看",
+   "pinyin": "lái kàn",
+   "ko": "~로 보면·보러 오다",
+   "en": "judging from · come to see"
+  },
+  {
+   "zh": "网页",
+   "pinyin": "wǎng yè",
+   "ko": "웹 페이지",
+   "en": "web page"
+  },
+  {
+   "zh": "重庆",
+   "pinyin": "chóng qìng",
+   "ko": "충칭",
+   "en": "Chongqing"
+  },
+  {
+   "zh": "像是",
+   "pinyin": "xiàng shì",
+   "ko": "마치 ~인 것 같다",
+   "en": "look like · seem"
+  },
+  {
+   "zh": "岛",
+   "pinyin": "dǎo",
+   "ko": "섬",
+   "en": "island"
+  },
+  {
+   "zh": "森林",
+   "pinyin": "sēn lín",
+   "ko": "숲",
+   "en": "forest"
+  },
+  {
+   "zh": "江苏",
+   "pinyin": "jiāng sū",
+   "ko": "장쑤성",
+   "en": "Jiangsu Province"
+  },
+  {
+   "zh": "涉及",
+   "pinyin": "shè jí",
+   "ko": "관련되다·다루다",
+   "en": "involve · touch on"
+  },
+  {
+   "zh": "罗",
+   "pinyin": "luó",
+   "ko": "뤄 (성씨)·그물",
+   "en": "Luo (surname) · net"
+  },
+  {
+   "zh": "遭到",
+   "pinyin": "zāo dào",
+   "ko": "(나쁜 일을) 당하다",
+   "en": "suffer · meet with"
+  },
+  {
+   "zh": "上帝",
+   "pinyin": "shàng dì",
+   "ko": "하느님·신",
+   "en": "God"
+  },
+  {
+   "zh": "上述",
+   "pinyin": "shàng shù",
+   "ko": "위에서 말한",
+   "en": "above-mentioned"
+  },
+  {
+   "zh": "人大",
+   "pinyin": "rén dà",
+   "ko": "전국 인민 대표 대회 (줄임말)",
+   "en": "National People's Congress (short form)"
+  },
+  {
+   "zh": "他人",
+   "pinyin": "tā rén",
+   "ko": "타인·다른 사람",
+   "en": "others · other people"
+  },
+  {
+   "zh": "小孩",
+   "pinyin": "xiǎo hái",
+   "ko": "어린아이",
+   "en": "child"
+  },
+  {
+   "zh": "新疆",
+   "pinyin": "xīn jiāng",
+   "ko": "신장 (중국 서북 지역)",
+   "en": "Xinjiang"
+  },
+  {
+   "zh": "澳洲",
+   "pinyin": "ào zhōu",
+   "ko": "호주",
+   "en": "Australia"
+  },
+  {
+   "zh": "股份",
+   "pinyin": "gǔ fèn",
+   "ko": "주식·지분",
+   "en": "share · stock"
+  },
+  {
+   "zh": "啥",
+   "pinyin": "shá",
+   "ko": "무엇·무슨 (입말)",
+   "en": "what (colloquial)"
+  },
+  {
+   "zh": "基于",
+   "pinyin": "jī yú",
+   "ko": "~에 바탕을 두고",
+   "en": "based on"
+  },
+  {
+   "zh": "天天",
+   "pinyin": "tiān tiān",
+   "ko": "날마다",
+   "en": "every day"
+  },
+  {
+   "zh": "巴西",
+   "pinyin": "bā xī",
+   "ko": "브라질",
+   "en": "Brazil"
+  },
+  {
+   "zh": "恐怖",
+   "pinyin": "kǒng bù",
+   "ko": "무섭다·공포",
+   "en": "terrifying · terror"
+  },
+  {
+   "zh": "授权",
+   "pinyin": "shòu quán",
+   "ko": "권한을 주다",
+   "en": "authorize"
+  },
+  {
+   "zh": "武装",
+   "pinyin": "wǔ zhuāng",
+   "ko": "무장하다·무장",
+   "en": "arm · armed"
+  },
+  {
+   "zh": "爆炸",
+   "pinyin": "bào zhà",
+   "ko": "폭발하다",
+   "en": "explode · explosion"
+  },
+  {
+   "zh": "第三",
+   "pinyin": "dì sān",
+   "ko": "세 번째",
+   "en": "third"
+  },
+  {
+   "zh": "至于",
+   "pinyin": "zhì yú",
+   "ko": "~에 관해서는·~할 정도에 이르다",
+   "en": "as for · go so far as to"
+  },
+  {
+   "zh": "议会",
+   "pinyin": "yì huì",
+   "ko": "의회",
+   "en": "parliament"
+  },
+  {
+   "zh": "越南",
+   "pinyin": "yuè nán",
+   "ko": "베트남",
+   "en": "Vietnam"
+  },
+  {
+   "zh": "适当",
+   "pinyin": "shì dàng",
+   "ko": "알맞다·적절하다",
+   "en": "suitable · proper"
+  },
+  {
+   "zh": "一只",
+   "pinyin": "yī zhī",
+   "ko": "(동물) 한 마리·한 짝",
+   "en": "one (animal, one of a pair)"
+  },
+  {
+   "zh": "一群",
+   "pinyin": "yī qún",
+   "ko": "한 무리",
+   "en": "a group of"
+  },
+  {
+   "zh": "泰国",
+   "pinyin": "tài guó",
+   "ko": "태국",
+   "en": "Thailand"
+  },
+  {
+   "zh": "赚",
+   "pinyin": "zhuàn",
+   "ko": "(돈을) 벌다",
+   "en": "earn (money)"
+  },
+  {
+   "zh": "连结",
+   "pinyin": "lián jié",
+   "ko": "연결하다·잇다",
+   "en": "link · connect"
+  },
+  {
+   "zh": "黑人",
+   "pinyin": "hēi rén",
+   "ko": "흑인",
+   "en": "Black person"
+  },
+  {
+   "zh": "上市",
+   "pinyin": "shàng shì",
+   "ko": "시장에 나오다·상장하다",
+   "en": "go on sale · be listed (stock)"
+  },
+  {
+   "zh": "中国共产党",
+   "pinyin": "zhōng guó gòng chǎn dǎng",
+   "ko": "중국 공산당",
+   "en": "Communist Party of China"
+  },
+  {
+   "zh": "令人",
+   "pinyin": "lìng rén",
+   "ko": "사람을 ~하게 하다",
+   "en": "make one (feel)"
+  },
+  {
+   "zh": "十年",
+   "pinyin": "shí nián",
+   "ko": "10년",
+   "en": "ten years"
+  },
+  {
+   "zh": "司法",
+   "pinyin": "sī fǎ",
+   "ko": "사법",
+   "en": "justice system · judicial"
+  },
+  {
+   "zh": "定义",
+   "pinyin": "dìng yì",
+   "ko": "정의·정의하다",
+   "en": "definition · define"
+  },
+  {
+   "zh": "承诺",
+   "pinyin": "chéng nuò",
+   "ko": "약속하다·승낙하다",
+   "en": "promise"
+  },
+  {
+   "zh": "疾病",
+   "pinyin": "jí bìng",
+   "ko": "질병",
+   "en": "disease"
+  },
+  {
+   "zh": "能源",
+   "pinyin": "néng yuán",
+   "ko": "에너지원·에너지",
+   "en": "energy source"
+  },
+  {
+   "zh": "西藏",
+   "pinyin": "xī zàng",
+   "ko": "티베트",
+   "en": "Tibet"
+  },
+  {
+   "zh": "领袖",
+   "pinyin": "lǐng xiù",
+   "ko": "지도자·영수",
+   "en": "leader"
+  },
+  {
+   "zh": "两种",
+   "pinyin": "liǎng zhǒng",
+   "ko": "두 종류",
+   "en": "two kinds"
+  },
+  {
+   "zh": "信仰",
+   "pinyin": "xìn yǎng",
+   "ko": "신앙·믿다",
+   "en": "faith · believe in"
+  },
+  {
+   "zh": "决议",
+   "pinyin": "jué yì",
+   "ko": "결의·결의안",
+   "en": "resolution"
+  },
+  {
+   "zh": "原本",
+   "pinyin": "yuán běn",
+   "ko": "원래·본래",
+   "en": "originally"
+  },
+  {
+   "zh": "尚未",
+   "pinyin": "shàng wèi",
+   "ko": "아직 ~하지 않다",
+   "en": "not yet"
+  },
+  {
+   "zh": "所有人",
+   "pinyin": "suǒ yǒu rén",
+   "ko": "모든 사람",
+   "en": "everyone"
+  },
+  {
+   "zh": "暴力",
+   "pinyin": "bào lì",
+   "ko": "폭력",
+   "en": "violence"
+  },
+  {
+   "zh": "罪",
+   "pinyin": "zuì",
+   "ko": "죄",
+   "en": "crime · guilt"
+  },
+  {
+   "zh": "股",
+   "pinyin": "gǔ",
+   "ko": "주식·(양사) 줄기",
+   "en": "share · (measure) stream, puff"
+  },
+  {
+   "zh": "马来西亚",
+   "pinyin": "mǎ lái xī yà",
+   "ko": "말레이시아",
+   "en": "Malaysia"
+  },
+  {
+   "zh": "分子",
+   "pinyin": "fēn zǐ",
+   "ko": "분자",
+   "en": "molecule"
+  },
+  {
+   "zh": "在线",
+   "pinyin": "zài xiàn",
+   "ko": "온라인",
+   "en": "online"
+  },
+  {
+   "zh": "地理",
+   "pinyin": "dì lǐ",
+   "ko": "지리",
+   "en": "geography"
+  },
+  {
+   "zh": "婚姻",
+   "pinyin": "hūn yīn",
+   "ko": "혼인·결혼 생활",
+   "en": "marriage"
+  },
+  {
+   "zh": "将军",
+   "pinyin": "jiāng jūn",
+   "ko": "장군",
+   "en": "general"
+  },
+  {
+   "zh": "政党",
+   "pinyin": "zhèng dǎng",
+   "ko": "정당",
+   "en": "political party"
+  },
+  {
+   "zh": "数学",
+   "pinyin": "shù xué",
+   "ko": "수학",
+   "en": "mathematics"
+  },
+  {
+   "zh": "条例",
+   "pinyin": "tiáo lì",
+   "ko": "조례·규정",
+   "en": "regulations"
+  },
+  {
+   "zh": "电力",
+   "pinyin": "diàn lì",
+   "ko": "전력",
+   "en": "electric power"
+  },
+  {
+   "zh": "简称",
+   "pinyin": "jiǎn chēng",
+   "ko": "약칭·줄여 부르다",
+   "en": "abbreviation · be called for short"
+  },
+  {
+   "zh": "证券",
+   "pinyin": "zhèng quàn",
+   "ko": "증권",
+   "en": "securities"
+  },
+  {
+   "zh": "财政",
+   "pinyin": "cái zhèng",
+   "ko": "재정",
+   "en": "public finance"
+  },
+  {
+   "zh": "走向",
+   "pinyin": "zǒu xiàng",
+   "ko": "~을 향해 가다·방향",
+   "en": "move toward · direction"
+  },
+  {
+   "zh": "这一",
+   "pinyin": "zhè yī",
+   "ko": "이 (한 가지)",
+   "en": "this"
+  },
+  {
+   "zh": "一座",
+   "pinyin": "yī zuò",
+   "ko": "(산·건물·도시) 하나",
+   "en": "one (hill, building, city)"
+  },
+  {
+   "zh": "云南",
+   "pinyin": "yún nán",
+   "ko": "윈난성",
+   "en": "Yunnan Province"
+  },
+  {
+   "zh": "伦敦",
+   "pinyin": "lún dūn",
+   "ko": "런던",
+   "en": "London"
+  },
+  {
+   "zh": "党员",
+   "pinyin": "dǎng yuán",
+   "ko": "당원",
+   "en": "party member"
+  },
+  {
+   "zh": "咨询",
+   "pinyin": "zī xún",
+   "ko": "자문하다·상담하다",
+   "en": "consult · seek advice"
+  },
+  {
+   "zh": "意大利",
+   "pinyin": "yì dà lì",
+   "ko": "이탈리아",
+   "en": "Italy"
+  },
+  {
+   "zh": "策略",
+   "pinyin": "cè lüè",
+   "ko": "책략·전략",
+   "en": "tactics · strategy"
+  },
+  {
+   "zh": "菲律宾",
+   "pinyin": "fēi lǜ bīn",
+   "ko": "필리핀",
+   "en": "the Philippines"
+  },
+  {
+   "zh": "释放",
+   "pinyin": "shì fàng",
+   "ko": "석방하다·방출하다",
+   "en": "release"
+  },
+  {
+   "zh": "协调",
+   "pinyin": "xié tiáo",
+   "ko": "조율하다·조화롭다",
+   "en": "coordinate · harmonious"
+  },
+  {
+   "zh": "哲学",
+   "pinyin": "zhé xué",
+   "ko": "철학",
+   "en": "philosophy"
+  },
+  {
+   "zh": "四川",
+   "pinyin": "sì chuān",
+   "ko": "쓰촨성",
+   "en": "Sichuan Province"
+  },
+  {
+   "zh": "国会",
+   "pinyin": "guó huì",
+   "ko": "국회",
+   "en": "congress · parliament"
+  },
+  {
+   "zh": "差异",
+   "pinyin": "chā yì",
+   "ko": "차이",
+   "en": "difference"
+  },
+  {
+   "zh": "市民",
+   "pinyin": "shì mín",
+   "ko": "시민",
+   "en": "city resident · citizen"
+  },
+  {
+   "zh": "每次",
+   "pinyin": "měi cì",
+   "ko": "매번·~할 때마다",
+   "en": "every time"
+  },
+  {
+   "zh": "签署",
+   "pinyin": "qiān shǔ",
+   "ko": "(문서에) 서명하다",
+   "en": "sign (a document)"
+  },
+  {
+   "zh": "装备",
+   "pinyin": "zhuāng bèi",
+   "ko": "장비·갖추다",
+   "en": "equipment · equip"
+  },
+  {
+   "zh": "亿美元",
+   "pinyin": "yì měi yuán",
+   "ko": "억 달러",
+   "en": "hundred million US dollars"
+  },
+  {
+   "zh": "作战",
+   "pinyin": "zuò zhàn",
+   "ko": "전투하다·싸우다",
+   "en": "fight · combat"
+  },
+  {
+   "zh": "俄国",
+   "pinyin": "é guó",
+   "ko": "러시아 (줄임말·옛 이름)",
+   "en": "Russia"
+  },
+  {
+   "zh": "全民",
+   "pinyin": "quán mín",
+   "ko": "온 국민",
+   "en": "all the people"
+  },
+  {
+   "zh": "化学",
+   "pinyin": "huà xué",
+   "ko": "화학",
+   "en": "chemistry"
+  },
+  {
+   "zh": "发起",
+   "pinyin": "fā qǐ",
+   "ko": "앞장서 시작하다·발기하다",
+   "en": "initiate · launch"
+  },
+  {
+   "zh": "同一",
+   "pinyin": "tóng yī",
+   "ko": "같은·동일한",
+   "en": "the same"
+  },
+  {
+   "zh": "法庭",
+   "pinyin": "fǎ tíng",
+   "ko": "법정",
+   "en": "court · courtroom"
+  },
+  {
+   "zh": "皇帝",
+   "pinyin": "huáng dì",
+   "ko": "황제",
+   "en": "emperor"
+  },
+  {
+   "zh": "藏",
+   "pinyin": "cáng",
+   "ko": "숨기다·간직하다",
+   "en": "hide · store"
+  },
+  {
+   "zh": "韩",
+   "pinyin": "hán",
+   "ko": "한국 (줄임말)·한 (성씨)",
+   "en": "Korea (short form) · Han (surname)"
+  },
+  {
+   "zh": "伊朗",
+   "pinyin": "yī lǎng",
+   "ko": "이란",
+   "en": "Iran"
+  },
+  {
+   "zh": "坐在",
+   "pinyin": "zuò zài",
+   "ko": "~에 앉다",
+   "en": "sit in · sit on"
+  },
+  {
+   "zh": "将会",
+   "pinyin": "jiāng huì",
+   "ko": "~할 것이다",
+   "en": "will · be going to"
+  },
+  {
+   "zh": "希腊",
+   "pinyin": "xī là",
+   "ko": "그리스",
+   "en": "Greece"
+  },
+  {
+   "zh": "年轻人",
+   "pinyin": "nián qīng rén",
+   "ko": "젊은이",
+   "en": "young people"
+  },
+  {
+   "zh": "总部",
+   "pinyin": "zǒng bù",
+   "ko": "본부·본사",
+   "en": "headquarters"
+  },
+  {
+   "zh": "更是",
+   "pinyin": "gèng shì",
+   "ko": "더욱이 ~이다",
+   "en": "is even more"
+  },
+  {
+   "zh": "本地",
+   "pinyin": "běn dì",
+   "ko": "이 지방·현지",
+   "en": "local · this place"
+  },
+  {
+   "zh": "浙江",
+   "pinyin": "zhè jiāng",
+   "ko": "저장성",
+   "en": "Zhejiang Province"
+  },
+  {
+   "zh": "海军",
+   "pinyin": "hǎi jūn",
+   "ko": "해군",
+   "en": "navy"
+  },
+  {
+   "zh": "牺牲",
+   "pinyin": "xī shēng",
+   "ko": "희생하다",
+   "en": "sacrifice"
+  },
+  {
+   "zh": "股东",
+   "pinyin": "gǔ dōng",
+   "ko": "주주",
+   "en": "shareholder"
+  },
+  {
+   "zh": "袭击",
+   "pinyin": "xí jī",
+   "ko": "습격하다·덮치다",
+   "en": "attack · raid"
+  },
+  {
+   "zh": "一片",
+   "pinyin": "yī piàn",
+   "ko": "한 조각·온통 (넓게 펼쳐진 것)",
+   "en": "one slice · a stretch of"
+  },
+  {
+   "zh": "一系列",
+   "pinyin": "yī xì liè",
+   "ko": "일련의",
+   "en": "a series of"
+  },
+  {
+   "zh": "两位",
+   "pinyin": "liǎng wèi",
+   "ko": "두 분",
+   "en": "two (people, polite)"
+  },
+  {
+   "zh": "公主",
+   "pinyin": "gōng zhǔ",
+   "ko": "공주",
+   "en": "princess"
+  },
+  {
+   "zh": "对外",
+   "pinyin": "duì wài",
+   "ko": "대외적인·밖을 향한",
+   "en": "foreign · external"
+  },
+  {
+   "zh": "有所",
+   "pinyin": "yǒu suǒ",
+   "ko": "어느 정도 ~하다",
+   "en": "to some extent"
+  },
+  {
+   "zh": "档案",
+   "pinyin": "dàng àn",
+   "ko": "(보관) 문서·기록",
+   "en": "archives · file"
+  },
+  {
+   "zh": "欧盟",
+   "pinyin": "ōu méng",
+   "ko": "유럽 연합 (EU)",
+   "en": "European Union"
+  },
+  {
+   "zh": "此次",
+   "pinyin": "cǐ cì",
+   "ko": "이번 (글말)",
+   "en": "this time (written)"
+  },
+  {
+   "zh": "种种",
+   "pinyin": "zhǒng zhǒng",
+   "ko": "여러 가지의",
+   "en": "all kinds of"
+  },
+  {
+   "zh": "这场",
+   "pinyin": "zhè chǎng",
+   "ko": "이번 (경기·전쟁)",
+   "en": "this (match, war)"
+  },
+  {
+   "zh": "阶级",
+   "pinyin": "jiē jí",
+   "ko": "(사회) 계급",
+   "en": "social class"
+  },
+  {
+   "zh": "两人",
+   "pinyin": "liǎng rén",
+   "ko": "두 사람",
+   "en": "two people"
+  },
+  {
+   "zh": "乌克兰",
+   "pinyin": "wū kè lán",
+   "ko": "우크라이나",
+   "en": "Ukraine"
+  },
+  {
+   "zh": "今晚",
+   "pinyin": "jīn wǎn",
+   "ko": "오늘 밤",
+   "en": "tonight"
+  },
+  {
+   "zh": "呼吁",
+   "pinyin": "hū yù",
+   "ko": "호소하다·촉구하다",
+   "en": "appeal · call on"
+  },
+  {
+   "zh": "回应",
+   "pinyin": "huí yìng",
+   "ko": "응답하다·반응",
+   "en": "respond · response"
+  },
+  {
+   "zh": "大师",
+   "pinyin": "dà shī",
+   "ko": "거장·대가",
+   "en": "master"
+  },
+  {
+   "zh": "奴隶",
+   "pinyin": "nú lì",
+   "ko": "노예",
+   "en": "slave"
+  },
+  {
+   "zh": "患者",
+   "pinyin": "huàn zhě",
+   "ko": "환자",
+   "en": "patient"
+  },
+  {
+   "zh": "情报",
+   "pinyin": "qíng bào",
+   "ko": "(기밀) 정보·첩보",
+   "en": "intelligence (information)"
+  },
+  {
+   "zh": "执政",
+   "pinyin": "zhí zhèng",
+   "ko": "집권하다",
+   "en": "be in power"
+  },
+  {
+   "zh": "指数",
+   "pinyin": "zhǐ shù",
+   "ko": "지수",
+   "en": "index"
+  },
+  {
+   "zh": "探索",
+   "pinyin": "tàn suǒ",
+   "ko": "탐색하다·탐구하다",
+   "en": "explore"
+  },
+  {
+   "zh": "每日",
+   "pinyin": "měi rì",
+   "ko": "매일 (글말)",
+   "en": "daily · every day"
+  },
+  {
+   "zh": "海洋",
+   "pinyin": "hǎi yáng",
+   "ko": "바다·해양",
+   "en": "ocean"
+  },
+  {
+   "zh": "而言",
+   "pinyin": "ér yán",
+   "ko": "~로 말하자면 (글말)",
+   "en": "as far as … is concerned"
+  },
+  {
+   "zh": "不该",
+   "pinyin": "bù gāi",
+   "ko": "~하지 말아야 한다",
+   "en": "should not"
+  },
+  {
+   "zh": "五年",
+   "pinyin": "wǔ nián",
+   "ko": "5년",
+   "en": "five years"
+  },
+  {
+   "zh": "倾向",
+   "pinyin": "qīng xiàng",
+   "ko": "경향·쏠리다",
+   "en": "tendency · be inclined to"
+  },
+  {
+   "zh": "呈现",
+   "pinyin": "chéng xiàn",
+   "ko": "나타나다·드러내다",
+   "en": "appear · present"
+  },
+  {
+   "zh": "年间",
+   "pinyin": "nián jiān",
+   "ko": "연간·~ 시기에",
+   "en": "during the years of"
+  },
+  {
+   "zh": "河南",
+   "pinyin": "hé nán",
+   "ko": "허난성",
+   "en": "Henan Province"
+  },
+  {
+   "zh": "澳大利亚",
+   "pinyin": "ào dà lì yà",
+   "ko": "오스트레일리아",
+   "en": "Australia"
+  },
+  {
+   "zh": "灵魂",
+   "pinyin": "líng hún",
+   "ko": "영혼",
+   "en": "soul"
+  },
+  {
+   "zh": "知名",
+   "pinyin": "zhī míng",
+   "ko": "이름난·유명하다",
+   "en": "well-known"
+  },
+  {
+   "zh": "股票",
+   "pinyin": "gǔ piào",
+   "ko": "주식·증권",
+   "en": "stock · share"
+  },
+  {
+   "zh": "苏",
+   "pinyin": "sū",
+   "ko": "쑤 (성씨)·장쑤성(줄임말)",
+   "en": "Su (surname) · Jiangsu (short form)"
+  },
+  {
+   "zh": "荷兰",
+   "pinyin": "hé lán",
+   "ko": "네덜란드",
+   "en": "the Netherlands"
+  },
+  {
+   "zh": "资讯",
+   "pinyin": "zī xùn",
+   "ko": "정보·뉴스",
+   "en": "information · news"
+  },
+  {
+   "zh": "辖",
+   "pinyin": "xiá",
+   "ko": "관할하다",
+   "en": "have jurisdiction over"
+  },
+  {
+   "zh": "运作",
+   "pinyin": "yùn zuò",
+   "ko": "운영되다·돌아가다",
+   "en": "operate · function"
+  },
+  {
+   "zh": "进攻",
+   "pinyin": "jìn gōng",
+   "ko": "진격하다·공격하다",
+   "en": "attack · go on the offensive"
+  },
+  {
+   "zh": "透过",
+   "pinyin": "tòu guò",
+   "ko": "~을 통하여·뚫고 나오다",
+   "en": "through · pass through"
+  },
+  {
+   "zh": "一级",
+   "pinyin": "yī jí",
+   "ko": "1급·한 등급",
+   "en": "first grade · one level"
+  },
+  {
+   "zh": "一面",
+   "pinyin": "yī miàn",
+   "ko": "한 면·한편으로 ~하면서",
+   "en": "one side · while"
+  },
+  {
+   "zh": "产量",
+   "pinyin": "chǎn liàng",
+   "ko": "생산량",
+   "en": "output · yield"
+  },
+  {
+   "zh": "其他人",
+   "pinyin": "qí tā rén",
+   "ko": "다른 사람들",
+   "en": "other people"
+  },
+  {
+   "zh": "圣",
+   "pinyin": "shèng",
+   "ko": "성스럽다·성인",
+   "en": "holy · saint"
+  },
+  {
+   "zh": "成都",
+   "pinyin": "chéng dū",
+   "ko": "청두",
+   "en": "Chengdu"
+  },
+  {
+   "zh": "本质",
+   "pinyin": "běn zhì",
+   "ko": "본질",
+   "en": "essence · nature"
+  },
+  {
+   "zh": "条约",
+   "pinyin": "tiáo yuē",
+   "ko": "조약",
+   "en": "treaty"
+  },
+  {
+   "zh": "欲",
+   "pinyin": "yù",
+   "ko": "욕망·~하고자 하다 (글말)",
+   "en": "desire · wish to (written)"
+  },
+  {
+   "zh": "看过",
+   "pinyin": "kàn guo",
+   "ko": "본 적 있다",
+   "en": "have seen"
+  },
+  {
+   "zh": "罗马",
+   "pinyin": "luó mǎ",
+   "ko": "로마",
+   "en": "Rome"
+  },
+  {
+   "zh": "逮捕",
+   "pinyin": "dài bǔ",
+   "ko": "체포하다",
+   "en": "arrest"
+  },
+  {
+   "zh": "万人",
+   "pinyin": "wàn rén",
+   "ko": "만 명",
+   "en": "ten thousand people"
+  },
+  {
+   "zh": "仪式",
+   "pinyin": "yí shì",
+   "ko": "의식·예식",
+   "en": "ceremony"
+  },
+  {
+   "zh": "共和国",
+   "pinyin": "gòng hé guó",
+   "ko": "공화국",
+   "en": "republic"
+  },
+  {
+   "zh": "厕所",
+   "pinyin": "cè suǒ",
+   "ko": "화장실",
+   "en": "toilet · restroom"
+  },
+  {
+   "zh": "手中",
+   "pinyin": "shǒu zhōng",
+   "ko": "손안·수중",
+   "en": "in one's hands"
+  },
+  {
+   "zh": "智慧",
+   "pinyin": "zhì huì",
+   "ko": "지혜",
+   "en": "wisdom"
+  },
+  {
+   "zh": "消灭",
+   "pinyin": "xiāo miè",
+   "ko": "없애다·소멸하다",
+   "en": "wipe out · eliminate"
+  },
+  {
+   "zh": "湖南",
+   "pinyin": "hú nán",
+   "ko": "후난성",
+   "en": "Hunan Province"
+  },
+  {
+   "zh": "犯",
+   "pinyin": "fàn",
+   "ko": "(죄·잘못을) 저지르다",
+   "en": "commit (a crime, an error)"
+  },
+  {
+   "zh": "重建",
+   "pinyin": "chóng jiàn",
+   "ko": "재건하다",
+   "en": "rebuild"
+  },
+  {
+   "zh": "领土",
+   "pinyin": "lǐng tǔ",
+   "ko": "영토",
+   "en": "territory"
+  },
+  {
+   "zh": "你好",
+   "pinyin": "nǐ hǎo",
+   "ko": "안녕하세요·안녕",
+   "en": "hello"
+  },
+  {
+   "zh": "候选人",
+   "pinyin": "hòu xuǎn rén",
+   "ko": "후보자",
+   "en": "candidate"
+  },
+  {
+   "zh": "做好",
+   "pinyin": "zuò hǎo",
+   "ko": "잘 해내다·다 해 놓다",
+   "en": "do well · finish doing"
+  },
+  {
+   "zh": "决策",
+   "pinyin": "jué cè",
+   "ko": "결정하다·정책 결정",
+   "en": "make decisions · decision-making"
+  },
+  {
+   "zh": "创建",
+   "pinyin": "chuàng jiàn",
+   "ko": "세우다·새로 만들다",
+   "en": "found · create"
+  },
+  {
+   "zh": "受害者",
+   "pinyin": "shòu hài zhě",
+   "ko": "피해자",
+   "en": "victim"
+  },
+  {
+   "zh": "平衡",
+   "pinyin": "píng héng",
+   "ko": "균형·균형이 맞다",
+   "en": "balance · balanced"
+  },
+  {
+   "zh": "很少",
+   "pinyin": "hěn shǎo",
+   "ko": "매우 적다·좀처럼 ~하지 않다",
+   "en": "very few · seldom"
+  },
+  {
+   "zh": "撤销",
+   "pinyin": "chè xiāo",
+   "ko": "취소하다·철회하다",
+   "en": "revoke · undo"
+  },
+  {
+   "zh": "欧",
+   "pinyin": "ōu",
+   "ko": "유럽 (줄임말)",
+   "en": "Europe (short form)"
+  },
+  {
+   "zh": "混乱",
+   "pinyin": "hùn luàn",
+   "ko": "혼란하다·혼란",
+   "en": "chaotic · confusion"
+  },
+  {
+   "zh": "祖国",
+   "pinyin": "zǔ guó",
+   "ko": "조국",
+   "en": "homeland"
+  },
+  {
+   "zh": "腐败",
+   "pinyin": "fǔ bài",
+   "ko": "부패하다·썩다",
+   "en": "corrupt · rot"
+  },
+  {
+   "zh": "认证",
+   "pinyin": "rèn zhèng",
+   "ko": "인증하다·인증",
+   "en": "certify · certification"
+  },
+  {
+   "zh": "通讯",
+   "pinyin": "tōng xùn",
+   "ko": "통신·뉴스 기사",
+   "en": "communication · news report"
+  },
+  {
+   "zh": "一个月",
+   "pinyin": "yī ge yuè",
+   "ko": "한 달",
+   "en": "one month"
+  },
+  {
+   "zh": "一块",
+   "pinyin": "yī kuài",
+   "ko": "한 조각·1위안·함께",
+   "en": "one piece · one yuan · together"
+  },
+  {
+   "zh": "上传",
+   "pinyin": "shàng chuán",
+   "ko": "업로드하다",
+   "en": "upload"
+  },
+  {
+   "zh": "与",
+   "pinyin": "yǔ",
+   "ko": "~와·~에게 (글말)",
+   "en": "and · with (written)"
+  },
+  {
+   "zh": "于",
+   "pinyin": "yú",
+   "ko": "~에·~에서 (글말)",
+   "en": "in · at (written)"
+  },
+  {
+   "zh": "及",
+   "pinyin": "jí",
+   "ko": "및·~와 (글말)",
+   "en": "and (written)"
+  },
+  {
+   "zh": "则",
+   "pinyin": "zé",
+   "ko": "그러면·오히려 (글말)",
+   "en": "then · however (written)"
+  },
+  {
+   "zh": "即",
+   "pinyin": "jí",
+   "ko": "즉·바로 (글말)",
+   "en": "namely · that is (written)"
+  },
+  {
+   "zh": "另",
+   "pinyin": "lìng",
+   "ko": "다른·따로",
+   "en": "another · separately"
+  },
+  {
+   "zh": "便",
+   "pinyin": "biàn",
+   "ko": "곧·바로 (글말)",
+   "en": "then · right away (written)"
+  },
+  {
+   "zh": "达",
+   "pinyin": "dá",
+   "ko": "(수량·목표에) 이르다",
+   "en": "reach · amount to"
+  },
+  {
+   "zh": "玩",
+   "pinyin": "wán",
+   "ko": "놀다",
+   "en": "play · have fun"
+  },
+  {
+   "zh": "作",
+   "pinyin": "zuò",
+   "ko": "하다·만들다·작품",
+   "en": "do · make · work"
+  },
+  {
+   "zh": "未",
+   "pinyin": "wèi",
+   "ko": "아직 ~않다 (글말)",
+   "en": "not yet (written)"
+  },
+  {
+   "zh": "制",
+   "pinyin": "zhì",
+   "ko": "만들다·제도",
+   "en": "make · system"
+  },
+  {
+   "zh": "军",
+   "pinyin": "jūn",
+   "ko": "군대",
+   "en": "army · military"
+  },
+  {
+   "zh": "同",
+   "pinyin": "tóng",
+   "ko": "같다·~와 함께",
+   "en": "same · together with"
+  },
+  {
+   "zh": "据",
+   "pinyin": "jù",
+   "ko": "~에 따르면",
+   "en": "according to"
+  },
+  {
+   "zh": "均",
+   "pinyin": "jūn",
+   "ko": "모두·고르다 (글말)",
+   "en": "all · even (written)"
+  },
+  {
+   "zh": "原",
+   "pinyin": "yuán",
+   "ko": "원래의",
+   "en": "original"
+  },
+  {
+   "zh": "哦",
+   "pinyin": "ò",
+   "ko": "아!·오! (깨달음)",
+   "en": "oh · I see"
+  },
+  {
+   "zh": "且",
+   "pinyin": "qiě",
+   "ko": "게다가·잠시 (글말)",
+   "en": "moreover · for now (written)"
+  },
+  {
+   "zh": "相",
+   "pinyin": "xiāng",
+   "ko": "서로",
+   "en": "mutually · each other"
+  },
+  {
+   "zh": "主",
+   "pinyin": "zhǔ",
+   "ko": "주인·주된",
+   "en": "master · main"
+  },
+  {
+   "zh": "嘛",
+   "pinyin": "ma",
+   "ko": "~잖아 (당연하다는 말투)",
+   "en": "(particle) obviously, you know"
+  },
+  {
+   "zh": "设",
+   "pinyin": "shè",
+   "ko": "세우다·설치하다",
+   "en": "set up"
+  },
+  {
+   "zh": "权",
+   "pinyin": "quán",
+   "ko": "권리·권력",
+   "en": "right · power"
+  },
+  {
+   "zh": "入",
+   "pinyin": "rù",
+   "ko": "들어가다",
+   "en": "enter"
+  },
+  {
+   "zh": "德",
+   "pinyin": "dé",
+   "ko": "도덕·독일(줄임말)",
+   "en": "virtue · Germany (short form)"
+  },
+  {
+   "zh": "机",
+   "pinyin": "jī",
+   "ko": "기계·비행기(줄임말)",
+   "en": "machine · plane (short form)"
+  },
+  {
+   "zh": "集",
+   "pinyin": "jí",
+   "ko": "모으다·(드라마) 회",
+   "en": "gather · episode"
+  },
+  {
+   "zh": "特",
+   "pinyin": "tè",
+   "ko": "특별히·특별한",
+   "en": "specially · special"
+  },
+  {
+   "zh": "亚",
+   "pinyin": "yà",
+   "ko": "아시아 (줄임말)·버금가다",
+   "en": "Asia (short form) · second to"
+  },
+  {
+   "zh": "体",
+   "pinyin": "tǐ",
+   "ko": "몸·형체",
+   "en": "body · form"
+  },
+  {
+   "zh": "著",
+   "pinyin": "zhù",
+   "ko": "짓다·저서",
+   "en": "write (a book) · written work"
+  },
+  {
+   "zh": "文",
+   "pinyin": "wén",
+   "ko": "글·문장",
+   "en": "writing · text"
+  },
+  {
+   "zh": "语",
+   "pinyin": "yǔ",
+   "ko": "말·언어",
+   "en": "language · speech"
+  },
+  {
+   "zh": "史",
+   "pinyin": "shǐ",
+   "ko": "역사",
+   "en": "history"
+  },
+  {
+   "zh": "尽",
+   "pinyin": "jìn",
+   "ko": "다하다·모두 쓰다",
+   "en": "use up · to the utmost"
+  },
+  {
+   "zh": "师",
+   "pinyin": "shī",
+   "ko": "스승·(어떤 일의) 전문가",
+   "en": "teacher · master"
+  },
+  {
+   "zh": "案",
+   "pinyin": "àn",
+   "ko": "사건·안건",
+   "en": "case · proposal"
+  },
+  {
+   "zh": "除",
+   "pinyin": "chú",
+   "ko": "~을 제외하고·없애다",
+   "en": "except · remove"
+  },
+  {
+   "zh": "尔",
+   "pinyin": "ěr",
+   "ko": "너·그대 (옛말)",
+   "en": "you (old)"
+  },
+  {
+   "zh": "李",
+   "pinyin": "lǐ",
+   "ko": "리 (성씨)·자두",
+   "en": "Li (surname) · plum"
+  },
+  {
+   "zh": "格",
+   "pinyin": "gé",
+   "ko": "칸·격식",
+   "en": "grid square · standard"
+  },
+  {
+   "zh": "言",
+   "pinyin": "yán",
+   "ko": "말·말하다 (글말)",
+   "en": "speech · say (written)"
+  },
+  {
+   "zh": "阿",
+   "pinyin": "ā",
+   "ko": "(이름·친척 부르는 말 앞) 아~",
+   "en": "(prefix before names and kinship terms)"
+  },
+  {
+   "zh": "产",
+   "pinyin": "chǎn",
+   "ko": "낳다·생산하다",
+   "en": "give birth to · produce"
+  },
+  {
+   "zh": "论",
+   "pinyin": "lùn",
+   "ko": "논하다·~론",
+   "en": "discuss · theory"
+  },
+  {
+   "zh": "超",
+   "pinyin": "chāo",
+   "ko": "초과하다·뛰어넘다",
+   "en": "exceed · super-"
+  },
+  {
+   "zh": "战",
+   "pinyin": "zhàn",
+   "ko": "싸우다·전쟁",
+   "en": "fight · war"
+  },
+  {
+   "zh": "操",
+   "pinyin": "cāo",
+   "ko": "다루다·체조",
+   "en": "handle · exercise drill"
+  },
+  {
+   "zh": "复",
+   "pinyin": "fù",
+   "ko": "다시·답하다·겹치다",
+   "en": "again · reply · compound"
+  },
+  {
+   "zh": "注",
+   "pinyin": "zhù",
+   "ko": "주석·붓다",
+   "en": "note · pour"
+  },
+  {
+   "zh": "清",
+   "pinyin": "qīng",
+   "ko": "맑다·분명하다",
+   "en": "clear"
+  },
+  {
+   "zh": "故",
+   "pinyin": "gù",
+   "ko": "그러므로·일부러 (글말)",
+   "en": "therefore · on purpose (written)"
+  },
+  {
+   "zh": "供",
+   "pinyin": "gōng",
+   "ko": "공급하다·제공하다",
+   "en": "supply · provide"
+  },
+  {
+   "zh": "馆",
+   "pinyin": "guǎn",
+   "ko": "(여관·식당·공공시설) 관",
+   "en": "(building for lodging, food or culture)"
+  },
+  {
+   "zh": "实",
+   "pinyin": "shí",
+   "ko": "실제의·속이 차다",
+   "en": "real · solid"
+  },
+  {
+   "zh": "义",
+   "pinyin": "yì",
+   "ko": "정의·의리·뜻",
+   "en": "justice · loyalty · meaning"
+  },
+  {
+   "zh": "率",
+   "pinyin": "lǜ",
+   "ko": "비율·~율",
+   "en": "rate · ratio"
+  },
+  {
+   "zh": "视",
+   "pinyin": "shì",
+   "ko": "보다·여기다",
+   "en": "look at · regard"
+  },
+  {
+   "zh": "象",
+   "pinyin": "xiàng",
+   "ko": "코끼리·모양",
+   "en": "elephant · appearance"
+  },
+  {
+   "zh": "府",
+   "pinyin": "fǔ",
+   "ko": "관청·저택",
+   "en": "government office · mansion"
+  },
+  {
+   "zh": "物",
+   "pinyin": "wù",
+   "ko": "물건·사물",
+   "en": "thing · object"
+  },
+  {
+   "zh": "林",
+   "pinyin": "lín",
+   "ko": "숲·린 (성씨)",
+   "en": "woods · Lin (surname)"
+  },
+  {
+   "zh": "英",
+   "pinyin": "yīng",
+   "ko": "영국 (줄임말)·뛰어난 사람",
+   "en": "Britain (short form) · outstanding person"
+  },
+  {
+   "zh": "业",
+   "pinyin": "yè",
+   "ko": "업종·일",
+   "en": "trade · business"
+  },
+  {
+   "zh": "感",
+   "pinyin": "gǎn",
+   "ko": "느끼다·느낌",
+   "en": "feel · sense"
+  },
+  {
+   "zh": "命",
+   "pinyin": "mìng",
+   "ko": "목숨·운명",
+   "en": "life · fate"
+  },
+  {
+   "zh": "房",
+   "pinyin": "fáng",
+   "ko": "집·방",
+   "en": "house · room"
+  },
+  {
+   "zh": "具",
+   "pinyin": "jù",
+   "ko": "도구·갖추다",
+   "en": "tool · possess"
+  },
+  {
+   "zh": "基",
+   "pinyin": "jī",
+   "ko": "기초·바탕",
+   "en": "base · foundation"
+  },
+  {
+   "zh": "器",
+   "pinyin": "qì",
+   "ko": "기구·그릇",
+   "en": "device · vessel"
+  },
+  {
+   "zh": "款",
+   "pinyin": "kuǎn",
+   "ko": "돈·(양사) 모델·종류",
+   "en": "sum of money · (measure) model, style"
+  },
+  {
+   "zh": "身",
+   "pinyin": "shēn",
+   "ko": "몸",
+   "en": "body"
+  },
+  {
+   "zh": "公",
+   "pinyin": "gōng",
+   "ko": "공공의·수컷",
+   "en": "public · male (animal)"
+  },
+  {
+   "zh": "托",
+   "pinyin": "tuō",
+   "ko": "받치다·맡기다",
+   "en": "hold up · entrust"
+  },
+  {
+   "zh": "哈",
+   "pinyin": "hā",
+   "ko": "하! (웃음소리)",
+   "en": "ha (laughter)"
+  },
+  {
+   "zh": "虽",
+   "pinyin": "suī",
+   "ko": "비록 ~하지만 (글말)",
+   "en": "although (written)"
+  },
+  {
+   "zh": "利",
+   "pinyin": "lì",
+   "ko": "이익·이롭다",
+   "en": "benefit · profit"
+  },
+  {
+   "zh": "华",
+   "pinyin": "huá",
+   "ko": "중국 (줄임말)·화려하다",
+   "en": "China (short form) · splendid"
+  },
+  {
+   "zh": "巴",
+   "pinyin": "bā",
+   "ko": "(소리를 옮기는 글자) 바",
+   "en": "(used for the sound \"ba\")"
+  },
+  {
+   "zh": "族",
+   "pinyin": "zú",
+   "ko": "민족·무리",
+   "en": "ethnic group · clan"
+  },
+  {
+   "zh": "星",
+   "pinyin": "xīng",
+   "ko": "별",
+   "en": "star"
+  },
+  {
+   "zh": "负",
+   "pinyin": "fù",
+   "ko": "(책임을) 지다·패하다",
+   "en": "bear (responsibility) · lose"
+  },
+  {
+   "zh": "依",
+   "pinyin": "yī",
+   "ko": "~에 따라·기대다",
+   "en": "according to · rely on"
+  },
+  {
+   "zh": "目",
+   "pinyin": "mù",
+   "ko": "눈·항목",
+   "en": "eye · item"
+  },
+  {
+   "zh": "质",
+   "pinyin": "zhì",
+   "ko": "성질·품질",
+   "en": "nature · quality"
+  },
+  {
+   "zh": "须",
+   "pinyin": "xū",
+   "ko": "반드시 ~해야 한다 (글말)",
+   "en": "must (written)"
   }
  ]
 }

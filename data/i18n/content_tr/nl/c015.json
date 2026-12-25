@@ -1,4 +1,7 @@
 {
+"퇴직하다·은퇴하다": "met pensioen gaan",
+"개념": "begrip · concept",
+"창작하다": "creëren · schrijven (een werk)",
 "듣자 하니·~라고 한다": "naar verluidt · men zegt dat",
 "자신·자체": "zichzelf · op zich",
 "온종일": "de hele dag",
@@ -324,7 +327,7 @@
 "~전에 (시간)": "voor (tijd)",
 "~할 수 없다": "niet kunnen · geen manier om",
 "~에 대하여 (전치사)": "met betrekking tot (voorzetsel)",
-"거처하다·곳": "plaats · locatie",
+"곳·부서": "plek · afdeling",
 "정부": "regering",
 "일찍이·이전에 (부사)": "ooit · vroeger (bijwoord)",
 "체계·시스템": "systeem",
@@ -345,8 +348,5 @@
 "보아하니·~인 듯하다": "het lijkt erop dat · zo te zien",
 "심각하다": "ernstig",
 "포함하다": "omvatten · bevatten",
-"법률": "wet · recht",
-"(양사) 항목·가지": "(maatwoord) punt · onderdeel",
-"밑·바닥·끝": "bodem · basis · einde",
-"~중 하나": "een van"
+"법률": "wet · recht"
 }

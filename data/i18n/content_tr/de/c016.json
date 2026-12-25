@@ -1,4 +1,7 @@
 {
+"(양사) 항목·가지": "(Zähleinheitswort) Posten · Punkt",
+"밑·바닥·끝": "Boden · Grund · Ende",
+"~중 하나": "einer von",
 "항목·프로젝트": "Projekt · Posten",
 "혼자인·홀수의": "einzeln · ungerade",
 "아니다·비~(부정 접두어)": "nicht · Nicht- (verneinendes Präfix)",
@@ -65,7 +68,7 @@
 "데이터": "Daten",
 "신청하다": "beantragen",
 "안전하다·평안하다": "sicher · ruhig",
-"가두다·우리": "Kreis · Gehege",
+"동그라미·바퀴": "Kreis · Runde",
 "안정적이다": "stabil",
 "거대하다": "riesig",
 "땅·토지": "Land · Boden",
@@ -77,7 +80,7 @@
 "뽑다·꺼내다": "herausziehen · entnehmen",
 "상상하다": "sich vorstellen",
 "교수": "Professor(in)",
-"매력적이다·끌어당기다": "anziehen · faszinieren",
+"끌어당기다·매료하다": "anziehen · faszinieren",
 "꼭대기·정상": "Spitze · Gipfel",
 "~한 이상 (접속사)": "da ja · wenn schon (Konjunktion)",
 "물건·상품": "Ware · Güter",
@@ -322,7 +325,7 @@
 "시다": "sauer",
 "침묵하다·말이 없다": "schweigen · verstummen",
 "독특하다": "einzigartig",
-"부러지다·꺾다": "brechen · falten",
+"꺾다·접다": "abbrechen · falten",
 "벗어나다·떨쳐내다": "sich befreien von · abschütteln",
 "부부·배우자": "Ehepaar · Eheleute",
 "재산·부": "Reichtum · Vermögen",
@@ -345,8 +348,5 @@
 "이기다·극복하다": "besiegen · überwinden",
 "지나치다·과분하다": "übertrieben · zu weit gehend",
 "빽빽하다·비밀스럽다": "dicht · geheim",
-"오히려·도리어": "im Gegenteil · stattdessen",
-"거리·길": "Straße",
-"훈련하다·양성하다": "schulen · ausbilden",
-"혼자·홀로": "allein"
+"오히려·도리어": "im Gegenteil · stattdessen"
 }

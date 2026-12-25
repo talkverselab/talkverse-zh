@@ -1,4 +1,7 @@
 {
+"(양사) 항목·가지": "(penjodoh bilangan) perkara · jenis",
+"밑·바닥·끝": "dasar · bawah · hujung",
+"~중 하나": "salah satu daripada",
 "항목·프로젝트": "projek · perkara",
 "혼자인·홀수의": "tunggal · ganjil",
 "아니다·비~(부정 접두어)": "bukan · bukan-(awalan penafian)",
@@ -65,7 +68,7 @@
 "데이터": "data",
 "신청하다": "memohon",
 "안전하다·평안하다": "selamat · aman",
-"가두다·우리": "bulatan · kandang",
+"동그라미·바퀴": "bulatan · pusingan",
 "안정적이다": "stabil · mantap",
 "거대하다": "amat besar · gergasi",
 "땅·토지": "tanah",
@@ -77,7 +80,7 @@
 "뽑다·꺼내다": "menarik · mengeluarkan",
 "상상하다": "membayangkan",
 "교수": "profesor",
-"매력적이다·끌어당기다": "menarik · memikat",
+"끌어당기다·매료하다": "menarik · memikat",
 "꼭대기·정상": "puncak · atas",
 "~한 이상 (접속사)": "oleh sebab · memandangkan",
 "물건·상품": "barangan",
@@ -322,7 +325,7 @@
 "시다": "masam",
 "침묵하다·말이 없다": "berdiam diri",
 "독특하다": "unik",
-"부러지다·꺾다": "patah · mematahkan",
+"꺾다·접다": "mematahkan · melipat",
 "벗어나다·떨쳐내다": "melepaskan diri · membebaskan diri",
 "부부·배우자": "suami isteri · pasangan",
 "재산·부": "kekayaan",
@@ -345,8 +348,5 @@
 "이기다·극복하다": "mengalahkan · mengatasi",
 "지나치다·과분하다": "keterlaluan",
 "빽빽하다·비밀스럽다": "padat · rahsia",
-"오히려·도리어": "sebaliknya · malah",
-"거리·길": "jalan · jalan raya",
-"훈련하다·양성하다": "melatih · melatih (kakitangan)",
-"혼자·홀로": "bersendirian"
+"오히려·도리어": "sebaliknya · malah"
 }
