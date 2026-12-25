@@ -16,7 +16,7 @@
  "scene": "학습자가 배달 요청 메모를 잘못 써서 기사님이 확인 메시지를 보낸다.",
  "speakers": {
   "A": "{name}",
-  "B": "外卖小哥"
+  "B": "阿强"
  },
  "learner_gender": "F",
  "register": "chat",

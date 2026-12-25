@@ -26,6 +26,7 @@ HAN = re.compile(r'[一-鿿]')
 NUM = set('〇零一二三四五六七八九十两百千万亿几半0123456789')
 SKIP_POS = {'x', 'w', 'u', 'uj', 'ul', 'ud', 'uz', 'uv', 'ug', 'y', 'e', 'o', 'c', 'p', 'nr', 'eng'}
 SKIP_SURF = {'的', '了', '着', '过', '吗', '吧', '呢', '啊', '呀', '哦', '嗯', '哈', '哎', '诶', '嘛', '啦', '喔', '欸', '呃', '唉', '哇'}
+WHOLE = {'大叔', '水饺', '声调', '山顶'}  # 단어장에 없어도 글자로 쪼개지 않는 낱말(쪼개면 다른 뜻 칩이 된다)
 PRON1 = set('我你他她它您咱俺')  # 한 글자 대명사는 뺀다(谁·这·那 같은 지시·의문은 남김)
 
 
@@ -83,7 +84,10 @@ def lemmas_of(text, names, db):
         w, pos = tok.word, tok.flag
         if w in names or not keep(w, pos):
             continue
-        if w in db:
+        if w == '只' and re.search('[“、]只[”…、]', text):  # 양사로 든 只(tv_07) — 부사 zhǐ 가 아니라 zhī
+            out.append([w, w, 'zhī'])
+            continue
+        if w in db or w in WHOLE:
             out.append([w, w, rd(w)])
             continue
         if pos == 'm':  # 수사+양사(一张) → 양사(张)만 기본형으로
@@ -109,6 +113,8 @@ def lemmas_of(text, names, db):
 def main(argv):
     files = argv or sorted(glob.glob(str(ROOT / 'assets/data/dialogues/R*/*/*.json')))
     db = load_db()
+    for w in WHOLE:
+        jieba.add_word(w)
     miss, ex, tot, hit, changed = Counter(), {}, 0, 0, 0
     for f in files:
         d = json.load(open(f, encoding='utf-8'))

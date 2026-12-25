@@ -16,7 +16,7 @@
  "scene": "식당에서 처음 주문. “안 맵게”를 말하려다 정반대가 된다.",
  "speakers": {
   "A": "{name}",
-  "B": "服务员"
+  "B": "小军"
  },
  "learner_gender": "M",
  "register": "polite",

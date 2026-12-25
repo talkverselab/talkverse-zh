@@ -12,7 +12,7 @@
  "goal": "多少钱, 말할 때는 块·쓸 때는 元, 三块五, 找钱",
  "speakers": {
   "A": "{name}",
-  "B": "老板"
+  "B": "国强"
  },
  "learner_gender": "M",
  "register": "polite",
@@ -61,6 +61,11 @@
    "en": "Excuse me, how much is the jianbing?",
    "emotion": "neutral",
    "lemmas": [
+    [
+     "老板",
+     "老板",
+     "lǎo bǎn"
+    ],
     [
      "煎饼",
      "煎饼",

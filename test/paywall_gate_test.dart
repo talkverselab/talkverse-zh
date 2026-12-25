@@ -28,7 +28,10 @@ void main() {
     ];
     int open(String r) => eps.where((d) => d.region == r && Entitlement.dialogueFree(d)).length;
     int all(String r) => eps.where((d) => d.region == r).length;
-    expect(open('R1'), inInclusiveRange(all('R1') ~/ 2, all('R1') ~/ 2 + 4));
+    // 필수 회화(series 묶음)는 전부 무료 — 절반 셈에서 뺀다
+    expect(eps.where((d) => d.series != null).every(Entitlement.dialogueFree), isTrue);
+    final l1 = eps.where((d) => d.region == 'R1' && d.series == null).toList(), l1Open = l1.where(Entitlement.dialogueFree).length;
+    expect(l1Open, inInclusiveRange(l1.length ~/ 2, l1.length ~/ 2 + 4));
     expect([open('R2'), open('R3'), open('R4')], [5, 5, 5]);
     expect(all('R4'), greaterThan(5));
     expect([Entitlement.stepFree(2), Entitlement.stepFree(3)], [true, false]);

@@ -11,6 +11,8 @@
 """
 import json
 import re
+import subprocess
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -99,6 +101,7 @@ def main():
         n += 1
         (cd / f'c{n:03d}.json').write_text(json.dumps(rows_all[i:i + CHUNK], ensure_ascii=False, indent=0) + '\n', encoding='utf-8')
     print(f'모두 {len(rows_all)}문장 · {sum(len(r["ko"]) for r in rows_all):,}글자 · 묶음 {n}개')
+    subprocess.run([sys.executable, str(ROOT / 'tools/i18n/content_rebucket.py')], check=True)   # 묶음 경계가 밀려도 있는 번역을 다시 옮기지 않게
 
 
 if __name__ == '__main__':

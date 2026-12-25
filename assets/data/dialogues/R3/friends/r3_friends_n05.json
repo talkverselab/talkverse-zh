@@ -9,7 +9,7 @@
  "scene": "길에서 할아버지가 공원 가는 길을 묻는데, 길치인 학습자가 지도를 거꾸로 보고 알려 주고 만다.",
  "speakers": {
   "A": "{name}",
-  "B": "老大爷"
+  "B": "德福"
  },
  "learner_gender": "F",
  "register": "polite",

@@ -16,7 +16,7 @@
  "scene": "택시에 탄 학습자가 휴대폰 화면을 보여 주며 목적지를 말하는데, 화면에 뜬 건 지도가 아니었다.",
  "speakers": {
   "A": "{name}",
-  "B": "司机"
+  "B": "建军"
  },
  "learner_gender": "M",
  "register": "casual",

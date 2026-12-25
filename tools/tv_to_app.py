@@ -6,12 +6,12 @@
 import glob, json, re, sys
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
-EMOJI = {'tv_01': '🔢', 'tv_02': '⏰', 'tv_03': '📅', 'tv_04': '💰', 'tv_05': '🏠'}
+EMOJI = {'tv_01': '🔢', 'tv_02': '⏰', 'tv_03': '📅', 'tv_04': '💰', 'tv_05': '🏠', 'tv_06': '🎵', 'tv_07': '📚', 'tv_08': '🍚', 'tv_09': '⛰️', 'tv_10': '🙋'}
 show = '--show' in sys.argv
 for f in sorted(glob.glob(str(ROOT / 'data/newdlg/TV/tv_*.json'))):
     e = json.load(open(f, encoding='utf-8')); p = ROOT / f"assets/data/dialogues/R1/life/{e['id']}.json"
     old = {t['num']: t for t in json.load(open(p, encoding='utf-8'))['turns']} if p.exists() else {}
-    out = {'id': e['id'], 'written_by': 'c', 'free': True, **({} if show else {'draft': True}), 'series': e['series'], 'region': 'R1', 'island': 'life',
+    out = {'id': e['id'], 'written_by': 'c', 'free': True, **({} if show else {'draft': True}), 'series': e['series'], **({'level': e['level']} if e['level'] != 'L1' else {}), 'region': 'R1', 'island': 'life',
            'kind': 'chat' if e['register'] == 'chat' else 'short', 'title': e['title'], 'emoji': EMOJI.get(e['id'], '⭐'), 'scene': e['scene'], 'goal': e['goal'],
            'speakers': e['speakers'], 'learner_gender': 'M', 'register': e['register'], 'twist': len(e['turns']),
            'expressions': [k['zh'] for k in e['keys']], 'key_notes': e['keys'], 'dictation': [], 'variant': 'north',

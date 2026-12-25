@@ -15,7 +15,7 @@
  "scene": "택시. 학습자가 말한 호텔 이름이 이 도시에 세 개나 있다.",
  "speakers": {
   "A": "{name}",
-  "B": "司机"
+  "B": "建军"
  },
  "learner_gender": "M",
  "register": "polite",

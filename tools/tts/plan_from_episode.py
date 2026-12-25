@@ -11,7 +11,11 @@ import json, os, sys
 R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 EMO = set('neutral polite stiff cheerful amused teasing excited surprised shout tsukkomi annoyed sad worried flustered shy gentle'.split())
 NAMES = {'小丽': 'xiaoli', '浩然': 'haoran', '悦': 'yue', '大叔': 'dashu', '房东': 'fangdong', '阿姨': 'ayi', '店员': 'dianyuan', '服务员': 'fuwuyuan',
-         '外卖小哥': 'xiaoge', '小哥': 'xiaoge', '司机': 'siji', '老板': 'laoban', '妈妈': 'mom', '妈': 'mom', '广播': 'announce', '机器': 'robot'}
+         '外卖小哥': 'xiaoge', '小哥': 'xiaoge', '司机': 'siji', '老板': 'laoban', '妈妈': 'mom', '妈': 'mom', '广播': 'announce', '机器': 'robot',
+         # 2026-12-25 조연 이름 — 역할 이름표를 사람 이름으로 바꾸며 목소리는 그대로 이어 준다
+         '桂芳': 'ayi', '美华': 'ayi', '淑芬': 'ayi', '玉珍': 'ayi', '秀兰': 'fangdong', '晓燕': 'dianyuan', '丽娜': 'dianyuan', '小芳': 'dianyuan', '小琴': 'woman_y',
+         '阿强': 'xiaoge', '小军': 'fuwuyuan', '小何': 'fuwuyuan', '建国': 'dashu', '志刚': 'dashu', '永强': 'dashu', '德明': 'dashu', '国华': 'dashu', '建军': 'siji',
+         '小杨': 'laoban', '永红': 'laoban', '国强': 'laoban', '志明': 'laoban', '德福': 'man_o', '桂英': 'woman_m', '晓晨': 'man_m', '志豪': 'man_y', '小周': 'woman_y', '小陈': 'woman_y'}
 
 def build(path):
     """편 JSON 경로 → (계획 dict, 문제 목록). 문제가 있으면 계획은 None."""

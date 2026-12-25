@@ -15,7 +15,7 @@
  "scene": "마트 셀프 계산대. 기계가 자꾸 삑 소리를 내고, 점원이 다가온다.",
  "speakers": {
   "A": "{name}",
-  "B": "店员"
+  "B": "晓燕"
  },
  "learner_gender": "F",
  "register": "polite",

@@ -9,7 +9,7 @@ SERIES = '토크버스 필수 회화'
 EP = [
  dict(id='tv_01', title='숫자 외우기 필수 다이얼로그 · 번호 좀 주세요', scene='카페 계산대. 손님들이 직원 小雨에게 전화번호를 묻는다.', register='polite',
   goal='숫자 一~十, 두 잔은 两杯, 전화번호의 1은 幺(yāo)',
-  speakers={'A': '{name}', 'B': '小雨', 'C': '顾客1', 'D': '顾客2'},
+  speakers={'A': '{name}', 'B': '小雨', 'C': '志豪', 'D': '小周'},
   keys=[('幺', 'yāo', '(번호를 읽을 때) 1', '전화번호·방 번호에서 一 대신'), ('两杯', 'liǎng bēi', '두 잔', '개수를 셀 때 2는 二이 아니라 两'), ('手机号', 'shǒujī hào', '휴대폰 번호', '번호를 묻거나 알려 줄 때')],
   lines='''C|一杯美式。还有，能给我你的手机号吗？|Yì bēi měishì. Hái yǒu, néng gěi wǒ nǐ de shǒujī hào ma?|아메리카노 한 잔요. 그리고 휴대폰 번호 좀 줄 수 있어요?|One americano. Also, could I get your phone number?|teasing
 B|可以啊，幺幺零。下一位！|Kěyǐ a, yāo yāo líng. Xià yí wèi!|그럼요, 110이에요. 다음 분!|Sure, it's 110. Next!|teasing
@@ -64,7 +64,7 @@ A|对，星期天。可是为什么是星期五？你喜欢他吧？|Duì, xīng
 B|嗯。星期五见了，星期六、星期天还可以再见啊。|Ǹg. Xīngqīwǔ jiàn le, xīngqīliù, xīngqītiān hái kěyǐ zài jiàn a.|응. 금요일에 만나면 토요일, 일요일에도 또 만날 수 있잖아.|Yeah. If we meet on Friday, we can meet again on Saturday and Sunday.|shy'''),
  dict(id='tv_04', title='돈 세기 필수 다이얼로그 · 십 달러요?', scene='길거리 노점. 중국 돈이 낯선 학습자와 사장님.', register='polite',
   goal='多少钱, 말할 때는 块·쓸 때는 元, 三块五, 找钱',
-  speakers={'A': '{name}', 'B': '老板'},
+  speakers={'A': '{name}', 'B': '国强'},
   keys=[('多少钱', 'duōshao qián', '얼마예요', '값을 물을 때'), ('块', 'kuài', '위안(입말)', '말할 때는 块, 쓸 때는 元'), ('三块五', 'sān kuài wǔ', '3.5위안', '끝의 五는 5마오(0.5위안)'), ('找你八十', 'zhǎo nǐ bāshí', '80위안 거슬러 드려요', '거스름돈을 줄 때')],
   lines='''A|老板，煎饼多少钱？|Lǎobǎn, jiānbing duōshao qián?|사장님, 젠빙 얼마예요?|Excuse me, how much is the jianbing?|neutral
 B|十块。|Shí kuài.|10콰이요.|Ten kuai.|neutral
@@ -82,9 +82,9 @@ A|二十块……贵吗？|Èrshí kuài… guì ma?|20콰이… 비싼 거예�
 B|嗯……差不多三美元。|Ǹg… chàbuduō sān měiyuán.|음… 3달러쯤이요.|Hmm… about three dollars.|neutral
 A|三美元！真便宜！给你一百块。|Sān měiyuán! Zhēn piányi! Gěi nǐ yìbǎi kuài.|3달러! 진짜 싸네요! 100콰이 여기요.|Three dollars! So cheap! Here's a hundred.|cheerful
 B|好，找你八十。……你一个人吃十串？|Hǎo, zhǎo nǐ bāshí. …Nǐ yí ge rén chī shí chuàn?|네, 80콰이 거슬러 드려요. …열 개를 혼자 다 먹어요?|Okay, eighty back. …You're eating ten by yourself?|surprised'''),
- dict(id='tv_05', title='큰 숫자 필수 다이얼로그 · 천만요?', scene='부동산 중개소. 방을 구하러 온 학습자와 중개인.', register='polite',
+ dict(id='tv_05', level='L2', title='큰 숫자 필수 다이얼로그 · 천만요?', scene='부동산 중개소. 방을 구하러 온 학습자와 중개인.', register='polite',
   goal='千·万·十万·百万·千万·亿, 一万二, 两百',
-  speakers={'A': '{name}', 'B': '中介'},
+  speakers={'A': '{name}', 'B': '小陈'},
   keys=[('一万二', 'yíwàn èr', '1만 2천', '万 뒤의 二는 2천'), ('一千万', 'yìqiān wàn', '천만', '큰 숫자는 万 단위로 끊는다'), ('亿', 'yì', '억', '千万 다음 자리'), ('押一付三', 'yā yī fù sān', '보증금 한 달 + 석 달 치 선불', '중국에서 방을 빌릴 때 흔한 조건')],
   lines='''A|你好，我想租房子。|Nǐ hǎo, wǒ xiǎng zū fángzi.|안녕하세요, 방을 구하고 싶어요.|Hello, I'd like to rent a place.|neutral
 B|欢迎。这套怎么样？一个月三千块。|Huānyíng. Zhè tào zěnmeyàng? Yí ge yuè sānqiān kuài.|어서 오세요. 이 집 어때요? 한 달에 3천 콰이예요.|Welcome. How about this one? Three thousand a month.|neutral
@@ -102,7 +102,7 @@ A|那……有没有五十块一晚的房间？|Nà… yǒu méiyǒu wǔshí ku�
 B|有啊。网吧。|Yǒu a. Wǎngbā.|있죠. PC방이요.|Sure. An internet café.|teasing'''),
  dict(id='tv_06', by='claude fable 2026-12-21 (외부 검수 반영, 사용자 확정 전)', title='성조 필수 다이얼로그 · 물만두요, 잠 말고요', scene='만둣집. 학습자가 친구 小美와 주문하는데, 성조가 틀릴 때마다 다른 말이 된다.', register='casual',
   goal='같은 소리도 성조가 다르면 다른 낱말: 水饺/睡觉, 汤/糖, 问/吻, 妈·麻·马·骂',
-  speakers={'A': '{name}', 'B': '小美', 'C': '服务员'},
+  speakers={'A': '{name}', 'B': '小美', 'C': '小芳'},
   keys=[('声调', 'shēngdiào', '성조', '소리의 높낮이. 1성~4성, 틀리면 다른 낱말이 된다'), ('水饺 / 睡觉', 'shuǐjiǎo / shuìjiào', '물만두 / 잠을 자다', '3성·3성과 4성·4성'), ('汤 / 糖', 'tāng / táng', '국 / 설탕', '1성과 2성'), ('问 / 吻', 'wèn / wěn', '묻다 / 입 맞추다', '4성과 3성')],
   lines='''C|欢迎光临！想吃点儿什么？|Huānyíng guānglín! Xiǎng chī diǎnr shénme?|어서 오세요! 뭐 드시겠어요?|Welcome! What would you like to eat?|cheerful
 A|我想睡觉。|Wǒ xiǎng shuìjiào.|저는 자고 싶어요.|I want to sleep.|neutral
@@ -121,7 +121,7 @@ A|啊，对不起！那我可以问你吗？|À, duìbuqǐ! Nà wǒ kěyǐ wèn 
 B|问吧。……其实，说错了也没关系。|Wèn ba. …Qíshí, shuō cuò le yě méi guānxi.|물어봐. …사실, 틀리게 말해도 괜찮아.|Go ahead. …Actually, it's okay if you say it wrong.|shy'''),
  dict(id='tv_07', by='claude fable 2026-12-21 (외부 검수 반영, 사용자 확정 전)', title='양사 필수 다이얼로그 · 친구 한 마리', scene='주말 벼룩시장. 뭐든 个로 세는 학습자를 좌판 주인이 하나하나 고쳐 준다.', register='polite',
   goal='세는 말은 물건마다 다르다: 一本书, 一条裤子, 一张桌子, 一只猫, 사람은 一个人',
-  speakers={'A': '{name}', 'B': '老板'},
+  speakers={'A': '{name}', 'B': '志明'},
   keys=[('本', 'běn', '권', '책·공책을 셀 때: 一本书'), ('条', 'tiáo', '벌·줄기', '길고 가는 것: 一条裤子'), ('张', 'zhāng', '장·개', '넓고 평평한 것: 一张桌子, 一张票'), ('只', 'zhī', '마리', '작은 동물: 一只猫, 一只狗'), ('个', 'gè', '명·개', '사람과 그 밖의 많은 것: 一个人, 一个朋友')],
   lines='''A|老板，我要这个书。|Lǎobǎn, wǒ yào zhège shū.|사장님, 이 책(这个书) 주세요.|Excuse me, I'll take this book ("zhège shū").|neutral
 B|书要说“本”。这本书，一本书。|Shū yào shuō "běn". Zhè běn shū, yì běn shū.|책은 '本'이라고 해야 해요. 这本书, 一本书(책 한 권).|For books you say "běn". Zhè běn shū, yì běn shū (one book).|neutral
@@ -141,7 +141,7 @@ A|没错。我的朋友是一只狗。|Méi cuò. Wǒ de péngyou shì yì zhī 
 B|……狗能拿桌子吗？|…Gǒu néng ná zhuōzi ma?|…개가 탁자를 들 수 있어요?|…Can a dog carry a table?|tsukkomi'''),
  dict(id='tv_08', by='claude fable 2026-12-21 (외부 검수 반영, 사용자 확정 전)', level='L2', title='不와 没 필수 다이얼로그 · 안 먹어요? 아직 못 먹었어요!', scene='친구 小美의 집에 처음 놀러 간 학습자. 小美의 어머니가 이것저것 묻는데, 不와 没를 자꾸 바꿔 말한다.', register='polite',
   goal='不吃(안 먹는다)와 没吃(아직 안 먹었다), 有의 부정은 언제나 没有',
-  speakers={'A': '{name}', 'B': '小美', 'C': '阿姨'},
+  speakers={'A': '{name}', 'B': '小美', 'C': '淑芬'},
   keys=[('不吃', 'bù chī', '안 먹는다', '먹기 싫거나 평소에 안 먹을 때: 我不吃辣'), ('没吃', 'méi chī', '(아직) 안 먹었다', '일어나지 않은 일: 我还没吃'), ('没有', 'méiyǒu', '없다', '有의 부정은 不有가 아니라 没有'), ('对象', 'duìxiàng', '사귀는 사람', '어른들이 자주 묻는 말: 你有对象吗？')],
   lines='''C|来，快坐！你吃饭了吗？|Lái, kuài zuò! Nǐ chī fàn le ma?|자, 어서 앉아! 밥은 먹었니?|Come, sit down! Have you eaten?|cheerful
 A|阿姨好！我不吃。|Āyí hǎo! Wǒ bù chī.|안녕하세요, 아주머니! 저 안 먹어요.|Hello, Auntie! I won't eat.|neutral
@@ -178,7 +178,7 @@ B|不，到山下了。现在开始爬山。|Bù, dào shān xià le. Xiànzài 
 A|……那我回家了。再见！|…Nà wǒ huí jiā le. Zàijiàn!|…그럼 난 집에 갈게. 안녕!|…Then I'm going home. Bye!|flustered'''),
  dict(id='tv_10', by='claude fable 2026-12-21 (외부 검수 반영, 사용자 확정 전)', level='L2', title='호칭 필수 다이얼로그 · 아주머니 아니에요', scene='재래시장. 학습자가 친구 小美와 장을 보며 상인들을 부른다. 채소를 파는 젊은 여자, 달걀을 파는 예순 살 아저씨, 배추를 파는 예순쯤의 아주머니.', register='casual',
   goal='모르는 사람을 부르는 말: 美女·帅哥, 叔叔·阿姨, 그리고 姐',
-  speakers={'A': '{name}', 'B': '小美', 'C': '女老板', 'D': '大叔', 'E': '大姐'},
+  speakers={'A': '{name}', 'B': '小美', 'C': '小琴', 'D': '国华', 'E': '玉珍'},
   keys=[('美女', 'měinǚ', '(젊은 여자를 부르는 말) 저기요', '가게·길에서 여자를 부를 때. 뜻은 미녀'), ('帅哥', 'shuàigē', '(젊은 남자를 부르는 말) 저기요', '가게·길에서 남자를 부를 때. 뜻은 미남'), ('叔叔 / 阿姨', 'shūshu / āyí', '아저씨 / 아주머니', '부모님 또래의 어른을 부를 때'), ('姐', 'jiě', '언니·누나', '나이가 조금 많은 여자를 친근하게 부를 때')],
   lines='''A|阿姨，西红柿多少钱？|Āyí, xīhóngshì duōshao qián?|아주머니, 토마토 얼마예요?|Auntie, how much are the tomatoes?|neutral
 C|阿姨？我才二十五岁！|Āyí? Wǒ cái èrshíwǔ suì!|아주머니요? 저 겨우 스물다섯 살이에요!|Auntie? I'm only twenty-five!|annoyed

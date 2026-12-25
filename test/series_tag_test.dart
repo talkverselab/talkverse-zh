@@ -11,6 +11,8 @@ void main() {
     expect(Dialogue.fromJson(j).series, '토크버스 필수 회화');
     expect(Dialogue.fromJson({...j}..remove('series')).series, isNull);
     expect(Dialogue.fromJson({...j, 'series': '  '}).series, isNull);
+    expect(Dialogue.fromJson(j).level, isNull); // 난이도를 안 적으면 구역(R1)에서
+    expect(Dialogue.fromJson({...j, 'level': 'L2'}).level, 'L2');
     expect(Dialogue.fromJson({...j}..remove('series')).island, 'life'); // 태그를 빼면 「생활」 주제 줄로 내려간다
   });
 }

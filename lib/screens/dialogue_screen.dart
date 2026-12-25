@@ -388,7 +388,7 @@ class _DialogueScreenState extends State<DialogueScreen> {
           children: [
             Text('${d.emoji} ${d.title}', style: AppFonts.titleText(size: 18)),
             const SizedBox(height: 1),
-            Text('${dialogueL(d.region)} · ${tr(DialogueService.topicKo(d.island))} · ${d.turns.length}${tr('턴')}', style: AppFonts.captionText(size: 10.5)),
+            Text('${d.level ?? dialogueL(d.region)} · ${tr(DialogueService.topicKo(d.island))} · ${d.turns.length}${tr('턴')}', style: AppFonts.captionText(size: 10.5)),
           ],
         ),
         actions: [

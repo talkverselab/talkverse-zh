@@ -105,6 +105,8 @@ class Dialogue {
   /// 묶음 태그(편 파일의 `series`, 예 「토크버스 필수 회화」) — 있으면 회화 목록 맨 위 묶음 줄에 모이고 「★ 필수」 뱃지가 붙는다.
   /// 서버 원고의 태그만 보고 붙으므로 새 빌드 없이 늘거나 바뀐다(사용자 2026-12-13).
   final String? series;
+  /// 목록에 보일 난이도(편 파일의 `level`, 예 「L2」) — 없으면 구역(region)에서. 묶음 편은 R1 자리에 있어도 난이도가 다를 수 있다(2026-12-25).
+  final String? level;
   const Dialogue({
     required this.id,
     required this.region,
@@ -122,6 +124,7 @@ class Dialogue {
     this.approved,
     this.art,
     this.series,
+    this.level,
   });
   factory Dialogue.fromJson(Map<String, dynamic> j) => Dialogue(
         id: j['id'] as String,
@@ -140,6 +143,7 @@ class Dialogue {
         approved: j['approved'] as String?,
         art: j['art'] as String?,
         series: (j['series'] as String?)?.trim().isEmpty ?? true ? null : (j['series'] as String).trim(),
+        level: j['level'] as String?,
       );
   bool get isChat => kind == 'chat';
   /// 화자 표시 이름: `{name}`(학습자 자리) → 「나」, 그 밖의 중괄호는 뗀다.

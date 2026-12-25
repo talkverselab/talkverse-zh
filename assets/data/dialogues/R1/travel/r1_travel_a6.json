@@ -15,7 +15,7 @@
  "scene": "호텔 프런트. 혼자 여행 온 학습자의 예약이 하루 어긋나 있다.",
  "speakers": {
   "A": "{name}",
-  "B": "服务员"
+  "B": "小何"
  },
  "learner_gender": "F",
  "register": "polite",

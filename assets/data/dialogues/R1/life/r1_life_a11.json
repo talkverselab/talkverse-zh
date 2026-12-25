@@ -15,7 +15,7 @@
  "scene": "배달 기사가 전화. 학습자가 동 번호를 잘못 알려 줘서 기사가 6층을 세 번 오른다.",
  "speakers": {
   "A": "{name}",
-  "B": "外卖小哥"
+  "B": "阿强"
  },
  "learner_gender": "M",
  "register": "polite",

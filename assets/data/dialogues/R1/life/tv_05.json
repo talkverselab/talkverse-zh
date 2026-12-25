@@ -3,6 +3,7 @@
  "written_by": "c",
  "free": true,
  "series": "토크버스 필수 회화",
+ "level": "L2",
  "region": "R1",
  "island": "life",
  "kind": "short",
@@ -12,7 +13,7 @@
  "goal": "千·万·十万·百万·千万·亿, 一万二, 两百",
  "speakers": {
   "A": "{name}",
-  "B": "中介"
+  "B": "小陈"
  },
  "learner_gender": "M",
  "register": "polite",

@@ -9,7 +9,7 @@
  "scene": "학교 앞 작은 카페에 학습자가 주말 아르바이트를 구하는지 물어보러 들어간다.",
  "speakers": {
   "A": "{name}",
-  "B": "店长"
+  "B": "晓晨"
  },
  "learner_gender": "F",
  "register": "polite",
