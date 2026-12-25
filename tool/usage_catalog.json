@@ -1,5 +1,5 @@
 {
- "build": 76,
+ "build": 103,
  "pages": [
   {
    "page": "conv/r1_culture_a10",
@@ -380,6 +380,56 @@
    "page": "conv/r1_life_n31",
    "tier": "pro",
    "title": "열쇠를 두고 나온 날"
+  },
+  {
+   "page": "conv/tv_01",
+   "tier": "free",
+   "title": "숫자 외우기 필수 다이얼로그 · 번호 좀 주세요"
+  },
+  {
+   "page": "conv/tv_02",
+   "tier": "free",
+   "title": "시간 읽기 필수 다이얼로그 · 오 분만!"
+  },
+  {
+   "page": "conv/tv_03",
+   "tier": "free",
+   "title": "요일 필수 다이얼로그 · 금요일에 만나요"
+  },
+  {
+   "page": "conv/tv_04",
+   "tier": "free",
+   "title": "돈 세기 필수 다이얼로그 · 십 달러요?"
+  },
+  {
+   "page": "conv/tv_05",
+   "tier": "free",
+   "title": "큰 숫자 필수 다이얼로그 · 천만요?"
+  },
+  {
+   "page": "conv/tv_06",
+   "tier": "free",
+   "title": "성조 필수 다이얼로그 · 물만두요, 잠 말고요"
+  },
+  {
+   "page": "conv/tv_07",
+   "tier": "free",
+   "title": "양사 필수 다이얼로그 · 친구 한 마리"
+  },
+  {
+   "page": "conv/tv_08",
+   "tier": "free",
+   "title": "不와 没 필수 다이얼로그 · 안 먹어요? 아직 못 먹었어요!"
+  },
+  {
+   "page": "conv/tv_09",
+   "tier": "free",
+   "title": "了 필수 다이얼로그 · 다 왔어!"
+  },
+  {
+   "page": "conv/tv_10",
+   "tier": "free",
+   "title": "호칭 필수 다이얼로그 · 아주머니 아니에요"
   },
   {
    "page": "conv/r1_love_a1",
