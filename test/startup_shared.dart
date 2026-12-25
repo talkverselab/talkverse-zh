@@ -94,7 +94,11 @@ void startupTests({required bool standalone}) {
     final (words, turns) = (await t.runAsync(() async => ((await appDb.select(appDb.words).get()).length, (await appDb.select(appDb.turns).get()).length)))!;
     expect(words, greaterThan(1000));
     expect(turns, greaterThan(100));
-    await t.runAsync(DialogueService.instance.ensureLoaded);
+    // 회화 읽기는 홈 화면이 시작했다 — 화면을 그려 가며 기다린다(runAsync 로 그 Future 를 기다리면 서로 막힌다)
+    for (var i = 0; i < 5000 && !DialogueService.instance.isLoaded; i++) {
+      await t.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 1))); // 파일 하나마다 한 번쯤 돈다(300여 개)
+      await t.pump();
+    }
     expect(DialogueService.instance.byId('tv_01'), isNotNull);
     await t.pumpWidget(const SizedBox());
     await t.pump(const Duration(minutes: 2)); // 남은 타이머 정리

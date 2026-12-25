@@ -35,6 +35,7 @@ class EpisodeGrammarIntro extends StatefulWidget {
 
   static const max = 5;
   static List<GrammarPoint>? _points;
+  static void clear() => _points = null;
   static String note = '';
 
   static List<GrammarPoint> parse(String raw) {

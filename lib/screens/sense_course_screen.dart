@@ -45,8 +45,7 @@ class SenseCourse {
     return {...d, 'levels': levels};
   }
 
-  @visibleForTesting
-  static void debugClear() => _cache = null;
+  static void clear() => _cache = null;
 
   static Future<Set<String>> done() async => ((await Prefs.getInstance()).getStringList(_kDoneKey) ?? const []).toSet();
 

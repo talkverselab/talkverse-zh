@@ -17,7 +17,9 @@ import 'data/purchase.dart';
 import 'review/review_service.dart';
 import 'review/review_ui.dart' show ReviewText;
 import 'screens/boot_screen.dart';
+import 'screens/l0_course_screen.dart';
 import 'screens/main_screen.dart';
+import 'screens/sense_course_screen.dart';
 import 'screens/sync_screen.dart';
 import 'services/achievement_service.dart';
 import 'services/content_sync.dart';
@@ -27,6 +29,8 @@ import 'services/learner_prefs.dart';
 import 'services/script_sync.dart';
 import 'services/shared_hanja_service.dart';
 import 'usage_log.dart';
+import 'widgets/episode_grammar_intro.dart';
+import 'widgets/l0_map.dart';
 import 'core/platform.dart' show appPauseHooks;
 import 'services/audio_service.dart';
 import 'services/dialogue_audio.dart';
@@ -114,7 +118,7 @@ Future<bool> _startupWork(Future<void> Function(Future<void> Function()) step) a
   // 느린 망에서는 startupWait 까지만 기다리고 앱을 연다(받기는 뒤에서 이어지고, 끝나면 회화 목록을 다시 읽는다).
   Future<void> script() async {
     try {
-      await ScriptSync.instance.refresh().timeout(ScriptSync.startupWait);
+      await ScriptSync.instance.refresh().then((changed) => changed ? _rereadScripts() : null).timeout(ScriptSync.startupWait);
     } catch (_) {}
   }
 
@@ -136,6 +140,16 @@ Future<bool> _startupWork(Future<void> Function(Future<void> Function()) step) a
     }),
   );
   return sync;
+}
+
+/// 서버 원고를 새로 받았으면(늦게 끝나도) 이미 읽어 둔 것을 버려 다음에 열 때 새것을 읽게 한다. 회화 목록은 DialogueService 가 따로 다시 읽는다.
+Future<void> _rereadScripts() {
+  L0Bundle.clear();
+  L0Data.clear();
+  L0Place.clear();
+  SenseCourse.clear();
+  EpisodeGrammarIntro.clear();
+  return AppLangPrefs.reload();
 }
 
 bool _isLargeScreen() {
@@ -166,7 +180,9 @@ class ChineseUniverseApp extends StatelessWidget {
       builder: (context, lang, _) {
         ReviewText.en = lang != AppLang.ko; // 공용 복습 화면 문구: 한국어 외에는 영어
         AppFonts.jaUi = lang == AppLang.ja; // 일본어 화면은 일본어 한자 모양으로(theme.dart)
-        return MaterialApp(
+        return RedrawOn(
+          signal: AppLangPrefs.contentRev, // 뜻풀이가 늦게 와도 보던 화면(태블릿 오른쪽 칸 포함)은 그대로
+          child: MaterialApp(
           key: ValueKey(lang),
           title: tr('중국어유니버스'),
           debugShowCheckedModeBanner: false,
@@ -187,10 +203,48 @@ class ChineseUniverseApp extends StatelessWidget {
                           ? const SyncScreen(next: _LangGate())
                           : const _LangGate(),
                 ),
+          ),
         );
       },
     );
   }
+}
+
+/// [signal] 이 오르면 떠 있는 화면을 모두 다시 그린다. 상태·열린 화면은 그대로 둔다.
+/// (앱이나 홈의 key 를 바꾸면 내려받기·회화 중에 처음으로 돌아간다 — 태블릿은 회화가 홈 안의 칸에 열린다. 2026-12-25)
+class RedrawOn extends StatefulWidget {
+  final Listenable signal;
+  final Widget child;
+  const RedrawOn({super.key, required this.signal, required this.child});
+  @override
+  State<RedrawOn> createState() => _RedrawOnState();
+}
+
+class _RedrawOnState extends State<RedrawOn> {
+  @override
+  void initState() {
+    super.initState();
+    widget.signal.addListener(_redraw);
+  }
+
+  @override
+  void dispose() {
+    widget.signal.removeListener(_redraw);
+    super.dispose();
+  }
+
+  void _redraw() {
+    if (!mounted) return;
+    void mark(Element e) {
+      e.markNeedsBuild();
+      e.visitChildren(mark);
+    }
+
+    (context as Element).visitChildren(mark);
+  }
+
+  @override
+  Widget build(BuildContext context) => widget.child;
 }
 
 /// 화면 언어를 아직 안 골랐으면 고르는 화면, 골랐으면 홈.
@@ -202,9 +256,6 @@ class _LangGate extends StatelessWidget {
         valueListenable: AppLangPrefs.chosenN,
         builder: (context, chosen, _) => !chosen
             ? UiLangSelectScreen(onDone: () {})
-            : ValueListenableBuilder<int>(
-                valueListenable: AppLangPrefs.contentRev,
-                builder: (context, rev, _) => MainScreen(key: ValueKey('main-$rev')),
-              ),
+            : const MainScreen(),
       );
 }

@@ -64,7 +64,7 @@ class AppLangPrefs {
   /// 학습 자료 뜻풀이(한국어 → 고른 언어). 화면 문구 묶음에 없는 것만 여기서 찾는다.
   static Map<String, String> _content = const {};
 
-  /// 뜻풀이 묶음을 처음 받아 실었을 때 1씩 오른다 — 이미 그려진 홈이 한국어로 남지 않게 홈이 이것을 듣고 다시 그린다(2026-12-08).
+  /// 번역 묶음이 늦게 와서 바뀌면 1씩 오른다 — 이미 그려진 화면이 한국어로 남지 않게 글자만 다시 그린다(embed.dart RedrawOn).
   static final ValueNotifier<int> contentRev = ValueNotifier<int>(0);
   static Map<String, String> _contentEn = const {};
 
@@ -75,15 +75,13 @@ class AppLangPrefs {
     // 아직 안 골랐으면 기기 언어로 짐작해 둔다 — 첫 실행의 내려받기 화면이 언어 고르기보다 먼저 나온다(12-25).
     // chosen 은 false 그대로라 고르기 화면은 나온다.
     final l = v == null ? guess() : AppLang.values.firstWhere((l) => l.code == v, orElse: () => AppLang.ko);
-    await _loadBundle(l);
-    lang.value = l;
+    if (await _loadBundle(l)) lang.value = l;
   }
 
   static Future<void> set(AppLang l) async {
     final p = await Prefs.getInstance();
     await p.setString(_key, l.code);
-    await _loadBundle(l);
-    lang.value = l;
+    if (await _loadBundle(l)) lang.value = l;
     chosenN.value = true;
   }
 
@@ -98,18 +96,39 @@ class AppLangPrefs {
   }
 
   /// 번역 묶음 읽기 — 없거나 깨졌으면 빈 표(앱 안 사전·영어·한국어 차례로 물러난다).
-  static Future<void> _loadBundle(AppLang l) async {
-    _bundle = const {};
-    _content = const {};
-    _contentEn = const {};
+  /// 다 읽은 뒤 한꺼번에 바꾼다 — 먼저 비우면 그사이 화면이 한국어로 비친다(2026-12-25).
+  /// 읽는 사이에 다른 언어를 또 골랐으면 읽은 것을 버리고 false.
+  static Future<bool> _loadBundle(AppLang l) async {
+    final seq = ++_seq;
+    var ui = const <String, String>{}, own = const <String, String>{}, en = const <String, String>{};
+    if (l != AppLang.ko) {
+      try {
+        ui = parseBundle(await ScriptSync.instance.load('i18n/${l.code}.json'));
+      } catch (_) {}
+      // 고른 언어의 뜻풀이 + (그 언어 묶음에 없는 것을 메울) 영어 뜻풀이. 영어 묶음도 없으면 한국어 그대로.
+      own = await _readOne(l);
+      if (l != AppLang.en) en = await _readOne(AppLang.en);
+    }
+    if (seq != _seq) return false;
+    _bundle = ui;
+    _content = own;
+    _contentEn = en;
+    if (l != AppLang.ko) _fetchContent(l).ignore();
+    return true;
+  }
+
+  static int _seq = 0;
+
+  /// 서버 원고를 새로 받은 뒤 화면 문구 묶음만 다시 읽는다 — 실패하거나 그사이 언어가 바뀌었으면 쓰던 것 그대로.
+  static Future<void> reload() async {
+    final l = lang.value, seq = _seq;
     if (l == AppLang.ko) return;
     try {
-      _bundle = parseBundle(
-        await ScriptSync.instance.load('i18n/${l.code}.json'),
-      );
+      final ui = parseBundle(await ScriptSync.instance.load('i18n/${l.code}.json'));
+      if (seq != _seq || lang.value != l) return;
+      _bundle = ui;
+      contentRev.value++; // 떠 있는 화면의 글자만 다시 그린다
     } catch (_) {}
-    await _readContent(l);
-    _fetchContent(l).ignore();
   }
 
   /// 뜻풀이 묶음 — 언어마다 크므로(수만 문장) 앱에 싣지 않고 고른 언어 것만 서버에서 받아 기기에 둔다.
@@ -119,12 +138,6 @@ class AppLangPrefs {
 
   static Future<File> _contentFile(AppLang l) async =>
       File('${await dataDir()}/i18n_content_${l.code}.json');
-
-  /// 고른 언어의 뜻풀이 + (그 언어 묶음에 없는 것을 메울) 영어 뜻풀이. 영어 묶음도 없으면 한국어 그대로.
-  static Future<void> _readContent(AppLang l) async {
-    _content = await _readOne(l);
-    _contentEn = l == AppLang.en ? const {} : await _readOne(AppLang.en);
-  }
 
   static Future<Map<String, String>> _readOne(AppLang l) async {
     try {

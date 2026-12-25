@@ -78,6 +78,17 @@ void main() {
     expect(File('${dir.path}/state.json').existsSync(), isFalse);
   });
 
+  test('기기 상태를 읽는 중에 또 부르면 같은 읽기를 기다린다 — 받아 둔 원고 대신 옛것을 읽지 않는다', () async {
+    Directory('${dir.path}/files/dialogues/R0/friends').createSync(recursive: true);
+    File('${dir.path}/files/$a').writeAsStringSync(newA);
+    File('${dir.path}/state.json').writeAsStringSync(json.encode({'rev': 3, 'files': {a: sha(newA)}, 'removed': []}));
+    final s = ScriptSync.forTest(dir: dir, fetch: (_) async => null, baseline: base(2));
+    final first = s.init();
+    expect(await s.load(a), newA);
+    expect(s.rev, 3);
+    await first;
+  });
+
   test('서버 rev 가 앱 안 rev 이하면 받지 않는다', () async {
     final s = ScriptSync.forTest(dir: dir, fetch: (u) async => json.encode({'rev': 2, 'files': {a: 'x'}}), baseline: base(2));
     expect(await s.refresh(), isFalse);

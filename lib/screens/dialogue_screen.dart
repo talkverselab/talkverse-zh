@@ -34,10 +34,19 @@ class _DialogueHomeScreenState extends State<DialogueHomeScreen> {
   @override
   void initState() {
     super.initState();
+    DialogueService.instance.revision.addListener(_changed); // 늦게 온 서버 원고도 목록에 보이게(2026-12-25)
     DialogueService.instance.ensureLoaded().then((_) {
       if (mounted) setState(() => _loading = false);
     });
   }
+
+  @override
+  void dispose() {
+    DialogueService.instance.revision.removeListener(_changed);
+    super.dispose();
+  }
+
+  void _changed() => setState(() {});
 
   @override
   Widget build(BuildContext context) {
@@ -166,12 +175,21 @@ class _ContinueReadingCardState extends State<ContinueReadingCard> {
   @override
   void initState() {
     super.initState();
+    DialogueService.instance.revision.addListener(_changed);
     if (!_ready) {
       DialogueService.instance.ensureLoaded().then((_) {
         if (mounted) setState(() => _ready = true);
       });
     }
   }
+
+  @override
+  void dispose() {
+    DialogueService.instance.revision.removeListener(_changed);
+    super.dispose();
+  }
+
+  void _changed() => setState(() {});
 
   @override
   Widget build(BuildContext context) {
@@ -297,7 +315,9 @@ class DialogueListScreen extends StatelessWidget {
   const DialogueListScreen({super.key, required this.region, required this.island, this.series});
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context) => ValueListenableBuilder<int>(valueListenable: DialogueService.instance.revision, builder: (context, _, _) => _screen(context));
+
+  Widget _screen(BuildContext context) {
     final list = series != null ? DialogueService.instance.seriesList(region, series!) : DialogueService.instance.list(region: region, topic: island);
     return Scaffold(
       backgroundColor: AppColors.xuanZhi,

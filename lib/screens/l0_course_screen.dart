@@ -35,6 +35,7 @@ class L0Bundle {
       ];
 
   static Future<List<L0Bundle>>? _f;
+  static void clear() => _f = null;
   static Future<List<L0Bundle>> load() => _f ??= ScriptSync.instance.load('sentences/zh_l0_bundles.json').then(parse).catchError((Object _) => const <L0Bundle>[]);
 }
 
@@ -45,6 +46,7 @@ class L0Data {
   static const _kRate = 'l0_rate';
   static const _kBundles = 'l0_bundles_done';
   static Future<List<L0Item>>? _f;
+  static void clear() => _f = null;
 
   // 서버 원고 우선 — 문장을 고치거나 늘려 올리면 새 빌드 없이 바뀐다(2026-12-03).
   static Future<List<L0Item>> load() => _f ??= ScriptSync.instance.load(asset.substring('assets/data/'.length)).then(parse);
