@@ -187,7 +187,7 @@ class ArtService {
   }
 }
 
-/// 회화 장면 컷 — A·B 대화 한 쌍 = 컷 1장(2026-11-02). talkverse.uk 가 저장소 `talkverse_art/scene/zh/<편id>/cut<N>.jpg` 를 올려
+/// 회화 장면 컷 — 대화를 컷 수만큼 고르게 나눠 보인다([SceneArtService.cutNo]). talkverse.uk 가 저장소 `talkverse_art/scene/zh/<편id>/cut<N>.jpg` 를 올려
 /// `GET /art/zh/scene/manifest` → {base, items:[{episode, cut, key_1168, key_584}]} 로 준다. 없거나 실패하면 null(화면은 단어 그림·장면 카드로).
 class SceneArtService {
   SceneArtService._();
@@ -198,33 +198,44 @@ class SceneArtService {
   static const _prefAt = 'scene_manifest_zh_at';
   static const _ttl = Duration(hours: 1); // 컷이 계속 늘어나므로 자주 갱신
 
-  final Map<String, String> _byCut = {}; // '<편id>#<컷>' → key
+  final Map<String, Map<int, String>> _byEpisode = {}; // 편id → {컷 → key}
   String _base = '';
   Future<void>? _loading;
 
   Future<void> ensureLoaded() => _loading ??= _load();
 
-  /// 턴 번호 순서(0부터)로 컷을 찾는다: 턴 0·1 = 컷 1, 턴 2·3 = 컷 2 …
-  /// 학습자가 여자로 설정돼 있으면 여자판 컷(`<편id>_f`)을 먼저 — 없으면 기본 컷(2026-11-04).
-  Future<String?> urlFor(String episode, int turnIndex) async {
-    final n = turnIndex ~/ 2 + 1;
-    if (LearnerPrefs.isFemale) {
-      final f = await _cut('${episode}_f', n);
-      if (f != null) return f;
-    }
-    return _cut(episode, n);
+  /// 대사 [turnIndex](0부터)에 보일 컷 번호 — 대사 [total] 줄을 컷 [cuts] 장으로 고르게 나눈다(모든 앱 같은 규칙, 2026-12-26).
+  /// 그림은 대화를 네 부분으로 나눠 그렸다. 두 줄에 한 컷씩 넘기면 9줄이 넘는 편은 그림이 대사보다 앞서간다.
+  /// 8줄·4컷처럼 컷이 줄 수의 반이면 두 줄에 한 컷 그대로.
+  static int cutNo(int turnIndex, int total, int cuts) => (turnIndex * cuts ~/ total + 1).clamp(1, cuts);
+
+  /// [cuts](컷 번호 → 그림)에서 그 대사의 그림. 컷 수는 가장 큰 번호로 세고, 빠진 컷은 가장 가까운 컷(같으면 앞 컷)으로.
+  @visibleForTesting
+  static String? pick(Map<int, String> cuts, int turnIndex, int total) {
+    if (cuts.isEmpty || total <= 0) return null;
+    final keys = cuts.keys.toList()..sort();
+    final n = cutNo(turnIndex, total, keys.last);
+    return cuts[n] ?? cuts[keys.reduce((a, b) => (a - n).abs() <= (b - n).abs() ? a : b)];
   }
 
-  Future<String?> _cut(String episode, int n) async {
+  /// 편의 대사 [turnIndex](0부터, 모두 [total] 줄)에 보일 장면 컷. 컷이 없는 편이면 null.
+  /// 학습자가 여자로 설정돼 있으면 여자판 컷(`<편id>_f`)을 먼저 — 없으면 기본 컷(2026-11-04).
+  Future<String?> urlFor(String episode, int turnIndex, {required int total}) async {
+    if (LearnerPrefs.isFemale) {
+      final f = pick(await _cuts('${episode}_f'), turnIndex, total);
+      if (f != null) return f;
+    }
+    return pick(await _cuts(episode), turnIndex, total);
+  }
+
+  Future<Map<int, String>> _cuts(String episode) async {
     // 시작 때 받아 둔 전체 장면 매니페스트(ContentSync) — 편마다 네트워크를 타지 않는다
     final idx = ContentSync.instance.sceneIndex[episode];
     if (idx != null && idx.isNotEmpty) {
-      final k = idx[n];
-      return k == null ? null : '${ContentSync.instance.base}/$k';
+      return {for (final e in idx.entries) e.key: '${ContentSync.instance.base}/${e.value}'};
     }
     await ensureLoaded();
-    final key = _byCut['$episode#$n'];
-    return key == null ? null : _base + key;
+    return {for (final e in (_byEpisode[episode] ?? const <int, String>{}).entries) e.key: _base + e.value};
   }
 
   Future<void> _load() async {
@@ -259,16 +270,16 @@ class SceneArtService {
       final items = j['items'] as List<dynamic>? ?? const [];
       if (base.isEmpty || items.isEmpty) return false;
       _base = base;
-      _byCut.clear();
+      _byEpisode.clear();
       for (final it in items) {
         final m = it as Map<String, dynamic>;
         final key = m['key_1168'] as String? ?? m['key_584'] as String?;
         final ep = m['episode'] as String?;
         final cut = m['cut'];
-        if (key == null || ep == null || cut == null) continue;
-        _byCut['$ep#$cut'] = key;
+        if (key == null || ep == null || cut is! int) continue;
+        _byEpisode.putIfAbsent(ep, () => {})[cut] = key;
       }
-      return _byCut.isNotEmpty;
+      return _byEpisode.isNotEmpty;
     } catch (e) {
       debugPrint('SceneArtService: manifest 파싱 실패 $e');
       return false;
