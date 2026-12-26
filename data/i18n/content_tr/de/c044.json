@@ -1,5 +1,4 @@
 {
-"‘结局’ + ‘都’ 강조": "‘结局’ + ‘都’ (Betonung)",
 "‘首’ 양사": "‘首’ (Zähleinheitswort)",
 "‘帅哥’ + ‘帮我+동사’": "‘帅哥’ + ‘帮我+Verb’",
 "‘拍得’ 정도보어": "‘拍得’ Gradkomplement",
@@ -348,5 +347,6 @@
 "要|~해야 한다": "müssen · sollen",
 "见|(동사 뒤) 들리다·보이다": "(nach Verb) wahrnehmen (hören, sehen)",
 "觉|잠": "Schlaf",
-"让|양보하다·봐주다": "nachgeben · (jemanden) gewinnen lassen"
+"让|양보하다·봐주다": "nachgeben · (jemanden) gewinnen lassen",
+"该|~의 차례이다": "an der Reihe sein"
 }

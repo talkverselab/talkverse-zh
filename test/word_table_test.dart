@@ -12,7 +12,7 @@ void main() {
   test('절벽 단어: 한자 낱말만 있고 모두 읽기와 뜻이 있다', () async {
     await lex.ensureLoaded();
     final rows = (await rootBundle.loadString('assets/data/freq/lang_zh_with_regions.csv')).split('\n').skip(1).where((l) => l.trim().isNotEmpty).toList();
-    expect(rows.length, 2441);
+    expect(rows.length, 2440);
     final toneless = RegExp(r'^[a-z ]+$'), hun = RegExp(r'^[가-힣]+ [가-힣](/|$)');
     for (final l in rows) {
       final w = l.split(',')[1];

@@ -1,5 +1,4 @@
 {
-"죄송해요, 그냥 한번 여쭤본 거예요.": "Kechirasiz, shunchaki so‘radim.",
 "농담이에요. 하루에 한 잔은 마셔도 돼요. 토요일 아침 아홉 시, 늦지 말고요.": "Hazil qildim. Kuniga bir stakan ichsa bo‘ladi. Shanba kuni ertalab soat to‘qqizda, kech qolmang.",
 "잘됐다! 정말 감사합니다. 꼭 시간 맞춰 올게요!": "Juda yaxshi! Katta rahmat. Albatta o‘z vaqtida kelaman!",
 "谁 + 呢 는 그럼 누가?": "谁 + 呢 — unda kim?",
@@ -348,5 +347,6 @@
 "안심해요, 다 여자친구… 아니, ‘여자인 친구’예요.": "Xotirjam bo‘ling, hammasi qiz do‘stlar... yo‘q, ‘qiz bo‘lgan do‘stlar’.",
 "女朋友는 여자친구, 女的朋友는 여자인 친구.": "女朋友 — qiz do‘st, 女的朋友 — qiz bo‘lgan do‘st.",
 "太…了는 감탄.": "太…了 — hayrat.",
-"{name}, 가족이 몇 명이에요?": "{name}, oilangizda necha kishi bor?"
+"{name}, 가족이 몇 명이에요?": "{name}, oilangizda necha kishi bor?",
+"几口人은 가족 수 묻기, 口는 가족 양사.": "几口人 — oila a’zolari sonini so‘rash, 口 — oila uchun sanoq so‘zi."
 }

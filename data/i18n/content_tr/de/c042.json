@@ -1,5 +1,4 @@
 {
-"죄송해요, 그냥 한번 여쭤본 거예요.": "Entschuldigung, ich habe nur mal gefragt.",
 "농담이에요. 하루에 한 잔은 마셔도 돼요. 토요일 아침 아홉 시, 늦지 말고요.": "War nur ein Scherz, eine Tasse pro Tag darfst du trinken. Samstag um neun Uhr morgens, komm nicht zu spät.",
 "잘됐다! 정말 감사합니다. 꼭 시간 맞춰 올게요!": "Wie schön! Vielen Dank. Ich komme bestimmt pünktlich!",
 "谁 + 呢 는 그럼 누가?": "谁 + 呢 heißt „also wer?“.",
@@ -348,5 +347,6 @@
 "안심해요, 다 여자친구… 아니, ‘여자인 친구’예요.": "Keine Sorge, das sind alles Freundinnen ... äh, ich meine, Freunde, die Frauen sind.",
 "女朋友는 여자친구, 女的朋友는 여자인 친구.": "女朋友 heißt „feste Freundin“, 女的朋友 heißt „Freund, der eine Frau ist“.",
 "太…了는 감탄.": "太…了 ist ein Ausruf.",
-"{name}, 가족이 몇 명이에요?": "{name}, wie viele Personen sind in deiner Familie?"
+"{name}, 가족이 몇 명이에요?": "{name}, wie viele Personen sind in deiner Familie?",
+"几口人은 가족 수 묻기, 口는 가족 양사.": "几口人 fragt nach der Familiengröße, 口 ist das Zähleinheitswort für Familienmitglieder."
 }

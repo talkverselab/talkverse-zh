@@ -1,5 +1,4 @@
 {
-"几口人은 가족 수 묻기, 口는 가족 양사.": "几口人 pregunta cuántos son en la familia, 口 es el clasificador de miembros de familia.",
 "和은 나열 연결.": "和 une elementos de una enumeración.",
 "多大은 나이 묻기.": "多大 pregunta la edad.",
 "岁은 나이, 上大学은 ‘대학 다니다’.": "岁 es \"años de edad\", 上大学 es \"ir a la universidad\".",
@@ -348,5 +347,6 @@
 "‘约’는 ‘약속 잡다’": "\"约\" es \"quedar para una cita\"",
 "‘也’로 공통점 지적": "\"也\" señala algo en común",
 "‘好几’ + ‘遍’ 동량사": "\"好几\" + \"遍\" cuantificador verbal",
-"‘看过’ 경험": "\"看过\" experiencia"
+"‘看过’ 경험": "\"看过\" experiencia",
+"‘结局’ + ‘都’ 강조": "\"结局\" + \"都\" énfasis"
 }

@@ -1,5 +1,4 @@
 {
-"죄송해요, 그냥 한번 여쭤본 거예요.": "Pasensya na po, nagtanong lang po ako.",
 "농담이에요. 하루에 한 잔은 마셔도 돼요. 토요일 아침 아홉 시, 늦지 말고요.": "Biro lang. Puwede kang uminom ng isang tasa kada araw. Sabado ng umaga, alas-9, huwag kang male-late.",
 "잘됐다! 정말 감사합니다. 꼭 시간 맞춰 올게요!": "Mabuti naman! Maraming salamat po. Siguradong darating ako sa tamang oras!",
 "谁 + 呢 는 그럼 누가?": "Ang 谁 + 呢 ay \"e sino kung gayon?\"",
@@ -348,5 +347,6 @@
 "안심해요, 다 여자친구… 아니, ‘여자인 친구’예요.": "Huwag kang mag-alala, lahat sila ay girlfriend... este, \"kaibigang babae\".",
 "女朋友는 여자친구, 女的朋友는 여자인 친구.": "Ang 女朋友 ay \"girlfriend\", ang 女的朋友 ay \"kaibigang babae\".",
 "太…了는 감탄.": "Ang 太…了 ay paghanga.",
-"{name}, 가족이 몇 명이에요?": "{name}, ilan ang miyembro ng pamilya mo?"
+"{name}, 가족이 몇 명이에요?": "{name}, ilan ang miyembro ng pamilya mo?",
+"几口人은 가족 수 묻기, 口는 가족 양사.": "Ang 几口人 ay nagtatanong ng dami ng miyembro ng pamilya, ang 口 ay pantukoy na bilang ng pamilya."
 }

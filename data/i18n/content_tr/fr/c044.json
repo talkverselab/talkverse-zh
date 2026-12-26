@@ -1,5 +1,4 @@
 {
-"‘结局’ + ‘都’ 강조": "« 结局 » + « 都 » : insistance",
 "‘首’ 양사": "« 首 » : classificateur",
 "‘帅哥’ + ‘帮我+동사’": "« 帅哥 » + « 帮我+verbe »",
 "‘拍得’ 정도보어": "« 拍得 » : complément de degré",
@@ -348,5 +347,6 @@
 "要|~해야 한다": "devoir ~ · il faut ~",
 "见|(동사 뒤) 들리다·보이다": "(après un verbe) percevoir · entendre · voir",
 "觉|잠": "sommeil",
-"让|양보하다·봐주다": "céder · laisser l'avantage"
+"让|양보하다·봐주다": "céder · laisser l'avantage",
+"该|~의 차례이다": "être le tour de ~"
 }

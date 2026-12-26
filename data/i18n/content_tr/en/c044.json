@@ -1,5 +1,4 @@
 {
-"‘结局’ + ‘都’ 강조": "‘结局’ + ‘都’ emphasis: I watched it, and I cried at the ending.",
 "‘首’ 양사": "‘首’ classifier: Which of his songs do you like best?",
 "‘帅哥’ + ‘帮我+동사’": "‘帅哥’ + ‘帮我 + verb’: Handsome, could you take a picture for me?",
 "‘拍得’ 정도보어": "‘拍得’ degree complement: You take pictures really well, are you a photographer?",
@@ -348,5 +347,6 @@
 "要|~해야 한다": "must · have to",
 "见|(동사 뒤) 들리다·보이다": "(after a verb) hear · see",
 "觉|잠": "sleep",
-"让|양보하다·봐주다": "yield · go easy on"
+"让|양보하다·봐주다": "yield · go easy on",
+"该|~의 차례이다": "be someone's turn"
 }

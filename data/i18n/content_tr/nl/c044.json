@@ -1,5 +1,4 @@
 {
-"‘结局’ + ‘都’ 강조": "\"结局\" + \"都\" nadruk",
 "‘首’ 양사": "\"首\" maatwoord",
 "‘帅哥’ + ‘帮我+동사’": "\"帅哥\" + \"帮我+werkwoord\"",
 "‘拍得’ 정도보어": "\"拍得\" graadcomplement",
@@ -348,5 +347,6 @@
 "要|~해야 한다": "moeten ~",
 "见|(동사 뒤) 들리다·보이다": "(na werkwoord) horen · zien",
 "觉|잠": "slaap",
-"让|양보하다·봐주다": "voor laten gaan · toegeven"
+"让|양보하다·봐주다": "voor laten gaan · toegeven",
+"该|~의 차례이다": "de beurt zijn aan ~"
 }
